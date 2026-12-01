@@ -3349,6 +3349,52 @@
       ]
     },
     {
+      "id": "lithuania-vvtat-reply-20261201",
+      "country": "Lithuania",
+      "recorded_on": "2026-12-01",
+      "status": "proposed",
+      "reason": "User-flagged new authority reply.",
+      "next_action": "Maintainer review of testing-repo draft.",
+      "destinations": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "proposed",
+          "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "not_applicable",
+          "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        }
+      ]
+    },
+    {
       "id": "luxembourg-osaps-20251117",
       "country": "Luxembourg",
       "recorded_on": "2026-09-25",
@@ -5246,7 +5292,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "Final constitutional vote recorded in canonical monitoring research; #96 verified merged on 18 November. No public operational-duty change.",
-          "next_action": "Maintainer review of this research-only draft. Verify promulgated text and ordinary-law implementation before any public-duty edit."
+          "next_action": "Maintainer review of this research-only draft. Verify promulgated text and ordinary-law implementation before any public-duty edit.",
+          "pr": 101
         },
         {
           "page": "EAA enforcement tracking.md",
