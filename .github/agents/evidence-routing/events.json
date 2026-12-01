@@ -1762,6 +1762,52 @@
       ]
     },
     {
+      "id": "finland-decisions-metamatrix-20261201",
+      "country": "Finland",
+      "recorded_on": "2026-12-01",
+      "status": "proposed",
+      "reason": "User-authorised Finland decisions and blog cross-reference.",
+      "next_action": "Maintainer review of the draft; no automatic merge.",
+      "destinations": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "proposed",
+          "reason": "Two dated EAA complaint decisions supported by public authority summaries; WAD/other-law examples retained in research only.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Provider responsibility, feedback deadline and marketplace scope handed off; no reporting-route change or unsupported national comparison.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No statutory maxima change or imposed financial penalty established; complaint guidance is not a fine.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Decision-specific v3.2.1/WCAG 2.1 reference retained without an EAA OJ or edition-adoption conclusion.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": null
+        }
+      ]
+    },
+    {
       "id": "france-dgccrf-20260925",
       "country": "France",
       "recorded_on": "2026-09-25",
@@ -5246,7 +5292,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "Final constitutional vote recorded in canonical monitoring research; #96 verified merged on 18 November. No public operational-duty change.",
-          "next_action": "Maintainer review of this research-only draft. Verify promulgated text and ordinary-law implementation before any public-duty edit."
+          "next_action": "Maintainer review of this research-only draft. Verify promulgated text and ordinary-law implementation before any public-duty edit.",
+          "pr": 101
         },
         {
           "page": "EAA enforcement tracking.md",
