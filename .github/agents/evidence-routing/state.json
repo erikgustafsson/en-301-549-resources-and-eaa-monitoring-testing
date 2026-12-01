@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing-pr102-1796122593308",
-    "acquired_at": "2026-12-01T10:56:33.308Z",
-    "expires_at": "2026-12-01T11:26:33.308Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2326,6 +2322,19 @@
         }
       ],
       "note": "Read current PR/diff, canonical main/head research, main/head routing ledger, four registered public pages, official Riksdag/agency pages and open PR100/101. Existing101 covers research-only constitutional milestone; no material public change supported. Separate explicitly authorized one-time post-draft check added unresolved verification note and pr101 to canonical record; index write denied. No research/public edits made for routing safety pass. Preserve proposed-versus-adopted and enabling-versus-operational distinction. No next-country work; no merge or upstream write."
+    },
+    {
+      "delivery_id": "c0d7d8d8-ed75-11f1-982a-b5296fc5d75e",
+      "event": "pull_request.opened",
+      "pull_request": 102,
+      "head_sha": "81fa4bc8d939fc8890aeea131504290d3a78a435",
+      "checked_on": "2026-12-01T10:57:44.971Z",
+      "actual_state": "open_draft",
+      "outcome": "research_handoffs_covered_metadata_followup",
+      "suggestion_ids": [
+        "finland-decisions-metamatrix-20261201|Finland|canonical-delivery|pr102-reference"
+      ],
+      "note": "Read current main/head Finland record and generated index, all seven changed files via PR diff, intake/review, four registered public pages, and only open PR102. Two official Finnish decision summaries read; May direct URL failed with Internal Error/not accessible via this tool, then official legacy navigation redirected successfully to same destination. No website outage inferred. Monitoring handoff and adoption research-only qualification retained; sanctions not applicable. WAD/secondary comparison leads remain research-only. No new country research, content edits or source-app messages. Existing Sweden index fix covered by102 pending merge."
     }
   ],
   "suggestions": [
@@ -3691,18 +3700,35 @@
       "id": "source-61d9662098399982c8c31410|Sweden|events.json|pr101-reference",
       "country": "Sweden",
       "target": ".github/agents/evidence-routing/events.json",
-      "status": "blocked_index_sync",
-      "covering_pr": 101,
+      "status": "covered_by_open_pr_pending_merge",
+      "covering_pr": 102,
       "source_pr": 101,
       "created_on": "2026-11-20T08:29:14.514Z",
-      "updated_on": "2026-11-20T08:29:14.514Z",
+      "updated_on": "2026-12-01T10:57:44.971Z",
       "proposed_change": "Update existing draft PR101 by regenerating events.json from canonical records so the monitoring destination of sweden-ku7-final-adoption-20261111 includes pr:101. Preserve all other deliveries and research_only/not_applicable dispositions. No new public-page PR.",
       "evidence_fingerprints": [
         "source-61d9662098399982c8c31410"
       ],
       "evidence": "PR101 canonical Sweden record now has pr101; generated branch index at blob88c1993c38d09af07c6ec83c96204461e0cd54c6 does not. Attempted synchronization was denied by permission review; no retry or workaround.",
       "limitations": "Traceability-only mismatch; milestone and unresolved implementing-law question already retained in canonical monitoring research. No completed enforcement action, new fine, reporting channel, language, statement or EN adoption established.",
-      "notification_status": "new actionable blocker in originating ChatGPT response"
+      "notification_status": "new actionable blocker in originating ChatGPT response",
+      "progress": "PR102 generated index includes existing canonical pr101 reference. Correction is not yet on main."
+    },
+    {
+      "id": "finland-decisions-metamatrix-20261201|Finland|canonical-delivery|pr102-reference",
+      "country": "Finland",
+      "target": ".github/agents/research/countries/finland.json deliveries and generated events.json",
+      "status": "metadata_followup",
+      "covering_pr": 102,
+      "source_pr": 102,
+      "created_on": "2026-12-01T10:57:44.971Z",
+      "proposed_change": "Update existing PR102: set pr:102 on enforcement, monitoring and adoption destinations of finland-decisions-metamatrix-20261201; regenerate events.json. Preserve all dispositions and evidence qualifications. No new PR needed.",
+      "evidence_fingerprints": [
+        "source-427ef5fa8e820c561eeacf44",
+        "source-1cf699da3be6343d2503de72",
+        "source-13f6ea2d38ba7c0eca18f1e3"
+      ],
+      "limitations": "Traceability only; substantive research handoffs already covered by PR102. Supplied original PDFs not independently inspected in this run; repository documentary review retained. No later remediation, fine or national standards adoption inferred."
     }
   ],
   "processed_deliveries": [
@@ -6076,5 +6102,5 @@
       "note": "Read current PR/diff, canonical main/head research, main/head routing ledger, four registered public pages, official Riksdag/agency pages and open PR100/101. Existing101 covers research-only constitutional milestone; no material public change supported. Separate explicitly authorized one-time post-draft check added unresolved verification note and pr101 to canonical record; index write denied. No research/public edits made for routing safety pass. Preserve proposed-versus-adopted and enabling-versus-operational distinction. No next-country work; no merge or upstream write."
     }
   ],
-  "updated_at": "2026-11-20T08:29:14.514Z"
+  "updated_at": "2026-12-01T10:57:44.971Z"
 }
