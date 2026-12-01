@@ -745,6 +745,19 @@
   "limits": [
     "No nationwide census, no subsequent compliance result, no imposed fine inferred.",
     "GitHub rendered preview not performed; maintainer check remains.",
-    "Actual PR review follows draft creation."
-  ]
+    "Actual PR review is recorded in sweden-pr103-2026-12-01.json."
+  ],
+  "reviewer_isolation": {
+    "source_fidelity": {
+      "reviewer": "/root/sweden_pts_fidelity",
+      "fork_turns": "none",
+      "inputs": "Original Swedish passages and exact proposed wording only; final revised heading and wording rechecked."
+    },
+    "readability": {
+      "reviewer": "/root/sweden_pts_readability",
+      "fork_turns": "none",
+      "inputs": "Exact proposed English text only; final corrections rechecked."
+    },
+    "distinct_reviewers": true
+  }
 }
