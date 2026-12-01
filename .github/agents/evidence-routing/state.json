@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing103-1796123573385",
-    "acquired_at": "2026-12-01T11:12:53.385Z",
-    "expires_at": "2026-12-01T11:42:53.386Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2352,6 +2348,76 @@
         "finland-decisions-metamatrix-20261201|Finland|canonical-delivery|pr102-reference"
       ],
       "note": "Read current main routing README/index, current/head Finland records, four registered public pages, open PR list (only102), actual PR diff and new independent review report. Compared prior reviewed head81fa4bc: evidence and domain records identical, enforcement page byte-identical. New review documentation and pr102 routing references do not introduce new evidence; retained previous official-source assessment without redundant retrieval. Monitoring/adoption research-only and sanctions not_applicable preserved. Existing Sweden index fix still covered by102 pending merge. No new actionable handoff. Maintainer rendering check already disclosed in PR. No content edits or messages; own lease released."
+    },
+    {
+      "delivery_id": "090f0944-ed78-11f1-9409-91721f1f8305",
+      "event": "pull_request.opened",
+      "pull_request": 103,
+      "head_sha": "67371dacdcfb75f6f6e51d44c75f1dd843ec878c",
+      "checked_on": "2026-12-01T11:14:01.988Z",
+      "actual_state": "open_draft",
+      "outcome": "substantive_handoffs_covered_metadata_followup",
+      "suggestion_ids": [
+        "sweden-pts-decisions-statistics-20261201|Sweden|canonical-delivery|pr103-reference"
+      ],
+      "evidence_fingerprints": [
+        "source-b6ae2f47389599e89a3f497d",
+        "source-ef71ce3859137ab4ee6124bb",
+        "source-291d856a0fb2622e7f8caa4a",
+        "source-b250767e7bed807d94e7fb0c",
+        "source-53a3f46fff13280d0759fb42",
+        "source-e286c5813cb4e3e5bf04d9a3",
+        "source-ccdeb19129b51531b9d7f64f",
+        "source-328e6b3bbb655e684b54bc1e",
+        "source-a89f34a3c2b415b051a8e2ed",
+        "source-2763b4c02cabb9f4fe6782e9",
+        "source-f9085fb96a795bcfbaa2d664",
+        "source-8dc14befb04ffce68759eeff",
+        "source-b9b3c8b6e1dfc01de5830323",
+        "source-698ff1307c311c3bc422e9c7",
+        "source-d7ad5b882bbfcb2467f96b69",
+        "source-77d831f25a8d08dbbb004f56",
+        "source-5a3a17b0757ee413f6e692af"
+      ],
+      "dispositions": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "15 decisions, dated statistics and administrative-closure explanation.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case-specific information-placement and follow-up process handoff; reporting routes unchanged.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "Requests to remedy do not establish an imposed penalty or changed statutory maxima.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case-specific WCAG interpretation references; no EAA OJ status conclusion.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        }
+      ],
+      "note": "Read current main/head Sweden research, all six changed files via PR diff including intake/review, main/head routing ledger, four registered public pages, open PR103 and102 heads. Directly read PTS service-information guidance; no new broad legal interpretation inferred. Prior evidence preserved; reports vs unique companies, service cases vs e-commerce, exemption claims vs approvals, administrative closure vs ended supervision, Samsung reported vs Google rechecked fixes remain distinct. Finland102 overlaps shared page/maps/index, not Sweden evidence; preserve both during integration. No new country research or content edits. Record result and release own lease."
     }
   ],
   "suggestions": [
@@ -3748,6 +3814,38 @@
       "limitations": "Traceability only; substantive research handoffs already covered by PR102. Supplied original PDFs not independently inspected in this run; repository documentary review retained. No later remediation, fine or national standards adoption inferred.",
       "updated_on": "2026-12-01T11:06:59.929Z",
       "progress": "Head1eb1eef adds numeric pr102 to all four destinations in canonical Finland delivery and matching generated index. Evidence, domains and enforcement public page byte-identical to previously checked81fa4bc; correction awaits main."
+    },
+    {
+      "id": "sweden-pts-decisions-statistics-20261201|Sweden|canonical-delivery|pr103-reference",
+      "country": "Sweden",
+      "target": ".github/agents/research/countries/sweden.json deliveries and generated events.json",
+      "status": "metadata_followup",
+      "covering_pr": 103,
+      "source_pr": 103,
+      "created_on": "2026-12-01T11:14:01.988Z",
+      "evidence_fingerprints": [
+        "source-b6ae2f47389599e89a3f497d",
+        "source-ef71ce3859137ab4ee6124bb",
+        "source-291d856a0fb2622e7f8caa4a",
+        "source-b250767e7bed807d94e7fb0c",
+        "source-53a3f46fff13280d0759fb42",
+        "source-e286c5813cb4e3e5bf04d9a3",
+        "source-ccdeb19129b51531b9d7f64f",
+        "source-328e6b3bbb655e684b54bc1e",
+        "source-a89f34a3c2b415b051a8e2ed",
+        "source-2763b4c02cabb9f4fe6782e9",
+        "source-f9085fb96a795bcfbaa2d664",
+        "source-8dc14befb04ffce68759eeff",
+        "source-b9b3c8b6e1dfc01de5830323",
+        "source-698ff1307c311c3bc422e9c7",
+        "source-d7ad5b882bbfcb2467f96b69",
+        "source-77d831f25a8d08dbbb004f56",
+        "source-5a3a17b0757ee413f6e692af"
+      ],
+      "proposed_change": "Update existing PR103: add pr:103 to covered destinations of sweden-pts-decisions-statistics-20261201 in canonical Sweden deliveries, regenerate events.json and align intake cross_page_dispositions if maintained. Preserve proposed/research_only/not_applicable distinctions.",
+      "missing_record_handoff": "None substantive: monitoring questions retain Ellos contractual-document and administrative-closure handoffs; adoption question retains WCAG interpretation-only scope; enforcement claims retain all 15 decisions and dated statistics.",
+      "limitations": "Metadata only. Supplied PDF/email originals not available to this safety run; read repository passages, fingerprints and documentary-review provenance, not independent authentication. No imposed fine, completed compliance, exemption approval, new reporting language or EAA harmonisation conclusion.",
+      "notification_status": "new actionable suggestion in originating ChatGPT response"
     }
   ],
   "processed_deliveries": [
@@ -6132,7 +6230,77 @@
         "finland-decisions-metamatrix-20261201|Finland|canonical-delivery|pr102-reference"
       ],
       "note": "Read current main routing README/index, current/head Finland records, four registered public pages, open PR list (only102), actual PR diff and new independent review report. Compared prior reviewed head81fa4bc: evidence and domain records identical, enforcement page byte-identical. New review documentation and pr102 routing references do not introduce new evidence; retained previous official-source assessment without redundant retrieval. Monitoring/adoption research-only and sanctions not_applicable preserved. Existing Sweden index fix still covered by102 pending merge. No new actionable handoff. Maintainer rendering check already disclosed in PR. No content edits or messages; own lease released."
+    },
+    {
+      "delivery_id": "090f0944-ed78-11f1-9409-91721f1f8305",
+      "event": "pull_request.opened",
+      "pull_request": 103,
+      "head_sha": "67371dacdcfb75f6f6e51d44c75f1dd843ec878c",
+      "checked_on": "2026-12-01T11:14:01.988Z",
+      "actual_state": "open_draft",
+      "outcome": "substantive_handoffs_covered_metadata_followup",
+      "suggestion_ids": [
+        "sweden-pts-decisions-statistics-20261201|Sweden|canonical-delivery|pr103-reference"
+      ],
+      "evidence_fingerprints": [
+        "source-b6ae2f47389599e89a3f497d",
+        "source-ef71ce3859137ab4ee6124bb",
+        "source-291d856a0fb2622e7f8caa4a",
+        "source-b250767e7bed807d94e7fb0c",
+        "source-53a3f46fff13280d0759fb42",
+        "source-e286c5813cb4e3e5bf04d9a3",
+        "source-ccdeb19129b51531b9d7f64f",
+        "source-328e6b3bbb655e684b54bc1e",
+        "source-a89f34a3c2b415b051a8e2ed",
+        "source-2763b4c02cabb9f4fe6782e9",
+        "source-f9085fb96a795bcfbaa2d664",
+        "source-8dc14befb04ffce68759eeff",
+        "source-b9b3c8b6e1dfc01de5830323",
+        "source-698ff1307c311c3bc422e9c7",
+        "source-d7ad5b882bbfcb2467f96b69",
+        "source-77d831f25a8d08dbbb004f56",
+        "source-5a3a17b0757ee413f6e692af"
+      ],
+      "dispositions": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "15 decisions, dated statistics and administrative-closure explanation.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case-specific information-placement and follow-up process handoff; reporting routes unchanged.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "Requests to remedy do not establish an imposed penalty or changed statutory maxima.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case-specific WCAG interpretation references; no EAA OJ status conclusion.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": null
+        }
+      ],
+      "note": "Read current main/head Sweden research, all six changed files via PR diff including intake/review, main/head routing ledger, four registered public pages, open PR103 and102 heads. Directly read PTS service-information guidance; no new broad legal interpretation inferred. Prior evidence preserved; reports vs unique companies, service cases vs e-commerce, exemption claims vs approvals, administrative closure vs ended supervision, Samsung reported vs Google rechecked fixes remain distinct. Finland102 overlaps shared page/maps/index, not Sweden evidence; preserve both during integration. No new country research or content edits. Record result and release own lease."
     }
   ],
-  "updated_at": "2026-12-01T11:06:59.929Z"
+  "updated_at": "2026-12-01T11:14:01.988Z"
 }
