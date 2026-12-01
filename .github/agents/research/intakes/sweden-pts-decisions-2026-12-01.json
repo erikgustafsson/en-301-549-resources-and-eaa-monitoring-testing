@@ -125,7 +125,7 @@
       "disposition": "proposed",
       "reason": "15 decisions, dated statistics and administrative-closure explanation.",
       "next_action": "Review draft and preserve case/aggregate distinctions.",
-      "pr": null
+      "pr": 103
     },
     {
       "page": "EAA authorities and reporting by country.md",
@@ -134,7 +134,7 @@
       "disposition": "research_only",
       "reason": "Case-specific information-placement and follow-up process handoff; reporting routes unchanged.",
       "next_action": "Review draft and preserve case/aggregate distinctions.",
-      "pr": null
+      "pr": 103
     },
     {
       "page": "EAA sanctions.md",
@@ -143,7 +143,7 @@
       "disposition": "not_applicable",
       "reason": "Requests to remedy do not establish an imposed penalty or changed statutory maxima.",
       "next_action": "Review draft and preserve case/aggregate distinctions.",
-      "pr": null
+      "pr": 103
     },
     {
       "page": "EN 301 549 adoption.md",
@@ -152,7 +152,7 @@
       "disposition": "research_only",
       "reason": "Case-specific WCAG interpretation references; no EAA OJ status conclusion.",
       "next_action": "Review draft and preserve case/aggregate distinctions.",
-      "pr": null
+      "pr": 103
     }
   ],
   "notes": [
