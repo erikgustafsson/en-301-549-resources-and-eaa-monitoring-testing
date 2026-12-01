@@ -27,7 +27,40 @@
       "No later than two weeks after the contact.",
       "Additional services create a consumer contract between the provider acting as trader and users as consumers.",
       "The customer-service matter gave no cause to give administrative guidance."
-    ]
+    ],
+    "original_excerpts": [
+      {
+        "source_ref": "source-13f6ea2d38ba7c0eca18f1e3",
+        "section": "Original decision first page",
+        "text": "Päätös 11.9.2026; Päätös kanteluun"
+      },
+      {
+        "source_ref": "source-427ef5fa8e820c561eeacf44",
+        "section": "Opening",
+        "text": "Verkkosivulla havaittujen saavutettavuuspuutteiden lisäksi myös saavutettavuusselosteessa ja saavutettavuuspalautteiden käsittelyssä oli puutteita, eivätkä ne vastanneet digipalvelulain vaatimuksia."
+      },
+      {
+        "source_ref": "source-427ef5fa8e820c561eeacf44",
+        "section": "Saavutettavuusvaatimukset",
+        "text": "Saavutettavuuspuutteita ei voinut korjata sivustolla käytössä olevan sovelluksen tarjoamien työkalujen avulla. Traficom totesi, että vaikka palvelun tai sen osan tosiasiallisesti toimittaisi toinen toimija, palveluntarjoajan on viime kädessä varmistuttava siitä, että palvelu vastaa digipalvelulaissa säädettyjä saavutettavuusvaatimuksia."
+      },
+      {
+        "source_ref": "source-427ef5fa8e820c561eeacf44",
+        "section": "Asian ratkaisu; Saavutettavuuspalautekanava",
+        "text": "Asian ratkaisussa Traficom kiinnitti kantelun kohteena olleen palveluntarjoajan huomiota digipalvelulain 10 c §:ssä, 10 f §:ssä ja 10 §:ssä säädettyihin vaatimuksiin. ... velvollisuus käsitellä yhteydenotot viimeistään kahden viikon kuluessa yhteydenotosta."
+      },
+      {
+        "source_ref": "source-1cf699da3be6343d2503de72",
+        "section": "Decision date; Asian ratkaisu",
+        "text": "Päätös annettu 28.5.2026. ... Siltä osin kuin asia koski asiakaspalvelun toimintaa, asia ei kuitenkaan antanut Traficomille aihetta antaa toimijalle hallinnollista ohjausta."
+      },
+      {
+        "source_ref": "source-1cf699da3be6343d2503de72",
+        "section": "Ratkaisun perusteet",
+        "text": "palvelussa käyttäjien keskenään tekemät myynti- ja ostotoimet perustuvat käyttäjien keskinäisiin sopimuksiin, eikä palveluntarjoaja ole sopimusosapuolena käyttäjien välisissä osto- tai myyntitapahtumissa. ... käyttäjille tarjottavat muut palvelut ovat palveluja, joita palveluntarjoaja tarjoaa elinkeinonharjoittajana palvelun käyttäjille, jotka ovat kuluttajia. Tällöin palveluntarjoajan ja palvelun käyttäjän välille muodostuu kulutushyödykesopimukseksi katsottava sopimus, minkä vuoksi palvelua voitiin tältä osin pitää digipalvelulaissa tarkoitettuna verkkokaupan palveluna."
+      }
+    ],
+    "excerpts_note": "Previously reviewed excerpts supplied by the isolated source reviewer on 1 December; ellipses explicitly mark omitted context. Full original context was available in that review; no new retrieval."
   },
   "readability": {
     "reviewer": "/root/finland_decisions_readability",
@@ -37,6 +70,6 @@
   "limits": [
     "Linguistic/readability review is not human approval or independent legal advice.",
     "No later outcome or national statistic established.",
-    "Independent actual-PR review follows creation."
+    "Independent actual-PR review recorded in finland-pr102-2026-12-01.json."
   ]
 }
