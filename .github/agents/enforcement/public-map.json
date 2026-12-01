@@ -97,6 +97,20 @@
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/a82f3d72a8e2aaf9b138e3714e65367d0388654e/EAA%20enforcement%20tracking.md#L140"
     },
     {
+      "id": "lithuania-1",
+      "countries": [
+        "Lithuania"
+      ],
+      "section": "Table of legal enforcement status in the EU",
+      "row_sha256": "8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f",
+      "state": "reviewed",
+      "claim_ids": [
+        "lt-vvtat-preparations-20261201",
+        "lt-vvtat-marketplace-complaints-20261201"
+      ],
+      "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/1b8f1b1570b642449d715cc38f8bde4e75b07a3d/EAA%20enforcement%20tracking.md"
+    },
+    {
       "id": "netherlands-1",
       "countries": [
         "Netherlands"
