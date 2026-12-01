@@ -97,6 +97,10 @@ Type can be:
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
+      <p><strong>E-commerce:</strong> In a decision on a complaint dated 11 September 2026, Traficom found accessibility problems in an online shop, its accessibility statement and its handling of feedback. The site's accessibility add-on could not fix the problems. Traficom said the service provider was still responsible even when someone else supplied the service. Traficom pointed out the legal requirements, including handling accessibility feedback within two weeks.</p>
+      <p><strong>Official authority publication:</strong> <a href="https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/verkkokaupan-saavutettavuudessa-puutteita-1192026" hreflang="fi">Traficom decision summary, 11 September 2026</a>.</p>
+      <p><strong>E-commerce:</strong> In a decision on a complaint dated 28 May 2026, Traficom treated an online marketplace's additional services as e-commerce because they created consumer contracts between the provider and users. It distinguished these services from sales between users, where the provider was not a party to the contract. Traficom found no grounds to give the provider guidance about customer support in this case.</p>
+      <p><strong>Official authority publication:</strong> <a href="https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/milloin-markkinapaikka-alusta-verkkokauppa" hreflang="fi">Traficom decision summary, 28 May 2026</a>.</p>
       <ul>
         <li>
           Services:
@@ -117,7 +121,7 @@ Type can be:
       <p><strong>Official authority publication:</strong> <a href="https://uutiskirje.traficom.fi/viestinta/saavutettavuus-sujuvoittaa-arjen-asiointia.html" hreflang="fi">Traficom newsletter, 30 June 2026</a>.</p>
     </td>
     <td align="left" valign="top">2025-10-03</td>
-    <td align="left" valign="top">2026-09-25</td>
+    <td align="left" valign="top">2026-12-01</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">France</th>
