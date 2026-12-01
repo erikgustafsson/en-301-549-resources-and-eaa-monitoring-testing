@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing102ready-1796126415945",
-    "acquired_at": "2026-12-01T12:00:15.945Z",
-    "expires_at": "2026-12-01T12:30:15.945Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2499,6 +2495,84 @@
         "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference"
       ],
       "note": "Read current main routing README/index, actual PR/head/diff, main/head Lithuania record, all registered public pages, new version-bound review, and open102/103 heads. Compared previous reviewed head: evidence identical and public enforcement page byte-identical. Structured event dates now unknown rather than conflated with reply date, retaining July-November2025 checklist period and complaints reported as of December1. No new evidence or missed handoff; monitoring/adoption research-only limitations and sanctions not_applicable preserved. Prior source assessment retained without redundant retrieval or private-mailbox access. No content edits or messages; own lease released."
+    },
+    {
+      "delivery_id": "86906b5a-ed7e-11f1-89b6-f9e58d8c02b0",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 102,
+      "head_sha": "1eb1eef69488993da574a9013d8ab14d3882085a",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "89616172-ed7e-11f1-9748-8602af0f353f",
+      "event": "pull_request.closed",
+      "pull_request": 102,
+      "head_sha": "1eb1eef69488993da574a9013d8ab14d3882085a",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "b3df32e4-ed7e-11f1-8067-7fd40bf65e22",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 104,
+      "head_sha": "f7e9ac52cd6a2b641167c092a77a94ed95e53bcc",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "b7451d86-ed7e-11f1-836d-428cbd661e0b",
+      "event": "pull_request.closed",
+      "pull_request": 104,
+      "head_sha": "f7e9ac52cd6a2b641167c092a77a94ed95e53bcc",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "f3a27e18-ed7e-11f1-827e-7e8e14c258fc",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 103,
+      "head_sha": "a0d61730a88e860af52b76796937214cab3c64bf",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "f6b9bf30-ed7e-11f1-85f9-e1939279ea9c",
+      "event": "pull_request.closed",
+      "pull_request": 103,
+      "head_sha": "a0d61730a88e860af52b76796937214cab3c64bf",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
     }
   ],
   "suggestions": [
@@ -3864,11 +3938,11 @@
       "id": "source-61d9662098399982c8c31410|Sweden|events.json|pr101-reference",
       "country": "Sweden",
       "target": ".github/agents/evidence-routing/events.json",
-      "status": "covered_by_open_pr_pending_merge",
+      "status": "resolved_merged",
       "covering_pr": 102,
       "source_pr": 101,
       "created_on": "2026-11-20T08:29:14.514Z",
-      "updated_on": "2026-12-01T10:57:44.971Z",
+      "updated_on": "2026-12-01T12:04:15.914Z",
       "proposed_change": "Update existing draft PR101 by regenerating events.json from canonical records so the monitoring destination of sweden-ku7-final-adoption-20261111 includes pr:101. Preserve all other deliveries and research_only/not_applicable dispositions. No new public-page PR.",
       "evidence_fingerprints": [
         "source-61d9662098399982c8c31410"
@@ -3876,13 +3950,14 @@
       "evidence": "PR101 canonical Sweden record now has pr101; generated branch index at blob88c1993c38d09af07c6ec83c96204461e0cd54c6 does not. Attempted synchronization was denied by permission review; no retry or workaround.",
       "limitations": "Traceability-only mismatch; milestone and unresolved implementing-law question already retained in canonical monitoring research. No completed enforcement action, new fine, reporting channel, language, statement or EN adoption established.",
       "notification_status": "new actionable blocker in originating ChatGPT response",
-      "progress": "PR102 generated index includes existing canonical pr101 reference. Correction is not yet on main."
+      "progress": "Confirmed merged PR102/103/104 and current main canonical records/generated index contain the covering PR references. Substantive country evidence/domains match respective final heads. Remaining proposed statuses tracked in separate post-merge normalization suggestion.",
+      "resolved_on": "2026-12-01T12:04:15.914Z"
     },
     {
       "id": "finland-decisions-metamatrix-20261201|Finland|canonical-delivery|pr102-reference",
       "country": "Finland",
       "target": ".github/agents/research/countries/finland.json deliveries and generated events.json",
-      "status": "corrected_in_open_pr_pending_merge",
+      "status": "resolved_merged",
       "covering_pr": 102,
       "source_pr": 102,
       "created_on": "2026-12-01T10:57:44.971Z",
@@ -3893,14 +3968,15 @@
         "source-13f6ea2d38ba7c0eca18f1e3"
       ],
       "limitations": "Traceability only; substantive research handoffs already covered by PR102. Supplied original PDFs not independently inspected in this run; repository documentary review retained. No later remediation, fine or national standards adoption inferred.",
-      "updated_on": "2026-12-01T11:06:59.929Z",
-      "progress": "Head1eb1eef adds numeric pr102 to all four destinations in canonical Finland delivery and matching generated index. Evidence, domains and enforcement public page byte-identical to previously checked81fa4bc; correction awaits main."
+      "updated_on": "2026-12-01T12:04:15.914Z",
+      "progress": "Confirmed merged PR102/103/104 and current main canonical records/generated index contain the covering PR references. Substantive country evidence/domains match respective final heads. Remaining proposed statuses tracked in separate post-merge normalization suggestion.",
+      "resolved_on": "2026-12-01T12:04:15.914Z"
     },
     {
       "id": "sweden-pts-decisions-statistics-20261201|Sweden|canonical-delivery|pr103-reference",
       "country": "Sweden",
       "target": ".github/agents/research/countries/sweden.json deliveries and generated events.json",
-      "status": "corrected_in_open_pr_pending_merge",
+      "status": "resolved_merged",
       "covering_pr": 103,
       "source_pr": 103,
       "created_on": "2026-12-01T11:14:01.988Z",
@@ -3927,14 +4003,15 @@
       "missing_record_handoff": "None substantive: monitoring questions retain Ellos contractual-document and administrative-closure handoffs; adoption question retains WCAG interpretation-only scope; enforcement claims retain all 15 decisions and dated statistics.",
       "limitations": "Metadata only. Supplied PDF/email originals not available to this safety run; read repository passages, fingerprints and documentary-review provenance, not independent authentication. No imposed fine, completed compliance, exemption approval, new reporting language or EAA harmonisation conclusion.",
       "notification_status": "new actionable suggestion in originating ChatGPT response",
-      "updated_on": "2026-12-01T11:22:00.092Z",
-      "progress": "Head a0d61730 adds pr103 to canonical delivery and matching generated index. Evidence and public enforcement page unchanged; structured stage_detail now includes the already-reviewed remedy/report deadlines. Await main before resolving."
+      "updated_on": "2026-12-01T12:04:15.914Z",
+      "progress": "Confirmed merged PR102/103/104 and current main canonical records/generated index contain the covering PR references. Substantive country evidence/domains match respective final heads. Remaining proposed statuses tracked in separate post-merge normalization suggestion.",
+      "resolved_on": "2026-12-01T12:04:15.914Z"
     },
     {
       "id": "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference",
       "country": "Lithuania",
       "target": ".github/agents/research/countries/lithuania.json deliveries and generated events.json",
-      "status": "corrected_in_open_pr_pending_merge",
+      "status": "resolved_merged",
       "covering_pr": 104,
       "source_pr": 104,
       "created_on": "2026-12-01T11:20:03.197Z",
@@ -3945,8 +4022,33 @@
       "proposed_change": "Update existing PR104: set pr:104 on covered destinations of lithuania-vvtat-reply-20261201, regenerate events.json, align duplicated intake dispositions where maintained. Preserve all evidence qualifications.",
       "missing_record_handoff": "No substantive omission found. Monitoring retains partly answered follow-up, remit/not-yet uncertainty and testing approach; adoption retains unknown directive-specific citation context; sanctions not_applicable.",
       "limitations": "Original private reply not accessed by this safety run. Assessment uses repository excerpts and documentary-review metadata, not independent sender authentication. Public landing page has navigation only and does not corroborate activities. No warning count, completed inspection, penalty or EAA harmonisation established.",
-      "updated_on": "2026-12-01T11:27:37.242Z",
-      "progress": "Head f7e9ac52 binds canonical delivery and matching routing index to104. Evidence and public page byte-identical to reviewed1b8f1b15; event_on corrected to null and stage_detail preserves actual source date/range. Await main before resolving."
+      "updated_on": "2026-12-01T12:04:15.914Z",
+      "progress": "Confirmed merged PR102/103/104 and current main canonical records/generated index contain the covering PR references. Substantive country evidence/domains match respective final heads. Remaining proposed statuses tracked in separate post-merge normalization suggestion.",
+      "resolved_on": "2026-12-01T12:04:15.914Z"
+    },
+    {
+      "id": "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization",
+      "country": "Finland, Sweden and Lithuania",
+      "target": "Canonical country deliveries and generated .github/agents/evidence-routing/events.json",
+      "status": "followup_required",
+      "created_on": "2026-12-01T12:04:15.914Z",
+      "updated_on": "2026-12-01T12:04:15.914Z",
+      "covering_pr": null,
+      "proposed_change": "Prepare one metadata-only follow-up PR. For finland-decisions-metamatrix-20261201, sweden-pts-decisions-statistics-20261201 and lithuania-vvtat-reply-20261201 set overall status and enforcement destination to already_present; replace obsolete draft-review next actions with completed-delivery notes while retaining concrete unresolved research follow-ups. Preserve PR102/103/104 references, research_only monitoring/adoption and not_applicable sanctions. Regenerate events.json from canonical country files.",
+      "evidence": "PR102,103,104 actually merged; all three enforcement public rows and complete canonical evidence/domain handoffs are on main. Main deliveries and matching index still say proposed and awaiting draft review. No open covering PR.",
+      "evidence_fingerprints": [
+        "finland-decisions-metamatrix-20261201|proposed|merged102",
+        "sweden-pts-decisions-statistics-20261201|proposed|merged103",
+        "lithuania-vvtat-reply-20261201|proposed|merged104"
+      ],
+      "missing_record_handoff": "None substantive: monitoring/adoption questions and enforcement claims are present on main, unchanged from final reviewed heads.",
+      "source_urls": [
+        "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/102",
+        "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/103",
+        "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/104"
+      ],
+      "limitations": "Metadata only; no new factual publication or source authentication. Requests versus fines, planned versus completed remediation, reports versus companies and case-specific standards references remain qualified. Original private attachments not independently inspected in this safety pass.",
+      "notification_status": "new combined actionable suggestion in originating ChatGPT response"
     }
   ],
   "processed_deliveries": [
@@ -6478,7 +6580,85 @@
         "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference"
       ],
       "note": "Read current main routing README/index, actual PR/head/diff, main/head Lithuania record, all registered public pages, new version-bound review, and open102/103 heads. Compared previous reviewed head: evidence identical and public enforcement page byte-identical. Structured event dates now unknown rather than conflated with reply date, retaining July-November2025 checklist period and complaints reported as of December1. No new evidence or missed handoff; monitoring/adoption research-only limitations and sanctions not_applicable preserved. Prior source assessment retained without redundant retrieval or private-mailbox access. No content edits or messages; own lease released."
+    },
+    {
+      "delivery_id": "86906b5a-ed7e-11f1-89b6-f9e58d8c02b0",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 102,
+      "head_sha": "1eb1eef69488993da574a9013d8ab14d3882085a",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "89616172-ed7e-11f1-9748-8602af0f353f",
+      "event": "pull_request.closed",
+      "pull_request": 102,
+      "head_sha": "1eb1eef69488993da574a9013d8ab14d3882085a",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "b3df32e4-ed7e-11f1-8067-7fd40bf65e22",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 104,
+      "head_sha": "f7e9ac52cd6a2b641167c092a77a94ed95e53bcc",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "b7451d86-ed7e-11f1-836d-428cbd661e0b",
+      "event": "pull_request.closed",
+      "pull_request": 104,
+      "head_sha": "f7e9ac52cd6a2b641167c092a77a94ed95e53bcc",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "f3a27e18-ed7e-11f1-827e-7e8e14c258fc",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 103,
+      "head_sha": "a0d61730a88e860af52b76796937214cab3c64bf",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "f6b9bf30-ed7e-11f1-85f9-e1939279ea9c",
+      "event": "pull_request.closed",
+      "pull_request": 103,
+      "head_sha": "a0d61730a88e860af52b76796937214cab3c64bf",
+      "checked_on": "2026-12-01T12:04:15.914Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_on_main_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
+      ],
+      "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
     }
   ],
-  "updated_at": "2026-12-01T11:27:37.242Z"
+  "updated_at": "2026-12-01T12:04:15.914Z"
 }
