@@ -24,7 +24,7 @@
       "disposition": "proposed",
       "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
       "next_action": "Review draft and retain stated uncertainties.",
-      "pr": null
+      "pr": 104
     },
     {
       "page": "EAA authorities and reporting by country.md",
@@ -33,7 +33,7 @@
       "disposition": "research_only",
       "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
       "next_action": "Review draft and retain stated uncertainties.",
-      "pr": null
+      "pr": 104
     },
     {
       "page": "EAA sanctions.md",
@@ -42,7 +42,7 @@
       "disposition": "not_applicable",
       "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
       "next_action": "Review draft and retain stated uncertainties.",
-      "pr": null
+      "pr": 104
     },
     {
       "page": "EN 301 549 adoption.md",
@@ -51,7 +51,8 @@
       "disposition": "research_only",
       "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
       "next_action": "Review draft and retain stated uncertainties.",
-      "pr": null
+      "pr": 104
     }
-  ]
+  ],
+  "source_digest_normalization": "The correspondence document_sha256 hashes the retained substantive source excerpt after universal-newline normalization to LF. The isolated fidelity report hashes the retained file bytes with CRLF line endings; the substantive text is identical."
 }

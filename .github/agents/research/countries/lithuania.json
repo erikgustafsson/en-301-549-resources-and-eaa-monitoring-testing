@@ -574,8 +574,8 @@
           "legal_basis": "Lithuanian Law on Accessibility Requirements for Products and Services, as described in VVTAT reply.",
           "action_type": "Authority-reported monitoring preparations and complaints",
           "procedural_stage": "announced_monitoring",
-          "stage_detail": "Preparation/checklist work or unspecified complaints as reported; not a completed inspection or formal enforcement measure.",
-          "event_on": "2026-12-01",
+          "stage_detail": "Preparatory work reported in the 1 December 2026 reply; inspection checklists approved between July and November 2025. No exact activity date or completed inspection established.",
+          "event_on": null,
           "published_on": null,
           "verified_on": "2026-12-01",
           "status": "verified",
@@ -599,8 +599,8 @@
           "legal_basis": "Lithuanian Law on Accessibility Requirements for Products and Services, as described in VVTAT reply.",
           "action_type": "Authority-reported monitoring preparations and complaints",
           "procedural_stage": "complaint_lodged",
-          "stage_detail": "Preparation/checklist work or unspecified complaints as reported; not a completed inspection or formal enforcement measure.",
-          "event_on": "2026-12-01",
+          "stage_detail": "Several online-marketplace complaints reported as of the 1 December 2026 reply; filing dates, company identities and formal-warning count not supplied. No formal enforcement measure established.",
+          "event_on": null,
           "published_on": null,
           "verified_on": "2026-12-01",
           "status": "verified",
@@ -678,7 +678,7 @@
           "disposition": "proposed",
           "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
           "next_action": "Review draft and retain stated uncertainties.",
-          "pr": null
+          "pr": 104
         },
         {
           "page": "EAA authorities and reporting by country.md",
@@ -687,7 +687,7 @@
           "disposition": "research_only",
           "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
           "next_action": "Review draft and retain stated uncertainties.",
-          "pr": null
+          "pr": 104
         },
         {
           "page": "EAA sanctions.md",
@@ -696,7 +696,7 @@
           "disposition": "not_applicable",
           "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
           "next_action": "Review draft and retain stated uncertainties.",
-          "pr": null
+          "pr": 104
         },
         {
           "page": "EN 301 549 adoption.md",
@@ -705,7 +705,7 @@
           "disposition": "research_only",
           "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
           "next_action": "Review draft and retain stated uncertainties.",
-          "pr": null
+          "pr": 104
         }
       ]
     }
