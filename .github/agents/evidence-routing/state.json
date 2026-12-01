@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing104sync-1796124412066",
-    "acquired_at": "2026-12-01T11:26:52.066Z",
-    "expires_at": "2026-12-01T11:56:52.066Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2486,6 +2482,19 @@
         "sweden-pts-decisions-statistics-20261201|Sweden|canonical-delivery|pr103-reference"
       ],
       "note": "Compared actual current PR/head and previous reviewed67371dac: evidence identical, public enforcement page byte-identical; 15 stage_detail additions restate existing source-backed deadlines, not new outcomes. Read current main routing README/index, main/head Sweden record, registered public pages, new PR-review report, open102/104 heads. Research-only monitoring/adoption handoffs and no-sanctions disposition remain intact. No fresh private original authentication or redundant external source retrieval; prior source assessment retained. No new actionable suggestion. Own lease released; no content edits or source-app messages."
+    },
+    {
+      "delivery_id": "0496109a-ed7a-11f1-8384-3a1edcb73e28",
+      "event": "pull_request.synchronize",
+      "pull_request": 104,
+      "head_sha": "f7e9ac52cd6a2b641167c092a77a94ed95e53bcc",
+      "checked_on": "2026-12-01T11:27:37.242Z",
+      "actual_state": "open_draft",
+      "outcome": "existing_metadata_suggestion_corrected_pending_merge",
+      "suggestion_ids": [
+        "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference"
+      ],
+      "note": "Read current main routing README/index, actual PR/head/diff, main/head Lithuania record, all registered public pages, new version-bound review, and open102/103 heads. Compared previous reviewed head: evidence identical and public enforcement page byte-identical. Structured event dates now unknown rather than conflated with reply date, retaining July-November2025 checklist period and complaints reported as of December1. No new evidence or missed handoff; monitoring/adoption research-only limitations and sanctions not_applicable preserved. Prior source assessment retained without redundant retrieval or private-mailbox access. No content edits or messages; own lease released."
     }
   ],
   "suggestions": [
@@ -3921,7 +3930,7 @@
       "id": "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference",
       "country": "Lithuania",
       "target": ".github/agents/research/countries/lithuania.json deliveries and generated events.json",
-      "status": "metadata_followup",
+      "status": "corrected_in_open_pr_pending_merge",
       "covering_pr": 104,
       "source_pr": 104,
       "created_on": "2026-12-01T11:20:03.197Z",
@@ -3931,7 +3940,9 @@
       ],
       "proposed_change": "Update existing PR104: set pr:104 on covered destinations of lithuania-vvtat-reply-20261201, regenerate events.json, align duplicated intake dispositions where maintained. Preserve all evidence qualifications.",
       "missing_record_handoff": "No substantive omission found. Monitoring retains partly answered follow-up, remit/not-yet uncertainty and testing approach; adoption retains unknown directive-specific citation context; sanctions not_applicable.",
-      "limitations": "Original private reply not accessed by this safety run. Assessment uses repository excerpts and documentary-review metadata, not independent sender authentication. Public landing page has navigation only and does not corroborate activities. No warning count, completed inspection, penalty or EAA harmonisation established."
+      "limitations": "Original private reply not accessed by this safety run. Assessment uses repository excerpts and documentary-review metadata, not independent sender authentication. Public landing page has navigation only and does not corroborate activities. No warning count, completed inspection, penalty or EAA harmonisation established.",
+      "updated_on": "2026-12-01T11:27:37.242Z",
+      "progress": "Head f7e9ac52 binds canonical delivery and matching routing index to104. Evidence and public page byte-identical to reviewed1b8f1b15; event_on corrected to null and stage_detail preserves actual source date/range. Await main before resolving."
     }
   ],
   "processed_deliveries": [
@@ -6450,7 +6461,20 @@
         "sweden-pts-decisions-statistics-20261201|Sweden|canonical-delivery|pr103-reference"
       ],
       "note": "Compared actual current PR/head and previous reviewed67371dac: evidence identical, public enforcement page byte-identical; 15 stage_detail additions restate existing source-backed deadlines, not new outcomes. Read current main routing README/index, main/head Sweden record, registered public pages, new PR-review report, open102/104 heads. Research-only monitoring/adoption handoffs and no-sanctions disposition remain intact. No fresh private original authentication or redundant external source retrieval; prior source assessment retained. No new actionable suggestion. Own lease released; no content edits or source-app messages."
+    },
+    {
+      "delivery_id": "0496109a-ed7a-11f1-8384-3a1edcb73e28",
+      "event": "pull_request.synchronize",
+      "pull_request": 104,
+      "head_sha": "f7e9ac52cd6a2b641167c092a77a94ed95e53bcc",
+      "checked_on": "2026-12-01T11:27:37.242Z",
+      "actual_state": "open_draft",
+      "outcome": "existing_metadata_suggestion_corrected_pending_merge",
+      "suggestion_ids": [
+        "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference"
+      ],
+      "note": "Read current main routing README/index, actual PR/head/diff, main/head Lithuania record, all registered public pages, new version-bound review, and open102/103 heads. Compared previous reviewed head: evidence identical and public enforcement page byte-identical. Structured event dates now unknown rather than conflated with reply date, retaining July-November2025 checklist period and complaints reported as of December1. No new evidence or missed handoff; monitoring/adoption research-only limitations and sanctions not_applicable preserved. Prior source assessment retained without redundant retrieval or private-mailbox access. No content edits or messages; own lease released."
     }
   ],
-  "updated_at": "2026-12-01T11:22:00.092Z"
+  "updated_at": "2026-12-01T11:27:37.242Z"
 }
