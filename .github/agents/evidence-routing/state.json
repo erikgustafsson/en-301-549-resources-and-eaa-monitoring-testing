@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing104-1796123949444",
-    "acquired_at": "2026-12-01T11:19:09.444Z",
-    "expires_at": "2026-12-01T11:49:09.444Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2422,6 +2418,57 @@
         }
       ],
       "note": "Read current main/head Sweden research, all six changed files via PR diff including intake/review, main/head routing ledger, four registered public pages, open PR103 and102 heads. Directly read PTS service-information guidance; no new broad legal interpretation inferred. Prior evidence preserved; reports vs unique companies, service cases vs e-commerce, exemption claims vs approvals, administrative closure vs ended supervision, Samsung reported vs Google rechecked fixes remain distinct. Finland102 overlaps shared page/maps/index, not Sweden evidence; preserve both during integration. No new country research or content edits. Record result and release own lease."
+    },
+    {
+      "delivery_id": "f0d07c90-ed78-11f1-9f06-b2f26051f73d",
+      "event": "pull_request.opened",
+      "pull_request": 104,
+      "head_sha": "1b8f1b1570b642449d715cc38f8bde4e75b07a3d",
+      "checked_on": "2026-12-01T11:20:03.197Z",
+      "actual_state": "open_draft",
+      "outcome": "substantive_handoffs_covered_metadata_followup",
+      "suggestion_ids": [
+        "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference"
+      ],
+      "dispositions": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "proposed",
+          "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "not_applicable",
+          "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        }
+      ],
+      "note": "Read current PR diff (six changed files), main/head Lithuania records, main/head routing ledger, four registered public pages, open heads102/103/104 and VVTAT public landing page. Lithuania, not Latvia. Preparation versus actual inspections, complaints versus findings, unknown warning count versus zero, and WAD/EAA citation uncertainty retained. Existing104 covers substantive handoffs; add covering PR reference only. Parallel102/103 share page/map/index; preserve their respective changes when integrating. No research/public edits, new country research, source-app messages or upstream write. Own lease released."
     }
   ],
   "suggestions": [
@@ -3850,6 +3897,22 @@
       "missing_record_handoff": "None substantive: monitoring questions retain Ellos contractual-document and administrative-closure handoffs; adoption question retains WCAG interpretation-only scope; enforcement claims retain all 15 decisions and dated statistics.",
       "limitations": "Metadata only. Supplied PDF/email originals not available to this safety run; read repository passages, fingerprints and documentary-review provenance, not independent authentication. No imposed fine, completed compliance, exemption approval, new reporting language or EAA harmonisation conclusion.",
       "notification_status": "new actionable suggestion in originating ChatGPT response"
+    },
+    {
+      "id": "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference",
+      "country": "Lithuania",
+      "target": ".github/agents/research/countries/lithuania.json deliveries and generated events.json",
+      "status": "metadata_followup",
+      "covering_pr": 104,
+      "source_pr": 104,
+      "created_on": "2026-12-01T11:20:03.197Z",
+      "evidence_fingerprints": [
+        "source-0fa78ea744ddf67ed9110ebc",
+        "source-97d12c2d7f65321953557d3d"
+      ],
+      "proposed_change": "Update existing PR104: set pr:104 on covered destinations of lithuania-vvtat-reply-20261201, regenerate events.json, align duplicated intake dispositions where maintained. Preserve all evidence qualifications.",
+      "missing_record_handoff": "No substantive omission found. Monitoring retains partly answered follow-up, remit/not-yet uncertainty and testing approach; adoption retains unknown directive-specific citation context; sanctions not_applicable.",
+      "limitations": "Original private reply not accessed by this safety run. Assessment uses repository excerpts and documentary-review metadata, not independent sender authentication. Public landing page has navigation only and does not corroborate activities. No warning count, completed inspection, penalty or EAA harmonisation established."
     }
   ],
   "processed_deliveries": [
@@ -6304,7 +6367,58 @@
         }
       ],
       "note": "Read current main/head Sweden research, all six changed files via PR diff including intake/review, main/head routing ledger, four registered public pages, open PR103 and102 heads. Directly read PTS service-information guidance; no new broad legal interpretation inferred. Prior evidence preserved; reports vs unique companies, service cases vs e-commerce, exemption claims vs approvals, administrative closure vs ended supervision, Samsung reported vs Google rechecked fixes remain distinct. Finland102 overlaps shared page/maps/index, not Sweden evidence; preserve both during integration. No new country research or content edits. Record result and release own lease."
+    },
+    {
+      "delivery_id": "f0d07c90-ed78-11f1-9f06-b2f26051f73d",
+      "event": "pull_request.opened",
+      "pull_request": 104,
+      "head_sha": "1b8f1b1570b642449d715cc38f8bde4e75b07a3d",
+      "checked_on": "2026-12-01T11:20:03.197Z",
+      "actual_state": "open_draft",
+      "outcome": "substantive_handoffs_covered_metadata_followup",
+      "suggestion_ids": [
+        "lithuania-vvtat-reply-20261201|Lithuania|canonical-delivery|pr104-reference"
+      ],
+      "dispositions": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "proposed",
+          "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "not_applicable",
+          "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": null
+        }
+      ],
+      "note": "Read current PR diff (six changed files), main/head Lithuania records, main/head routing ledger, four registered public pages, open heads102/103/104 and VVTAT public landing page. Lithuania, not Latvia. Preparation versus actual inspections, complaints versus findings, unknown warning count versus zero, and WAD/EAA citation uncertainty retained. Existing104 covers substantive handoffs; add covering PR reference only. Parallel102/103 share page/map/index; preserve their respective changes when integrating. No research/public edits, new country research, source-app messages or upstream write. Own lease released."
     }
   ],
-  "updated_at": "2026-12-01T11:14:01.988Z"
+  "updated_at": "2026-12-01T11:20:03.197Z"
 }
