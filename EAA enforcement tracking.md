@@ -184,6 +184,18 @@ Type can be:
     <td align="left" valign="top">2026-09-25</td>
   </tr>
   <tr>
+    <th scope="row" align="left" valign="top">Lithuania</th>
+    <td align="left" valign="top">Monitoring agency</td>
+    <td align="left" valign="top">Monitoring preparations and complaints</td>
+    <td align="left" valign="top">
+      <p>Products (consumer computers and e-readers), E-commerce, Banking and E-books: In a reply dated 1 December 2026, Lithuania&#x27;s VVTAT reported work on inspection methods and checklists, guidance for businesses and raising awareness. It said that it had approved accessibility inspection checklists for these sectors between July and November 2025.</p>
+      <p>E-commerce: VVTAT also reported several complaints about online marketplaces. The reply did not identify companies or give a count of formal warnings.</p>
+      <p>Source: VVTAT reply, 1 December 2026.</p>
+    </td>
+    <td align="left" valign="top">2026-12-01</td>
+    <td align="left" valign="top">2026-12-01</td>
+  </tr>
+  <tr>
     <th scope="row" align="left" valign="top">Netherlands</th>
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
