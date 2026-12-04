@@ -12,7 +12,8 @@
     "weekly-2026-11-06T07:40:13.636Z",
     "weekly-2026-11-13-1794556436819",
     "weekly-2026-11-20-1795162251333",
-    "weekly-2026-11-27-1795765980692"
+    "weekly-2026-11-27-1795765980692",
+    "weekly-2026-12-04-1796370373959"
   ],
   "sources": {
     "denmark-01": {
@@ -96,24 +97,25 @@
           "scope": "consumer electronic communications services"
         },
         "final_url": "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/",
-        "checked_on": "2026-10-30",
+        "checked_on": "2026-12-04",
         "fingerprint": "bd61bb96044b9cc556b59817443a3e2a4da6340f432ec54b5b3274dc30510bb6"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-10-30",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "denmark-03",
+        "url": "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/",
         "status": "reachable",
-        "method": "direct_http_text_extraction",
-        "origin_freshness": "Live origin retrieval 2026-10-30; server-side cache freshness not independently certified.",
+        "method": "official source web reader",
+        "origin_freshness": "today",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/",
         "facts": {
           "audience": "providers of electronic communications services",
           "authority": "Digitaliseringsstyrelsen",
           "purpose": "EAA compliance guidance and supervision",
           "scope": "consumer electronic communications services"
-        },
-        "evidence_summary": "Discovery revisit of linked guidance; prior material facts unchanged. No linked form submitted; MTM forms not re-opened in this run."
+        }
       }
     },
     "denmark-04": {
@@ -129,19 +131,19 @@
           "purpose": "authority roster"
         },
         "final_url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/myndigheder-ansvar-tilsyn-tilgaengelighedsloven",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "b482e0da18333aa2727dc64cb89ef0ae4dfcd11f3d0abda56ead97b3f31cb9c2"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "denmark-04",
-        "status": "reachable",
         "url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/myndigheder-ansvar-tilsyn-tilgaengelighedsloven",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "yesterday",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/myndigheder-ansvar-tilsyn-tilgaengelighedsloven",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Myndigheder med ansvar for tilsyn med tilgængelighed — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "authority": "Sikkerhedsstyrelsen; delegated and sector authorities",
           "caveat": "body uses Sikkerhedsstyrelsen; footer uses Erhvervsstyrelsen",
@@ -230,23 +232,24 @@
           "purpose": "generic agency homepage"
         },
         "final_url": "https://www.soefartsstyrelsen.dk/",
-        "checked_on": "2026-10-23",
+        "checked_on": "2026-12-04",
         "fingerprint": "8dbbcc905d09e5f6fc5c2e84171fc1c754c036716d6228fa80c5e9d368fc997b"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-10-23",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "denmark-07",
+        "url": "https://www.soefartsstyrelsen.dk/",
         "status": "reachable",
-        "method": "web_reader",
-        "origin_freshness": "live official page retrieved 2026-10-23",
+        "method": "official source web reader",
+        "origin_freshness": "today",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.soefartsstyrelsen.dk/",
         "facts": {
           "authority": "Søfartsstyrelsen",
           "eaa_reporting_route": "not established by this page",
           "purpose": "generic agency homepage"
-        },
-        "evidence_summary": "First readable baseline; no EAA intake observed."
+        }
       }
     },
     "denmark-08": {
@@ -544,19 +547,19 @@
           "purpose": "company non-compliance"
         },
         "final_url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/orienteringspligt-giv-besked-hvis-din-tjeneste-eller-dit-produkt-ikke-tilgaengelig",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "cfc6aea578232c1fc8fd36375b95e9ce45d34ec0e931125529a63983f5dfc94a"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "denmark-17",
-        "status": "reachable",
         "url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/orienteringspligt-giv-besked-hvis-din-tjeneste-eller-dit-produkt-ikke-tilgaengelig",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "6 days ago",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/orienteringspligt-giv-besked-hvis-din-tjeneste-eller-dit-produkt-ikke-tilgaengelig",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Orienteringspligt - giv besked hvis din tjeneste eller dit produkt ikke er tilgængelig — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "audience": "service providers, manufacturers, importers, distributors",
           "authority": "Sikkerhedsstyrelsen / Erhvervsstyrelsen",
@@ -646,19 +649,19 @@
           "website_link": "recommended"
         },
         "final_url": "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "b968f999402de288e803bfe2245e3b25040a29c478838455f5e2b2e9b4b525ee"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "sweden-02",
-        "status": "reachable",
         "url": "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "2 days ago",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Information om tjänstens tillgänglighet | PTS — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "audience": "service providers",
           "authority": "PTS",
@@ -785,19 +788,19 @@
           "sector": "e-books and dedicated software"
         },
         "final_url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/tillsyn/",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "5318a0d50a0cb16be6bb796966248cf559e47fd8194412cfdfec0ab5d6706e92"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "sweden-06",
-        "status": "reachable",
         "url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/tillsyn/",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "6 days ago",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/tillsyn/",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Tillsyn - mtm — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "authority": "MTM",
           "link": "separate reporting page linked",
@@ -928,21 +931,32 @@
     "sweden-10": {
       "url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=6cc22a2d-a3b8-4be9-8038-72f931869b6b",
       "country": "Sweden",
-      "status": "unknown",
-      "failure_runs": 1,
-      "last_good": null,
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "notice": "Page states the e-service is currently inactive or unavailable; replacement route is separate.",
+          "purpose": "old e-service introduction"
+        },
+        "final_url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=6cc22a2d-a3b8-4be9-8038-72f931869b6b",
+        "checked_on": "2026-12-04",
+        "fingerprint": "c079ca07b575f9d5f016c5a88de23109c3723a1adfeb5b4cf68435c29cf5a613"
+      },
       "failure_alerted": false,
       "failure_started_run": "watcher-october-resume-2026-10-30T174930312Z",
-      "last_checked_on": "2026-10-30",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "sweden-10",
-        "status": "unknown",
-        "method": "direct_http_and_one_ordinary_browser_attempt",
-        "origin_freshness": "Live origin retrieval on 2026-10-30; server-side cache freshness not independently certified.",
+        "url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=6cc22a2d-a3b8-4be9-8038-72f931869b6b",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "last month",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=6cc22a2d-a3b8-4be9-8038-72f931869b6b",
-        "facts": null,
-        "evidence_summary": "Consumer URL shows E-tjänst ej tillgänglig and currently inactive/unavailable notice. One ordinary-browser attempt confirmed the notice. Intake usability unknown; do not replace last-good evidence with an error page or infer permanent withdrawal.",
-        "checked_on": "2026-10-30"
+        "facts": {
+          "purpose": "old e-service introduction",
+          "notice": "Page states the e-service is currently inactive or unavailable; replacement route is separate."
+        }
       }
     },
     "sweden-11": {
@@ -962,29 +976,29 @@
           "submission": "not attempted"
         },
         "final_url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd",
-        "checked_on": "2026-10-30",
+        "checked_on": "2026-12-04",
         "fingerprint": "4df9421f99db240bb928e48658b25ad82005ed3ba7a00c8a769e5cded84bdc41"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-10-30",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "sweden-11",
+        "url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd",
         "status": "reachable",
-        "method": "direct_http_text_extraction",
-        "origin_freshness": "Live origin retrieval on 2026-10-30; server-side cache freshness not independently certified.",
+        "method": "official source web reader",
+        "origin_freshness": "last month",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd",
         "facts": {
-          "authority": "Mediemyndigheten",
-          "sector": "services providing access to audiovisual media",
+          "accepted_submission_languages": "unknown",
           "audience": "companies",
-          "purpose": "section 24 accessibility-deficiency reports and section 8 exemption claims",
+          "authority": "Mediemyndigheten",
           "channel": "six-step e-service introduction",
           "interface_language": "Swedish",
-          "accepted_submission_languages": "unknown",
+          "purpose": "section 24 accessibility-deficiency reports and section 8 exemption claims",
+          "sector": "services providing access to audiovisual media",
           "submission": "not attempted"
-        },
-        "evidence_summary": "Official page read; relevant facts match current country record. A first readable watcher observation is baseline only.",
-        "checked_on": "2026-10-30"
+        }
       }
     },
     "sweden-12": {
@@ -1132,19 +1146,21 @@
           "sector": "all EAA products; e-books and dedicated software; e-commerce"
         },
         "final_url": "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/ccpc-role-and-responsibilities",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "485934b7dddf0479ee0c34f931051c7a6b6b5db022bcdcaa78c2d2cccefe8795"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "ireland-03",
-        "status": "reachable",
         "url": "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/ccpc-role-and-responsibilities",
+        "status": "reachable",
+        "method": "reader then ordinary cloud browser",
+        "origin_freshness": "not independently established",
+        "evidence_summary": "Browser rendered official page after reader failed; no submission.",
+        "reader_error": "URL is not accessible via this tool.",
+        "access_detail": "reader_failed/browser_accessible",
         "final_url": "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/ccpc-role-and-responsibilities",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "CCPC role and responsibilities | CCPC — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "authority": "CCPC",
           "other_services": "listed with separate regulators",
@@ -1207,19 +1223,19 @@
           "query_route": "Separate linked webform for queries; not a replacement statutory notification email"
         },
         "final_url": "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/notify-the-ccpc-of-an-accessibility-issue",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "d000e23f7b8fa812ee3b4a9facd53834702c87851fb4091c2dc3dc4546bef065"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "ireland-05",
-        "status": "reachable",
         "url": "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/notify-the-ccpc-of-an-accessibility-issue",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "6 days ago",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/notify-the-ccpc-of-an-accessibility-issue",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Notify the CCPC of a non-compliant product/service or claim an exemption | CCPC — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "audience": "businesses in CCPC sectors",
           "authority": "CCPC",
@@ -1422,22 +1438,23 @@
           "purpose": "provider accessibility requirements including real-time text"
         },
         "final_url": "https://www.comreg.ie/advice-information/service-provider-requirements/service-provider-accessibility-requirements/",
-        "checked_on": "2026-11-03",
+        "checked_on": "2026-12-04",
         "fingerprint": "70451fb834ace59b154a82723af519943ca69ceb6b1147b80757d35fba061818"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-03",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "ireland-11",
+        "url": "https://www.comreg.ie/advice-information/service-provider-requirements/service-provider-accessibility-requirements/",
         "status": "reachable",
-        "method": "bounded official-page web reader; no submission",
+        "method": "official source web reader",
+        "origin_freshness": "2 days ago",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.comreg.ie/advice-information/service-provider-requirements/service-provider-accessibility-requirements/",
-        "origin_freshness": "reader crawl: 4 days ago; no uncached origin check",
-        "evidence_summary": "First bounded observation for this URL; compare to existing record. Not evidence that a rule changed.",
         "facts": {
           "authority": "ComReg",
-          "purpose": "provider accessibility requirements including real-time text",
-          "limit": "not a verified 112-specific non-compliance filing route"
+          "limit": "not a verified 112-specific non-compliance filing route",
+          "purpose": "provider accessibility requirements including real-time text"
         }
       }
     },
@@ -1454,23 +1471,24 @@
           "purpose": "contacting Consumer Care"
         },
         "final_url": "https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/",
-        "checked_on": "2026-11-03",
+        "checked_on": "2026-12-04",
         "fingerprint": "5a7a081389a7d456367e9f7d46191f3c8fdc9177ebf17849a1af3212c93c861a"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-03",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "ireland-12",
+        "url": "https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/",
         "status": "reachable",
-        "method": "bounded official-page web reader; no submission",
+        "method": "official source web reader",
+        "origin_freshness": "today",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/",
-        "origin_freshness": "reader crawl: 3 days ago; no uncached origin check",
-        "evidence_summary": "First bounded observation for this URL; compare to existing record. Not evidence that a rule changed.",
         "facts": {
-          "authority": "ComReg",
           "audience": "consumers",
-          "purpose": "contacting Consumer Care",
-          "limit": "not evidence of a company notification or exemption route"
+          "authority": "ComReg",
+          "limit": "not evidence of a company notification or exemption route",
+          "purpose": "contacting Consumer Care"
         }
       }
     },
@@ -1508,19 +1526,19 @@
           "scope": "service/product distinction and exceptions described"
         },
         "final_url": "https://accessibilita.agid.gov.it/domande-frequenti/",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "aa579e644d535632d7c8d6bba2b71b0d80b9c7ffaaebaf5c1d917f6fa75fce84"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "italy-01",
-        "status": "reachable",
         "url": "https://accessibilita.agid.gov.it/domande-frequenti/",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "today",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://accessibilita.agid.gov.it/domande-frequenti/",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Domande frequenti - Accessibilità Digitale — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "authority": "AgID / MIMIT",
           "channel": "FAQ does not itself establish usable reporting intake",
@@ -1778,25 +1796,25 @@
           "scope": "accessibility requirements, microenterprise service exception and 112 provision; no reporting-language inference"
         },
         "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=3&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-        "checked_on": "2026-10-30",
+        "checked_on": "2026-12-04",
         "fingerprint": "ea335387fe8ff4de052fb8b09f3a06a7d69f297c42465abf60a42db29afccbeb"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-10-30",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "italy-09",
+        "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=3&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
         "status": "reachable",
-        "method": "direct_http_text_extraction",
-        "origin_freshness": "Live origin retrieval on 2026-10-30; server-side cache freshness not independently certified.",
+        "method": "official source web reader",
+        "origin_freshness": "today",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=3&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
         "facts": {
           "authority": "Gazzetta Ufficiale",
-          "purpose": "Legislative Decree 82/2022 article 3",
           "document_status": "original 2022 publication, not consolidated law",
+          "purpose": "Legislative Decree 82/2022 article 3",
           "scope": "accessibility requirements, microenterprise service exception and 112 provision; no reporting-language inference"
-        },
-        "evidence_summary": "Official page read; relevant facts match current country record. A first readable watcher observation is baseline only.",
-        "checked_on": "2026-10-30"
+        }
       }
     },
     "italy-10": {
@@ -1811,22 +1829,23 @@
           "purpose": "original Article 13 exemption framework"
         },
         "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=13&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-        "checked_on": "2026-11-03",
+        "checked_on": "2026-12-04",
         "fingerprint": "6de1da752c1a7082436f82bbe4f7b1486c803d576e6308055d5fcd8187b7e3d8"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-03",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "italy-10",
+        "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=13&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
         "status": "reachable",
-        "method": "bounded official-page web reader; no submission",
+        "method": "official source web reader",
+        "origin_freshness": "today",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=13&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-        "origin_freshness": "reader crawl: today; no uncached origin check",
-        "evidence_summary": "First bounded observation for this URL; compare to existing record. Not evidence that a rule changed.",
         "facts": {
           "authority": "Gazzetta Ufficiale",
-          "purpose": "original Article 13 exemption framework",
-          "limit": "not proof of a working intake"
+          "limit": "not proof of a working intake",
+          "purpose": "original Article 13 exemption framework"
         }
       }
     },
@@ -1876,19 +1895,19 @@
           "statutory_reporting": "not established by this page"
         },
         "final_url": "https://accessibilita.agid.gov.it/contatti/",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "099ce0ef94a28f4f8de0ca7875056be456b13dbdfdf944797e761d554c7654cb"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "italy-12",
-        "status": "reachable",
         "url": "https://accessibilita.agid.gov.it/contatti/",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "6 days ago",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://accessibilita.agid.gov.it/contatti/",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Contatti - Accessibilità Digitale — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "audience": "people seeking information",
           "authority": "AgID",
@@ -1913,19 +1932,19 @@
           "scope": "sector authority allocation and complaint provisions"
         },
         "final_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "76ef3fd1de841910c23dc17edba82dfe4fc76a1d95b955bdf048b349c274e1f4"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "portugal-01",
-        "status": "reachable",
         "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "today",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Decreto-Lei n.º 82/2022, de 6 de dezembro | DR — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "authority": "Portugal official gazette",
           "document_status": "original publication; later amendments require separate reading",
@@ -2109,21 +2128,34 @@
     "portugal-08": {
       "url": "https://www.bportugal.pt/",
       "country": "Portugal",
-      "status": "unknown",
-      "failure_runs": 1,
-      "last_good": null,
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "authority": "Banco de Portugal",
+          "purpose": "generic central bank homepage; no EAA intake established"
+        },
+        "final_url": "https://www.bportugal.pt/",
+        "checked_on": "2026-12-04",
+        "fingerprint": "32d7b49f66bb71014e8c442547f83b005d431604e00ac02ae43331a4a210cf53"
+      },
       "failure_alerted": false,
       "failure_started_run": "watcher-october-resume-2026-10-30T174930312Z",
-      "last_checked_on": "2026-10-30",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "portugal-08",
-        "status": "unknown",
-        "method": "direct_http_text_extraction",
-        "origin_freshness": "Live origin retrieval on 2026-10-30; server-side cache freshness not independently certified.",
-        "final_url": null,
-        "facts": null,
-        "evidence_summary": "HTTP 403 Forbidden on the official homepage. No substantive page verified; one attempt only.",
-        "checked_on": "2026-10-30"
+        "url": "https://www.bportugal.pt/",
+        "status": "reachable",
+        "method": "reader then ordinary cloud browser",
+        "origin_freshness": "not independently established",
+        "evidence_summary": "Browser rendered official page after reader failed; no submission.",
+        "reader_error": "URL is not accessible via this tool.",
+        "access_detail": "reader_failed/browser_accessible",
+        "final_url": "https://www.bportugal.pt/",
+        "facts": {
+          "authority": "Banco de Portugal",
+          "purpose": "generic central bank homepage; no EAA intake established"
+        }
       }
     },
     "portugal-09": {
@@ -2184,19 +2216,19 @@
           "purpose": "public accessibility complaints"
         },
         "final_url": "https://idipd.mtsss.gov.pt/pt/formulario-de-queixa-e-reclamacao-sobre-acessibilidade-a-produtos-e-servicos",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "e1a16fa46b8a662d063b6b7ea8e3ff9b244a376cde57914c5c0e750b69e8ad56"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "portugal-11",
-        "status": "reachable",
         "url": "https://idipd.mtsss.gov.pt/pt/formulario-de-queixa-e-reclamacao-sobre-acessibilidade-a-produtos-e-servicos",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "yesterday",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://idipd.mtsss.gov.pt/pt/formulario-de-queixa-e-reclamacao-sobre-acessibilidade-a-produtos-e-servicos",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "Formulário de Queixa e Reclamação sobre Acessibilidade a Produtos e Serviços - IDiPD, I.P. — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "audience": "consumers and representative associations",
           "authority": "IDiPD",
@@ -2258,19 +2290,19 @@
           "sector": "consumer banking services"
         },
         "final_url": "https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-tillsyn-av-banktjanster/",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "0e6a2e6c393ab49976b8b8e50a149846c7529e4fed2d59124bd22489037326de"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "discovery-1",
-        "status": "reachable",
         "url": "https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-tillsyn-av-banktjanster/",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "yesterday",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-tillsyn-av-banktjanster/",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "PTS inleder tillsyn av banktjänster | PTS — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "authority": "PTS",
           "document_status": "supervision announcement",
@@ -2298,19 +2330,19 @@
           "sector": "product market surveillance"
         },
         "final_url": "https://www.pts.se/nyheter-och-pressmeddelanden/pts-foreslar-andrade-sprakkrav-i-foreskrifter-om-vissa-produkters-tillganglighet/",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "b688046b01f39c252f5f767e3037b1bbc390a6e7c2ee5436f47bf1497c471ed4"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "discovery-2",
-        "status": "reachable",
         "url": "https://www.pts.se/nyheter-och-pressmeddelanden/pts-foreslar-andrade-sprakkrav-i-foreskrifter-om-vissa-produkters-tillganglighet/",
+        "status": "reachable",
+        "method": "official source web reader",
+        "origin_freshness": "6 days ago",
+        "evidence_summary": "Bounded official source read; no end-to-end intake check.",
         "final_url": "https://www.pts.se/nyheter-och-pressmeddelanden/pts-foreslar-andrade-sprakkrav-i-foreskrifter-om-vissa-produkters-tillganglighet/",
-        "method": "official page via web reader",
-        "origin_freshness": "Reader snapshot, not guaranteed live origin.",
-        "evidence_summary": "PTS föreslår ändrade språkkrav i föreskrifter om vissa produkters tillgänglighet | PTS — bounded page comparison; no downstream forms submitted. Earlier form/session tests not repeated.",
         "facts": {
           "authority": "PTS",
           "document_status": "proposal",
@@ -2341,20 +2373,22 @@
           "purpose": "report possible service-accessibility non-conformities"
         },
         "final_url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
-        "checked_on": "2026-11-27",
+        "checked_on": "2026-12-04",
         "fingerprint": "9c391640673ffd3ca00115b73214711f0cf69de60bbf51ea888d200248529551"
       },
       "failure_alerted": false,
       "failure_started_run": "watcher-october-pilot-review-2026-11-03T09:25:08.830Z",
-      "last_checked_on": "2026-11-27",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "discovery-3",
-        "status": "reachable",
         "url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
+        "status": "reachable",
+        "method": "reader then ordinary cloud browser",
+        "origin_freshness": "not independently established",
+        "evidence_summary": "Browser rendered official page after reader failed; no submission.",
+        "reader_error": "URL is not accessible via this tool.",
+        "access_detail": "reader_failed/browser_accessible",
         "final_url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
-        "method": "reader_failed/browser_accessible",
-        "origin_freshness": "Live cloud Chrome; no login or submission.",
-        "evidence_summary": "Reader (403) Forbidden; ordinary Chrome read 11 March guidance including current user link and prospective operator function. No downstream intake tested.",
         "facts": {
           "audience": "users of covered private digital services",
           "authority": "AgID",
@@ -2364,9 +2398,7 @@
           "document_status": "adopted guidance announcement",
           "published_on": "2026-03-11",
           "purpose": "report possible service-accessibility non-conformities"
-        },
-        "reader_error": "(403) Forbidden",
-        "access_result": "reader_failed/browser_accessible"
+        }
       }
     },
     "discovery-pt-idipd-hub-20261030": {
@@ -2462,8 +2494,8 @@
     "discovery-pt-practical-guide-20261030": {
       "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
       "country": "Portugal",
-      "status": "reachable",
-      "failure_runs": 0,
+      "status": "unreachable",
+      "failure_runs": 1,
       "last_good": {
         "facts": {
           "authority": "IDiPD",
@@ -2478,23 +2510,17 @@
         "fingerprint": "9f1c79a1e4e981b328cd91920321ee0d337508be8647a86ffe3bb10a18a24532"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-10-30",
+      "last_checked_on": "2026-12-04",
       "last_observation": {
         "source_id": "discovery-pt-practical-guide-20261030",
-        "status": "reachable",
-        "method": "official_docx_text_extraction_render_failed",
-        "origin_freshness": "Live official source retrieved 2026-10-30; no claim of first publication from discovery date.",
-        "final_url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
-        "facts": {
-          "authority": "IDiPD",
-          "purpose": "practical implementation guidance",
-          "date": "unknown",
-          "lead": "Account-associated payment services listed under Banco de Portugal",
-          "verification_status": "research-only; compare consolidated law and competent-bank guidance",
-          "limitations": "DOCX text read; visual rendering failed. No reporting language or dedicated-statement rule inferred."
-        },
-        "evidence_summary": "DOCX paragraph/table text read; visual conversion failed; retain only as qualified research lead."
-      }
+        "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
+        "status": "unreachable",
+        "method": "reader and one browser attempt",
+        "origin_freshness": "not independently established",
+        "evidence_summary": "Reader: is not accessible via this tool. Browser: net::ERR_BLOCKED_BY_CLIENT. No current document contents verified.",
+        "reader_error": "URL is not accessible via this tool."
+      },
+      "failure_started_run": "weekly-2026-12-04-1796370373959"
     },
     "discovery-se-pts-language-news-20261020": {
       "url": "https://pts.se/nyheter-och-pressmeddelanden/fran-1-november-2026-far-foretag-lamna-viss-information-till-pts-pa-svenska-eller-engelska/",
@@ -3570,8 +3596,8 @@
       "kind": "discovery_candidate",
       "detected_on": "2026-11-27",
       "run_id": "weekly-2026-11-27-1795765980692",
-      "review_status": "queued",
-      "notified_on": "2026-11-27",
+      "review_status": "draft_pr",
+      "notified_on": "2026-12-04",
       "details": {
         "source_url": "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester",
         "section": "4.5; separate §§5.1–5.3 and 6.1",
@@ -3615,8 +3641,9 @@
             "next_action": "No public change from this guidance."
           }
         ],
-        "next_step": "After PR101 leaves the country slot, prepare a Denmark-only draft from current main, preserving concurrent deliveries; confirm scope and run isolated Danish fidelity review before public wording. No form/email test."
-      }
+        "next_step": "Review PR105; not merged."
+      },
+      "pr": 105
     }
   ],
   "discovery": {
@@ -6674,27 +6701,107 @@
             ]
           }
         }
+      },
+      "2026-12": {
+        "status": "partial",
+        "countries": {
+          "Denmark": {
+            "status": "partial",
+            "last_attempt_on": "2026-12-04",
+            "queries": [
+              "site:erst.dk OR site:sik.dk tilgængelighed e-handel orienteringspligt undtagelser vejledning november december 2026",
+              "tilgængelighed orienteringspligt nyheder tilgængelighed anmeld undtagelser after:2026-09-18"
+            ],
+            "sources": [
+              "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/myndigheder-ansvar-tilsyn-tilgaengelighedsloven",
+              "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/orienteringspligt-giv-besked-hvis-din-tjeneste-eller-dit-produkt-ikke-tilgaengelig",
+              "https://www.soefartsstyrelsen.dk/",
+              "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/"
+            ],
+            "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+          },
+          "Sweden": {
+            "status": "partial",
+            "last_attempt_on": "2026-12-04",
+            "queries": [
+              "site:pts.se OR site:transportstyrelsen.se tillgänglighetslagen tillsyn anmäla brister november december 2026",
+              "tillgänglighetslagen rapportering nyheter tillgänglighet föreskrifter undantag after:2026-09-18"
+            ],
+            "sources": [
+              "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/",
+              "https://www.mtm.se/tillganglighetslagen-och-tillsyn/tillsyn/",
+              "https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-tillsyn-av-banktjanster/",
+              "https://www.pts.se/nyheter-och-pressmeddelanden/pts-foreslar-andrade-sprakkrav-i-foreskrifter-om-vissa-produkters-tillganglighet/",
+              "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=6cc22a2d-a3b8-4be9-8038-72f931869b6b",
+              "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd"
+            ],
+            "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+          },
+          "Ireland": {
+            "status": "partial",
+            "last_attempt_on": "2026-12-04",
+            "queries": [
+              "site:ccpc.ie OR site:cnam.ie accessibility act exemptions guidance reporting enforcement November December 2026",
+              "European Accessibility Act reporting exemption news accessibility company notification after:2026-09-18"
+            ],
+            "sources": [
+              "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/ccpc-role-and-responsibilities",
+              "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/notify-the-ccpc-of-an-accessibility-issue",
+              "https://www.comreg.ie/advice-information/service-provider-requirements/service-provider-accessibility-requirements/",
+              "https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/"
+            ],
+            "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+          },
+          "Italy": {
+            "status": "partial",
+            "last_attempt_on": "2026-12-04",
+            "queries": [
+              "site:agid.gov.it accessibilità servizi operatori economici segnalazione non conformità novembre dicembre 2026",
+              "accessibilità servizi segnalazioni notizie decreto 82/2022 vigilanza esenzioni after:2026-09-18"
+            ],
+            "sources": [
+              "https://accessibilita.agid.gov.it/domande-frequenti/",
+              "https://accessibilita.agid.gov.it/contatti/",
+              "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
+              "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=3&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+              "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=13&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
+            ],
+            "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+          },
+          "Portugal": {
+            "status": "partial",
+            "last_attempt_on": "2026-12-04",
+            "queries": [
+              "site:idipd.mtsss.gov.pt OR site:bportugal.pt acessibilidade serviços comunicação incumprimento novembro dezembro 2026 guia",
+              "acessibilidade produtos serviços notícias incumprimento comunicação empresas isenção after:2026-09-18"
+            ],
+            "sources": [
+              "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872",
+              "https://idipd.mtsss.gov.pt/pt/formulario-de-queixa-e-reclamacao-sobre-acessibilidade-a-produtos-e-servicos",
+              "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
+              "https://www.bportugal.pt/"
+            ],
+            "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+          }
+        }
       }
     }
   },
-  "last_run_on": "2026-11-27",
+  "last_run_on": "2026-12-04",
   "coverage": {
     "registered": 86,
-    "readable_baselines": 78,
+    "readable_baselines": 80,
     "pending": 0,
-    "attempted_this_run": 26
+    "attempted_this_run": 23
   },
-  "lease": {
-    "owner": "weekly-2026-12-04-1796370373959",
-    "expires_at": "2026-12-04T08:31:13.959Z"
-  },
-  "updated_at": "2026-11-27T07:59:15.721Z",
+  "lease": null,
+  "updated_at": "2026-12-04T07:52:42.125Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
       "record_blob_sha": "4368cc7a6aed6eb180665d99d90531f7e4791190",
       "record_ref": "main",
-      "refreshed_on": "2026-11-27",
+      "refreshed_on": "2026-12-04",
       "open_questions": [
         "Before PR: Resolved: rechecked the official roster and restored the missing delegated Smart-TV role. Current site branding and the roster's older Sikkerhedsstyrelsen name remain distinguished in the evidence.",
         "Before PR: Resolved: kept reporting prerequisites and usable destinations in Reporting; removed correspondence dates and transfer history from Additional information. Existing contributor address and Yes are preserved.",
@@ -6779,14 +6886,16 @@
         ],
         "denmark-18": [
           "monitoring-73028161fc706dbf3b87aaa0"
-        ]
+        ],
+        "dk-erst-exemptions-20261123": [],
+        "dk-erst-ecommerce-20261123": []
       }
     },
     "Sweden": {
       "record_path": ".github/agents/research/countries/sweden.json",
-      "record_blob_sha": "53ec58bd4336aafb5d6d878fb816fedae26a85ce",
+      "record_blob_sha": "7fec1db547c587fbe8536173604a3f08068a0a5b",
       "record_ref": "main",
-      "refreshed_on": "2026-11-27",
+      "refreshed_on": "2026-12-04",
       "open_questions": [
         "Before PR: Narrowed: restored “So far” to English reporting. The 24 October 2025 reply supports past acceptance but expressly avoids a future commitment.",
         "Before PR: Resolved: rechecked Konsumentverket's company-notification route and MTM's three forms. Mediemyndigheten's consumer and company e-service introductions were verified on 2026-10-30. A final 2027 media-law claim remains omitted pending verification.",
@@ -6800,7 +6909,11 @@
         "digg-public-sector-intake-2026-09-30: preserve WAD/DOS and EAA/LPTT as separate legal regimes before and after the announced merger. Confirm final instructions, authority remits and contact routes before any 2027 public-page update. Announcement is not proof the transition has occurred.",
         "2026-10-06 source comparison: Check current consolidated ordinance before proposing supplementary legal citation; no authority gap identified.",
         "Follow-up 2026-10-30: Earlier same-day notes about the Mediemyndigheten consumer introduction are historical, not current availability. Before republishing a usable consumer route, inspect the exact existing URL once in the separate authorised post-draft pass or obtain an official replacement; verify audiovisual-access scope, audience and purpose. Temporary outage versus withdrawal remains unknown. Company form evidence is separate and unchanged; owner: researcher. Resolved by observing the relevant consumer intake, not a generic contact page. Resolution of the scheduled check, 2026-11-02: completed once; notice persists, so retain the narrow unavailable wording in PR #95. The separate question of restoration or replacement remains open for a future authorised pass; no additional before-merge route check is queued. Later resolution 2026-11-02: the user supplied a different official form; its scope, public-reporting purpose and live fields were verified and exact replacement wording independently reviewed. Use https://mediemyndigheten.se/digital-inkludering---tillganglighet/Har-anmaler-du-brister-i-tillganglighet-for-audiovisuella-medietjanster/; old-URL recovery and replacement launch date remain unknown. The one-time check is not repeated.",
-        "2026-11-02 user-supplied reporting links: the new public form is verified and proposed in PR #95; the separate company route was already present and was rechecked through its first step. Accepted submission languages and end-to-end delivery remain unknown for both. No additional one-time post-draft check is queued."
+        "2026-11-02 user-supplied reporting links: the new public form is verified and proposed in PR #95; the separate company route was already present and was rechecked through its first step. Accepted submission languages and end-to-end delivery remain unknown for both. No additional one-time post-draft check is queued.",
+        "20 November 2026: the constitutional second-vote milestone is resolved by the 11 November final decision, effective 1 January 2027. Preserve the April first-vote history. Before changing public operational duties, verify promulgated constitutional text and applicable ordinary-law implementation; no new filing channel, accepted language or dedicated-page duty is inferred. This supersedes only the final-vote component of earlier 2027 follow-ups.",
+        "One-time post-draft pass for PR #101, 2026-11-20; opened delivery 81a35ba0-e4bb-11f1-881c-9e68f5adf5f4. Four bounded official-domain searches plus direct reads of the Riksdag's 11 November decision/news, Mediemyndigheten's guidance and the SFS index did not conclusively identify the matching promulgated KU7 constitutional texts and applicable ordinary-law implementation. This is a verification limit, not proof that those texts are absent. Riksdag's article corroborates final adoption and 1 January 2027 commencement: https://www.riksdagen.se/en/news/articles/2026/nov/11/constitutional-amendments-on-accessibility_cmscc4c47f4-bdb0-4240-835b-311f8c520b36en/ . Mediemyndigheten still describes proposed amendments: https://mediemyndigheten.se/digital-inkludering---tillganglighet/nya-krav-pa-tillganglighet/ ; that older wording does not override the final parliamentary decision. SFS index checked: https://svenskforfattningssamling.se/ and its first next-page destination https://svenskforfattningssamling.se/regulations%3Fpage=1.html ; bounded index inspection is not exhaustive. Next step before public-duty changes: identify and read the matching promulgated constitutional PDFs and current implementing provisions, including exact scope and commencement. No new reporting route, accepted language, dedicated statement or enforcement result is established. Public wording and existing Yes/No/correspondence facts remain unchanged. Previously completed portal checks were not repeated; no forms submitted. This completes the single post-draft pass; no repeat on commits/comments.",
+        "2026-12-01 handoff: PTS Ellos decision 25-18377 of 24 November interprets equivalent documentation as contractual documentation; a reference and summary in terms were insufficient in that case. Review separately before generalising beyond the case. Enforcement claim se-pts-25-18377-20261124.",
+        "2026-12-01 handoff: PTS reply 27 November says service cases close administratively when decisions are sent; follow-up receives a new case after measures are reported. This is not completion of supervision. Enforcement claim se-pts-administrative-closure-20261127."
       ],
       "source_to_claim_ids": {
         "sweden-01": [
@@ -6866,14 +6979,17 @@
         "discovery-se-mediemyndigheten-public-form-20261102": [
           "monitoring-7950e549ce8bdc9a4e22bc45"
         ],
-        "se-riksdag-ku7-2026-27": []
+        "se-riksdag-ku7-2026-27": [
+          "monitoring-ae11d1d339488dd169bfeb15"
+        ],
+        "se-mtm-ku7-faq-20261116": []
       }
     },
     "Ireland": {
       "record_path": ".github/agents/research/countries/ireland.json",
       "record_blob_sha": "7735ccc32d9b53c63b1e5b03a31d6c462d1ccb7e",
       "record_ref": "main",
-      "refreshed_on": "2026-11-27",
+      "refreshed_on": "2026-12-04",
       "open_questions": [
         "Research task: establish an official email contact for Ireland research correspondence. Contributor confirms no official correspondence contact yet. Identify responsible authority/team and appropriate query mailbox; record official source, sector, purpose and any response. Existing reporting mailboxes do not prove a correspondence relationship. Owner: researcher; resolved when a suitable official contact is documented. Sending email requires contributor authorization.",
         "Resolved 18 November 2026: the former Access mailbox is inactive according to the original official automated reply. The prior company-email follow-up is superseded; do not restore the public email entry from historical records. Separate public-complaint and company-notification forms remain unchanged. No replacement statutory-reporting email is established.",
@@ -6946,7 +7062,7 @@
       "record_path": ".github/agents/research/countries/italy.json",
       "record_blob_sha": "ef43154cf9473ddb759d263de53977717aa042ee",
       "record_ref": "main",
-      "refreshed_on": "2026-11-27",
+      "refreshed_on": "2026-12-04",
       "open_questions": [
         "Before PR: resolved by narrowing — retain existing Yes with Stanca/EAA distinction; do not present it as a new verified universal EAA-page duty.",
         "Before PR: resolved by preserving only existing portal and marking EAA routes Unknown; no generic email promoted to reporting.",
@@ -7023,7 +7139,7 @@
       "record_path": ".github/agents/research/countries/portugal.json",
       "record_blob_sha": "200ee915dbd083484c3b62115cf914b12a16c0bc",
       "record_ref": "main",
-      "refreshed_on": "2026-11-27",
+      "refreshed_on": "2026-12-04",
       "open_questions": [
         "Follow-up: Portugal / accessibility-statement Yes — awaiting an official email answer. Preserve contributor's existing Yes (Source needed); once the Portuguese competent monitoring body or government responds, verify whether it explicitly requires a dedicated public page comparable to a WAD accessibility declaration, rather than only public terms or an equivalent document under Art. 13/Annex II. Owner: researcher; nonblocking for this PR; resolved by dated official reply or direct government guidance recorded with provenance.",
         "Follow-up: Portugal / company non-compliance and exemptions — obtain purpose-specific form, email or postal routes from ANACOM, ASAE, Banco de Portugal, CMVM, ERC, AMT, ANAC, IMT and IGAC; IDiPD email confirms forwarding but supplies no designated intake; owner: researcher; resolved with direct destination and audience/purpose.",
@@ -9303,6 +9419,152 @@
         "elapsed_seconds": 375,
         "monetary_cost": null
       }
+    },
+    {
+      "run_id": "weekly-2026-12-04-1796370373959",
+      "finished_at": "2026-12-04T07:52:42.125Z",
+      "status": "weekly sources checked; December discovery partial",
+      "selection": [
+        "denmark-04",
+        "denmark-17",
+        "denmark-07",
+        "denmark-03",
+        "sweden-02",
+        "sweden-06",
+        "discovery-1",
+        "discovery-2",
+        "sweden-10",
+        "sweden-11",
+        "ireland-03",
+        "ireland-05",
+        "ireland-11",
+        "ireland-12",
+        "italy-01",
+        "italy-12",
+        "discovery-3",
+        "italy-09",
+        "italy-10",
+        "portugal-01",
+        "portugal-11",
+        "discovery-pt-practical-guide-20261030",
+        "portugal-08"
+      ],
+      "coverage": {
+        "registered": 86,
+        "readable_baselines": 80,
+        "pending": 0,
+        "attempted_this_run": 23
+      },
+      "reader_failures": [
+        {
+          "url": "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/ccpc-role-and-responsibilities",
+          "reader_error": "URL is not accessible via this tool.",
+          "result": "reader_failed/browser_accessible"
+        },
+        {
+          "url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
+          "reader_error": "URL is not accessible via this tool.",
+          "result": "reader_failed/browser_accessible"
+        },
+        {
+          "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
+          "reader_error": "URL is not accessible via this tool.",
+          "result": "browser verification needed; net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "https://www.bportugal.pt/",
+          "reader_error": "URL is not accessible via this tool.",
+          "result": "reader_failed/browser_accessible"
+        }
+      ],
+      "discovery_status": {
+        "Denmark": {
+          "status": "partial",
+          "last_attempt_on": "2026-12-04",
+          "queries": [
+            "site:erst.dk OR site:sik.dk tilgængelighed e-handel orienteringspligt undtagelser vejledning november december 2026",
+            "tilgængelighed orienteringspligt nyheder tilgængelighed anmeld undtagelser after:2026-09-18"
+          ],
+          "sources": [
+            "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/myndigheder-ansvar-tilsyn-tilgaengelighedsloven",
+            "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/orienteringspligt-giv-besked-hvis-din-tjeneste-eller-dit-produkt-ikke-tilgaengelig",
+            "https://www.soefartsstyrelsen.dk/",
+            "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/"
+          ],
+          "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+        },
+        "Sweden": {
+          "status": "partial",
+          "last_attempt_on": "2026-12-04",
+          "queries": [
+            "site:pts.se OR site:transportstyrelsen.se tillgänglighetslagen tillsyn anmäla brister november december 2026",
+            "tillgänglighetslagen rapportering nyheter tillgänglighet föreskrifter undantag after:2026-09-18"
+          ],
+          "sources": [
+            "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/",
+            "https://www.mtm.se/tillganglighetslagen-och-tillsyn/tillsyn/",
+            "https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-tillsyn-av-banktjanster/",
+            "https://www.pts.se/nyheter-och-pressmeddelanden/pts-foreslar-andrade-sprakkrav-i-foreskrifter-om-vissa-produkters-tillganglighet/",
+            "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=6cc22a2d-a3b8-4be9-8038-72f931869b6b",
+            "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd"
+          ],
+          "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+        },
+        "Ireland": {
+          "status": "partial",
+          "last_attempt_on": "2026-12-04",
+          "queries": [
+            "site:ccpc.ie OR site:cnam.ie accessibility act exemptions guidance reporting enforcement November December 2026",
+            "European Accessibility Act reporting exemption news accessibility company notification after:2026-09-18"
+          ],
+          "sources": [
+            "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/ccpc-role-and-responsibilities",
+            "https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/notify-the-ccpc-of-an-accessibility-issue",
+            "https://www.comreg.ie/advice-information/service-provider-requirements/service-provider-accessibility-requirements/",
+            "https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/"
+          ],
+          "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+        },
+        "Italy": {
+          "status": "partial",
+          "last_attempt_on": "2026-12-04",
+          "queries": [
+            "site:agid.gov.it accessibilità servizi operatori economici segnalazione non conformità novembre dicembre 2026",
+            "accessibilità servizi segnalazioni notizie decreto 82/2022 vigilanza esenzioni after:2026-09-18"
+          ],
+          "sources": [
+            "https://accessibilita.agid.gov.it/domande-frequenti/",
+            "https://accessibilita.agid.gov.it/contatti/",
+            "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
+            "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=3&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+            "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=13&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
+          ],
+          "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+        },
+        "Portugal": {
+          "status": "partial",
+          "last_attempt_on": "2026-12-04",
+          "queries": [
+            "site:idipd.mtsss.gov.pt OR site:bportugal.pt acessibilidade serviços comunicação incumprimento novembro dezembro 2026 guia",
+            "acessibilidade produtos serviços notícias incumprimento comunicação empresas isenção after:2026-09-18"
+          ],
+          "sources": [
+            "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872",
+            "https://idipd.mtsss.gov.pt/pt/formulario-de-queixa-e-reclamacao-sobre-acessibilidade-a-produtos-e-servicos",
+            "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
+            "https://www.bportugal.pt/"
+          ],
+          "next_step": "Resume dated sector-authority news archives from 18 September and undated guidance for unresolved reporting, languages and sector questions; no complete discovery cycle claimed."
+        }
+      },
+      "pr": 105,
+      "notifications": [
+        "weekly-2026-12-04-1796370373959|start",
+        "weekly-2026-12-04-1796370373959|pr105",
+        "weekly-2026-12-04-1796370373959|browser-check",
+        "weekly-2026-12-04-1796370373959|outcome"
+      ],
+      "notes": "First bank homepage baseline is not an intake. Obsolete Swedish consumer service returned inactive notice; replacement preserved. AgID still describes future company capability. No new banking supervision outcome. Danish public addition based on §4.5; §2.3 and §6.1 separately assessed. Other pending candidates preserved."
     }
   ],
   "manual_eu27": {
