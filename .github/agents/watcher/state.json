@@ -6794,7 +6794,10 @@
     "pending": 0,
     "attempted_this_run": 23
   },
-  "lease": null,
+  "lease": {
+    "owner": "monthly-gap-review-2026-12-04-local",
+    "expires_at": "2026-12-04T11:52:54.000Z"
+  },
   "updated_at": "2026-12-04T07:52:42.125Z",
   "source_mapping": {
     "Denmark": {
