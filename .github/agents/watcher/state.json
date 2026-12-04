@@ -6684,7 +6684,10 @@
     "pending": 0,
     "attempted_this_run": 26
   },
-  "lease": null,
+  "lease": {
+    "owner": "weekly-2026-12-04-1796370373959",
+    "expires_at": "2026-12-04T08:31:13.959Z"
+  },
   "updated_at": "2026-11-27T07:59:15.721Z",
   "source_mapping": {
     "Denmark": {
