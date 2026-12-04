@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing105-1796370787163",
-    "acquired_at": "2026-12-04T07:53:07.163Z",
-    "expires_at": "2026-12-04T08:23:07.163Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2577,6 +2573,18 @@
         "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
       ],
       "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "9397961c-efb7-11f1-8903-fbfcd5668735",
+      "event": "pull_request.opened",
+      "pull_request": 105,
+      "head_sha": "bab6a049d8da3c80e0855b9d021fb3a34a72ab3b",
+      "checked_on": "2026-12-04T07:54:12.487Z",
+      "actual_state": "open_draft",
+      "outcome": "existing_draft_covers_bulk_route_missing_section_2_2_monitoring_handoff",
+      "suggestion_ids": [
+        "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
+      ]
     }
   ],
   "suggestions": [
@@ -4053,6 +4061,22 @@
       ],
       "limitations": "Metadata only; no new factual publication or source authentication. Requests versus fines, planned versus completed remediation, reports versus companies and case-specific standards references remain qualified. Original private attachments not independently inspected in this safety pass.",
       "notification_status": "new combined actionable suggestion in originating ChatGPT response"
+    },
+    {
+      "id": "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information",
+      "created_on": "2026-12-04T07:54:12.487Z",
+      "status": "suggested_update_existing_pr",
+      "country": "Denmark",
+      "covering_pr": 105,
+      "target": ".github/agents/research/countries/denmark.json: domains.monitoring, EAA authorities and reporting by country.md",
+      "source_urls": [
+        "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester"
+      ],
+      "evidence_fingerprints": [
+        "erhvervsstyrelsen-20261123|2.2|public written and spoken|screen reader alone not oral publication"
+      ],
+      "proposed_change": "Add §2.2 as scoped evidence for the service-information claim; after isolated Danish wording review, append to Denmark's existing general-terms note that covered service providers publish accessibility information in written and oral form, and screen-reader-readable text alone is not oral publication according to the authority. Retain original Yes, delivery channels, source qualifiers. In this same draft add pr:105 references to covered destinations and regenerate events.json.",
+      "limitations": "Authority guidance for covered services, not a dedicated webpage, compulsory audio file, accepted filing language, product obligation, fine or outcome."
     }
   ],
   "processed_deliveries": [
@@ -6662,7 +6686,19 @@
         "pr102-pr103-pr104-merged|Finland-Sweden-Lithuania|canonical-deliveries|post-merge-status-normalization"
       ],
       "note": "Combined supplied-event review. Read current routing/shared instructions, main ledger, current PR states and changed filenames, main/final-head country records, all four registered public pages and open-PR search (none). Country evidence and domains equal respective final heads; Finland, Sweden and Lithuania public enforcement additions preserved together. Monitoring/adoption leads remain research-only; no new sanctions claims. Prior source checks retained; no renewed private-original authentication or new-country research. Covering-PR-reference suggestions resolved on main. No research/public edits, comments or external messages. Own lease released."
+    },
+    {
+      "delivery_id": "9397961c-efb7-11f1-8903-fbfcd5668735",
+      "event": "pull_request.opened",
+      "pull_request": 105,
+      "head_sha": "bab6a049d8da3c80e0855b9d021fb3a34a72ab3b",
+      "checked_on": "2026-12-04T07:54:12.487Z",
+      "actual_state": "open_draft",
+      "outcome": "existing_draft_covers_bulk_route_missing_section_2_2_monitoring_handoff",
+      "suggestion_ids": [
+        "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
+      ]
     }
   ],
-  "updated_at": "2026-12-01T12:04:15.914Z"
+  "updated_at": "2026-12-04T07:54:12.487Z"
 }
