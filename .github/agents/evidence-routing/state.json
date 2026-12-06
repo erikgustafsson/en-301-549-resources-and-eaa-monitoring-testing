@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr111-merge-2026-12-06T19:58:47.067Z-1vegbfw6",
-    "expires_at": "2026-12-06T20:28:47.067Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3219,6 +3216,25 @@
         "france|enforcement|https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/accessibilite-un-apres-lentree-en-vigueur-de-la-directive-europeenne-bilan-de-laction-de-la-dgccrf|add-2025-2026-rail-and-january-2026-investigations"
       ],
       "note": "Although the webhook action is ready_for_review, actual PR #111 state is merged. Main France record and generated routing index equal the reviewed final head; all four public page blobs remain unchanged and no open PR exists. The previously notified Arcom e-book reporting-route and DGCCRF dated enforcement-activity suggestions therefore remain unresolved. This is a status reassessment, not a new suggestion or blocker; do not repeat notification. No new research, source read, content edit, PR, comment or message. Own lease released."
+    },
+    {
+      "delivery_id": "175e2d50-f1af-11f1-99b2-e002138f3f9d",
+      "event": "pull_request.closed",
+      "pull_request": 111,
+      "head_sha": "545d5e3d326c63f5a85188192a2fb32c6a72d50d",
+      "merge_commit_sha": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+      "checked_on": "2026-12-06T19:59:02.457Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_post_merge_existing_france_handoffs_unresolved",
+      "suggestion_ids": [
+        "france-arcom-ebook-20261206|monitoring|ebook-reporting-routes",
+        "france-dgccrf-20260625|enforcement|rail-and-three-investigations"
+      ],
+      "evidence_fingerprints": [
+        "france|monitoring|https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre|replace-ebook-reporting-unknown-with-scoped-arcom-routes",
+        "france|enforcement|https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/accessibilite-un-apres-lentree-en-vigueur-de-la-directive-europeenne-bilan-de-laction-de-la-dgccrf|add-2025-2026-rail-and-january-2026-investigations"
+      ],
+      "note": "Explicit merge delivery confirms the same final PR #111 head already reconciled under ready_for_review. Main France record and generated index remain present, four public page hashes remain unchanged, and no open PR covers the two previously notified France publication suggestions. No new suggestion or blocker; no repeat notification. No research/content edits, PR, comment or message. Own lease released."
     }
   ],
   "suggestions": [
@@ -7633,5 +7649,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T19:58:47.067Z"
+  "updated_at": "2026-12-06T19:59:02.457Z"
 }
