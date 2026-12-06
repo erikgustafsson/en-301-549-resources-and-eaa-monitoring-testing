@@ -5829,6 +5829,55 @@
       ]
     },
     {
+      "id": "watcher-friday-discovery-20261206-sweden",
+      "country": "Sweden",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-498cddbbdd05673d4f245118",
+        "source-74576a37edccb39f66b6107d",
+        "source-6f2d43e8d6a0620f576219ef",
+        "source-2dc12cc41b2bc0194d7559d2",
+        "source-0a859eb0b2d8309b06d17bc2",
+        "source-ba88ca326039c27441b51c67",
+        "source-7fcce3f690ec0a737490f32e"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {

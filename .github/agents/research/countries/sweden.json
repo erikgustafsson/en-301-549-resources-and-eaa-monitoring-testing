@@ -2189,6 +2189,83 @@
       "evidence": "PTS announcement published 2 December 2026: from 1 January 2027 website www.digitaliseringsmyndigheten.se and email dmy@dmy.se. These appear in the authority-wide contact list. The announcement does not specify EAA-specific replacement addresses or new reporting forms. pts.se remains available during a transition period.",
       "section": "Nya kontaktuppgifter från 1 januari 2027",
       "source_type": "monitoring_body"
+    },
+    "source-498cddbbdd05673d4f245118": {
+      "url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/om-lagen/vanliga-fragor-om-nya-tillganglighetslagen/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "E-books and constitutional protection",
+      "evidence": "FAQ updated 1 December distinguishes the adopted constitutional changes effective 1 January 2027 from proposed ordinary-law changes for 1 June 2027, not yet decided. January does not automatically make all requirements applicable to protected e-books. Non-protected purpose-specific software has been covered since 28 June 2025.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-74576a37edccb39f66b6107d": {
+      "url": "https://www.mtm.se/nyheter/formular-ar-stangda-pa-grund-av-underhalls/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Planned maintenance",
+      "evidence": "Notice updated 4 December announces form maintenance on Monday 7 December 2026 and expressly links the e-book complaint form. Scheduled interruption is not a current outage or permanent withdrawal; do not assume every company form is affected. Check restoration on the next scheduled Sweden pass.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-6f2d43e8d6a0620f576219ef": {
+      "url": "https://www.regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2026/10/tillganglighetskrav-pa-ny-normgivningsniva/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Proposal summary, published 13 October 2026",
+      "evidence": "Socialdepartementet proposes moving requirements from ordinances/agency regulations into the accessibility law, with proposed commencement 1 June 2027. This corroborates the MTM distinction; it is a proposal, not enacted implementation.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-2dc12cc41b2bc0194d7559d2": {
+      "url": "https://www.regeringen.se/contentassets/a7e90982268f46a29a440404aac045e0/tillganglighetskrav-pa-ny-normgivningsniva.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "S2026/02035, printed page 5 summary and proposed repeals",
+      "evidence": "Official memorandum summary expressly proposes transferring materially corresponding rules into legislation and commencement on 1 June 2027. Proposed repeals are not treated as already effective. Only relevant summary/commencement sections read, not a full clause-by-clause legal audit.",
+      "method": "official PDF text reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-0a859eb0b2d8309b06d17bc2": {
+      "url": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/vart-uppdrag-och-arbetssatt/tillsyn/krav-pa-digital-tillganglighet-inom-persontransporter/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Authority allocation and exception assessment",
+      "evidence": "Transportstyrelsen guidance distinguishes its information/interacting-terminal remit from Konsumentverket websites/apps/tickets and PTS products. Assessment/documentation does not establish a specific public, company or exemption destination.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-ba88ca326039c27441b51c67": {
+      "url": "https://www.konsumentverket.se/varor-och-tjanster/bussresa-med-funktionsnedsattning/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Websites, apps, electronic tickets and reporting",
+      "evidence": "Page reviewed 5 October 2026 expressly directs consumers with air/rail/bus/boat digital-accessibility issues to Konsumentverket and links its reporting introduction. Reports support supervision rather than individual redress.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-7fcce3f690ec0a737490f32e": {
+      "url": "https://www.konsumentverket.se/om-oss/anmala-till-konsumentverket/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Travel-company website/app accessibility and reporting link",
+      "evidence": "Public reporting introduction explicitly includes inaccessible transport websites, apps and tickets and links the reporting service. This supports a public route, not company non-compliance or exemption filing. No form submission or accepted-language claim.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -2808,7 +2885,8 @@
         "One-time post-draft pass for PR #101, 2026-11-20; opened delivery 81a35ba0-e4bb-11f1-881c-9e68f5adf5f4. Four bounded official-domain searches plus direct reads of the Riksdag's 11 November decision/news, Mediemyndigheten's guidance and the SFS index did not conclusively identify the matching promulgated KU7 constitutional texts and applicable ordinary-law implementation. This is a verification limit, not proof that those texts are absent. Riksdag's article corroborates final adoption and 1 January 2027 commencement: https://www.riksdagen.se/en/news/articles/2026/nov/11/constitutional-amendments-on-accessibility_cmscc4c47f4-bdb0-4240-835b-311f8c520b36en/ . Mediemyndigheten still describes proposed amendments: https://mediemyndigheten.se/digital-inkludering---tillganglighet/nya-krav-pa-tillganglighet/ ; that older wording does not override the final parliamentary decision. SFS index checked: https://svenskforfattningssamling.se/ and its first next-page destination https://svenskforfattningssamling.se/regulations%3Fpage=1.html ; bounded index inspection is not exhaustive. Next step before public-duty changes: identify and read the matching promulgated constitutional PDFs and current implementing provisions, including exact scope and commencement. No new reporting route, accepted language, dedicated statement or enforcement result is established. Public wording and existing Yes/No/correspondence facts remain unchanged. Previously completed portal checks were not repeated; no forms submitted. This completes the single post-draft pass; no repeat on commits/comments.",
         "2026-12-01 handoff: PTS Ellos decision 25-18377 of 24 November interprets equivalent documentation as contractual documentation; a reference and summary in terms were insufficient in that case. Review separately before generalising beyond the case. Enforcement claim se-pts-25-18377-20261124.",
         "2026-12-01 handoff: PTS reply 27 November says service cases close administratively when decisions are sent; follow-up receives a new case after measures are reported. This is not completion of supervision. Enforcement claim se-pts-administrative-closure-20261127.",
-        "Follow-up, 6 December 2026: maintainer reports having sent an email asking where EAA enquiries/reports should go after the January 2027 transition and whether the old contact addresses will remain intact. Await the authority reply. This records the maintainer report, not a read or verified outgoing email. No reply is yet supplied; do not infer continued operation of current addresses or designate dmy@dmy.se as a replacement EAA filing route. Existing forms remain unchanged pending explicit guidance."
+        "Follow-up, 6 December 2026: maintainer reports having sent an email asking where EAA enquiries/reports should go after the January 2027 transition and whether the old contact addresses will remain intact. Await the authority reply. This records the maintainer report, not a read or verified outgoing email. No reply is yet supplied; do not infer continued operation of current addresses or designate dmy@dmy.se as a replacement EAA filing route. Existing forms remain unchanged pending explicit guidance.",
+        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-sweden): Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication."
       ]
     },
     "sanctions": {
@@ -2889,7 +2967,8 @@
         "2026-12-01: replaces only the public September statistics block, preserving historical claims and all other inherited Sweden content. November email count is service supervision, not all e-commerce.",
         "The overview attachment’s service rows do not reconcile to the email totals in the earlier document review; use the explicit authority email totals, not a reconstruction. No new CSV/overview count asserted.",
         "Samsung reported other fixes that PTS had not checked; Google’s other findings were explicitly rechecked. Do not equate these outcomes.",
-        "Apohem/Adlibris/Doro/OnePlus notices to comment remain distinct from the 15 reviewed uppmaning decisions. Exemption submissions are not approvals."
+        "Apohem/Adlibris/Doro/OnePlus notices to comment remain distinct from the 15 reviewed uppmaning decisions. Exemption submissions are not approvals.",
+        "Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -4496,6 +4575,55 @@
           "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
           "next_action": "No public change.",
           "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-friday-discovery-20261206-sweden",
+      "country": "Sweden",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-498cddbbdd05673d4f245118",
+        "source-74576a37edccb39f66b6107d",
+        "source-6f2d43e8d6a0620f576219ef",
+        "source-2dc12cc41b2bc0194d7559d2",
+        "source-0a859eb0b2d8309b06d17bc2",
+        "source-ba88ca326039c27441b51c67",
+        "source-7fcce3f690ec0a737490f32e"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
         }
       ]
     }
