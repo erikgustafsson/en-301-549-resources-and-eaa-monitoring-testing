@@ -2038,6 +2038,15 @@
         "method": "6 December focused recheck: official reader/direct document download or ordinary browser as stated in summary",
         "evidence_summary": "Reader could not access ASAE; native Chrome tab reported network error. No specific HTTP403/502 or origin-wide outage established. Preserve earlier maintainer successful check; autumn archive not read.",
         "origin_freshness": "Observed 6 December 2026; source publication date is separate; browser origin freshness not independently certified."
+      },
+      "maintainer_access_confirmation": {
+        "reported_at": "2026-12-06T15:30:09Z",
+        "reported_by": "Erik Gustafsson (maintainer, chat)",
+        "url": "https://www.asae.gov.pt/espaco-publico/noticias/comunicados-de-imprensa.aspx",
+        "result": "Maintainer reports ASAE unreachable in both mobile and desktop browsers.",
+        "classification": "maintainer_confirmed_access_blocker",
+        "limits": "No HTTP status or cause reported; not proof of universal outage. Autumn news content remains unchecked.",
+        "next_action": "Retain as an external access exception and retry in a later ordinary scheduled check; no further repeated manual attempt requested."
       }
     },
     "portugal-05": {
@@ -5784,7 +5793,7 @@
           }
         ],
         "next_steps": [
-          "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
+          "ASAE autumn archive: external access exception confirmed by maintainer on mobile and desktop. Content remains unknown; retry at a later scheduled check, without repeated manual requests.",
           "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
           "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
         ],
@@ -5822,7 +5831,16 @@
           "status": "selected_archive_gaps_closed",
           "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
         },
-        "completion_basis": "Cumulative bounded recent/undated searches in saved November/December passes plus 4/6 December archive repair; not exhaustive jurisdiction coverage or resolution of every legal question."
+        "completion_basis": "Cumulative bounded recent/undated searches in saved November/December passes plus 4/6 December archive repair; not exhaustive jurisdiction coverage or resolution of every legal question.",
+        "asae_maintainer_access_confirmation": {
+          "reported_at": "2026-12-06T15:30:09Z",
+          "reported_by": "Erik Gustafsson (maintainer, chat)",
+          "url": "https://www.asae.gov.pt/espaco-publico/noticias/comunicados-de-imprensa.aspx",
+          "result": "Maintainer reports ASAE unreachable in both mobile and desktop browsers.",
+          "classification": "maintainer_confirmed_access_blocker",
+          "limits": "No HTTP status or cause reported; not proof of universal outage. Autumn news content remains unchecked.",
+          "next_action": "Retain as an external access exception and retry in a later ordinary scheduled check; no further repeated manual attempt requested."
+        }
       }
     },
     "search_attempts": [
@@ -7530,11 +7548,8 @@
     "pending": 0,
     "attempted_this_run": 5
   },
-  "lease": {
-    "owner": "asae-maintainer-confirmation-2026-12-06T15:30:09Z",
-    "expires_at": "2026-12-06T15:45:09.000Z"
-  },
-  "updated_at": "2026-12-06T14:27:37Z",
+  "lease": null,
+  "updated_at": "2026-12-06T15:30:09Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
