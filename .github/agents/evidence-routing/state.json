@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing108review-1796571347424",
-    "acquired_at": "2026-12-06T15:35:47.424Z",
-    "expires_at": "2026-12-06T16:05:47.424Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2793,6 +2789,20 @@
         "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71"
       ],
       "note": "Read current PR/head, six changed files, main routing README/ledger, compared all five current head records with previously reviewed head, read relevant current Portugal public rows and open PRs (only108). Change adds maintainer-supplied strategy PDF review with exact fingerprint/provenance and updates matching canonical/index dispositions; five domain records unchanged. Accessibility promotion retained as research_only plan, not compliance deadline, new intake, binding requirement, completed enforcement or sanction. Prior failed retrieval retained historically; supplied-copy identity with independently downloaded official original explicitly unverified. Original attachment not accessed in this safety run; assessment is of repository evidence and handoff, not independent PDF verification. Existing metadata/Italy and Portugal banking/enforcement suggestions remain pending, not repeated. No content edits, PR, messages or new-country research. Own lease released."
+    },
+    {
+      "delivery_id": "9f46d188-f18a-11f1-8e72-efbf6dec545e",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 108,
+      "head_sha": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+      "merge_commit_sha": "6cb1f4bc39000005307b4663f9cea81ff18f30cb",
+      "checked_on": "2026-12-06T15:36:24.870Z",
+      "actual_state": "merged",
+      "outcome": "merged_research_preserved_metadata_followup_remains",
+      "suggestion_ids": [
+        "pr108|ireland-italy-portugal|canonical-deliveries|pr-reference"
+      ],
+      "note": "Actual PR already merged. Five main country records equal final reviewed head; generated index matches canonical deliveries. Four public page hashes unchanged; no open PRs. Resolved Sweden metadata suggestion and Denmark metadata part; Denmark2.2, Italy procedural reference and existing Portugal public corrections remain pending. PR108 references absent: existing suggestion now requires follow-up rather than editing merged draft. No new source verification, research/public edits or messages. Own lease released."
     }
   ],
   "suggestions": [
@@ -4285,16 +4295,16 @@
       ],
       "proposed_change": "Prepare a Denmark follow-up PR on current main. Record official guidance §2.2 in canonical monitoring evidence/claim and deliveries; after isolated Danish source-fidelity review add a qualified note to the existing service-information text that covered service providers publish it in written and oral form, and screen-reader-readable text alone does not count as oral publication. Preserve Yes and reporting channels. Also add pr:105 references for the delivered bulk-exemption event, change its monitoring disposition to already_present, replace obsolete draft-review actions and regenerate events.json. Preserve enforcement/adoption research_only and sanctions not_applicable.",
       "limitations": "Authority guidance for covered services, not a dedicated webpage, compulsory audio file, accepted filing language, product obligation, fine or outcome.",
-      "updated_on": "2026-12-06T14:24:09.939Z",
+      "updated_on": "2026-12-06T15:36:24.870Z",
       "source_pr": 105,
-      "progress": "PR108 covers bulk-route delivery normalization and monitoring pr105 reference only. Separate section2.2 source/public handoff remains unaddressed; existing suggestion not repeated.",
+      "progress": "PR108 merged: bulk-route metadata normalization and pr105 monitoring reference now on main. Section2.2 public/research handoff still outstanding; do not repeat metadata request.",
       "notification_status": "changed actionable next step after merge in originating response"
     },
     {
       "id": "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization",
       "country": "Sweden",
       "target": ".github/agents/research/countries/sweden.json deliveries and generated .github/agents/evidence-routing/events.json",
-      "status": "covered_by_open_pr",
+      "status": "resolved_merged",
       "created_on": "2026-12-06T13:21:00.149Z",
       "source_pr": 106,
       "covering_pr": 108,
@@ -4309,19 +4319,22 @@
       ],
       "limitations": "Metadata only. General contacts effective January2027 do not replace EAA filing routes. Future destination content and specialist-channel continuity remain unverified. No new enforcement, sanction or standards claim.",
       "notification_status": "new actionable suggestion in originating ChatGPT response",
-      "updated_on": "2026-12-06T14:24:09.939Z",
-      "progress": "PR108 corrects canonical and generated delivery metadata; not resolved until merged."
+      "updated_on": "2026-12-06T15:36:24.870Z",
+      "progress": "PR108 merged; main canonical Sweden delivery and generated index contain already_present and pr106. Unresolved specialist-channel question preserved.",
+      "resolved_on": "2026-12-06T15:36:24.870Z"
     },
     {
       "id": "pr108|ireland-italy-portugal|canonical-deliveries|pr-reference",
       "country": "Ireland, Italy and Portugal",
       "target": "PR108 canonical deliveries and generated events.json",
-      "status": "suggested_update_existing_pr",
-      "covering_pr": 108,
+      "status": "followup_required_after_merge",
+      "covering_pr": null,
       "source_pr": 108,
       "created_on": "2026-12-06T14:24:09.939Z",
-      "proposed_change": "In existing draft108 add pr:108 to the covered research handoff destinations of ireland-si636-2023-official-readable-pdf, italy-agid-84-2026-adopted-procedure and portugal-discovery-reconciliation-20261206; regenerate events.json. Preserve research_only and not_applicable distinctions; no public wording needed.",
-      "limitations": "Traceability-only omission; substantive sources and per-page dispositions are in canonical country records."
+      "proposed_change": "Prepare metadata-only follow-up on current main: add pr:108 to the covered research-only destinations of ireland-si636-2023-official-readable-pdf, italy-agid-84-2026-adopted-procedure and portugal-discovery-reconciliation-20261206. Replace obsolete review-reconciliation next actions with merged-research status while retaining concrete unresolved checks and research_only/not_applicable distinctions. Regenerate events.json.",
+      "limitations": "Traceability-only omission; substantive sources and per-page dispositions are in canonical country records.",
+      "updated_on": "2026-12-06T15:36:24.870Z",
+      "progress": "PR108 merged with all five canonical records and index intact; PR references still missing. No open covering PR. Public claims unchanged; research-only is not public delivery."
     },
     {
       "id": "source-e40dd0672b706f1b5ca752a3|Italy|monitoring|adopted-2026-procedure-reference",
@@ -7167,7 +7180,21 @@
         "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71"
       ],
       "note": "Read current PR/head, six changed files, main routing README/ledger, compared all five current head records with previously reviewed head, read relevant current Portugal public rows and open PRs (only108). Change adds maintainer-supplied strategy PDF review with exact fingerprint/provenance and updates matching canonical/index dispositions; five domain records unchanged. Accessibility promotion retained as research_only plan, not compliance deadline, new intake, binding requirement, completed enforcement or sanction. Prior failed retrieval retained historically; supplied-copy identity with independently downloaded official original explicitly unverified. Original attachment not accessed in this safety run; assessment is of repository evidence and handoff, not independent PDF verification. Existing metadata/Italy and Portugal banking/enforcement suggestions remain pending, not repeated. No content edits, PR, messages or new-country research. Own lease released."
+    },
+    {
+      "delivery_id": "9f46d188-f18a-11f1-8e72-efbf6dec545e",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 108,
+      "head_sha": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+      "merge_commit_sha": "6cb1f4bc39000005307b4663f9cea81ff18f30cb",
+      "checked_on": "2026-12-06T15:36:24.870Z",
+      "actual_state": "merged",
+      "outcome": "merged_research_preserved_metadata_followup_remains",
+      "suggestion_ids": [
+        "pr108|ireland-italy-portugal|canonical-deliveries|pr-reference"
+      ],
+      "note": "Actual PR already merged. Five main country records equal final reviewed head; generated index matches canonical deliveries. Four public page hashes unchanged; no open PRs. Resolved Sweden metadata suggestion and Denmark metadata part; Denmark2.2, Italy procedural reference and existing Portugal public corrections remain pending. PR108 references absent: existing suggestion now requires follow-up rather than editing merged draft. No new source verification, research/public edits or messages. Own lease released."
     }
   ],
-  "updated_at": "2026-12-06T15:33:19.665Z"
+  "updated_at": "2026-12-06T15:36:24.870Z"
 }
