@@ -5185,6 +5185,52 @@
       ]
     },
     {
+      "id": "watcher-thursday-discovery-20261206-spain",
+      "country": "Spain",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-063b1442b106ae0db9c3b17d",
+        "source-5987ad27452e23420f1996a7",
+        "source-26824ae5954eb1e330f72183",
+        "source-9b55ae85a8ce0e52a950cb22"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Completed queued interim procedure and actual one-page PDF checks. Current UTAC pages point to general disability complaint instructions while a dedicated procedure is forthcoming. Signed filing under Law 39/2015 Article 16.4 and State/single-community territorial limits are explicit. General mailbox for questions/suggestions is not relabelled as company/exemption intake. Complete regional roster, dedicated company/exemption routes and 112 destination not established by bounded searches. September correspondence and January follow-up unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
       "id": "seed-discovery-2-2026-09-25",
       "country": "Sweden",
       "recorded_on": "2026-09-25",
