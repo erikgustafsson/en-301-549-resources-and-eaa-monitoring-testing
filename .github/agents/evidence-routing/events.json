@@ -2425,6 +2425,51 @@
       ]
     },
     {
+      "id": "watcher-tuesday-closeout-20261206-greece",
+      "country": "Greece",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-fbe53dc531f8d1f2160d8e7b",
+        "source-1eb4ad9ef7cafb44d63627c3",
+        "source-2f3a3a7a71fd596ae497f83a",
+        "source-f4bff834246adf13c4f1c79c"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-9-2026-09-27-312",
       "country": "Guadeloupe",
       "destinations": [
