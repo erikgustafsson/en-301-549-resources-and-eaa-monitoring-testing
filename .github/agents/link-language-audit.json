@@ -6465,6 +6465,12 @@
       "final_url": "https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/",
       "outcome": "content_retrieved",
       "title": "Snart blir vi Digitaliseringsmyndigheten – så kontaktar du oss efter årsskiftet"
+    },
+    {
+      "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
+      "language": "nl",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
     }
   ]
 }
