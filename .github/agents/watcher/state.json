@@ -10705,13 +10705,21 @@
       "country": "France",
       "run_id": "manual-eu27-20261206-TU-1796574627000",
       "detected_on": "2026-12-06",
-      "review_status": "draft_pr",
+      "review_status": "merged",
       "branch": "watcher/queued-france-20261206",
       "commit": "545d5e3d326c63f5a85188192a2fb32c6a72d50d",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Draft PR open.",
+      "reason": "Research-only PR #111 is merged into main 887496d296454c0956ab7e9c1d2b33880b7c84ff. Additional public presentation is separately queued on watcher/queued-france-public-20261206.",
       "notification_date": "2026-12-06",
       "previous_commit": "2a43c9845867f32572a520e80b19243cf45c6a51",
-      "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/111"
+      "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/111",
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "draft_pr",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Draft PR open."
+        }
+      ],
+      "merged_pr": 111
     },
     {
       "id": "watcher-finland-2025-notifications-retained-20261206",
@@ -10721,10 +10729,20 @@
       "detected_on": "2026-12-06",
       "review_status": "queued",
       "branch": "watcher/queued-finland-20261206",
-      "commit": "4759ffe96e4ba3fb7a35825ed3f20b98e81cca74",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+      "commit": "f0cb2acc33ff292f619b863ed3c8ff89dc02b012",
+      "reason": "Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case. Prepared exact scope; no special maintainer source check remains.",
       "notification_date": "2026-12-06",
-      "previous_commit": "549ed24be388c16c23849f7e1b7e956a640c8910"
+      "previous_commit": "549ed24be388c16c23849f7e1b7e956a640c8910",
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+          "commit": "4759ffe96e4ba3fb7a35825ed3f20b98e81cca74"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-finland"
     },
     {
       "id": "watcher-hungary-nmhh-plan-unread-20261206",
@@ -10734,10 +10752,20 @@
       "detected_on": "2026-12-06",
       "review_status": "queued",
       "branch": "watcher/queued-hungary-20261206",
-      "commit": "dde1bfe53f19b8966dcc7279676b757c07074f89",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+      "commit": "705821eec965d488adcb09c3f67055df560d843f",
+      "reason": "Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page. Prepared exact scope; no special maintainer source check remains.",
       "notification_date": "2026-12-06",
-      "previous_commit": "69221287494174618b113f68194b344f22ec3955"
+      "previous_commit": "69221287494174618b113f68194b344f22ec3955",
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+          "commit": "dde1bfe53f19b8966dcc7279676b757c07074f89"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-hungary"
     },
     {
       "id": "watcher-monday-closeout-20261206-belgium",
@@ -10748,7 +10776,17 @@
       "review_status": "queued",
       "branch": "watcher/queued-belgium-monday-closeout-20261206",
       "pr": null,
-      "reason": "Canonical evidence and page deliveries saved; no public claim promoted."
+      "reason": "Research only: public information duties and reporting routes are already present. CSAM/organisation-role login remains an authenticated-intake limitation, not an instruction to the maintainer to log in. Notification is not approval. Prepared exact scope; no special maintainer source check remains.",
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Canonical evidence and page deliveries saved; no public claim promoted."
+        }
+      ],
+      "commit": "bb796f12b1bea4ab894eefafc2679c6d641c6a03",
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-belgium"
     },
     {
       "id": "watcher-monday-closeout-20261206-bulgaria",
@@ -10759,7 +10797,17 @@
       "review_status": "queued",
       "branch": "watcher/queued-bulgaria-monday-closeout-20261206",
       "pr": null,
-      "reason": "Canonical evidence and page deliveries saved; no public claim promoted."
+      "reason": "Research only: retain coordination news and verified general complaint navigation. No new EAA-specific company route or completed enforcement outcome established. Prepared exact scope; no special maintainer source check remains.",
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Canonical evidence and page deliveries saved; no public claim promoted."
+        }
+      ],
+      "commit": "2c4eea4d01b678229a47fb38bc67d111562e978b",
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-bulgaria"
     },
     {
       "id": "watcher-monday-closeout-20261206-croatia",
@@ -10781,7 +10829,17 @@
       "review_status": "queued",
       "branch": "watcher/queued-cyprus-monday-closeout-20261206",
       "pr": null,
-      "reason": "Canonical evidence and page deliveries saved; no public claim promoted."
+      "reason": "Research only: retain consultation as a proposal and original law/archive alternatives as historical text. The live Cyprus law access block remains documented; no enacted amendment or new route is inferred. Prepared exact scope; no special maintainer source check remains.",
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Canonical evidence and page deliveries saved; no public claim promoted."
+        }
+      ],
+      "commit": "912550992d6d7c47604180cf84bb530baa4a460e",
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-cyprus"
     },
     {
       "id": "7516761e07ff5fd886a96ce6b127ea9fb2f0a2c7e33055a4861a236c233d3636",
@@ -10874,8 +10932,8 @@
       "country": "France",
       "branch": "watcher/queued-france-20261206",
       "commit": "545d5e3d326c63f5a85188192a2fb32c6a72d50d",
-      "review_status": "draft_pr",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Draft PR open.",
+      "review_status": "merged",
+      "reason": "Research-only PR #111 is merged into main 887496d296454c0956ab7e9c1d2b33880b7c84ff. Additional public presentation is separately queued on watcher/queued-france-public-20261206.",
       "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/111",
       "source_observations": [
         {
@@ -10938,7 +10996,15 @@
           "freshness": "Local browser observation; no origin freshness certification",
           "source_id": "discovery-tu-d654d3c5511081fd"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "draft_pr",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Draft PR open."
+        }
+      ],
+      "merged_pr": 111
     },
     {
       "id": "watcher-tuesday-closeout-20261206-finland",
@@ -10948,9 +11014,9 @@
       "notification_date": "2026-12-06",
       "country": "Finland",
       "branch": "watcher/queued-finland-20261206",
-      "commit": "4759ffe96e4ba3fb7a35825ed3f20b98e81cca74",
+      "commit": "f0cb2acc33ff292f619b863ed3c8ff89dc02b012",
       "review_status": "queued",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+      "reason": "Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Finland",
@@ -10992,7 +11058,17 @@
           "freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
           "source_id": "discovery-tu-8c3651d7060841d9"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+          "commit": "4759ffe96e4ba3fb7a35825ed3f20b98e81cca74"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-finland"
     },
     {
       "id": "watcher-tuesday-closeout-20261206-hungary",
@@ -11002,9 +11078,9 @@
       "notification_date": "2026-12-06",
       "country": "Hungary",
       "branch": "watcher/queued-hungary-20261206",
-      "commit": "dde1bfe53f19b8966dcc7279676b757c07074f89",
+      "commit": "705821eec965d488adcb09c3f67055df560d843f",
       "review_status": "queued",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+      "reason": "Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Hungary",
@@ -11046,7 +11122,17 @@
           "freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
           "source_id": "eu27-hungary-9320e01b60a0"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+          "commit": "dde1bfe53f19b8966dcc7279676b757c07074f89"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-hungary"
     },
     {
       "id": "watcher-tuesday-closeout-20261206-germany",
@@ -11056,9 +11142,9 @@
       "notification_date": "2026-12-06",
       "country": "Germany",
       "branch": "watcher/queued-germany-tuesday-closeout-20261206",
-      "commit": "388f63fa8a4d3767382716be714758746339b964",
+      "commit": "589f2cc3c717c3103b7d7e4386b7de524ca8b480",
       "review_status": "queued",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+      "reason": "Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Germany",
@@ -11130,7 +11216,17 @@
           "freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
           "source_id": "discovery-tu-200e15ff46dd37a0"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+          "commit": "388f63fa8a4d3767382716be714758746339b964"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-germany"
     },
     {
       "id": "watcher-tuesday-closeout-20261206-greece",
@@ -11140,9 +11236,9 @@
       "notification_date": "2026-12-06",
       "country": "Greece",
       "branch": "watcher/queued-greece-tuesday-closeout-20261206",
-      "commit": "906d378d00b41991aba57579228d0e7d30cfb388",
+      "commit": "f903e93cc0743e840eba5166e5b1619fc0fad8c5",
       "review_status": "queued",
-      "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+      "reason": "Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Greece",
@@ -11184,7 +11280,17 @@
           "freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
           "source_id": "discovery-tu-a60b650a30691e93"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111.",
+          "commit": "906d378d00b41991aba57579228d0e7d30cfb388"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-greece"
     },
     {
       "id": "5a75feafab063261040ce9f9d89e8936341ff0644699805706080f68e4850e0c",
@@ -11268,9 +11374,9 @@
       "notification_date": "2026-12-06",
       "country": "Latvia",
       "branch": "watcher/wednesday-followup-latvia-20261206",
-      "commit": "d88bbe0126663c0f12b17dd175db93ee56bc5bf6",
+      "commit": "7d0b3f84d74be06da23bfcd31b16049cd23139c7",
       "review_status": "draft_pr",
-      "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+      "reason": "Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update. Prepared exact scope; no special maintainer source check remains.",
       "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112",
       "source_observations": [
         {
@@ -11383,7 +11489,17 @@
           "disposition": "research_only",
           "source_id": "discovery-we-b506053730545ecb"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "draft_pr",
+          "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+          "commit": "d88bbe0126663c0f12b17dd175db93ee56bc5bf6"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-latvia"
     },
     {
       "id": "watcher-wednesday-followup-20261206-lithuania",
@@ -11393,9 +11509,9 @@
       "notification_date": "2026-12-06",
       "country": "Lithuania",
       "branch": "watcher/wednesday-followup-lithuania-20261206",
-      "commit": "217d03625a9c16a5eccb1864122f1c27b1c7b032",
+      "commit": "467ec21d83686ecad12a529b5e1e52f5f5282de6",
       "review_status": "queued",
-      "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+      "reason": "Replace the blocked implementing-law link with the working official e-TAR consolidated text, keeping its title. Authority allocations already match the page. RRT deadlines and current-law corroboration remain research evidence; no unverified filing mailbox or change to VVTAT correspondence. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Lithuania",
@@ -11463,7 +11579,17 @@
           "freshness": "Direct local Chrome inspection on 2026-12-06.",
           "source_id": "discovery-we-2e1c4cef1f413f0b"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+          "commit": "217d03625a9c16a5eccb1864122f1c27b1c7b032"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-lithuania"
     },
     {
       "id": "watcher-wednesday-followup-20261206-luxembourg",
@@ -11473,9 +11599,9 @@
       "notification_date": "2026-12-06",
       "country": "Luxembourg",
       "branch": "watcher/wednesday-followup-luxembourg-20261206",
-      "commit": "0e239012bc36cf00cc630a8515165ee7f8692cdf",
+      "commit": "5099b28fd0665cdeb3d25d7c31d51252daed403a",
       "review_status": "queued",
-      "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+      "reason": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Luxembourg",
@@ -11543,7 +11669,17 @@
           "freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
           "source_id": "eu27-luxembourg-b120a27149c4"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+          "commit": "0e239012bc36cf00cc630a8515165ee7f8692cdf"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-luxembourg"
     },
     {
       "id": "watcher-wednesday-followup-20261206-malta",
@@ -11553,9 +11689,9 @@
       "notification_date": "2026-12-06",
       "country": "Malta",
       "branch": "watcher/wednesday-followup-malta-20261206",
-      "commit": "771059b37cdba20e3820f4cb16cc1df958b45844",
+      "commit": "bf780e907bef6987fac47c2aa381fb32d9035e9e",
       "review_status": "queued",
-      "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+      "reason": "Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Malta",
@@ -11579,7 +11715,17 @@
           "freshness": "Direct local Chrome inspection on 2026-12-06.",
           "source_id": "eu27-malta-b645cc12aad0"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+          "commit": "771059b37cdba20e3820f4cb16cc1df958b45844"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-malta"
     },
     {
       "id": "watcher-wednesday-followup-20261206-netherlands",
@@ -11589,9 +11735,9 @@
       "notification_date": "2026-12-06",
       "country": "Netherlands",
       "branch": "watcher/wednesday-followup-netherlands-20261206",
-      "commit": "76f97873f3c749a316c58eff623930d89173dc17",
+      "commit": "f53323ee242962ec6709eec1d802cbdbec47645b",
       "review_status": "queued",
-      "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+      "reason": "Add ILT public digital-accessibility reporting instructions and CvdM company non-compliance/exemption form. Retain all other routes and correspondence; no company purpose is inferred for RDI/ILT public forms. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Netherlands",
@@ -11681,7 +11827,17 @@
           "freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
           "source_id": "eu27-netherlands-b39f4985b2c0"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additions; prior correspondence and public assertions preserved.",
+          "commit": "76f97873f3c749a316c58eff623930d89173dc17"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-netherlands"
     },
     {
       "id": "6ea21f5baef3c7011ffe85f0ebd94bc7e0e145c4eb0964f170c504fc856ed2b0",
@@ -11815,9 +11971,9 @@
       "notification_date": "2026-12-06",
       "country": "Latvia",
       "branch": "watcher/wednesday-followup-latvia-20261206",
-      "commit": "e5085ea5ff96929894e3788ae233e5b3bee26f55",
+      "commit": "7d0b3f84d74be06da23bfcd31b16049cd23139c7",
       "review_status": "draft_pr",
-      "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+      "reason": "Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update. Prepared exact scope; no special maintainer source check remains.",
       "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112",
       "source_observations": [
         {
@@ -11860,7 +12016,17 @@
           "freshness": "Direct local-browser inspection on 2026-12-06.",
           "source_id": "discovery-we-4d4cb633daba8e40"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "draft_pr",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+          "commit": "e5085ea5ff96929894e3788ae233e5b3bee26f55"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-latvia"
     },
     {
       "id": "watcher-wednesday-finish-20261206-lithuania",
@@ -11870,9 +12036,9 @@
       "notification_date": "2026-12-06",
       "country": "Lithuania",
       "branch": "watcher/wednesday-followup-lithuania-20261206",
-      "commit": "ac64ec2c07c3271bf0b706b0635d1cb7028d3dc4",
+      "commit": "467ec21d83686ecad12a529b5e1e52f5f5282de6",
       "review_status": "queued",
-      "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+      "reason": "Replace the blocked implementing-law link with the working official e-TAR consolidated text, keeping its title. Authority allocations already match the page. RRT deadlines and current-law corroboration remain research evidence; no unverified filing mailbox or change to VVTAT correspondence. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Lithuania",
@@ -11924,7 +12090,17 @@
           "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
           "source_id": "eu27-lithuania-fc19756555bc"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+          "commit": "ac64ec2c07c3271bf0b706b0635d1cb7028d3dc4"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-lithuania"
     },
     {
       "id": "watcher-wednesday-finish-20261206-luxembourg",
@@ -11934,9 +12110,9 @@
       "notification_date": "2026-12-06",
       "country": "Luxembourg",
       "branch": "watcher/wednesday-followup-luxembourg-20261206",
-      "commit": "22f25494b945f31faa3768992625c39774d1d7a2",
+      "commit": "5099b28fd0665cdeb3d25d7c31d51252daed403a",
       "review_status": "queued",
-      "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+      "reason": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Luxembourg",
@@ -11958,7 +12134,17 @@
           "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
           "source_id": "eu27-luxembourg-b120a27149c4"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+          "commit": "22f25494b945f31faa3768992625c39774d1d7a2"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-luxembourg"
     },
     {
       "id": "watcher-wednesday-finish-20261206-malta",
@@ -11968,9 +12154,9 @@
       "notification_date": "2026-12-06",
       "country": "Malta",
       "branch": "watcher/wednesday-followup-malta-20261206",
-      "commit": "2c24dd74a73628cc9f9f8320c7dd23bceb170ba3",
+      "commit": "bf780e907bef6987fac47c2aa381fb32d9035e9e",
       "review_status": "queued",
-      "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+      "reason": "Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Malta",
@@ -11992,7 +12178,17 @@
           "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
           "source_id": "discovery-we-aecf0275c7d4f0e2"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+          "commit": "2c24dd74a73628cc9f9f8320c7dd23bceb170ba3"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-malta"
     },
     {
       "id": "watcher-wednesday-finish-20261206-netherlands",
@@ -12002,9 +12198,9 @@
       "notification_date": "2026-12-06",
       "country": "Netherlands",
       "branch": "watcher/wednesday-followup-netherlands-20261206",
-      "commit": "17630ef0599540d06b4e3b8d41399da935182e54",
+      "commit": "f53323ee242962ec6709eec1d802cbdbec47645b",
       "review_status": "queued",
-      "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+      "reason": "Add ILT public digital-accessibility reporting instructions and CvdM company non-compliance/exemption form. Retain all other routes and correspondence; no company purpose is inferred for RDI/ILT public forms. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Netherlands",
@@ -12056,7 +12252,17 @@
           "freshness": "Direct local-browser inspection on 2026-12-06.",
           "source_id": "discovery-we-3a58e81a9ae281eb"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+          "commit": "17630ef0599540d06b4e3b8d41399da935182e54"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-netherlands"
     },
     {
       "id": "watcher-thursday-discovery-20261206-poland",
@@ -12066,9 +12272,9 @@
       "notification_date": "2026-12-06",
       "country": "Poland",
       "branch": "watcher/thursday-discovery-poland-20261206",
-      "commit": "1663fcfe59fd5901bee93a508ed9941c80c0dc15",
+      "commit": "34bbee2e60845117fdae1ec2850ead3964f04920",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Poland",
@@ -12120,7 +12326,17 @@
           "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
           "source_id": "discovery-th-d08ab420e000e1fd"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "1663fcfe59fd5901bee93a508ed9941c80c0dc15"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-poland"
     },
     {
       "id": "watcher-thursday-discovery-20261206-romania",
@@ -12130,9 +12346,9 @@
       "notification_date": "2026-12-06",
       "country": "Romania",
       "branch": "watcher/thursday-discovery-romania-20261206",
-      "commit": "c8c4e24d61435050c746efef5237cbbba40e041b",
+      "commit": "60c1ac179f866333e115c5aaf2eaa9ed3cce3a6b",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Research only: ANCOM statutory fine ranges are not imposed fines; ANPC authenticated intake remains unverified. Missing correspondence attachment is preserved as a limitation, not overwritten. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Romania",
@@ -12154,7 +12370,17 @@
           "freshness": "Live local browser read on 2026-12-06.",
           "source_id": "eu27-romania-7c76d68ed66e"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "c8c4e24d61435050c746efef5237cbbba40e041b"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-romania"
     },
     {
       "id": "watcher-thursday-discovery-20261206-slovakia",
@@ -12164,9 +12390,9 @@
       "notification_date": "2026-12-06",
       "country": "Slovakia",
       "branch": "watcher/thursday-discovery-slovakia-20261206",
-      "commit": "50efd4619c682b80e56a4512e9a28c98a7231942",
+      "commit": "806e8bb3ab34d990566806cf3d73389f68047f1a",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Research only: recovered SOI and telecom pages corroborate already published general routes. Decree dates and requirements do not introduce a verified company filing channel. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Slovakia",
@@ -12218,7 +12444,17 @@
           "freshness": "Live Chrome read on 2026-12-06; current version shown from 1 April 2026.",
           "source_id": "discovery-th-6447acddf34f7db2"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "50efd4619c682b80e56a4512e9a28c98a7231942"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-slovakia"
     },
     {
       "id": "watcher-thursday-discovery-20261206-slovenia",
@@ -12228,9 +12464,9 @@
       "notification_date": "2026-12-06",
       "country": "Slovenia",
       "branch": "watcher/thursday-discovery-slovenia-20261206",
-      "commit": "af340922c3aa2c472c4d88ffe91b1f17297d79e7",
+      "commit": "361e09ebf1e2fbf4f208de92de82934a444ab7ad",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Research only: the amendment is already represented; easy-read guidance and audiovisual requirements add no verified route. ATVP Cloudflare remains the accepted access exception; no bypass or repeated manual request. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Slovenia",
@@ -12282,7 +12518,17 @@
           "freshness": "Live PISRS text and metadata read on 2026-12-06.",
           "source_id": "discovery-th-89a50b6403ae768b"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "af340922c3aa2c472c4d88ffe91b1f17297d79e7"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-slovenia"
     },
     {
       "id": "watcher-thursday-discovery-20261206-spain",
@@ -12292,9 +12538,9 @@
       "notification_date": "2026-12-06",
       "country": "Spain",
       "branch": "watcher/thursday-discovery-spain-20261206",
-      "commit": "f94f0f6b9ecf2da91999f03542a289795945990d",
+      "commit": "3e928393de7a83d62f4232f2d7e6f0e7c94cbfb0",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Add the current interim public complaint instructions and signed form, with territorial competence qualification. Preserve all correspondence-derived mailbox and language information unchanged; do not relabel the mailbox as statutory exemption intake. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Spain",
@@ -12336,7 +12582,17 @@
           "freshness": "Read actual one-page PDF on 2026-12-06; model filename 13112020 retained.",
           "source_id": "eu27-url-85240264816af2e9ee6a"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "f94f0f6b9ecf2da91999f03542a289795945990d"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-spain"
     },
     {
       "id": "797c8f6630a34f653c3e6fa16688d96dde38a2bd905c75dd044c6a04e5d5ab43",
@@ -12581,9 +12837,9 @@
       "notification_date": "2026-12-06",
       "country": "Denmark",
       "branch": "watcher/friday-discovery-denmark-20261206",
-      "commit": "5dc279351790a09aaaeecff822df2db6eb1a369c",
+      "commit": "a6c484e475ad660c89c46be72b618729ee1e122d",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Denmark",
@@ -12635,7 +12891,17 @@
           "freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
           "source_id": "discovery-fr-54dd4a3309ddb110"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "5dc279351790a09aaaeecff822df2db6eb1a369c"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-denmark"
     },
     {
       "id": "watcher-friday-discovery-20261206-sweden",
@@ -12645,9 +12911,9 @@
       "notification_date": "2026-12-06",
       "country": "Sweden",
       "branch": "watcher/friday-discovery-sweden-20261206",
-      "commit": "d260fe8fce405ec2d9e790ce280c1729c6e3404d",
+      "commit": "c3645f58d7c3678fa1f96ef95979bb3d8b53103b",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Sweden",
@@ -12719,7 +12985,17 @@
           "freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
           "source_id": "discovery-fr-5e09b78e27cb9b03"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "d260fe8fce405ec2d9e790ce280c1729c6e3404d"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-sweden"
     },
     {
       "id": "watcher-friday-discovery-20261206-ireland",
@@ -12729,9 +13005,9 @@
       "notification_date": "2026-12-06",
       "country": "Ireland",
       "branch": "watcher/friday-discovery-ireland-20261206",
-      "commit": "9ce27b04a5972cd62126f2f9cc37d8cb75dfaf1e",
+      "commit": "12c871206a51efa10c919e07cb6186e05ca43667",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Add CnaM exemption engagement email with conditional assessment wording. It is not approval or a newly verified company non-compliance route. Other verified routes are already present. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Ireland",
@@ -12793,7 +13069,17 @@
           "freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
           "source_id": "discovery-fr-c1f07628d616558e"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "9ce27b04a5972cd62126f2f9cc37d8cb75dfaf1e"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-ireland"
     },
     {
       "id": "watcher-friday-discovery-20261206-italy",
@@ -12803,9 +13089,9 @@
       "notification_date": "2026-12-06",
       "country": "Italy",
       "branch": "watcher/friday-discovery-italy-20261206",
-      "commit": "0a6652189ed860ea7e6630278ed1ededf9878035",
+      "commit": "989c02cf17ed2ea10ff452a07380f3c30579a632",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Research only: existing AgID public intake is already published; recovered MIMIT navigation does not establish a purpose-specific EAA route. Webinar standards mention is not adoption, and WAD items are excluded. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Italy",
@@ -12877,7 +13163,17 @@
           "freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
           "source_id": "discovery-fr-e328c9d8425c771b"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "0a6652189ed860ea7e6630278ed1ededf9878035"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-italy"
     },
     {
       "id": "watcher-friday-discovery-20261206-portugal",
@@ -12887,9 +13183,9 @@
       "notification_date": "2026-12-06",
       "country": "Portugal",
       "branch": "watcher/friday-discovery-portugal-20261206",
-      "commit": "6322896ccfe2c79668e7642e48eec88efcb7b0e7",
+      "commit": "9d51c48cb086961174d74a81790d83f6a4698c0a",
       "review_status": "queued",
-      "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+      "reason": "Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred. Prepared exact scope; no special maintainer source check remains.",
       "source_observations": [
         {
           "country": "Portugal",
@@ -12951,7 +13247,362 @@
           "freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
           "source_id": "discovery-fr-a221123339d04c1d"
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "recorded_at": "2026-12-06T22:30:33Z",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule.",
+          "commit": "6322896ccfe2c79668e7642e48eec88efcb7b0e7"
+        }
+      ],
+      "preparation": "ready_for_maintainer_review",
+      "presentation_event": "watcher-queued-presentation-20261206-portugal"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-france",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "France",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-france-public-20261206",
+      "commit": "f22fe979c139b24e6d96574bd1fdc2a991c2a0e6",
+      "review_status": "queued",
+      "reason": "Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/france-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-finland",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Finland",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-finland-20261206",
+      "commit": "f0cb2acc33ff292f619b863ed3c8ff89dc02b012",
+      "review_status": "queued",
+      "reason": "Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/finland-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-hungary",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Hungary",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-hungary-20261206",
+      "commit": "705821eec965d488adcb09c3f67055df560d843f",
+      "review_status": "queued",
+      "reason": "Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/hungary-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-germany",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Germany",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-germany-tuesday-closeout-20261206",
+      "commit": "589f2cc3c717c3103b7d7e4386b7de524ca8b480",
+      "review_status": "queued",
+      "reason": "Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/germany-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-greece",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Greece",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-greece-tuesday-closeout-20261206",
+      "commit": "f903e93cc0743e840eba5166e5b1619fc0fad8c5",
+      "review_status": "queued",
+      "reason": "Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/greece-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-latvia",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Latvia",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/wednesday-followup-latvia-20261206",
+      "commit": "7d0b3f84d74be06da23bfcd31b16049cd23139c7",
+      "review_status": "draft_pr",
+      "reason": "Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/latvia-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-lithuania",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Lithuania",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/wednesday-followup-lithuania-20261206",
+      "commit": "467ec21d83686ecad12a529b5e1e52f5f5282de6",
+      "review_status": "queued",
+      "reason": "Replace the blocked implementing-law link with the working official e-TAR consolidated text, keeping its title. Authority allocations already match the page. RRT deadlines and current-law corroboration remain research evidence; no unverified filing mailbox or change to VVTAT correspondence.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/lithuania-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-luxembourg",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Luxembourg",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/wednesday-followup-luxembourg-20261206",
+      "commit": "5099b28fd0665cdeb3d25d7c31d51252daed403a",
+      "review_status": "queued",
+      "reason": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/luxembourg-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-malta",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Malta",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/wednesday-followup-malta-20261206",
+      "commit": "bf780e907bef6987fac47c2aa381fb32d9035e9e",
+      "review_status": "queued",
+      "reason": "Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/malta-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-netherlands",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Netherlands",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/wednesday-followup-netherlands-20261206",
+      "commit": "f53323ee242962ec6709eec1d802cbdbec47645b",
+      "review_status": "queued",
+      "reason": "Add ILT public digital-accessibility reporting instructions and CvdM company non-compliance/exemption form. Retain all other routes and correspondence; no company purpose is inferred for RDI/ILT public forms.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/netherlands-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-poland",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Poland",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/thursday-discovery-poland-20261206",
+      "commit": "34bbee2e60845117fdae1ec2850ead3964f04920",
+      "review_status": "queued",
+      "reason": "Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/poland-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-romania",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Romania",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/thursday-discovery-romania-20261206",
+      "commit": "60c1ac179f866333e115c5aaf2eaa9ed3cce3a6b",
+      "review_status": "queued",
+      "reason": "Research only: ANCOM statutory fine ranges are not imposed fines; ANPC authenticated intake remains unverified. Missing correspondence attachment is preserved as a limitation, not overwritten.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/romania-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-slovakia",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Slovakia",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/thursday-discovery-slovakia-20261206",
+      "commit": "806e8bb3ab34d990566806cf3d73389f68047f1a",
+      "review_status": "queued",
+      "reason": "Research only: recovered SOI and telecom pages corroborate already published general routes. Decree dates and requirements do not introduce a verified company filing channel.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/slovakia-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-slovenia",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Slovenia",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/thursday-discovery-slovenia-20261206",
+      "commit": "361e09ebf1e2fbf4f208de92de82934a444ab7ad",
+      "review_status": "queued",
+      "reason": "Research only: the amendment is already represented; easy-read guidance and audiovisual requirements add no verified route. ATVP Cloudflare remains the accepted access exception; no bypass or repeated manual request.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/slovenia-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-spain",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Spain",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/thursday-discovery-spain-20261206",
+      "commit": "3e928393de7a83d62f4232f2d7e6f0e7c94cbfb0",
+      "review_status": "queued",
+      "reason": "Add the current interim public complaint instructions and signed form, with territorial competence qualification. Preserve all correspondence-derived mailbox and language information unchanged; do not relabel the mailbox as statutory exemption intake.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/spain-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-denmark",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Denmark",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/friday-discovery-denmark-20261206",
+      "commit": "a6c484e475ad660c89c46be72b618729ee1e122d",
+      "review_status": "queued",
+      "reason": "Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/denmark-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-sweden",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Sweden",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/friday-discovery-sweden-20261206",
+      "commit": "c3645f58d7c3678fa1f96ef95979bb3d8b53103b",
+      "review_status": "queued",
+      "reason": "Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/sweden-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-ireland",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Ireland",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/friday-discovery-ireland-20261206",
+      "commit": "12c871206a51efa10c919e07cb6186e05ca43667",
+      "review_status": "queued",
+      "reason": "Add CnaM exemption engagement email with conditional assessment wording. It is not approval or a newly verified company non-compliance route. Other verified routes are already present.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/ireland-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-italy",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Italy",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/friday-discovery-italy-20261206",
+      "commit": "989c02cf17ed2ea10ff452a07380f3c30579a632",
+      "review_status": "queued",
+      "reason": "Research only: existing AgID public intake is already published; recovered MIMIT navigation does not establish a purpose-specific EAA route. Webinar standards mention is not adoption, and WAD items are excluded.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/italy-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-portugal",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Portugal",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/friday-discovery-portugal-20261206",
+      "commit": "9d51c48cb086961174d74a81790d83f6a4698c0a",
+      "review_status": "queued",
+      "reason": "Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred.",
+      "public_changed": true,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/portugal-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-belgium",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Belgium",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-belgium-monday-closeout-20261206",
+      "commit": "bb796f12b1bea4ab894eefafc2679c6d641c6a03",
+      "review_status": "queued",
+      "reason": "Research only: public information duties and reporting routes are already present. CSAM/organisation-role login remains an authenticated-intake limitation, not an instruction to the maintainer to log in. Notification is not approval.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/belgium-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-bulgaria",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Bulgaria",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-bulgaria-monday-closeout-20261206",
+      "commit": "2c4eea4d01b678229a47fb38bc67d111562e978b",
+      "review_status": "queued",
+      "reason": "Research only: retain coordination news and verified general complaint navigation. No new EAA-specific company route or completed enforcement outcome established.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/bulgaria-queued-2026-12-06.json"
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-cyprus",
+      "kind": "presentation_review",
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "country": "Cyprus",
+      "detected_on": "2026-12-06",
+      "notification_date": "2026-12-06",
+      "branch": "watcher/queued-cyprus-monday-closeout-20261206",
+      "commit": "912550992d6d7c47604180cf84bb530baa4a460e",
+      "review_status": "queued",
+      "reason": "Research only: retain consultation as a proposal and original law/archive alternatives as historical text. The live Cyprus law access block remains documented; no enacted amendment or new route is inferred.",
+      "public_changed": false,
+      "preparation": "ready_for_maintainer_review",
+      "report": ".github/agents/research/reviews/cyprus-queued-2026-12-06.json"
     }
   ],
   "discovery": {
@@ -16431,11 +17082,8 @@
     "pending": 125,
     "attempted_this_run": 31
   },
-  "lease": {
-    "owner": "local-all-batches-presentation-20261206T220655000Z",
-    "expires_at": "2026-12-06T22:51:55.000Z"
-  },
-  "updated_at": "2026-12-06T21:53:51Z",
+  "lease": null,
+  "updated_at": "2026-12-06T22:30:33Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -20951,6 +21599,19 @@
         "Portugal"
       ],
       "accepted_access_exception_country": "Portugal"
+    },
+    {
+      "run_id": "local-all-batches-presentation-20261206T220655000Z",
+      "mode": "queued_presentation_review",
+      "started_at": "2026-12-06T22:00:38Z",
+      "finished_at": "2026-12-06T22:30:33Z",
+      "status": "completed",
+      "countries": 27,
+      "prepared_branches": 23,
+      "public_proposals": 8,
+      "weekly_check": false,
+      "monthly_discovery": false,
+      "cost_tokens": null
     }
   ],
   "manual_eu27": {
@@ -22924,7 +23585,15 @@
           }
         ],
         "next": "Queue a France monitoring amendment for exact sector-specific public/company routes, preserving correspondence and language Unknowns. Restricted publisher-exemption portal remains unverified. No new e-book reference page.",
-        "proposal": "Arcom e-books: add observed public alert form and explicit non-compliance email; distinguish reading-software exemption email from restricted e-book-publisher campaign portal. Do not infer the latter is publicly usable."
+        "proposal": "Arcom e-books: add observed public alert form and explicit non-compliance email; distinguish reading-software exemption email from restricted e-book-publisher campaign portal. Do not infer the latter is publicly usable.",
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/queued-france-public-20261206",
+          "commit": "f22fe979c139b24e6d96574bd1fdc2a991c2a0e6",
+          "disposition": "proposed_public_update",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/france-queued-2026-12-06.json"
+        }
       },
       {
         "country": "France",
@@ -22943,7 +23612,15 @@
           }
         ],
         "next": "Retain as other_law research/context, excluded from EAA case totals. Any public enforcement inclusion needs explicit scope review and a dated outcome source; no fine or completed remediation claim.",
-        "proposal": null
+        "proposal": null,
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/queued-france-public-20261206",
+          "commit": "f22fe979c139b24e6d96574bd1fdc2a991c2a0e6",
+          "disposition": "proposed_public_update",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/france-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Lithuania",
@@ -22971,7 +23648,15 @@
           }
         ],
         "next": "Queue a scoped clarification of RRT's accessibility-report referral with its unsigned-enquiry caveat. Review LRTK general email/post against EAA complaint scope; do not promote its programme-oriented form or generic mailbox to verified company/exemption intake. LTSA routes and 112 oversight remain unresolved.",
-        "proposal": "RRT public electronic-communications accessibility reports: link official accessibility guidance and Konsultacijos with the explicit unsigned/non-official-response limitation; keep formal complaints and company notifications separate."
+        "proposal": "RRT public electronic-communications accessibility reports: link official accessibility guidance and Konsultacijos with the explicit unsigned/non-official-response limitation; keep formal complaints and company notifications separate.",
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/wednesday-followup-lithuania-20261206",
+          "commit": "467ec21d83686ecad12a529b5e1e52f5f5282de6",
+          "disposition": "proposed_public_update",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/lithuania-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Luxembourg",
@@ -22993,7 +23678,15 @@
           }
         ],
         "next": "Keep the existing OSAPS monitoring-activity candidate, without duplicate alert. Publication/source-fidelity review remains needed; browser access resolves this attempt's reader failure only. Receiver-side 112 mapping remains separate.",
-        "proposal": null
+        "proposal": null,
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/wednesday-followup-luxembourg-20261206",
+          "commit": "5099b28fd0665cdeb3d25d7c31d51252daed403a",
+          "disposition": "research_only",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/luxembourg-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Spain",
@@ -23013,7 +23706,15 @@
           }
         ],
         "next": "Refine the already-queued UTAC interim-referral note with signed-form and territorial limits. Do not infer dedicated EAA intake, company/exemption filing or transfer general-law fine amounts to EAA claims.",
-        "proposal": null
+        "proposal": null,
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/thursday-discovery-spain-20261206",
+          "commit": "3e928393de7a83d62f4232f2d7e6f0e7c94cbfb0",
+          "disposition": "proposed_public_update",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/spain-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Austria",
@@ -23043,7 +23744,15 @@
           }
         ],
         "next": "Keep company/exemption channels Unknown until specific EAA-purpose evidence. Verify login-gated intake only within permissions; do not use the institutional mailbox as a public filing shortcut.",
-        "proposal": null
+        "proposal": null,
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/queued-bulgaria-monday-closeout-20261206",
+          "commit": "2c4eea4d01b678229a47fb38bc67d111562e978b",
+          "disposition": "research_only",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/bulgaria-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Malta",
@@ -23062,7 +23771,15 @@
           }
         ],
         "next": "Reader failures — browser verification needed: have this destination independently checked in the browser-enabled local chat, without bypassing access controls. Preserve last-good evidence.",
-        "proposal": null
+        "proposal": null,
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/wednesday-followup-malta-20261206",
+          "commit": "bf780e907bef6987fac47c2aa381fb32d9035e9e",
+          "disposition": "research_only",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/malta-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Romania",
@@ -23081,7 +23798,15 @@
           }
         ],
         "next": "Reader failures — browser verification needed: independently inspect the exact ANCOM page in the browser-enabled local chat and establish scope. The previously missing ADR attachment remains unavailable; do not reconstruct it.",
-        "proposal": null
+        "proposal": null,
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/thursday-discovery-romania-20261206",
+          "commit": "60c1ac179f866333e115c5aaf2eaa9ed3cce3a6b",
+          "disposition": "research_only",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/romania-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Finland",
@@ -23098,7 +23823,15 @@
           }
         ],
         "next": "Queue a dated enforcement-tracking entry for the EAA-related end-2025 company notification totals, after source-fidelity review; preserve existing September snapshot claims as separate periods. Do not combine mixed-regime complaint/monitoring totals into an EAA dataset.",
-        "proposal": "Finland enforcement tracking: add Traficom's end-2025 snapshot of over 200 deficiency notifications and 24 exemption notifications, explicitly company notifications rather than confirmed infringements or imposed sanctions."
+        "proposal": "Finland enforcement tracking: add Traficom's end-2025 snapshot of over 200 deficiency notifications and 24 exemption notifications, explicitly company notifications rather than confirmed infringements or imposed sanctions.",
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/queued-finland-20261206",
+          "commit": "f0cb2acc33ff292f619b863ed3c8ff89dc02b012",
+          "disposition": "research_only",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/finland-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Italy",
@@ -23125,7 +23858,15 @@
           }
         ],
         "next": "Existing watcher/italy-2026-10-02-agid-reporting branch retains the older failed-access note; supplement it from this research queue rather than duplicate its reporting-platform work. Read the operative regulation before publishing procedural deadlines; no actual enforcement case established.",
-        "proposal": null
+        "proposal": null,
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/friday-discovery-italy-20261206",
+          "commit": "989c02cf17ed2ea10ff452a07380f3c30579a632",
+          "disposition": "research_only",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/italy-queued-2026-12-06.json"
+        }
       },
       {
         "country": "Croatia",
@@ -23162,7 +23903,15 @@
           }
         ],
         "next": "Queue separately scoped EU-level transposition-enforcement context for Bulgaria. Do not enter EUR1.5million in the national business-penalty range or business sanction count. Any public inclusion requires enforcement/sanctions scope and source-fidelity review.",
-        "proposal": "Bulgaria enforcement context: distinguish the CJEU's 19March2026 EUR1.5million Member-State lump sum in C-646/24 from national EAA business enforcement; source is the actual French judgment text, not the discovery snippet."
+        "proposal": "Bulgaria enforcement context: distinguish the CJEU's 19March2026 EUR1.5million Member-State lump sum in C-646/24 from national EAA business enforcement; source is the actual French judgment text, not the discovery snippet.",
+        "current_delivery": {
+          "reviewed_at": "2026-12-06T22:30:33Z",
+          "branch": "watcher/queued-bulgaria-monday-closeout-20261206",
+          "commit": "2c4eea4d01b678229a47fb38bc67d111562e978b",
+          "disposition": "research_only",
+          "next_action": "Maintainer review of prepared country diff; historical research question text retained for provenance.",
+          "report": ".github/agents/research/reviews/bulgaria-queued-2026-12-06.json"
+        }
       }
     ],
     "research_run_id": "eu27-gap-followup-1794748899451",
@@ -24183,7 +24932,8 @@
         },
         "unselected_rotation_sources": "Remain on normal scheduled rotation; not restamped.",
         "publication": "Research-only additions; existing claims/correspondence preserved. PR110 stays draft; other country evidence queued."
-      }
+      },
+      "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
     },
     {
       "run_id": "manual-eu27-20261206-TU-1796574627000",
@@ -24726,7 +25476,8 @@
         "cost_tokens": null,
         "cost_note": "Not instrumented; no estimate invented.",
         "publication_pending": "Four reviewed branches queued behind France draft #111; public source-fidelity/language review remains separate."
-      }
+      },
+      "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
     },
     {
       "run_id": "manual-eu27-20261206-WE-1796574963000",
@@ -26072,7 +26823,8 @@
         }
       ],
       "discovery_status": "complete_with_access_exceptions",
-      "discovery_completed_at": "2026-12-06T20:56:52Z"
+      "discovery_completed_at": "2026-12-06T20:56:52Z",
+      "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
     },
     {
       "run_id": "local-thursday-discovery-20261206T205753Z",
@@ -26827,7 +27579,8 @@
       "completed_with_access_exceptions": [
         "Slovenia"
       ],
-      "closure_note": "Status-only maintainer disposition; no new source checks, observations, findings or source freshness dates."
+      "closure_note": "Status-only maintainer disposition; no new source checks, observations, findings or source freshness dates.",
+      "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
     },
     {
       "run_id": "local-friday-discovery-20261206T213801Z",
@@ -27320,7 +28073,8 @@
       "cost_tokens": null,
       "cost_note": "Not instrumented; no estimate invented. Started/recorded timestamps include preparation and publication, not separate measured research-only cost.",
       "validation": "Nine watcher tests pass. No new schema errors; new evidence fingerprints, routing and full prior-field preservation checked. Existing Denmark claim-ID and Sweden legacy source/claim-ID schema errors reproduced on main and unchanged. All remote branch contents verified. No public text or isolated language-review claim.",
-      "limitations": "Bounded discovery completed, not proof that every country question is resolved or no other news exists. Canonical additions queued for review; existing correspondence, old pilot cycles, public wording and schedules preserved."
+      "limitations": "Bounded discovery completed, not proof that every country question is resolved or no other news exists. Canonical additions queued for review; existing correspondence, old pilot cycles, public wording and schedules preserved.",
+      "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
     }
   ],
   "discovery_cycles": {
@@ -28584,7 +29338,8 @@
     },
     "unselected_rotation_sources": "Remain on normal scheduled rotation; not restamped.",
     "publication": "Research-only additions; existing claims/correspondence preserved. PR110 stays draft; other country evidence queued.",
-    "elapsed_wall_minutes": 10.72
+    "elapsed_wall_minutes": 10.72,
+    "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
   },
   "tuesday_closeout": {
     "run_id": "local-tuesday-closeout-20261206T180419Z",
@@ -28893,44 +29648,104 @@
         "country": "France",
         "branch": "watcher/queued-france-20261206",
         "commit": "545d5e3d326c63f5a85188192a2fb32c6a72d50d",
-        "review_status": "draft_pr",
-        "reason": "Research notes reviewed; public wording not authorized or certified. Draft PR open.",
+        "review_status": "merged",
+        "reason": "PR #111 verified merged into current main; further public proposal queued separately.",
         "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/111"
       },
       {
         "country": "Finland",
         "branch": "watcher/queued-finland-20261206",
-        "commit": "4759ffe96e4ba3fb7a35825ed3f20b98e81cca74",
+        "commit": "f0cb2acc33ff292f619b863ed3c8ff89dc02b012",
         "review_status": "queued",
-        "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+        "reason": "Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/finland-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Hungary",
         "branch": "watcher/queued-hungary-20261206",
-        "commit": "dde1bfe53f19b8966dcc7279676b757c07074f89",
+        "commit": "705821eec965d488adcb09c3f67055df560d843f",
         "review_status": "queued",
-        "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+        "reason": "Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/hungary-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Germany",
         "branch": "watcher/queued-germany-tuesday-closeout-20261206",
-        "commit": "388f63fa8a4d3767382716be714758746339b964",
+        "commit": "589f2cc3c717c3103b7d7e4386b7de524ca8b480",
         "review_status": "queued",
-        "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+        "reason": "Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/germany-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Greece",
         "branch": "watcher/queued-greece-tuesday-closeout-20261206",
-        "commit": "906d378d00b41991aba57579228d0e7d30cfb388",
+        "commit": "f903e93cc0743e840eba5166e5b1619fc0fad8c5",
         "review_status": "queued",
-        "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+        "reason": "Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/greece-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       }
     ],
     "report": ".github/agents/watcher/reports/tuesday-closeout-2026-12-06.md",
     "cost_tokens": null,
     "cost_note": "Not instrumented; no estimate invented.",
     "publication_pending": "Four reviewed branches queued behind France draft #111; public source-fidelity/language review remains separate.",
-    "finished_at": "2026-12-06T18:16:53Z"
+    "finished_at": "2026-12-06T18:16:53Z",
+    "branch_review_history": [
+      {
+        "recorded_at": "2026-12-06T22:30:33Z",
+        "branches": [
+          {
+            "country": "France",
+            "branch": "watcher/queued-france-20261206",
+            "commit": "545d5e3d326c63f5a85188192a2fb32c6a72d50d",
+            "review_status": "draft_pr",
+            "reason": "Research notes reviewed; public wording not authorized or certified. Draft PR open.",
+            "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/111"
+          },
+          {
+            "country": "Finland",
+            "branch": "watcher/queued-finland-20261206",
+            "commit": "4759ffe96e4ba3fb7a35825ed3f20b98e81cca74",
+            "review_status": "queued",
+            "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+          },
+          {
+            "country": "Hungary",
+            "branch": "watcher/queued-hungary-20261206",
+            "commit": "dde1bfe53f19b8966dcc7279676b757c07074f89",
+            "review_status": "queued",
+            "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+          },
+          {
+            "country": "Germany",
+            "branch": "watcher/queued-germany-tuesday-closeout-20261206",
+            "commit": "388f63fa8a4d3767382716be714758746339b964",
+            "review_status": "queued",
+            "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+          },
+          {
+            "country": "Greece",
+            "branch": "watcher/queued-greece-tuesday-closeout-20261206",
+            "commit": "906d378d00b41991aba57579228d0e7d30cfb388",
+            "review_status": "queued",
+            "reason": "Research notes reviewed; public wording not authorized or certified. Waiting for the single country-PR slot currently occupied by France #111."
+          }
+        ]
+      }
+    ],
+    "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
   },
   "wednesday_followup": {
     "run_id": "local-wednesday-accepted-limitation-20261206T205559Z",
@@ -29127,38 +29942,58 @@
       {
         "country": "Latvia",
         "branch": "watcher/wednesday-followup-latvia-20261206",
-        "commit": "e5085ea5ff96929894e3788ae233e5b3bee26f55",
+        "commit": "7d0b3f84d74be06da23bfcd31b16049cd23139c7",
         "review_status": "draft_pr",
-        "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
-        "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112"
+        "reason": "Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update.",
+        "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/latvia-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Lithuania",
         "branch": "watcher/wednesday-followup-lithuania-20261206",
-        "commit": "ac64ec2c07c3271bf0b706b0635d1cb7028d3dc4",
+        "commit": "467ec21d83686ecad12a529b5e1e52f5f5282de6",
         "review_status": "queued",
-        "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        "reason": "Replace the blocked implementing-law link with the working official e-TAR consolidated text, keeping its title. Authority allocations already match the page. RRT deadlines and current-law corroboration remain research evidence; no unverified filing mailbox or change to VVTAT correspondence.",
+        "public_changed": true,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/lithuania-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Luxembourg",
         "branch": "watcher/wednesday-followup-luxembourg-20261206",
-        "commit": "22f25494b945f31faa3768992625c39774d1d7a2",
+        "commit": "5099b28fd0665cdeb3d25d7c31d51252daed403a",
         "review_status": "queued",
-        "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        "reason": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/luxembourg-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Malta",
         "branch": "watcher/wednesday-followup-malta-20261206",
-        "commit": "2c24dd74a73628cc9f9f8320c7dd23bceb170ba3",
+        "commit": "bf780e907bef6987fac47c2aa381fb32d9035e9e",
         "review_status": "queued",
-        "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        "reason": "Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/malta-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Netherlands",
         "branch": "watcher/wednesday-followup-netherlands-20261206",
-        "commit": "17630ef0599540d06b4e3b8d41399da935182e54",
+        "commit": "f53323ee242962ec6709eec1d802cbdbec47645b",
         "review_status": "queued",
-        "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        "reason": "Add ILT public digital-accessibility reporting instructions and CvdM company non-compliance/exemption form. Retain all other routes and correspondence; no company purpose is inferred for RDI/ILT public forms.",
+        "public_changed": true,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/netherlands-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       }
     ],
     "country_dispositions": {
@@ -29267,7 +30102,51 @@
         "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
         "blocks_completion": false
       }
-    ]
+    ],
+    "branch_review_history": [
+      {
+        "recorded_at": "2026-12-06T22:30:33Z",
+        "branches": [
+          {
+            "country": "Latvia",
+            "branch": "watcher/wednesday-followup-latvia-20261206",
+            "commit": "e5085ea5ff96929894e3788ae233e5b3bee26f55",
+            "review_status": "draft_pr",
+            "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+            "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112"
+          },
+          {
+            "country": "Lithuania",
+            "branch": "watcher/wednesday-followup-lithuania-20261206",
+            "commit": "ac64ec2c07c3271bf0b706b0635d1cb7028d3dc4",
+            "review_status": "queued",
+            "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+          },
+          {
+            "country": "Luxembourg",
+            "branch": "watcher/wednesday-followup-luxembourg-20261206",
+            "commit": "22f25494b945f31faa3768992625c39774d1d7a2",
+            "review_status": "queued",
+            "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+          },
+          {
+            "country": "Malta",
+            "branch": "watcher/wednesday-followup-malta-20261206",
+            "commit": "2c24dd74a73628cc9f9f8320c7dd23bceb170ba3",
+            "review_status": "queued",
+            "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+          },
+          {
+            "country": "Netherlands",
+            "branch": "watcher/wednesday-followup-netherlands-20261206",
+            "commit": "17630ef0599540d06b4e3b8d41399da935182e54",
+            "review_status": "queued",
+            "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+          }
+        ]
+      }
+    ],
+    "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
   },
   "wednesday_followup_history": [
     {
@@ -30212,37 +31091,57 @@
       {
         "country": "Poland",
         "branch": "watcher/thursday-discovery-poland-20261206",
-        "commit": "1663fcfe59fd5901bee93a508ed9941c80c0dc15",
+        "commit": "34bbee2e60845117fdae1ec2850ead3964f04920",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/poland-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Romania",
         "branch": "watcher/thursday-discovery-romania-20261206",
-        "commit": "c8c4e24d61435050c746efef5237cbbba40e041b",
+        "commit": "60c1ac179f866333e115c5aaf2eaa9ed3cce3a6b",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Research only: ANCOM statutory fine ranges are not imposed fines; ANPC authenticated intake remains unverified. Missing correspondence attachment is preserved as a limitation, not overwritten.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/romania-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Slovakia",
         "branch": "watcher/thursday-discovery-slovakia-20261206",
-        "commit": "50efd4619c682b80e56a4512e9a28c98a7231942",
+        "commit": "806e8bb3ab34d990566806cf3d73389f68047f1a",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Research only: recovered SOI and telecom pages corroborate already published general routes. Decree dates and requirements do not introduce a verified company filing channel.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/slovakia-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Slovenia",
         "branch": "watcher/thursday-discovery-slovenia-20261206",
-        "commit": "af340922c3aa2c472c4d88ffe91b1f17297d79e7",
+        "commit": "361e09ebf1e2fbf4f208de92de82934a444ab7ad",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Research only: the amendment is already represented; easy-read guidance and audiovisual requirements add no verified route. ATVP Cloudflare remains the accepted access exception; no bypass or repeated manual request.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/slovenia-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Spain",
         "branch": "watcher/thursday-discovery-spain-20261206",
-        "commit": "f94f0f6b9ecf2da91999f03542a289795945990d",
+        "commit": "3e928393de7a83d62f4232f2d7e6f0e7c94cbfb0",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Add the current interim public complaint instructions and signed form, with territorial competence qualification. Preserve all correspondence-derived mailbox and language information unchanged; do not relabel the mailbox as statutory exemption intake.",
+        "public_changed": true,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/spain-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       }
     ],
     "country_coverage": [
@@ -30361,7 +31260,50 @@
     "completed_with_access_exceptions": [
       "Slovenia"
     ],
-    "closure_note": "Status-only maintainer disposition; no new source checks, observations, findings or source freshness dates."
+    "closure_note": "Status-only maintainer disposition; no new source checks, observations, findings or source freshness dates.",
+    "branch_review_history": [
+      {
+        "recorded_at": "2026-12-06T22:30:33Z",
+        "branches": [
+          {
+            "country": "Poland",
+            "branch": "watcher/thursday-discovery-poland-20261206",
+            "commit": "1663fcfe59fd5901bee93a508ed9941c80c0dc15",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Romania",
+            "branch": "watcher/thursday-discovery-romania-20261206",
+            "commit": "c8c4e24d61435050c746efef5237cbbba40e041b",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Slovakia",
+            "branch": "watcher/thursday-discovery-slovakia-20261206",
+            "commit": "50efd4619c682b80e56a4512e9a28c98a7231942",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Slovenia",
+            "branch": "watcher/thursday-discovery-slovenia-20261206",
+            "commit": "af340922c3aa2c472c4d88ffe91b1f17297d79e7",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Spain",
+            "branch": "watcher/thursday-discovery-spain-20261206",
+            "commit": "f94f0f6b9ecf2da91999f03542a289795945990d",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          }
+        ]
+      }
+    ],
+    "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
   },
   "thursday_closeout_history": [
     {
@@ -31066,37 +32008,57 @@
       {
         "country": "Denmark",
         "branch": "watcher/friday-discovery-denmark-20261206",
-        "commit": "5dc279351790a09aaaeecff822df2db6eb1a369c",
+        "commit": "a6c484e475ad660c89c46be72b618729ee1e122d",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published.",
+        "public_changed": true,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/denmark-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Sweden",
         "branch": "watcher/friday-discovery-sweden-20261206",
-        "commit": "d260fe8fce405ec2d9e790ce280c1729c6e3404d",
+        "commit": "c3645f58d7c3678fa1f96ef95979bb3d8b53103b",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only.",
+        "public_changed": true,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/sweden-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Ireland",
         "branch": "watcher/friday-discovery-ireland-20261206",
-        "commit": "9ce27b04a5972cd62126f2f9cc37d8cb75dfaf1e",
+        "commit": "12c871206a51efa10c919e07cb6186e05ca43667",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Add CnaM exemption engagement email with conditional assessment wording. It is not approval or a newly verified company non-compliance route. Other verified routes are already present.",
+        "public_changed": true,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/ireland-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Italy",
         "branch": "watcher/friday-discovery-italy-20261206",
-        "commit": "0a6652189ed860ea7e6630278ed1ededf9878035",
+        "commit": "989c02cf17ed2ea10ff452a07380f3c30579a632",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Research only: existing AgID public intake is already published; recovered MIMIT navigation does not establish a purpose-specific EAA route. Webinar standards mention is not adoption, and WAD items are excluded.",
+        "public_changed": false,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/italy-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       },
       {
         "country": "Portugal",
         "branch": "watcher/friday-discovery-portugal-20261206",
-        "commit": "6322896ccfe2c79668e7642e48eec88efcb7b0e7",
+        "commit": "9d51c48cb086961174d74a81790d83f6a4698c0a",
         "review_status": "queued",
-        "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        "reason": "Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred.",
+        "public_changed": true,
+        "preparation": "ready_for_maintainer_review",
+        "report": ".github/agents/research/reviews/portugal-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
       }
     ],
     "country_coverage": [
@@ -31224,6 +32186,368 @@
     "cost_tokens": null,
     "cost_note": "Not instrumented; no estimate invented. Started/recorded timestamps include preparation and publication, not separate measured research-only cost.",
     "validation": "Nine watcher tests pass. No new schema errors; new evidence fingerprints, routing and full prior-field preservation checked. Existing Denmark claim-ID and Sweden legacy source/claim-ID schema errors reproduced on main and unchanged. All remote branch contents verified. No public text or isolated language-review claim.",
-    "limitations": "Bounded discovery completed, not proof that every country question is resolved or no other news exists. Canonical additions queued for review; existing correspondence, old pilot cycles, public wording and schedules preserved."
+    "limitations": "Bounded discovery completed, not proof that every country question is resolved or no other news exists. Canonical additions queued for review; existing correspondence, old pilot cycles, public wording and schedules preserved.",
+    "branch_review_history": [
+      {
+        "recorded_at": "2026-12-06T22:30:33Z",
+        "branches": [
+          {
+            "country": "Denmark",
+            "branch": "watcher/friday-discovery-denmark-20261206",
+            "commit": "5dc279351790a09aaaeecff822df2db6eb1a369c",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Sweden",
+            "branch": "watcher/friday-discovery-sweden-20261206",
+            "commit": "d260fe8fce405ec2d9e790ce280c1729c6e3404d",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Ireland",
+            "branch": "watcher/friday-discovery-ireland-20261206",
+            "commit": "9ce27b04a5972cd62126f2f9cc37d8cb75dfaf1e",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Italy",
+            "branch": "watcher/friday-discovery-italy-20261206",
+            "commit": "0a6652189ed860ea7e6630278ed1ededf9878035",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          },
+          {
+            "country": "Portugal",
+            "branch": "watcher/friday-discovery-portugal-20261206",
+            "commit": "6322896ccfe2c79668e7642e48eec88efcb7b0e7",
+            "review_status": "queued",
+            "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+          }
+        ]
+      }
+    ],
+    "presentation_review_run": "local-all-batches-presentation-20261206T220655000Z"
+  },
+  "queued_presentation_review": {
+    "run_id": "local-all-batches-presentation-20261206T220655000Z",
+    "started_at": "2026-12-06T22:00:38Z",
+    "finished_at": "2026-12-06T22:30:33Z",
+    "status": "prepared_for_maintainer_review",
+    "scope": "All five weekday batches, all 27 countries' saved queued discoveries. Not a new exhaustive audit, weekly check or monthly discovery cycle.",
+    "queue": [
+      {
+        "country": "France",
+        "branch": "watcher/queued-france-public-20261206",
+        "commit": "f22fe979c139b24e6d96574bd1fdc2a991c2a0e6",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only.",
+        "report": ".github/agents/research/reviews/france-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Finland",
+        "branch": "watcher/queued-finland-20261206",
+        "commit": "f0cb2acc33ff292f619b863ed3c8ff89dc02b012",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case.",
+        "report": ".github/agents/research/reviews/finland-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Hungary",
+        "branch": "watcher/queued-hungary-20261206",
+        "commit": "705821eec965d488adcb09c3f67055df560d843f",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page.",
+        "report": ".github/agents/research/reviews/hungary-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Germany",
+        "branch": "watcher/queued-germany-tuesday-closeout-20261206",
+        "commit": "589f2cc3c717c3103b7d7e4386b7de524ca8b480",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged.",
+        "report": ".github/agents/research/reviews/germany-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Greece",
+        "branch": "watcher/queued-greece-tuesday-closeout-20261206",
+        "commit": "f903e93cc0743e840eba5166e5b1619fc0fad8c5",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition.",
+        "report": ".github/agents/research/reviews/greece-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Latvia",
+        "branch": "watcher/wednesday-followup-latvia-20261206",
+        "commit": "7d0b3f84d74be06da23bfcd31b16049cd23139c7",
+        "public_changed": false,
+        "review_status": "draft_pr",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update.",
+        "report": ".github/agents/research/reviews/latvia-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review.",
+        "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112"
+      },
+      {
+        "country": "Lithuania",
+        "branch": "watcher/wednesday-followup-lithuania-20261206",
+        "commit": "467ec21d83686ecad12a529b5e1e52f5f5282de6",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Replace the blocked implementing-law link with the working official e-TAR consolidated text, keeping its title. Authority allocations already match the page. RRT deadlines and current-law corroboration remain research evidence; no unverified filing mailbox or change to VVTAT correspondence.",
+        "report": ".github/agents/research/reviews/lithuania-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Luxembourg",
+        "branch": "watcher/wednesday-followup-luxembourg-20261206",
+        "commit": "5099b28fd0665cdeb3d25d7c31d51252daed403a",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery.",
+        "report": ".github/agents/research/reviews/luxembourg-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Malta",
+        "branch": "watcher/wednesday-followup-malta-20261206",
+        "commit": "bf780e907bef6987fac47c2aa381fb32d9035e9e",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel.",
+        "report": ".github/agents/research/reviews/malta-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Netherlands",
+        "branch": "watcher/wednesday-followup-netherlands-20261206",
+        "commit": "f53323ee242962ec6709eec1d802cbdbec47645b",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Add ILT public digital-accessibility reporting instructions and CvdM company non-compliance/exemption form. Retain all other routes and correspondence; no company purpose is inferred for RDI/ILT public forms.",
+        "report": ".github/agents/research/reviews/netherlands-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Poland",
+        "branch": "watcher/thursday-discovery-poland-20261206",
+        "commit": "34bbee2e60845117fdae1ec2850ead3964f04920",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown.",
+        "report": ".github/agents/research/reviews/poland-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Romania",
+        "branch": "watcher/thursday-discovery-romania-20261206",
+        "commit": "60c1ac179f866333e115c5aaf2eaa9ed3cce3a6b",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: ANCOM statutory fine ranges are not imposed fines; ANPC authenticated intake remains unverified. Missing correspondence attachment is preserved as a limitation, not overwritten.",
+        "report": ".github/agents/research/reviews/romania-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Slovakia",
+        "branch": "watcher/thursday-discovery-slovakia-20261206",
+        "commit": "806e8bb3ab34d990566806cf3d73389f68047f1a",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: recovered SOI and telecom pages corroborate already published general routes. Decree dates and requirements do not introduce a verified company filing channel.",
+        "report": ".github/agents/research/reviews/slovakia-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Slovenia",
+        "branch": "watcher/thursday-discovery-slovenia-20261206",
+        "commit": "361e09ebf1e2fbf4f208de92de82934a444ab7ad",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: the amendment is already represented; easy-read guidance and audiovisual requirements add no verified route. ATVP Cloudflare remains the accepted access exception; no bypass or repeated manual request.",
+        "report": ".github/agents/research/reviews/slovenia-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Spain",
+        "branch": "watcher/thursday-discovery-spain-20261206",
+        "commit": "3e928393de7a83d62f4232f2d7e6f0e7c94cbfb0",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Add the current interim public complaint instructions and signed form, with territorial competence qualification. Preserve all correspondence-derived mailbox and language information unchanged; do not relabel the mailbox as statutory exemption intake.",
+        "report": ".github/agents/research/reviews/spain-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Denmark",
+        "branch": "watcher/friday-discovery-denmark-20261206",
+        "commit": "a6c484e475ad660c89c46be72b618729ee1e122d",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published.",
+        "report": ".github/agents/research/reviews/denmark-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Sweden",
+        "branch": "watcher/friday-discovery-sweden-20261206",
+        "commit": "c3645f58d7c3678fa1f96ef95979bb3d8b53103b",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only.",
+        "report": ".github/agents/research/reviews/sweden-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Ireland",
+        "branch": "watcher/friday-discovery-ireland-20261206",
+        "commit": "12c871206a51efa10c919e07cb6186e05ca43667",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Add CnaM exemption engagement email with conditional assessment wording. It is not approval or a newly verified company non-compliance route. Other verified routes are already present.",
+        "report": ".github/agents/research/reviews/ireland-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Italy",
+        "branch": "watcher/friday-discovery-italy-20261206",
+        "commit": "989c02cf17ed2ea10ff452a07380f3c30579a632",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: existing AgID public intake is already published; recovered MIMIT navigation does not establish a purpose-specific EAA route. Webinar standards mention is not adoption, and WAD items are excluded.",
+        "report": ".github/agents/research/reviews/italy-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Portugal",
+        "branch": "watcher/friday-discovery-portugal-20261206",
+        "commit": "9d51c48cb086961174d74a81790d83f6a4698c0a",
+        "public_changed": true,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred.",
+        "report": ".github/agents/research/reviews/portugal-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Belgium",
+        "branch": "watcher/queued-belgium-monday-closeout-20261206",
+        "commit": "bb796f12b1bea4ab894eefafc2679c6d641c6a03",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: public information duties and reporting routes are already present. CSAM/organisation-role login remains an authenticated-intake limitation, not an instruction to the maintainer to log in. Notification is not approval.",
+        "report": ".github/agents/research/reviews/belgium-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Bulgaria",
+        "branch": "watcher/queued-bulgaria-monday-closeout-20261206",
+        "commit": "2c4eea4d01b678229a47fb38bc67d111562e978b",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: retain coordination news and verified general complaint navigation. No new EAA-specific company route or completed enforcement outcome established.",
+        "report": ".github/agents/research/reviews/bulgaria-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      },
+      {
+        "country": "Cyprus",
+        "branch": "watcher/queued-cyprus-monday-closeout-20261206",
+        "commit": "912550992d6d7c47604180cf84bb530baa4a460e",
+        "public_changed": false,
+        "review_status": "queued",
+        "preparation": "ready_for_maintainer_review",
+        "reason": "Research only: retain consultation as a proposal and original law/archive alternatives as historical text. The live Cyprus law access block remains documented; no enacted amendment or new route is inferred.",
+        "report": ".github/agents/research/reviews/cyprus-queued-2026-12-06.json",
+        "confirmation_needed": "None beyond ordinary review."
+      }
+    ],
+    "no_additional_change": [
+      {
+        "country": "Austria",
+        "reason": "Bounded saved checks corroborate existing routes/guidance; no additional queued publication change."
+      },
+      {
+        "country": "Croatia",
+        "reason": "PR #110 verified merged in current main; HAKOM research remains scoped, no further supported public route."
+      },
+      {
+        "country": "Czechia",
+        "reason": "COI exemption regional data-box route and CTU duties already represented; no duplicate queued addition."
+      },
+      {
+        "country": "Estonia",
+        "reason": "Public service-information guidance and recorded routes already represented; separate media-programme rules excluded from EAA findings."
+      }
+    ],
+    "public_proposals": [
+      "France",
+      "Lithuania",
+      "Netherlands",
+      "Spain",
+      "Denmark",
+      "Sweden",
+      "Ireland",
+      "Portugal"
+    ],
+    "research_only": [
+      "Finland",
+      "Hungary",
+      "Germany",
+      "Greece",
+      "Latvia",
+      "Luxembourg",
+      "Malta",
+      "Poland",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Italy",
+      "Belgium",
+      "Bulgaria",
+      "Cyprus"
+    ],
+    "pr112": {
+      "head": "7d0b3f84d74be06da23bfcd31b16049cd23139c7",
+      "status": "open_draft",
+      "mergeable": true,
+      "review": "Actual diff and final committed files checked. No review submissions or inline threads returned. No commit status checks returned; CI success not claimed.",
+      "confirmation_needed": "None beyond ordinary review."
+    },
+    "validation": "No new canonical/monitoring schema errors or link-language audit errors. New source fingerprints, generated routing, prior-field/correspondence and other-row preservation verified. All 23 remote branch contents matched prepared files. Eight rendered GitHub rows checked. Existing Denmark/Sweden identifier problems and main link-language gaps remain.",
+    "limitations": "Accepted ASAE/ATVP/Cyprus/Luxembourg access limitations and authenticated-intake boundaries preserved. No new submissions, mail, merges, live-repository changes or schedules. Form checks do not prove delivery success. No fresh full-country verification dates.",
+    "publication_gate": "Keep one country research PR open. Latvia #112 is that PR; remaining branches queued until slot becomes available. Refresh shared generated files from main at future PR creation.",
+    "cost_tokens": null
   }
 }
