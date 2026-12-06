@@ -217,6 +217,102 @@
       "evidence": "Financial-services accessibility supervision transfers from PTAC to Latvijas Banka on 1 January 2027. PTAC completes cases begun and unfinished by 31 December 2026 under the rules applicable when each case began.",
       "section": "Amending act adopted 17 September 2026, promulgated 1 October 2026; section 22 amendment and transitional provision 6.",
       "source_type": "legislation"
+    },
+    "source-2715da061cba48ba1218b54b": {
+      "url": "https://www.neplp.lv/en/contacts",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Contacts",
+      "evidence": "General regulator contacts read; no EAA-specific company non-compliance or exemption filing purpose, accepted language or authentication established.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "no_material_change",
+      "final_url": "https://www.neplp.lv/en/contacts"
+    },
+    "source-29e69a01f90ad95022439ace": {
+      "url": "https://www.caa.gov.lv/en/contacts-authority",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Contacts",
+      "evidence": "General CAA contacts read; not proof of a purpose-specific EAA filing route.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "no_material_change",
+      "final_url": "https://www.caa.gov.lv/en/contacts-authority"
+    },
+    "source-0e158002682a1611c022b351": {
+      "url": "https://www.atd.lv/en/road-transport-administration",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Mandate and contacts",
+      "evidence": "General transport functions and contact information read; EAA filing workflow remains unverified.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "no_material_change",
+      "final_url": "https://www.atd.lv/en/road-transport-administration"
+    },
+    "source-399c66c3ff140b86e36f964f": {
+      "url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Accessibility requirements",
+      "evidence": "Public guidance covers scope, burden assessments and notifications. It does not convert general contacts into verified purpose-specific channels.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas"
+    },
+    "source-835921b6f7a37888dd09f7d0": {
+      "url": "https://www.ptac.gov.lv/lv/jaunums/ptac-aicina-e-komercijas-uznemumus-parbaudit-savu-timeklvietnu-pieklustamibu",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "3 December 2026 e-commerce self-check guidance",
+      "evidence": "PTAC encourages businesses to check common website barriers. The 35% survey figure combines businesses making or planning changes; it is not verified remediation or an infringement count.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.ptac.gov.lv/lv/jaunums/ptac-aicina-e-komercijas-uznemumus-parbaudit-savu-timeklvietnu-pieklustamibu"
+    },
+    "source-32a4435cc4ae725cb59a9e37": {
+      "url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Service-provider duties",
+      "evidence": "Guidance describes accessible public information in terms or equivalent material, continuing compliance and corrective action/authority notification. This does not establish a newly introduced dedicated WAD-style statement.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem"
+    },
+    "source-b2481d7031d49e963d48056e": {
+      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=38",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "2025 public report, 2026 priorities, printed page 39",
+      "evidence": "The official report includes planned 2026 accessibility supervision of specified consumer products and websites. This recovers the subject of the missing priorities webpage; planned supervision is not completed enforcement or a sanction. The separate page-24 chart needs visual alignment verification before using its accessibility count.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=38"
+    },
+    "source-bac33434665a8c75ae0aed2d": {
+      "url": "https://www.ptac.gov.lv/lv/ptac-prioritates-2026-gadam",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Missing priorities page",
+      "evidence": "Reader failed; local Chrome displayed page-not-found. Search located the corresponding priorities in the official 2025 report, printed page 39. Original URL retained; no redirect proven.",
+      "method": "reader then local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "access_failure",
+      "final_url": "https://www.ptac.gov.lv/lv/ptac-prioritates-2026-gadam"
     }
   },
   "domains": {
@@ -536,7 +632,8 @@
         "Follow-up: Verify whether official English translations now exist; May correspondence is historical.",
         "Follow-up: Monitoring methods and JACOP2027 are dated correspondence, not independently updated September findings.",
         "Follow-up: Shared ten-minute research/verification budget reached; remaining channel, translation and complete112 checks not completed. Preparation proceeds with narrowed claims.",
-        "2026-10-06 source comparison: Add a dated banking-authority transition note; retain PTAC as current authority and do not invent future reporting channels."
+        "2026-10-06 source comparison: Add a dated banking-authority transition note; retain PTAC as current authority and do not invent future reporting channels.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
       ]
     },
     "sanctions": {
@@ -584,7 +681,8 @@
       "verified_on": null,
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Annual report 2025 text retrieved(47 pages); targeted accessibility-term searches returned no match. Register results concern unfair practices and access blocking, not disability-accessibility cases. Download failed HTTP/2. Text extraction/search limitations prevent a national negative finding; no EAA-specific claim promoted."
+        "All Monitoring agencies research, 25 September 2026: Annual report 2025 text retrieved(47 pages); targeted accessibility-term searches returned no match. Register results concern unfair practices and access blocking, not disability-accessibility cases. Download failed HTTP/2. Text extraction/search limitations prevent a national negative finding; no EAA-specific claim promoted.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -771,6 +869,55 @@
           "reason": "No new fine, imposed sanction, enforcement action or EN 301 549 adoption established by this comparison.",
           "next_action": "Retain existing public entry; follow up only within separately scoped research.",
           "pr": 83
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-followup-20261206-latvia",
+      "country": "Latvia",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-2715da061cba48ba1218b54b",
+        "source-29e69a01f90ad95022439ace",
+        "source-0e158002682a1611c022b351",
+        "source-399c66c3ff140b86e36f964f",
+        "source-835921b6f7a37888dd09f7d0",
+        "source-32a4435cc4ae725cb59a9e37",
+        "source-b2481d7031d49e963d48056e",
+        "source-bac33434665a8c75ae0aed2d"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
         }
       ]
     }
