@@ -6517,6 +6517,18 @@
       "language": "da",
       "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
       "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.konsumentverket.se/om-oss/anmala-till-konsumentverket/",
+      "language": "sv",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/om-lagen/vanliga-fragor-om-nya-tillganglighetslagen/",
+      "language": "sv",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
     }
   ]
 }
