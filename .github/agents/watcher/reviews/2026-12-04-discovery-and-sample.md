@@ -70,3 +70,25 @@ Maintainer: not yet recorded. Review date: not yet recorded. Omissions: awaiting
 ## Operational disposition
 
 Saved only on watcher/pilot-state; never merge this operational branch. Existing public rows, PR #105 and all schedules preserved. No new PR or broader-country work initiated. This report supersedes the old generic archive task wording only for the precise sections checked above; historical run outcomes remain intact.
+
+
+## Continuation results — checked 4 December, saved 6 December 2026
+
+The local browser session expired during a document download. No successful download or September filter result was returned, so neither is counted as completed. These results supplement the earlier report; they do not establish whole-month completion.
+
+- **IMT access recovered:** the homepage and [news archive](https://www.imt-ip.pt/category/noticias/) were readable with the official-page reader. Pages 1 and [2](https://www.imt-ip.pt/category/noticias/page/2/) exposed the September boundary. Twelve in-window titles were screened, from 26 November back to 21 September. Page 2 was a reader snapshot reported as two weeks old, so continuity with today's first page is not independently certified. The [29 September mobility webinar article](https://www.imt-ip.pt/noticias/semana-europeia-da-mobilidade-webinar-do-imt-partilhou-solucoes-de-mobilidade-sustentavel-dos-8-aos-80-anos/) was read: school travel, active mobility and demand-responsive transport, not evidence of an EAA filing change or enforcement outcome. The prior Error 16 must not be carried forward as a current confirmed outage.
+- **CMVM October screening advanced:** local Chrome's native month/year filter returned nine October 2026 titles, dated 6–29 October. The 21 October item about 13 administrative-offence proceedings was opened; it only directed readers to quarterly indicators. It did not establish EAA scope. The linked indicators/individual decisions remain unread. September filter submission was attempted but its result was not observed before the session expired; September and early November remain unverified. Browser history navigation also returned “Conteúdo não disponivel”; normal navigation from the known news URL restored the archive.
+- **ANACOM and ASAE:** one reader attempt and one Chrome navigation attempt each failed in this continuation. Browser navigation timed out at the automation/CDP layer; ANACOM's resulting tab remained blank. No site HTTP 403/502 or origin outage was established. Preserve earlier ASAE successful access separately. Fresh archive reading remains blocked in this session.
+- **Banco de Portugal strategy:** the 12 November announcement rendered in local Chrome after its automatic connection check. Its linked PDF opened with the expected document title, but no substantive PDF text was exposed to the reader. A subsequent browser download did not return a confirmed file before session expiry. Document availability and substantive verification remain separate: the strategy PDF has still not been reviewed.
+- **IDiPD guide:** the direct document reader again could not access the DOCX. No successful new local-browser download was obtained. Previously verified guide facts remain intact; do not infer that the document was removed or changed.
+- **Regional freshness:** targeted official-domain searches returned Madeira's existing 9 November index entry for the 2022 decree; the selected detail reader failed. Azores search yielded historical material, not a verified current EAA update. This does not resolve the displayed-list freshness limits.
+
+### Remaining checkable items
+
+1. ANACOM and ASAE autumn archives in a working ordinary-browser session.
+2. CMVM September and early November archive results, and the linked indicators/decision detail where relevant.
+3. Download and substantively inspect the IDiPD DOCX and Banco de Portugal strategy PDF.
+4. Verify a current regional news source or retain an explicit freshness limitation.
+5. Reconcile the already-recorded Italy/Ireland handoff dispositions and queued Sweden contacts separately from source discovery.
+
+The five-page maintainer sample above is ready now; its review does not depend on falsely marking these outstanding checks complete. All five verdicts remain pending. No new public claim, PR, schedule change or broader-country work was made in this continuation.
