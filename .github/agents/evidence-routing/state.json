@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing105merged-1796564136633",
-    "acquired_at": "2026-12-06T13:35:36.633Z",
-    "expires_at": "2026-12-06T14:05:36.633Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2703,6 +2699,43 @@
       "actual_state": "open_draft",
       "outcome": "ignored_documentation_only",
       "note": "Read actual PR metadata and full diff; changed-file listing confirms only .github/agents/review.md. Changes concern PR description structure and process, not country evidence or public claims. Read main routing README and ledger. No country research or cross-page source verification warranted. No research/public edits, PRs or messages; own lease released."
+    },
+    {
+      "delivery_id": "c8926248-f179-11f1-8663-58a727cdd699",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 105,
+      "head_sha": "bab6a049d8da3c80e0855b9d021fb3a34a72ab3b",
+      "checked_on": "2026-12-06T13:36:29.987Z",
+      "actual_state": "merged",
+      "outcome": "merged_bulk_route_preserved_prior_handoff_needs_followup_pr",
+      "suggestion_ids": [
+        "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
+      ],
+      "note": "Read current main instructions, ledger, Denmark canonical record, relevant four public pages, PR full diff and changed filenames; main record matches final head. No open PRs. Official guidance §2.2/4.5/6 reread. Prior service-information omission persists; changed next step from updating draft to follow-up PR. No content edits, PRs, comments, submissions or messages. Own lease released."
+    },
+    {
+      "delivery_id": "ce293286-f179-11f1-8067-c4c9a43bc001",
+      "event": "pull_request.closed",
+      "pull_request": 105,
+      "head_sha": "bab6a049d8da3c80e0855b9d021fb3a34a72ab3b",
+      "checked_on": "2026-12-06T13:36:29.987Z",
+      "actual_state": "merged",
+      "outcome": "merged_bulk_route_preserved_prior_handoff_needs_followup_pr",
+      "suggestion_ids": [
+        "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
+      ],
+      "note": "Read current main instructions, ledger, Denmark canonical record, relevant four public pages, PR full diff and changed filenames; main record matches final head. No open PRs. Official guidance §2.2/4.5/6 reread. Prior service-information omission persists; changed next step from updating draft to follow-up PR. No content edits, PRs, comments, submissions or messages. Own lease released."
+    },
+    {
+      "delivery_id": "d763fc5a-f179-11f1-91e7-6b703b2b6b20",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 107,
+      "head_sha": "1113c2b498e7cb293c30fbd4c288729c58c49d9a",
+      "checked_on": "2026-12-06T13:36:29.987Z",
+      "actual_state": "merged",
+      "outcome": "ignored_documentation_only",
+      "suggestion_ids": [],
+      "note": "Actual PR107 merged; same documentation-only head and diff as opened review; no country evidence or public claim."
     }
   ],
   "suggestions": [
@@ -4183,9 +4216,9 @@
     {
       "id": "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information",
       "created_on": "2026-12-04T07:54:12.487Z",
-      "status": "suggested_update_existing_pr",
+      "status": "followup_required_after_merge",
       "country": "Denmark",
-      "covering_pr": 105,
+      "covering_pr": null,
       "target": ".github/agents/research/countries/denmark.json: domains.monitoring, EAA authorities and reporting by country.md",
       "source_urls": [
         "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester"
@@ -4193,8 +4226,12 @@
       "evidence_fingerprints": [
         "erhvervsstyrelsen-20261123|2.2|public written and spoken|screen reader alone not oral publication"
       ],
-      "proposed_change": "Add §2.2 as scoped evidence for the service-information claim; after isolated Danish wording review, append to Denmark's existing general-terms note that covered service providers publish accessibility information in written and oral form, and screen-reader-readable text alone is not oral publication according to the authority. Retain original Yes, delivery channels, source qualifiers. In this same draft add pr:105 references to covered destinations and regenerate events.json.",
-      "limitations": "Authority guidance for covered services, not a dedicated webpage, compulsory audio file, accepted filing language, product obligation, fine or outcome."
+      "proposed_change": "Prepare a Denmark follow-up PR on current main. Record official guidance §2.2 in canonical monitoring evidence/claim and deliveries; after isolated Danish source-fidelity review add a qualified note to the existing service-information text that covered service providers publish it in written and oral form, and screen-reader-readable text alone does not count as oral publication. Preserve Yes and reporting channels. Also add pr:105 references for the delivered bulk-exemption event, change its monitoring disposition to already_present, replace obsolete draft-review actions and regenerate events.json. Preserve enforcement/adoption research_only and sanctions not_applicable.",
+      "limitations": "Authority guidance for covered services, not a dedicated webpage, compulsory audio file, accepted filing language, product obligation, fine or outcome.",
+      "updated_on": "2026-12-06T13:36:29.987Z",
+      "source_pr": 105,
+      "progress": "PR105 merged without the previously suggested §2.2 handoff or PR references. Current main Denmark record equals final PR105 head. Official §2.2 and §4.5 reread 6 December; no open covering PR exists. Bulk route successfully delivered; no new enforcement outcome or standard citation established.",
+      "notification_status": "changed actionable next step after merge in originating response"
     },
     {
       "id": "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization",
@@ -6950,7 +6987,44 @@
       "actual_state": "open_draft",
       "outcome": "ignored_documentation_only",
       "note": "Read actual PR metadata and full diff; changed-file listing confirms only .github/agents/review.md. Changes concern PR description structure and process, not country evidence or public claims. Read main routing README and ledger. No country research or cross-page source verification warranted. No research/public edits, PRs or messages; own lease released."
+    },
+    {
+      "delivery_id": "c8926248-f179-11f1-8663-58a727cdd699",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 105,
+      "head_sha": "bab6a049d8da3c80e0855b9d021fb3a34a72ab3b",
+      "checked_on": "2026-12-06T13:36:29.987Z",
+      "actual_state": "merged",
+      "outcome": "merged_bulk_route_preserved_prior_handoff_needs_followup_pr",
+      "suggestion_ids": [
+        "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
+      ],
+      "note": "Read current main instructions, ledger, Denmark canonical record, relevant four public pages, PR full diff and changed filenames; main record matches final head. No open PRs. Official guidance §2.2/4.5/6 reread. Prior service-information omission persists; changed next step from updating draft to follow-up PR. No content edits, PRs, comments, submissions or messages. Own lease released."
+    },
+    {
+      "delivery_id": "ce293286-f179-11f1-8067-c4c9a43bc001",
+      "event": "pull_request.closed",
+      "pull_request": 105,
+      "head_sha": "bab6a049d8da3c80e0855b9d021fb3a34a72ab3b",
+      "checked_on": "2026-12-06T13:36:29.987Z",
+      "actual_state": "merged",
+      "outcome": "merged_bulk_route_preserved_prior_handoff_needs_followup_pr",
+      "suggestion_ids": [
+        "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
+      ],
+      "note": "Read current main instructions, ledger, Denmark canonical record, relevant four public pages, PR full diff and changed filenames; main record matches final head. No open PRs. Official guidance §2.2/4.5/6 reread. Prior service-information omission persists; changed next step from updating draft to follow-up PR. No content edits, PRs, comments, submissions or messages. Own lease released."
+    },
+    {
+      "delivery_id": "d763fc5a-f179-11f1-91e7-6b703b2b6b20",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 107,
+      "head_sha": "1113c2b498e7cb293c30fbd4c288729c58c49d9a",
+      "checked_on": "2026-12-06T13:36:29.987Z",
+      "actual_state": "merged",
+      "outcome": "ignored_documentation_only",
+      "suggestion_ids": [],
+      "note": "Actual PR107 merged; same documentation-only head and diff as opened review; no country evidence or public claim."
     }
   ],
-  "updated_at": "2026-12-06T13:34:03.632Z"
+  "updated_at": "2026-12-06T13:36:29.987Z"
 }
