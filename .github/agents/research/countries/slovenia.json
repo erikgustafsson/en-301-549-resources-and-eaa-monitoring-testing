@@ -630,7 +630,8 @@
         "Follow-up: Verify banking and transport public complaint channels and whether 112/113/116000 answering centre oversight has a designated authority; do not use AKOS communications supervision as evidence for centre supervision.",
         "Follow-up: Retry the Securities Market Agency authority link outside this cloud browser; the text reader returned 403 and the post-draft browser remained on Cloudflare human verification after one reload on 24 September 2026. The Information Commissioner homepage opened successfully in the post-draft browser; statutory remit remains verified separately.",
         "Follow-up: Confirm with TIRS and AKOS whether their general public forms process ZDPSI reports. Post-draft browser checks found no ZDPSI label. AKOS's selector explicitly supports electronic communications; 'electronic media' is too broad to establish an audiovisual-accessibility route, and no option explicitly names e-books. Audiovisual-access and e-book public routes therefore remain Unknown.",
-        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-slovenia): March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved."
+        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-slovenia): March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-slovenia): Research only: the amendment is already represented; easy-read guidance and audiovisual requirements add no verified route. ATVP Cloudflare remains the accepted access exception; no bypass or repeated manual request. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -963,6 +964,47 @@
           "disposition": "not_applicable",
           "reason": "No independently verified new EN edition/adoption finding.",
           "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-slovenia",
+      "country": "Slovenia",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "research_only",
+          "reason": "Research only: the amendment is already represented; easy-read guidance and audiovisual requirements add no verified route. ATVP Cloudflare remains the accepted access exception; no bypass or repeated manual request.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
