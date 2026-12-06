@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing107merged-1796564256814",
-    "acquired_at": "2026-12-06T13:37:36.814Z",
-    "expires_at": "2026-12-06T14:07:36.814Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2740,6 +2736,17 @@
       "outcome": "ignored_documentation_only",
       "suggestion_ids": [],
       "note": "Actual PR107 merged; same documentation-only head and diff as opened review; no country evidence or public claim."
+    },
+    {
+      "delivery_id": "dcf0798c-f179-11f1-8893-7e3b76501278",
+      "event": "pull_request.closed",
+      "pull_request": 107,
+      "head_sha": "1113c2b498e7cb293c30fbd4c288729c58c49d9a",
+      "merge_commit_sha": "c339e50bedbd0004890b63d173e5df3c24ff28e4",
+      "checked_on": "2026-12-06T13:37:54.922Z",
+      "actual_state": "merged",
+      "outcome": "ignored_documentation_only",
+      "note": "Confirmed current merged PR, full diff and changed filenames: only .github/agents/review.md, same head as previous exclusion. Read main routing README and ledger. No new country evidence or public claims, so substantive research/public-page checks not warranted. Recorded delivery; own lease released. No content edits or messages."
     }
   ],
   "suggestions": [
@@ -7028,7 +7035,18 @@
       "outcome": "ignored_documentation_only",
       "suggestion_ids": [],
       "note": "Actual PR107 merged; same documentation-only head and diff as opened review; no country evidence or public claim."
+    },
+    {
+      "delivery_id": "dcf0798c-f179-11f1-8893-7e3b76501278",
+      "event": "pull_request.closed",
+      "pull_request": 107,
+      "head_sha": "1113c2b498e7cb293c30fbd4c288729c58c49d9a",
+      "merge_commit_sha": "c339e50bedbd0004890b63d173e5df3c24ff28e4",
+      "checked_on": "2026-12-06T13:37:54.922Z",
+      "actual_state": "merged",
+      "outcome": "ignored_documentation_only",
+      "note": "Confirmed current merged PR, full diff and changed filenames: only .github/agents/review.md, same head as previous exclusion. Read main routing README and ledger. No new country evidence or public claims, so substantive research/public-page checks not warranted. Recorded delivery; own lease released. No content edits or messages."
     }
   ],
-  "updated_at": "2026-12-06T13:36:29.987Z"
+  "updated_at": "2026-12-06T13:37:54.922Z"
 }
