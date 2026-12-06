@@ -6477,6 +6477,22 @@
       "language": "es",
       "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
       "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24",
+      "language": "lv",
+      "checked_on": "2026-12-06",
+      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
+      "outcome": "content_retrieved",
+      "final_url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24"
+    },
+    {
+      "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+      "language": "lv",
+      "checked_on": "2026-12-06",
+      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
+      "outcome": "content_retrieved",
+      "final_url": "https://www.neplp.lv/lv/ka-zinot-neplp"
     }
   ]
 }
