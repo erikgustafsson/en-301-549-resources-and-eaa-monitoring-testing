@@ -238,80 +238,80 @@
       "section": "Gazzetta Ufficiale no. 118, 23 May 2026, notice 26A02536",
       "evidence": "Official notice identifies determination 84/2026 of 15 May 2026 and the adopted regulation under Law 4/2004 and Legislative Decree 82/2022. Gazette publication is not substituted for the separate AgID-publication effective-date trigger."
     },
-    "source-32bd30e3ff3af95a95b4a956": {
+    "source-37a557b2c1fdee3f926703c5": {
       "url": "https://www.agid.gov.it/it/agenzia/difensore-civico-il-digitale",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Separate legal regimes and public reports",
       "evidence": "Reader failure recovered in Chrome. DCD guidance distinguishes CAD and Law 4/2004 paths from D.Lgs 82/2022 services, directing EAA public reports to segnalazioni.agid.gov.it. Existing authenticated-platform limitation preserved; general completed-case lists are not automatically EAA cases.",
       "method": "reader failure followed by ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-bba618c8b8ffd1048068a478": {
+    "source-95ef2bf791d22ad18db9a142": {
       "url": "https://accessibilita.agid.gov.it/domande-frequenti/",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "N_82/22_07, _09, _10 and _11",
       "evidence": "FAQ confirms documented exception assessments and notification to MIMIT for products/AgID for services, with microenterprise qualification. It does not identify a purpose-specific delivery address. Public-administration declarations remain distinct from EAA private-provider information; statutory fine ranges are not imposed fines.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-7162b55832ddab9c7cd0a393": {
+    "source-ee444a210948cff083a6336d": {
       "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/qualita-di-prodotti-e-servizi/prodotti",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Failed product-index URL",
       "evidence": "Reader failure followed by browser-confirmed 404. Site navigation recovered a readable product-safety index at /it/mercato-e-consumatori/sicurezza-prodotti; no exact moved EAA-specific article or company filing route established.",
       "method": "reader plus ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "unreachable"
     },
-    "source-1b185c4949a948c318486b2b": {
+    "source-37032daa170d1e9a64127762": {
       "url": "https://www.mimit.gov.it/it/per-il-cittadino",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Navigation recovery",
       "evidence": "Reader could not retrieve this index; local Chrome loaded it and supplied the current Mercato e consumatori navigation. No authority outage inferred.",
       "method": "reader failure followed by ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-301e9b5228828f32e6e83c71": {
+    "source-bdfaddaf49dc34d2ff189dad": {
       "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/sicurezza-prodotti",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Current product-safety index",
       "evidence": "Current navigation leads here; page modified 23 April 2026, links general safety/CE/GPSR guidance and identifies Direzione generale consumatori e mercato. Generic safety routes are not verified EAA notification or exemption channels.",
       "method": "ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-a578233877bd39e9365bc0b4": {
+    "source-5d27506f85b7a645fff641d4": {
       "url": "https://www.agid.gov.it/it/taxonomy/term/63",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Accessibility news through 2 December 2026",
       "evidence": "Reader failure recovered in Chrome. Current first page spans 2 December 2026 to March 2025. Existing May EAA regulation and March guidelines are not new discoveries; September public-administration declaration item remains WAD-related. The December 2025 Form maintenance notice is historical, not a current outage.",
       "method": "reader failure followed by ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-d56a730ed952e4113f3e169e": {
+    "source-659364491e9c6ee0823704e5": {
       "url": "https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "2 December announcement for 9 December webinar",
       "evidence": "AgID announces educational AI/accessibility webinar and refers to EN 301 549 v4.1.1. Record as an official training/standards lead only: not proof of publication, national adoption, harmonisation, mandatory application or an enforcement outcome.",
       "method": "reader failure followed by ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     }
@@ -985,13 +985,13 @@
       "recorded_on": "2026-12-06",
       "status": "research_only",
       "source_refs": [
-        "source-32bd30e3ff3af95a95b4a956",
-        "source-bba618c8b8ffd1048068a478",
-        "source-7162b55832ddab9c7cd0a393",
-        "source-1b185c4949a948c318486b2b",
-        "source-301e9b5228828f32e6e83c71",
-        "source-a578233877bd39e9365bc0b4",
-        "source-d56a730ed952e4113f3e169e"
+        "source-37a557b2c1fdee3f926703c5",
+        "source-95ef2bf791d22ad18db9a142",
+        "source-ee444a210948cff083a6336d",
+        "source-37032daa170d1e9a64127762",
+        "source-bdfaddaf49dc34d2ff189dad",
+        "source-5d27506f85b7a645fff641d4",
+        "source-659364491e9c6ee0823704e5"
       ],
       "destinations": [
         {
