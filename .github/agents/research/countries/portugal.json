@@ -391,6 +391,27 @@
       "source_type": "official_government",
       "section": "12 November 2026 announcement; Vector I",
       "evidence": "Announcement of retail-payments strategy through 2030 includes planned promotion of accessibility. It is not evidence of an enacted new obligation or EAA case outcome. Linked strategy PDF opens with its title but substantive text was not extracted; direct retrieval returned403 and browser asset export failed. Preserve the document as an unverified follow-up."
+    },
+    "source-c4c729753e3922b0b6f57852": {
+      "url": "https://www.cmvm.pt/PInstitucional/ContentDynamic?Input=8CEAE00975A08167B0C98F0334BD7BEDEEA696E13DEA08E115C53175D652705F392EA78576D14776023BCA6C581F3975",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "30 September 2026 decision summary",
+      "evidence": "Full article read in native Chrome. Describes governance/control/information/record duties for investment bodies or intermediaries and unauthorised intermediation. No EAA basis established; do not copy aggregate decisions into EAA totals."
+    },
+    "source-e42435343da7c24cc60ab2c0": {
+      "url": "https://www.cmvm.pt/PInstitucional/ContentDynamic?Input=BCB80586820F04B1BF6D2E97E2D8D98986C120439833DAB2E08E39AC2783CF4FE2AA868EB50A2C2CD7E875F1F84A2BBF",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "25 November 2026 decision summary",
+      "evidence": "Full article read in native Chrome. Two auditor documentation offences; no EAA attribution established. Preserve distinction between publication date and decision date."
+    },
+    "source-26ff17007acf2cb096ae7afb": {
+      "url": "https://www.cmvm.pt/PInstitucional/Content?Input=E2DB1A277466196F2129A2422B83A824D3370C1BB24376B5FE60677B440DDD2D",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Public listing of serious and very serious administrative offences",
+      "evidence": "Ordinary browser listing inspected. Newest rows are auditor cases; older displayed rows include investment supervision, intermediary duties and anti-money-laundering duties. Individual linked decision PDFs not read; no EAA outcome or complete absence of enforcement inferred."
     }
   },
   "domains": {
@@ -1041,11 +1062,12 @@
         "source-804ae5087281e3f872e1ed17",
         "source-0019524c919cadb352a3b0cd",
         "source-a8ae1ba018f47a2e9c7cfa04",
-        "source-0019524c919cadb352a3b0cd",
-        "source-a8ae1ba018f47a2e9c7cfa04",
         "source-5f5035db2b1ebd8e35e57855",
         "source-2a587c9f934eb6b8dd801b4e",
-        "source-9b1a9e81cb245d3ca9525bce"
+        "source-9b1a9e81cb245d3ca9525bce",
+        "source-c4c729753e3922b0b6f57852",
+        "source-e42435343da7c24cc60ab2c0",
+        "source-26ff17007acf2cb096ae7afb"
       ],
       "reason": "Close stale unvisited-guide flags and record bounded autumn guidance findings; preserve access limitations.",
       "next_action": "Review research reconciliation; no public wording proposed.",
