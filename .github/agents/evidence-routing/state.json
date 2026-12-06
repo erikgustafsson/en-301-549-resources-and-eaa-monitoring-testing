@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr114-open-2026-12-06T22:59:08.575Z-kl89sq49",
-    "expires_at": "2026-12-06T23:29:08.575Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3515,6 +3512,17 @@
         }
       ],
       "note": "PR #113 is open and draft. It is the covering PR for the new Netherlands monitoring-page handoffs: ILT's public passenger-transport digital-accessibility reporting instructions and CvdM's company notification form for audiovisual-access/e-book non-compliance or exemption grounds. Fresh ILT and CvdM guidance reads support the authority, sector, audience and purpose. The CvdM form itself was not readable in the automated reader; the canonical record preserves a same-day ordinary-browser interactive preview and explicitly limits the claim to observed choices/initial fields, with no submission or approval. Canonical delivery and generated events index match exactly; all prior country content, including correspondence, is additive and unchanged. Enforcement, sanctions and adoption public pages are unchanged with research-only/not-applicable scope. Open PR #112 concerns Latvia but overlaps the shared monitoring page and generated events index; integration must preserve both additive country changes. No missing cross-page handoff or new blocker found. Do not treat the draft as completed until merged. No repository content, PR, comment, message or form was changed by this safety pass."
+    },
+    {
+      "delivery_id": "89081c68-f1c8-11f1-95a7-cdf2fa75f609",
+      "event": "pull_request.opened",
+      "pull_request": 114,
+      "head_sha": "fef4867dcf36283346f711c560efb1d8cc8c0380",
+      "checked_on": "2026-12-06T22:59:31.768Z",
+      "actual_state": "open_draft",
+      "outcome": "ignored_documentation_only",
+      "suggestion_ids": [],
+      "note": "Actual PR #114 is open and draft. Its sole changed file is .github/agents/review.md; the diff tightens maintainer-review instructions for public-content PRs and changes no research record, canonical delivery, source evidence, factual claim or public page. Main routing README and events index were read. Open content PRs #112 and #113 remain distinct and are not completed or covered by this instruction-only change. No country research or public-source verification was warranted. No repository content, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -7929,5 +7937,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T22:59:08.575Z"
+  "updated_at": "2026-12-06T22:59:31.768Z"
 }
