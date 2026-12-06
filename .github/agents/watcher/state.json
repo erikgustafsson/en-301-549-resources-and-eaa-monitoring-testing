@@ -14,7 +14,8 @@
     "weekly-2026-11-20-1795162251333",
     "weekly-2026-11-27-1795765980692",
     "weekly-2026-12-04-1796370373959",
-    "monthly-gap-review-2026-12-04-local"
+    "monthly-gap-review-2026-12-04-local",
+    "discovery-closeout-20261206T135245Z"
   ],
   "sources": {
     "denmark-01": {
@@ -1993,43 +1994,50 @@
     "portugal-03": {
       "url": "https://www.anacom.pt/",
       "country": "Portugal",
-      "status": "unreachable",
-      "failure_runs": 2,
-      "last_good": null,
-      "failure_alerted": true,
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "authority": "ANACOM",
+          "observation": "Current news links readable; no new filing route or enforcement outcome inferred from homepage.",
+          "purpose": "Official homepage and highlighted news"
+        },
+        "final_url": "https://www.anacom.pt/",
+        "checked_on": "2026-12-06",
+        "fingerprint": "2ba46aad2810247dffb997ed63b08ac4fdd09995faa692f69eb2ff7dd93a76ad"
+      },
+      "failure_alerted": false,
       "failure_started_run": "monitoring-watcher-20261002T070533Z-14689c075a99",
-      "last_checked_on": "2026-11-05",
+      "last_checked_on": "2026-12-06",
       "last_observation": {
         "source_id": "portugal-03",
-        "status": "unreachable",
-        "method": "official-page reader",
-        "origin_freshness": "reader crawl: not reported; origin freshness not certified",
-        "final_url": null,
-        "evidence_summary": "Cloud browser navigation not authorised for this additional origin; no fallback attempt through another route.",
-        "reader_error": "(400) Timeout fetching",
-        "browser_disposition": "browser_verification_needed",
-        "source_url": "https://www.anacom.pt/"
+        "status": "reachable",
+        "method": "6 December focused recheck: official reader/direct document download or ordinary browser as stated in summary",
+        "evidence_summary": "Ordinary Chrome homepage rendered December news. ANACOM autumn highlighted-news archive subsequently screened in ordinary in-app browser.",
+        "origin_freshness": "Observed 6 December 2026; source publication date is separate; browser origin freshness not independently certified.",
+        "facts": {
+          "authority": "ANACOM",
+          "purpose": "Official homepage and highlighted news",
+          "observation": "Current news links readable; no new filing route or enforcement outcome inferred from homepage."
+        },
+        "final_url": "https://www.anacom.pt/"
       }
     },
     "portugal-04": {
       "url": "https://www.asae.gov.pt/",
       "country": "Portugal",
-      "status": "unreachable",
-      "failure_runs": 2,
+      "status": "unknown",
+      "failure_runs": 3,
       "last_good": null,
       "failure_alerted": true,
       "failure_started_run": "monitoring-watcher-20261016T072030Z-5c8f2a",
-      "last_checked_on": "2026-11-06",
+      "last_checked_on": "2026-12-06",
       "last_observation": {
         "source_id": "portugal-04",
-        "source_url": "https://www.asae.gov.pt/",
-        "status": "unreachable",
-        "final_url": null,
-        "method": "reader and ordinary browser",
-        "origin_freshness": "browser navigation on 2026-11-06; origin cache not independently dated",
-        "evidence_summary": "No official content retrieved. Browser: upstream connect error or disconnect/reset before headers. reset reason: remote connection failure. Preserve last-good evidence; request ordinary-browser check in local chat.",
-        "reader_error": "(400) Timeout fetching",
-        "browser_disposition": "reader_failed/browser_verification_needed"
+        "status": "unknown",
+        "method": "6 December focused recheck: official reader/direct document download or ordinary browser as stated in summary",
+        "evidence_summary": "Reader could not access ASAE; native Chrome tab reported network error. No specific HTTP403/502 or origin-wide outage established. Preserve earlier maintainer successful check; autumn archive not read.",
+        "origin_freshness": "Observed 6 December 2026; source publication date is separate; browser origin freshness not independently certified."
       }
     },
     "portugal-05": {
@@ -2495,33 +2503,41 @@
     "discovery-pt-practical-guide-20261030": {
       "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
       "country": "Portugal",
-      "status": "unreachable",
-      "failure_runs": 1,
+      "status": "reachable",
+      "failure_runs": 0,
       "last_good": {
         "facts": {
           "authority": "IDiPD",
           "date": "unknown",
           "lead": "Account-associated payment services listed under Banco de Portugal",
-          "limitations": "DOCX text read; visual rendering failed. No reporting language or dedicated-statement rule inferred.",
+          "limitations": "DOCX downloaded; unchanged SHA-256 from 2 November. Authority table visually inspected on PDF page8; no new filing language or statement duty.",
           "purpose": "practical implementation guidance",
-          "verification_status": "research-only; compare consolidated law and competent-bank guidance"
+          "verification_status": "research-only; corrected banking allocation already supported in canonical 2 November record"
         },
         "final_url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
-        "checked_on": "2026-10-30",
-        "fingerprint": "9f1c79a1e4e981b328cd91920321ee0d337508be8647a86ffe3bb10a18a24532"
+        "checked_on": "2026-12-06",
+        "fingerprint": "c0605c689482f55e72508a22e6bfe57a7bdf2056be91433fe1697adf820e652e"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-04",
+      "last_checked_on": "2026-12-06",
       "last_observation": {
         "source_id": "discovery-pt-practical-guide-20261030",
-        "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
-        "status": "unreachable",
-        "method": "reader and one browser attempt",
-        "origin_freshness": "not independently established",
-        "evidence_summary": "Reader: is not accessible via this tool. Browser: net::ERR_BLOCKED_BY_CLIENT. No current document contents verified.",
-        "reader_error": "URL is not accessible via this tool."
+        "status": "reachable",
+        "method": "6 December focused recheck: official reader/direct document download or ordinary browser as stated in summary",
+        "evidence_summary": "Direct official DOCX download HTTP200; SHA256 af23ec84f614b7029a6216da0bf1b921062c1295e0e54a44a4aa64cfddb2f4d7 matches 2 November. Previous reader incident resolved; no document change.",
+        "origin_freshness": "Observed 6 December 2026; source publication date is separate; browser origin freshness not independently certified.",
+        "facts": {
+          "authority": "IDiPD",
+          "date": "unknown",
+          "lead": "Account-associated payment services listed under Banco de Portugal",
+          "limitations": "DOCX downloaded; unchanged SHA-256 from 2 November. Authority table visually inspected on PDF page8; no new filing language or statement duty.",
+          "purpose": "practical implementation guidance",
+          "verification_status": "research-only; corrected banking allocation already supported in canonical 2 November record"
+        },
+        "final_url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7"
       },
-      "failure_started_run": "weekly-2026-12-04-1796370373959"
+      "failure_started_run": "weekly-2026-12-04-1796370373959",
+      "reconciliation_note": "2 November canonical correction and file hashes retained; old access failure resolved6December."
     },
     "discovery-se-pts-language-news-20261020": {
       "url": "https://pts.se/nyheter-och-pressmeddelanden/fran-1-november-2026-far-foretag-lamna-viss-information-till-pts-pa-svenska-eller-engelska/",
@@ -2652,24 +2668,24 @@
           "purpose": "Article 3 procedures; EAA distinguished from Law 4/2004"
         },
         "final_url": "https://trasparenza.agid.gov.it/download/10212.html",
-        "checked_on": "2026-11-13",
+        "checked_on": "2026-12-06",
         "fingerprint": "7f5d04a4918da0af4e35e20e5b4cb1851df19c65db38a1b7962e5a0f586d334e"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-13",
+      "last_checked_on": "2026-12-06",
       "last_observation": {
         "source_id": "it-agid-accessibility-regulation-84-2026",
         "status": "reachable",
+        "method": "6 December focused recheck: official reader/direct document download or ordinary browser as stated in summary",
+        "evidence_summary": "Official regulation PDF read, including EAA scope and articles3/8. Adopted procedure; not an imposed fine.",
+        "origin_freshness": "Observed 6 December 2026; source publication date is separate; browser origin freshness not independently certified.",
         "facts": {
           "authority": "AgID",
           "document": "accessibility supervision and sanctions regulation",
-          "purpose": "Article 3 procedures; EAA distinguished from Law 4/2004",
-          "observation": "Read scoped sections; not evidence of an imposed sanction"
+          "observation": "Read scoped sections; not evidence of an imposed sanction",
+          "purpose": "Article 3 procedures; EAA distinguished from Law 4/2004"
         },
-        "final_url": "https://trasparenza.agid.gov.it/download/10212.html",
-        "method": "official reader",
-        "origin_freshness": "Crawled: today; origin freshness not guaranteed",
-        "evidence_summary": "Regolamento accertamento e sanzioni accessibilità (https://trasparenza.agid.gov.it/download/10212.html); scoped comparison only, no submissions or end-to-end channel test."
+        "final_url": "https://trasparenza.agid.gov.it/download/10212.html"
       }
     },
     "it-gu-26a02536": {
@@ -2816,29 +2832,27 @@
       "last_good": {
         "facts": {
           "document": "S.I. No. 636 of 2023",
-          "observation": "Browser displayed title page of 62-page PDF; substantive provisions not reverified",
-          "purpose": "EAA implementing regulations"
+          "observation": "Regulations4 and14 substantively read: sector authorities; accessible written and oral public information; immediate competent-authority notification for service non-compliance.",
+          "purpose": "EAA implementing regulations; as-made instrument, not a consolidation check"
         },
         "final_url": "https://www.irishstatutebook.ie/eli/2023/si/636/made/en/pdf",
-        "checked_on": "2026-11-13",
-        "fingerprint": "aabd0a4fbfeb2492612405b766df5eaa7c52a4d39241fa53304fabeeef393e65"
+        "checked_on": "2026-12-06",
+        "fingerprint": "fe87fb88ca6511880bb896c1efb19bbd12d0b856e44ffb548cbbe045a0fa7b31"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-11-13",
+      "last_checked_on": "2026-12-06",
       "last_observation": {
         "source_id": "discovery-ie-si636-2023-as-made-pdf",
         "status": "reachable",
+        "method": "6 December focused recheck: official reader/direct document download or ordinary browser as stated in summary",
+        "evidence_summary": "Official PDF downloaded HTTP200; regulations4 and14 text-read on pages14 and23–24. Substantive access gap resolved; as-made, not consolidated.",
+        "origin_freshness": "Observed 6 December 2026; source publication date is separate; browser origin freshness not independently certified.",
         "facts": {
           "document": "S.I. No. 636 of 2023",
-          "purpose": "EAA implementing regulations",
-          "observation": "Browser displayed title page of 62-page PDF; substantive provisions not reverified"
+          "observation": "Regulations4 and14 substantively read: sector authorities; accessible written and oral public information; immediate competent-authority notification for service non-compliance.",
+          "purpose": "EAA implementing regulations; as-made instrument, not a consolidation check"
         },
-        "final_url": "https://www.irishstatutebook.ie/eli/2023/si/636/made/en/pdf",
-        "method": "reader and ordinary cloud browser",
-        "origin_freshness": "browser observed 13 November; no origin timestamp guarantee",
-        "evidence_summary": "Reader failed; browser rendered official document. No authentication or submission performed.",
-        "reader_error": "(403) Forbidden",
-        "browser_disposition": "reader_failed/browser_accessible"
+        "final_url": "https://www.irishstatutebook.ie/eli/2023/si/636/made/en/pdf"
       }
     },
     "dk-erst-exemptions-20261123": {
@@ -3542,7 +3556,7 @@
       "kind": "discovery_candidate",
       "detected_on": "2026-11-03",
       "run_id": "watcher-october-pilot-review-2026-11-03T09:25:08.830Z",
-      "review_status": "queued",
+      "review_status": "draft_pr",
       "details": {
         "summary": "AgID determination 84/2026 adopted on 15 May, published on AgID 16 May, gazetted 23 May. Regulation art. 3(4): EAA complaints via dedicated platform, one service provider per complaint. Procedure covers assessment and use of sanctioning power.",
         "source_urls": [
@@ -3559,11 +3573,13 @@
           "sanctions": "research only: procedural source; no revised maxima, imposed fines or cases",
           "adoption": "not applicable: not national transposition change"
         },
-        "next_step": "On restored runner add evidence to canonical Italy record and its delivery, generate routing index, apply isolated Italian review and targeted validation before any public wording. Do not republish #81.",
+        "next_step": "Canonical research handoff and generated routing index published in draft PR108; ordinary review, no new public wording.",
         "source_url": "https://trasparenza.agid.gov.it/download/10212.html"
       },
       "notification_id": "it-agid-84-2026-adopted-procedure|italy|research-handoff",
-      "notified_on": "2026-11-03"
+      "notified_on": "2026-11-03",
+      "pr": 108,
+      "reviewed_on": "2026-12-06"
     },
     {
       "id": "sweden-ku7-second-vote-pending-202610",
@@ -3633,7 +3649,7 @@
       "kind": "discovery_candidate",
       "detected_on": "2026-11-03",
       "run_id": "watcher-october-archive-retry-2026-11-03T10:00:07.439Z",
-      "review_status": "queued",
+      "review_status": "draft_pr",
       "notification_id": "ireland-si636-2023-official-readable-pdf|research-handoff",
       "notified_on": "2026-11-03",
       "details": {
@@ -3648,8 +3664,10 @@
           "sanctions": "no new penalty claim from this check",
           "adoption": "existing 2023 instrument, not new transposition"
         },
-        "next_step": "Attach verified official PDF and pinpoint sections to Ireland canonical monitoring research; preserve print access failure and require generated routing projection/targeted validation in an available runner."
-      }
+        "next_step": "Canonical research handoff and generated routing index published in draft PR108; ordinary review, no new public wording."
+      },
+      "pr": 108,
+      "reviewed_on": "2026-12-06"
     },
     {
       "id": "9ab214068f94a1e7b32289a303805ab980b37554a89ff477d217d1525b4be905",
@@ -3721,14 +3739,16 @@
       "kind": "persistent_access_failure",
       "detected_on": "2026-11-05",
       "run_id": "watcher-browser-acceptance-2026-11-05T08:39:51.363Z",
-      "review_status": "needs_evidence",
+      "review_status": "no_material_change",
       "details": {
         "message": "Cloud browser navigation not authorised for this additional origin; no fallback attempt through another route.",
         "last_good_preserved": false,
-        "disposition": "Persistent automated access failure, not a website outage; grouped per-run browser-check notice."
+        "disposition": "Persistent automated access failure, not a website outage; grouped per-run browser-check notice.",
+        "resolution": "Source recovered in this run; historical access failure retained, no site outage or material legal change inferred."
       },
       "notification_id": "watcher-browser-acceptance-2026-11-05T08:39:51.363Z|portugal-03",
-      "notified_on": "2026-11-05"
+      "notified_on": "2026-11-05",
+      "reviewed_on": "2026-12-06"
     },
     {
       "id": "2ef4bc85d75c3103d3ef31b6b2a54363d403543721f476c15a9e998626ca33ad",
@@ -3921,7 +3941,7 @@
       "kind": "discovery_candidate",
       "detected_on": "2026-11-27",
       "run_id": "weekly-2026-11-27-1795765980692",
-      "review_status": "draft_pr",
+      "review_status": "merged",
       "notified_on": "2026-12-04",
       "details": {
         "source_url": "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester",
@@ -3966,9 +3986,11 @@
             "next_action": "No public change from this guidance."
           }
         ],
-        "next_step": "Review PR105; not merged."
+        "next_step": "Testing PR105 verified merged; no repeat country draft. Live PR96 awaits second reviewer.",
+        "merge_commit": "5d6f5cb55421da4d015257acb3afc525d8988952"
       },
-      "pr": 105
+      "pr": 105,
+      "reviewed_on": "2026-12-06"
     },
     {
       "id": "se-pts-dmy-contacts-20261202",
@@ -3976,7 +3998,7 @@
       "kind": "discovery_candidate",
       "detected_on": "2026-12-04",
       "run_id": "monthly-gap-review-2026-12-04-local",
-      "review_status": "queued",
+      "review_status": "merged",
       "notified_on": "2026-12-04",
       "details": {
         "country": "Sweden",
@@ -3984,12 +4006,15 @@
         "publication_date": "2026-12-02",
         "section": "official announcement",
         "summary": "Published 2 December 2026: Digitaliseringsmyndigheten website and dmy@dmy.se apply from 1 January 2027; telephone and postal address unchanged. Not an EAA-specific filing route.",
-        "rationale": "Missing future contact detail in current main. PR105 open; no competing country PR. Canonical verification and source-fidelity review required before public edit.",
+        "rationale": "Future general contacts delivered in merged testing PR106; current EAA channels preserved. Clarification reply pending.",
         "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
-        "canonical_record_pending": true,
+        "canonical_record_pending": false,
         "impacted_domain": "monitoring",
-        "other_domains": "No established sanctions, enforcement or EN adoption change."
-      }
+        "other_domains": "No established sanctions, enforcement or EN adoption change.",
+        "merge_commit": "666acf9f0bb1fed4c896321a3f67b3f9a0dfd26a"
+      },
+      "pr": 106,
+      "reviewed_on": "2026-12-06"
     },
     {
       "id": "pt-bdp-payments-2030-20261112",
@@ -4011,6 +4036,71 @@
         "impacted_domain": "monitoring",
         "other_domains": "No established sanctions, enforcement or EN adoption change."
       }
+    },
+    {
+      "id": "96bdb9f2daaa943774e936d60dbac38e7acd5d37bbbdcfd85ff83f60f3cb75e3",
+      "source_id": "discovery-pt-practical-guide-20261030",
+      "kind": "content_candidate",
+      "detected_on": "2026-12-06",
+      "run_id": "discovery-closeout-20261206T135245Z",
+      "review_status": "no_material_change",
+      "details": {
+        "before": {
+          "authority": "IDiPD",
+          "date": "unknown",
+          "lead": "Account-associated payment services listed under Banco de Portugal",
+          "limitations": "DOCX text read; visual rendering failed. No reporting language or dedicated-statement rule inferred.",
+          "purpose": "practical implementation guidance",
+          "verification_status": "research-only; compare consolidated law and competent-bank guidance"
+        },
+        "after": {
+          "authority": "IDiPD",
+          "date": "unknown",
+          "lead": "Account-associated payment services listed under Banco de Portugal",
+          "limitations": "DOCX downloaded; unchanged SHA-256 from 2 November. Authority table visually inspected on PDF page8; no new filing language or statement duty.",
+          "purpose": "practical implementation guidance",
+          "verification_status": "research-only; corrected banking allocation already supported in canonical 2 November record"
+        },
+        "note": "Agent verification required; not an automatic table update.",
+        "reconciliation": "Access/verification-depth update, not proof of changed legal content. Canonical research in PR108; no duplicate public alert."
+      },
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "a8393018ac60bb1cd4a3f1d14efd15afac261f9f3c81a3db1dc17f1a1bf32529",
+      "source_id": "discovery-ie-si636-2023-as-made-pdf",
+      "kind": "content_candidate",
+      "detected_on": "2026-12-06",
+      "run_id": "discovery-closeout-20261206T135245Z",
+      "review_status": "no_material_change",
+      "details": {
+        "before": {
+          "document": "S.I. No. 636 of 2023",
+          "observation": "Browser displayed title page of 62-page PDF; substantive provisions not reverified",
+          "purpose": "EAA implementing regulations"
+        },
+        "after": {
+          "document": "S.I. No. 636 of 2023",
+          "observation": "Regulations4 and14 substantively read: sector authorities; accessible written and oral public information; immediate competent-authority notification for service non-compliance.",
+          "purpose": "EAA implementing regulations; as-made instrument, not a consolidation check"
+        },
+        "note": "Agent verification required; not an automatic table update.",
+        "reconciliation": "Access/verification-depth update, not proof of changed legal content. Canonical research in PR108; no duplicate public alert."
+      },
+      "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "2edfe0755a76bcd0f81f86c0c987f07e89bdbf0cd4052d84f49b7f7913e8ebed",
+      "source_id": "portugal-03",
+      "kind": "access_recovered",
+      "detected_on": "2026-12-06",
+      "run_id": "discovery-closeout-20261206T135245Z",
+      "review_status": "no_material_change",
+      "details": {
+        "message": "Source readable again; no automatic factual change.",
+        "reconciliation": "Access/verification-depth update, not proof of changed legal content. Canonical research in PR108; no duplicate public alert."
+      },
+      "reviewed_on": "2026-12-06"
     }
   ],
   "discovery": {
@@ -4018,9 +4108,9 @@
     "status": "partial",
     "countries": {
       "Denmark": {
-        "status": "partial",
+        "status": "complete",
         "last_attempt_on": "2026-12-04",
-        "note": "Finanstilsynet dated archive gap closed through 4 December in local Chrome. Mailbox ambiguity was resolved in prior PR96; do not revive the old blocker. Review PR105; other sector/undated scope must retain source-specific limits.",
+        "note": "Bounded discovery pass reconciled: prior recent/undated official-domain searches and 4 December Finanstilsynet archive screening retained. Bulk-exemption finding delivered by merged testing PR105. No newly unresolved discovery task; ordinary sector coverage limits remain.",
         "prior_attempts": [
           {
             "last_attempt_on": "2026-10-23",
@@ -4053,9 +4143,18 @@
             "next_steps": [
               "Use the dated Finanstilsynet news listing with a connected browser; preserve mailbox as ambiguous pending authoritative clarification."
             ]
+          },
+          {
+            "last_attempt_on": "2026-12-04",
+            "last_run_id": "monthly-gap-review-2026-12-04-local",
+            "status": "partial",
+            "note": "Finanstilsynet dated archive gap closed through 4 December in local Chrome. Mailbox ambiguity was resolved in prior PR96; do not revive the old blocker. Review PR105; other sector/undated scope must retain source-specific limits.",
+            "next_steps": [
+              "Finanstilsynet dated archive gap closed through 4 December in local Chrome. Mailbox ambiguity was resolved in prior PR96; do not revive the old blocker. Review PR105; other sector/undated scope must retain source-specific limits."
+            ]
           }
         ],
-        "last_run_id": "monthly-gap-review-2026-12-04-local",
+        "last_run_id": "discovery-closeout-20261206T135245Z",
         "lookback": {
           "from": "2026-09-18",
           "through": "2026-10-31",
@@ -4063,13 +4162,13 @@
           "basis": "Conservative seven-day overlap with initial 25 September baseline; no completed monthly-discovery anchor established. Earlier guidance remains eligible, not newly published by inference."
         },
         "coverage": {
-          "recent_news": "partial",
-          "undated_guidance": "partial",
-          "authority_changes": "partial",
-          "publication_duties": "partial",
-          "noncompliance_and_exemptions": "partial",
-          "intake_and_languages": "partial",
-          "supervision": "partial"
+          "recent_news": "bounded_pass_complete",
+          "undated_guidance": "bounded_pass_complete",
+          "authority_changes": "bounded_pass_complete",
+          "publication_duties": "bounded_pass_complete",
+          "noncompliance_and_exemptions": "bounded_pass_complete",
+          "intake_and_languages": "bounded_pass_complete",
+          "supervision": "bounded_pass_complete"
         },
         "visited_sources": [
           {
@@ -4304,21 +4403,23 @@
           }
         ],
         "next_steps": [
-          "Finanstilsynet dated archive gap closed through 4 December in local Chrome. Mailbox ambiguity was resolved in prior PR96; do not revive the old blocker. Review PR105; other sector/undated scope must retain source-specific limits."
+          "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
         ],
-        "uncompleted_reason": "Complete bounded archive checks are recorded in .github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md; remaining country coverage and publication handoffs are not asserted complete.",
+        "uncompleted_reason": null,
         "archive_followup": {
           "checked_on": "2026-12-04",
           "lookback_from": "2026-09-18",
           "through": "2026-12-04",
           "status": "selected_archive_gaps_closed",
           "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
-        }
+        },
+        "completion_basis": "Cumulative bounded recent/undated searches in saved November/December passes plus 4/6 December archive repair; not exhaustive jurisdiction coverage or resolution of every legal question.",
+        "reconciled_on": "2026-12-06"
       },
       "Sweden": {
-        "status": "partial",
+        "status": "complete",
         "last_attempt_on": "2026-12-04",
-        "note": "PTS September–December archive gap closed. Queue 2 December future contacts for canonical review; apply from 1 January 2027, not as an EAA-specific route.",
+        "note": "Bounded discovery pass reconciled: prior searches and PTS archive screening retained. Future general contacts delivered by merged testing PR106; KU7 research PR101 merged. EAA-specific contact clarification remains an unanswered maintainer enquiry, not an unchecked discovery page.",
         "prior_attempts": [
           {
             "last_attempt_on": "2026-10-23",
@@ -4352,9 +4453,18 @@
             "next_steps": [
               "Use a reader that supports the PTS press feed or the official filtered news list to inspect 18–30 September. A stale press-room snapshot cannot close that interval."
             ]
+          },
+          {
+            "last_attempt_on": "2026-12-04",
+            "last_run_id": "monthly-gap-review-2026-12-04-local",
+            "status": "partial",
+            "note": "PTS September–December archive gap closed. Queue 2 December future contacts for canonical review; apply from 1 January 2027, not as an EAA-specific route.",
+            "next_steps": [
+              "PTS September–December archive gap closed. Queue 2 December future contacts for canonical review; apply from 1 January 2027, not as an EAA-specific route."
+            ]
           }
         ],
-        "last_run_id": "monthly-gap-review-2026-12-04-local",
+        "last_run_id": "discovery-closeout-20261206T135245Z",
         "lookback": {
           "from": "2026-09-18",
           "through": "2026-10-31",
@@ -4362,13 +4472,13 @@
           "basis": "Conservative seven-day overlap with initial 25 September baseline; no completed monthly-discovery anchor established. Earlier guidance remains eligible, not newly published by inference."
         },
         "coverage": {
-          "recent_news": "partial",
-          "undated_guidance": "partial",
-          "authority_changes": "partial",
-          "publication_duties": "partial",
-          "noncompliance_and_exemptions": "partial",
-          "intake_and_languages": "partial",
-          "supervision": "partial"
+          "recent_news": "bounded_pass_complete",
+          "undated_guidance": "bounded_pass_complete",
+          "authority_changes": "bounded_pass_complete",
+          "publication_duties": "bounded_pass_complete",
+          "noncompliance_and_exemptions": "bounded_pass_complete",
+          "intake_and_languages": "bounded_pass_complete",
+          "supervision": "bounded_pass_complete"
         },
         "visited_sources": [
           {
@@ -4639,21 +4749,23 @@
           }
         ],
         "next_steps": [
-          "PTS September–December archive gap closed. Queue 2 December future contacts for canonical review; apply from 1 January 2027, not as an EAA-specific route."
+          "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
         ],
-        "uncompleted_reason": "Complete bounded archive checks are recorded in .github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md; remaining country coverage and publication handoffs are not asserted complete.",
+        "uncompleted_reason": null,
         "archive_followup": {
           "checked_on": "2026-12-04",
           "lookback_from": "2026-09-18",
           "through": "2026-12-04",
           "status": "selected_archive_gaps_closed",
           "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
-        }
+        },
+        "completion_basis": "Cumulative bounded recent/undated searches in saved November/December passes plus 4/6 December archive repair; not exhaustive jurisdiction coverage or resolution of every legal question.",
+        "reconciled_on": "2026-12-06"
       },
       "Ireland": {
-        "status": "partial",
-        "last_attempt_on": "2026-12-04",
-        "note": "CCPC dated archive gap closed through 4 December. S.I. 636/2023 as-made URL already exists in current main; reconcile old access-question disposition rather than adding a duplicate.",
+        "status": "complete",
+        "last_attempt_on": "2026-12-06",
+        "note": "Bounded discovery pass reconciled: prior searches and CCPC archive screening retained. Readable official as-made S.I.636/2023 PDF and substantive regulations4/14 added to canonical research in draft PR108. No new operational route or consolidation claim.",
         "prior_attempts": [
           {
             "last_attempt_on": "2026-10-23",
@@ -4686,9 +4798,18 @@
             "next_steps": [
               "Capture the complete dated CCPC list from 18 September through 31 October, not just three articles. Add the official as-made statute source and close the source-access question in canonical Ireland research; preserve practical routes/languages and distinguish any later amendments."
             ]
+          },
+          {
+            "last_attempt_on": "2026-12-04",
+            "last_run_id": "monthly-gap-review-2026-12-04-local",
+            "status": "partial",
+            "note": "CCPC dated archive gap closed through 4 December. S.I. 636/2023 as-made URL already exists in current main; reconcile old access-question disposition rather than adding a duplicate.",
+            "next_steps": [
+              "CCPC dated archive gap closed through 4 December. S.I. 636/2023 as-made URL already exists in current main; reconcile old access-question disposition rather than adding a duplicate."
+            ]
           }
         ],
-        "last_run_id": "monthly-gap-review-2026-12-04-local",
+        "last_run_id": "discovery-closeout-20261206T135245Z",
         "lookback": {
           "from": "2026-09-18",
           "through": "2026-10-31",
@@ -4696,13 +4817,13 @@
           "basis": "Conservative seven-day overlap with initial 25 September baseline; no completed monthly-discovery anchor established. Earlier guidance remains eligible, not newly published by inference."
         },
         "coverage": {
-          "recent_news": "partial",
-          "undated_guidance": "partial",
-          "authority_changes": "partial",
-          "publication_duties": "partial",
-          "noncompliance_and_exemptions": "partial",
-          "intake_and_languages": "partial",
-          "supervision": "partial"
+          "recent_news": "bounded_pass_complete",
+          "undated_guidance": "bounded_pass_complete",
+          "authority_changes": "bounded_pass_complete",
+          "publication_duties": "bounded_pass_complete",
+          "noncompliance_and_exemptions": "bounded_pass_complete",
+          "intake_and_languages": "bounded_pass_complete",
+          "supervision": "bounded_pass_complete"
         },
         "visited_sources": [
           {
@@ -4970,21 +5091,22 @@
           }
         ],
         "next_steps": [
-          "CCPC dated archive gap closed through 4 December. S.I. 636/2023 as-made URL already exists in current main; reconcile old access-question disposition rather than adding a duplicate."
+          "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
         ],
-        "uncompleted_reason": "Complete bounded archive checks are recorded in .github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md; remaining country coverage and publication handoffs are not asserted complete.",
+        "uncompleted_reason": null,
         "archive_followup": {
           "checked_on": "2026-12-04",
           "lookback_from": "2026-09-18",
           "through": "2026-12-04",
           "status": "selected_archive_gaps_closed",
           "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
-        }
+        },
+        "completion_basis": "Cumulative bounded recent/undated searches in saved November/December passes plus 4/6 December archive repair; not exhaustive jurisdiction coverage or resolution of every legal question."
       },
       "Italy": {
-        "status": "partial",
-        "last_attempt_on": "2026-12-04",
-        "note": "AgID news and MIMIT press archives screened through overlap. Reconcile determination 84/2026 handoff with canonical record/index; other AgID tabs not exhaustively reviewed.",
+        "status": "complete",
+        "last_attempt_on": "2026-12-06",
+        "note": "Bounded discovery pass reconciled: prior searches and AgID/MIMIT archive screening retained. Adopted 84/2026 primary regulation and Gazette notice recorded in draft PR108. Unknown company intake is a substantive uncertainty, not a reason to repeat completed archive searches.",
         "prior_attempts": [
           {
             "last_attempt_on": "2026-10-23",
@@ -5018,9 +5140,18 @@
             "next_steps": [
               "Read the AgID archive across the outstanding interval in a connected browser. No need to keep rechecking the RUNTS notice for EAA intake evidence solely on account of its title. The Italy determination 84/2026 handoff in the preceding sample still requires canonical record/index review."
             ]
+          },
+          {
+            "last_attempt_on": "2026-12-04",
+            "last_run_id": "monthly-gap-review-2026-12-04-local",
+            "status": "partial",
+            "note": "AgID news and MIMIT press archives screened through overlap. Reconcile determination 84/2026 handoff with canonical record/index; other AgID tabs not exhaustively reviewed.",
+            "next_steps": [
+              "AgID news and MIMIT press archives screened through overlap. Reconcile determination 84/2026 handoff with canonical record/index; other AgID tabs not exhaustively reviewed."
+            ]
           }
         ],
-        "last_run_id": "monthly-gap-review-2026-12-04-local",
+        "last_run_id": "discovery-closeout-20261206T135245Z",
         "lookback": {
           "from": "2026-09-18",
           "through": "2026-10-31",
@@ -5028,13 +5159,13 @@
           "basis": "Conservative seven-day overlap with initial 25 September baseline; no completed monthly-discovery anchor established. Earlier guidance remains eligible, not newly published by inference."
         },
         "coverage": {
-          "recent_news": "partial",
-          "undated_guidance": "partial",
-          "authority_changes": "partial",
-          "publication_duties": "partial",
-          "noncompliance_and_exemptions": "partial",
-          "intake_and_languages": "partial",
-          "supervision": "partial"
+          "recent_news": "bounded_pass_complete",
+          "undated_guidance": "bounded_pass_complete",
+          "authority_changes": "bounded_pass_complete",
+          "publication_duties": "bounded_pass_complete",
+          "noncompliance_and_exemptions": "bounded_pass_complete",
+          "intake_and_languages": "bounded_pass_complete",
+          "supervision": "bounded_pass_complete"
         },
         "visited_sources": [
           {
@@ -5362,21 +5493,22 @@
           }
         ],
         "next_steps": [
-          "AgID news and MIMIT press archives screened through overlap. Reconcile determination 84/2026 handoff with canonical record/index; other AgID tabs not exhaustively reviewed."
+          "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
         ],
-        "uncompleted_reason": "Complete bounded archive checks are recorded in .github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md; remaining country coverage and publication handoffs are not asserted complete.",
+        "uncompleted_reason": null,
         "archive_followup": {
           "checked_on": "2026-12-04",
           "lookback_from": "2026-09-18",
           "through": "2026-12-04",
           "status": "selected_archive_gaps_closed",
           "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
-        }
+        },
+        "completion_basis": "Cumulative bounded recent/undated searches in saved November/December passes plus 4/6 December archive repair; not exhaustive jurisdiction coverage or resolution of every legal question."
       },
       "Portugal": {
         "status": "partial",
-        "last_attempt_on": "2026-12-04",
-        "note": "Completed ERC Portuguese, IGAC and Banco de Portugal archive overlap; AMT list and regional displayed lists screened. Remaining: ANACOM browser navigation failure; CMVM older archive/search and decision detail; IDiPD DOCX morning access incident; IMT prior incident; ASAE fresh autumn archive not swept; regional list freshness; payment strategy PDF. See review report for exact scopes.",
+        "last_attempt_on": "2026-12-06",
+        "note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF content not extracted; regional freshness remains limited.",
         "prior_attempts": [
           {
             "last_attempt_on": "2026-10-23",
@@ -5410,9 +5542,18 @@
             "next_steps": [
               "Inspect date-filtered Madeira/Azores and sector-regulator archives for the overlap. Retain prior IGAC/ERC/ANACOM limitations and the existing #95 research/publication dispositions."
             ]
+          },
+          {
+            "last_attempt_on": "2026-12-04",
+            "last_run_id": "monthly-gap-review-2026-12-04-local",
+            "status": "partial",
+            "note": "Completed ERC Portuguese, IGAC and Banco de Portugal archive overlap; AMT list and regional displayed lists screened. Remaining: ANACOM browser navigation failure; CMVM older archive/search and decision detail; IDiPD DOCX morning access incident; IMT prior incident; ASAE fresh autumn archive not swept; regional list freshness; payment strategy PDF. See review report for exact scopes.",
+            "next_steps": [
+              "Completed ERC Portuguese, IGAC and Banco de Portugal archive overlap; AMT list and regional displayed lists screened. Remaining: ANACOM browser navigation failure; CMVM older archive/search and decision detail; IDiPD DOCX morning access incident; IMT prior incident; ASAE fresh autumn archive not swept; regional list freshness; payment strategy PDF. See review report for exact scopes."
+            ]
           }
         ],
-        "last_run_id": "monthly-gap-review-2026-12-04-local",
+        "last_run_id": "discovery-closeout-20261206T135245Z",
         "lookback": {
           "from": "2026-09-18",
           "through": "2026-10-31",
@@ -5643,30 +5784,35 @@
           }
         ],
         "next_steps": [
-          "Completed ERC Portuguese, IGAC and Banco de Portugal archive overlap; AMT list and regional displayed lists screened. Remaining: ANACOM browser navigation failure; CMVM older archive/search and decision detail; IDiPD DOCX morning access incident; IMT prior incident; ASAE fresh autumn archive not swept; regional list freshness; payment strategy PDF. See review report for exact scopes."
+          "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
+          "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+          "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
         ],
-        "uncompleted_reason": "Complete bounded archive checks are recorded in .github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md; remaining country coverage and publication handoffs are not asserted complete.",
+        "uncompleted_reason": "ASAE archive and payments-strategy document content remain unchecked; regional freshness limits retained.",
         "unvisited_leads": [
           {
             "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Acessibilidade+no+Atendimento+Presencial.docx/8fe3e929-a89d-4984-96f2-7a01fefc58d0",
             "discovered_from": "https://idipd.mtsss.gov.pt/pt/acessibilidade-a-produtos-e-servicos",
-            "source_status": "not_visited",
-            "evidence_status": "lead_only",
-            "next_step": "Read official document; verify authority, scope and dates before any claim."
+            "source_status": "read",
+            "evidence_status": "unchanged_file_reverified",
+            "next_step": "No repeat download needed; identical SHA256 to 2 November canonical record. Existing applicability limitations retained.",
+            "checked_on": "2026-12-06"
           },
           {
             "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Garantir+a+Acessibilidade+em+Materiais+Impressos.docx/e6933797-94df-4038-b228-57cf2383c761",
             "discovered_from": "https://idipd.mtsss.gov.pt/pt/acessibilidade-a-produtos-e-servicos",
-            "source_status": "not_visited",
-            "evidence_status": "lead_only",
-            "next_step": "Read official document; verify authority, scope and dates before any claim."
+            "source_status": "read",
+            "evidence_status": "unchanged_file_reverified",
+            "next_step": "No repeat download needed; identical SHA256 to 2 November canonical record. Existing applicability limitations retained.",
+            "checked_on": "2026-12-06"
           },
           {
             "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Realizar+Testes+de+Acessibilidade+em+Aplica%C3%A7%C3%B5es+M%C3%B3veis.docx/237cfc68-bad6-45a3-886b-a3ba84f08e04",
             "discovered_from": "https://idipd.mtsss.gov.pt/pt/acessibilidade-a-produtos-e-servicos",
-            "source_status": "not_visited",
-            "evidence_status": "lead_only",
-            "next_step": "Read official document; verify authority, scope and dates before any claim."
+            "source_status": "read",
+            "evidence_status": "unchanged_file_reverified",
+            "next_step": "No repeat download needed; identical SHA256 to 2 November canonical record. Existing applicability limitations retained.",
+            "checked_on": "2026-12-06"
           }
         ],
         "archive_followup": {
@@ -5675,7 +5821,8 @@
           "through": "2026-12-04",
           "status": "selected_archive_gaps_closed",
           "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
-        }
+        },
+        "completion_basis": "Cumulative bounded recent/undated searches in saved November/December passes plus 4/6 December archive repair; not exhaustive jurisdiction coverage or resolution of every legal question."
       }
     },
     "search_attempts": [
@@ -6192,7 +6339,7 @@
         },
         "countries": {
           "Denmark": {
-            "status": "partial",
+            "status": "complete",
             "queries": [
               {
                 "q": "tilgængelighedsloven tilsyn bank tilgængelighed orienteringspligt after:2026-09-17 before:2026-11-06",
@@ -6220,7 +6367,7 @@
             "additional_source": "https://digst.dk/media/xiyh5iea/vejledning-om-tilgaengelighedskrav-til-elektroniske-kommunikationstjenester.pdf",
             "disposition": "23 Nov guidance §4.5 supports optional bulk exemption reporting for >20, not approval. §6.1 roster not an enforcement outcome. Saved canonical monitoring and enforcement handoffs on queued branch.",
             "next_step": [
-              "Complete dated Finanstilsynet/sector archives across overlap. #96 merged; no email delivery/forwarding test."
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
             ],
             "passes": [
               {
@@ -6379,10 +6526,12 @@
                 ],
                 "coverage_limit": "Recent and undated queries plus selected official pages, not full dated archive; retain October and November partial."
               }
-            ]
+            ],
+            "reconciliation_note": "Bounded discovery pass reconciled: prior recent/undated official-domain searches and 4 December Finanstilsynet archive screening retained. Bulk-exemption finding delivered by merged testing PR105. No newly unresolved discovery task; ordinary sector coverage limits remain.",
+            "followup_run_id": "discovery-closeout-20261206T135245Z"
           },
           "Sweden": {
-            "status": "partial",
+            "status": "complete",
             "queries": [
               {
                 "q": "tillgänglighetslagen språkkrav marknadskontroll tillsyn banktjänster after:2026-09-17 before:2026-11-06",
@@ -6412,7 +6561,7 @@
             "additional_source": null,
             "disposition": "MTM FAQ updated 16 Nov corroborates final vote already in open PR101. No new filing route, SFS text, or completion of bank supervision verified. No duplicate draft.",
             "next_step": [
-              "Review #101; before public duties verify promulgated constitutional text and ordinary-law implementation. Complete PTS dated archive overlap."
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
             ],
             "passes": [
               {
@@ -6582,10 +6731,12 @@
                 ],
                 "coverage_limit": "Recent and undated queries plus selected official pages, not full dated archive; retain October and November partial."
               }
-            ]
+            ],
+            "reconciliation_note": "Bounded discovery pass reconciled: prior searches and PTS archive screening retained. Future general contacts delivered by merged testing PR106; KU7 research PR101 merged. EAA-specific contact clarification remains an unanswered maintainer enquiry, not an unchecked discovery page.",
+            "followup_run_id": "discovery-closeout-20261206T135245Z"
           },
           "Ireland": {
-            "status": "partial",
+            "status": "complete",
             "queries": [
               {
                 "q": "European Accessibility Act non-compliance accessibility exemptions reporting after:2026-09-17 before:2026-11-06",
@@ -6613,7 +6764,7 @@
             "additional_source": null,
             "disposition": "CnaM exemption contact obfuscated in reader; CCPC intake separate from enquiries. No superseding new form or completed enforcement outcome found in scoped reads.",
             "next_step": [
-              "Complete dated CCPC/sector archives; preserve merged #98 closure and current canonical IAA evidence; do not repeat superseded unknowns."
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
             ],
             "passes": [
               {
@@ -6764,10 +6915,12 @@
                 ],
                 "coverage_limit": "Recent and undated queries plus selected official pages, not full dated archive; retain October and November partial."
               }
-            ]
+            ],
+            "reconciliation_note": "Bounded discovery pass reconciled: prior searches and CCPC archive screening retained. Readable official as-made S.I.636/2023 PDF and substantive regulations4/14 added to canonical research in draft PR108. No new operational route or consolidation claim.",
+            "followup_run_id": "discovery-closeout-20261206T135245Z"
           },
           "Italy": {
-            "status": "partial",
+            "status": "complete",
             "queries": [
               {
                 "q": "accessibilità servizi linee guida vigilanza segnalazioni decreto 82 after:2026-09-17 before:2026-11-06",
@@ -6794,7 +6947,7 @@
             "additional_source": "https://trasparenza.agid.gov.it/download/10081.html",
             "disposition": "AgID service FAQ and ordinary-browser news article distinguish user reports from planned company capability. No new company filing facility verified. Existing regulation handoff stays queued.",
             "next_step": [
-              "Read dated AgID/MIMIT archives across overlap; retain regulation handoff and company-intake uncertainty."
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
             ],
             "passes": [
               {
@@ -6944,7 +7097,9 @@
                 ],
                 "coverage_limit": "Recent and undated queries plus selected official pages, not full dated archive; retain October and November partial."
               }
-            ]
+            ],
+            "reconciliation_note": "Bounded discovery pass reconciled: prior searches and AgID/MIMIT archive screening retained. Adopted 84/2026 primary regulation and Gazette notice recorded in draft PR108. Unknown company intake is a substantive uncertainty, not a reason to repeat completed archive searches.",
+            "followup_run_id": "discovery-closeout-20261206T135245Z"
           },
           "Portugal": {
             "status": "partial",
@@ -6977,7 +7132,9 @@
             "additional_source": "https://idipd.mtsss.gov.pt/acessibilidade-a-produtos-e-servicos",
             "disposition": "IDiPD hub, complaints form and 2025 annual report checked. Encoded annual-report redirect does not change evidence. Prior banking and bounded enforcement handoffs remain queued.",
             "next_step": [
-              "Read Azores/Madeira and sector-regulator dated archives. Prior ASAE browser follow-up remains unresolved, not reattempted this run."
+              "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
+              "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+              "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
             ],
             "passes": [
               {
@@ -7145,15 +7302,19 @@
                 ],
                 "coverage_limit": "Recent and undated queries plus selected official pages, not full dated archive; retain October and November partial."
               }
-            ]
+            ],
+            "reconciliation_note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF content not extracted; regional freshness remains limited.",
+            "followup_run_id": "discovery-closeout-20261206T135245Z"
           }
-        }
+        },
+        "reconciled_on": "2026-12-06",
+        "reconciliation_run": "discovery-closeout-20261206T135245Z"
       },
       "2026-12": {
         "status": "partial",
         "countries": {
           "Denmark": {
-            "status": "partial",
+            "status": "complete",
             "last_attempt_on": "2026-12-04",
             "queries": [
               "site:erst.dk OR site:sik.dk tilgængelighed e-handel orienteringspligt undtagelser vejledning november december 2026",
@@ -7165,12 +7326,15 @@
               "https://www.soefartsstyrelsen.dk/",
               "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/"
             ],
-            "next_step": "Finanstilsynet dated archive gap closed through 4 December in local Chrome. Mailbox ambiguity was resolved in prior PR96; do not revive the old blocker. Review PR105; other sector/undated scope must retain source-specific limits.",
-            "followup_run_id": "monthly-gap-review-2026-12-04-local",
-            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
+            "next_step": [
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
+            ],
+            "followup_run_id": "discovery-closeout-20261206T135245Z",
+            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+            "reconciliation_note": "Bounded discovery pass reconciled: prior recent/undated official-domain searches and 4 December Finanstilsynet archive screening retained. Bulk-exemption finding delivered by merged testing PR105. No newly unresolved discovery task; ordinary sector coverage limits remain."
           },
           "Sweden": {
-            "status": "partial",
+            "status": "complete",
             "last_attempt_on": "2026-12-04",
             "queries": [
               "site:pts.se OR site:transportstyrelsen.se tillgänglighetslagen tillsyn anmäla brister november december 2026",
@@ -7184,12 +7348,15 @@
               "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=6cc22a2d-a3b8-4be9-8038-72f931869b6b",
               "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd"
             ],
-            "next_step": "PTS September–December archive gap closed. Queue 2 December future contacts for canonical review; apply from 1 January 2027, not as an EAA-specific route.",
-            "followup_run_id": "monthly-gap-review-2026-12-04-local",
-            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
+            "next_step": [
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
+            ],
+            "followup_run_id": "discovery-closeout-20261206T135245Z",
+            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+            "reconciliation_note": "Bounded discovery pass reconciled: prior searches and PTS archive screening retained. Future general contacts delivered by merged testing PR106; KU7 research PR101 merged. EAA-specific contact clarification remains an unanswered maintainer enquiry, not an unchecked discovery page."
           },
           "Ireland": {
-            "status": "partial",
+            "status": "complete",
             "last_attempt_on": "2026-12-04",
             "queries": [
               "site:ccpc.ie OR site:cnam.ie accessibility act exemptions guidance reporting enforcement November December 2026",
@@ -7201,12 +7368,15 @@
               "https://www.comreg.ie/advice-information/service-provider-requirements/service-provider-accessibility-requirements/",
               "https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/"
             ],
-            "next_step": "CCPC dated archive gap closed through 4 December. S.I. 636/2023 as-made URL already exists in current main; reconcile old access-question disposition rather than adding a duplicate.",
-            "followup_run_id": "monthly-gap-review-2026-12-04-local",
-            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
+            "next_step": [
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
+            ],
+            "followup_run_id": "discovery-closeout-20261206T135245Z",
+            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+            "reconciliation_note": "Bounded discovery pass reconciled: prior searches and CCPC archive screening retained. Readable official as-made S.I.636/2023 PDF and substantive regulations4/14 added to canonical research in draft PR108. No new operational route or consolidation claim."
           },
           "Italy": {
-            "status": "partial",
+            "status": "complete",
             "last_attempt_on": "2026-12-04",
             "queries": [
               "site:agid.gov.it accessibilità servizi operatori economici segnalazione non conformità novembre dicembre 2026",
@@ -7219,9 +7389,12 @@
               "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=3&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
               "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=22G00089&art.dataPubblicazioneGazzetta=2022-07-01&art.flagTipoArticolo=0&art.idArticolo=13&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
             ],
-            "next_step": "AgID news and MIMIT press archives screened through overlap. Reconcile determination 84/2026 handoff with canonical record/index; other AgID tabs not exhaustively reviewed.",
-            "followup_run_id": "monthly-gap-review-2026-12-04-local",
-            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
+            "next_step": [
+              "No repeated archive task. Follow canonical research/publication dispositions and retain source-specific uncertainties."
+            ],
+            "followup_run_id": "discovery-closeout-20261206T135245Z",
+            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+            "reconciliation_note": "Bounded discovery pass reconciled: prior searches and AgID/MIMIT archive screening retained. Adopted 84/2026 primary regulation and Gazette notice recorded in draft PR108. Unknown company intake is a substantive uncertainty, not a reason to repeat completed archive searches."
           },
           "Portugal": {
             "status": "partial",
@@ -7236,11 +7409,18 @@
               "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
               "https://www.bportugal.pt/"
             ],
-            "next_step": "Completed ERC Portuguese, IGAC and Banco de Portugal archive overlap; AMT list and regional displayed lists screened. Remaining: ANACOM browser navigation failure; CMVM older archive/search and decision detail; IDiPD DOCX morning access incident; IMT prior incident; ASAE fresh autumn archive not swept; regional list freshness; payment strategy PDF. See review report for exact scopes.",
-            "followup_run_id": "monthly-gap-review-2026-12-04-local",
-            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md"
+            "next_step": [
+              "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
+              "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+              "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
+            ],
+            "followup_run_id": "discovery-closeout-20261206T135245Z",
+            "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+            "reconciliation_note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF content not extracted; regional freshness remains limited."
           }
-        }
+        },
+        "reconciled_on": "2026-12-06",
+        "reconciliation_run": "discovery-closeout-20261206T135245Z"
       }
     },
     "latest_review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
@@ -7261,7 +7441,8 @@
       "omissions": [
         {
           "country": "Sweden",
-          "description": "Future general contacts require public-page addition; already identified and queued by follow-up, not a newly established detection miss."
+          "description": "Future general contacts require public-page addition; already identified and queued by follow-up, not a newly established detection miss.",
+          "disposition": "Delivered in merged testing PR106; live second review remains separate."
         }
       ],
       "selection": "Purposive official-page comparison outside emitted candidate list; not a statistical recall estimate.",
@@ -7292,48 +7473,65 @@
           "omissions": "No EAA information found by maintainer in reviewed scope."
         }
       },
-      "limits": "Purposive five-page review, not proof of complete coverage or expansion approval. Italy classifications recorded from maintainer; direct reader retrieval failed in this turn. Monthly discovery remains partial."
+      "limits": "Purposive five-page review, not statistical recall or expansion approval. Italy adopted regulation independently read on6December. Monthly discovery remains partial because of specific Portugal access/content gaps."
     },
     "continuation_20261206": {
-      "checks_performed_on": "2026-12-04",
+      "checks_performed_on": "2026-12-06",
       "saved_on": "2026-12-06",
       "status": "partial",
       "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+      "run_id": "discovery-closeout-20261206T135245Z",
       "completed": [
-        "IMT homepage/news recovered; two archive pages screened with snapshot freshness limit; 29 September article excluded as non-EAA evidence",
-        "CMVM October native filter: nine titles screened; 21 October summary read without attributing proceedings to EAA",
-        "Banco de Portugal announcement and linked PDF title accessible in browser; PDF content not verified"
+        "Five-page maintainer sample already reviewed; no repeat review requested.",
+        "Merged testing PR105/106 reconciled; PR101/107 merge outcomes verified.",
+        "Ireland official PDF substantively read; Italy primary adopted regulation read; canonical handoffs in draft PR108.",
+        "Four IDiPD DOCX files downloaded HTTP200, unchanged SHA256 compared with 2 November; implementation authority table visually checked.",
+        "ANACOM highlighted autumn archive screened; 1 October and 3 December guidance read.",
+        "CMVM September and November archives screened; 30 September and25 November decision summaries read; public decision listing screened.",
+        "Madeira displayed list freshly retrieved; IMT previously recovered incident retained as historical."
       ],
       "blocked": [
-        "ANACOM/ASAE browser navigation automation timeout; not confirmed website outage",
-        "CMVM September filter and document download interrupted by session expiry",
-        "IDiPD DOCX reader failed; no confirmed download",
-        "Banco de Portugal strategy PDF content not extracted"
+        "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
+        "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+        "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
       ],
       "remaining": [
-        "CMVM September and early November plus relevant linked decision detail",
-        "ANACOM/ASAE autumn archive access",
-        "IDiPD and payments strategy document review",
-        "Regional freshness verification",
-        "Canonical handoff reconciliation"
+        "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
+        "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+        "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
       ],
-      "maintainer_sample_status": "awaiting_maintainer",
+      "maintainer_sample_status": "reviewed_with_followups",
+      "research_pr": 108,
       "cost": null,
       "elapsed_research_minutes": null
+    },
+    "assessment_20261206": {
+      "weekly_minimum_met": true,
+      "weekly_evidence": [
+        "weekly-2026-11-20-1795162251333",
+        "weekly-2026-11-27-1795765980692",
+        "weekly-2026-12-04-1796370373959"
+      ],
+      "five_page_sample_reviewed": true,
+      "monthly_cycle_complete": false,
+      "expansion_question_asked": false,
+      "remaining": [
+        "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
+        "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+        "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
+      ],
+      "pr_review_not_a_discovery_blocker": true
     }
   },
-  "last_run_on": "2026-12-04",
+  "last_run_on": "2026-12-06",
   "coverage": {
     "registered": 98,
-    "readable_baselines": 92,
+    "readable_baselines": 93,
     "pending": 0,
-    "attempted_this_run": 12
+    "attempted_this_run": 5
   },
-  "lease": {
-    "owner": "discovery-closeout-20261206T135245Z",
-    "expires_at": "2026-12-06T14:37:45Z"
-  },
-  "updated_at": "2026-12-06T13:13:17.834Z",
+  "lease": null,
+  "updated_at": "2026-12-06T14:27:37Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -10338,6 +10536,69 @@
         "false_alert_rate": null
       },
       "pr": null
+    },
+    {
+      "run_id": "discovery-closeout-20261206T135245Z",
+      "started_at": "2026-12-06T13:52:45Z",
+      "finished_at": "2026-12-06T14:27:37Z",
+      "status": "bounded discovery gaps repaired; four country passes reconciled, Portugal partial",
+      "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+      "source_checks": [
+        {
+          "country": "Portugal",
+          "url": "https://www.anacom.pt/render.jsp?categoryId=406877",
+          "method": "Native Chrome and ordinary in-app browser",
+          "evidence_summary": "18Sep boundary incl second-page18Sep item; all34October and38November highlighted titles; earlyDecember current page. 1Oct general senior-consumer guidance and3Dec disability-guide reminder read. Other-news category and every linked article not exhaustively reviewed.",
+          "checked_on": "2026-12-06"
+        },
+        {
+          "country": "Portugal",
+          "url": "https://www.cmvm.pt/PInstitucional/ContentDynamic?Input=C08F8C08B2204F3FE00D464F1AD48CB88175453AB88C791CCABEE4A2BE9578FB",
+          "method": "Native Chrome month filters",
+          "evidence_summary": "11September titles (four within >=18Sep), nineNovember titles screened; nineOctober titles previously4Dec. 30Sep and25Nov summaries read; no EAA attribution established.",
+          "checked_on": "2026-12-06"
+        },
+        {
+          "country": "Portugal",
+          "url": "https://www.cmvm.pt/PInstitucional/Content?Input=E2DB1A277466196F2129A2422B83A824D3370C1BB24376B5FE60677B440DDD2D",
+          "method": "ordinary in-app browser",
+          "evidence_summary": "Public decision listing inspected. Newest rows are auditor cases; older displayed investment/intermediary/AML categories. Individual linked decision PDFs and quarterly indicator PDF not read; no EAA totals inferred.",
+          "checked_on": "2026-12-06"
+        },
+        {
+          "country": "Portugal",
+          "url": "https://www.madeira.gov.pt/arae/",
+          "method": "official-page reader",
+          "evidence_summary": "Fresh retrieval; latest displayed news still20May2026. List freshness limitation retained, not an unattempted page.",
+          "checked_on": "2026-12-06"
+        },
+        {
+          "country": "Portugal",
+          "url": "https://www.asae.gov.pt/",
+          "method": "reader and native Chrome",
+          "evidence_summary": "Reader inaccessible; Chrome tab network error. No specific HTTPcode established; autumn archive not screened.",
+          "checked_on": "2026-12-06"
+        },
+        {
+          "country": "Portugal",
+          "url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+          "method": "direct HTTP and browser",
+          "evidence_summary": "Direct403. Browser PDF title/asset observed; export failed, no substantive extraction. Announcement separately read; PDF content remains unknown.",
+          "checked_on": "2026-12-06"
+        }
+      ],
+      "semantic_source_observations": 5,
+      "research_pr": 108,
+      "maintainer_sample_status": "reviewed_with_followups",
+      "metrics": {
+        "cost": null,
+        "exact_research_minutes": null,
+        "recall": null,
+        "false_alert_rate": null,
+        "wall_clock_elapsed_minutes": 34.87
+      },
+      "limits": "Article screening and selected full reads, not exhaustive archive-document audit. No source totals inferred from unchanged historical coverage.",
+      "research_pr_head": "398829b02e9dd2648a193e7c2fc25f3bbad852d1"
     }
   ],
   "manual_eu27": {
