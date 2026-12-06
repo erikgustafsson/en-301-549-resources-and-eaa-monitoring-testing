@@ -11243,8 +11243,8 @@
     "attempted_this_run": 24
   },
   "lease": {
-    "owner": null,
-    "expires_at": null
+    "owner": "local-tuesday-closeout-20261206T180419Z",
+    "expires_at": "2026-12-06T18:49:19Z"
   },
   "updated_at": "2026-12-06T17:53:43Z",
   "source_mapping": {
