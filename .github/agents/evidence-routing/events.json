@@ -3104,6 +3104,54 @@
       ]
     },
     {
+      "id": "watcher-friday-discovery-20261206-ireland",
+      "country": "Ireland",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-409dcb7d9a34cda9813e12e8",
+        "source-ab1d4b4265386563f03a4e74",
+        "source-85b70cd55a2786ca8ef66e76",
+        "source-382803977b0a4e3ad3151940",
+        "source-83afcfc66b25402bdddf348f",
+        "source-d3a3581ead543634254a0faa"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete. CnaM exemption-section email resolved in ordinary Chrome as usersupport@cnam.ie with matching mailto; this is exemption engagement, not approval or a company non-compliance destination. IAA public EAA query/complaint first-step form renders after cookie consent without sign-in. Central Bank public route already recorded; no duplicate discovery. NTA company duty/contact confirmed, public/exemption destination not inferred. CCPC news read in browser after reader omitted dynamic entries; no verified new EAA outcome. Existing correspondence and corrected CCPC address unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
       "id": "seed-discovery-3-2026-09-25",
       "country": "Italy",
       "recorded_on": "2026-09-25",

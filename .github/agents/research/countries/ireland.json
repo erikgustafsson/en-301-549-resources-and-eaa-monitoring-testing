@@ -292,6 +292,72 @@
       "source_type": "official_government",
       "section": "As-made S.I. 636/2023, regulations 4 and 14; PDF pages 14 and 23–24",
       "evidence": "Official PDF downloaded successfully (HTTP 200, 359135 bytes) and relevant pages text-read. Regulation 4(2) allocates service compliance authorities by sector. Regulation 14(2) requires service accessibility information publicly in writing and oral format, accessible to persons with disabilities; 14(4)(b) requires immediate notification to the competent national authorities when a service is non-compliant. This as-made instrument is not a consolidated-current-law check and identifies no new operational filing endpoint."
+    },
+    "source-409dcb7d9a34cda9813e12e8": {
+      "url": "https://www.cnam.ie/industry-and-professionals/broadcasting-on-demand-digital/accessibility-of-audiovisual-media-services/industry-obligations/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Exemptions and contact immediately following the assessment instructions",
+      "evidence": "Ordinary Chrome resolves the obfuscated Exemptions contact: visible usersupport@cnam.ie and matching mailto. Economic operators believing an exemption applies are invited to engage proactively and provide assessments. Verified in the section, not inferred from footer; this does not establish approval or a company non-compliance route.",
+      "method": "reader plus ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-ab1d4b4265386563f03a4e74": {
+      "url": "https://www.nationaltransport.ie/about-us/european-accessibility-act-for-public-transport-in-ireland/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Company non-compliance and EAA contact",
+      "evidence": "Page directs a non-compliant service provider to inform NTA immediately with details and corrective measures; EAA contact is euaccessibility@nationaltransport.ie. Public complaint/exemption purpose is not inferred. Unrelated inaccurate legal/terminal-life shorthand on the page is not reused.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-85b70cd55a2786ca8ef66e76": {
+      "url": "https://www.centralbank.ie/consumer-hub/european-accessibility-act",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Banking supervision and complaint referral",
+      "evidence": "Consumer-banking supervision and public information/terms duties read; linked complaint instructions followed. No explicit company/exemption intake established.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-382803977b0a4e3ad3151940": {
+      "url": "https://www.centralbank.ie/contact-us/complaints-against-a-financial-service-provider",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "European Accessibility Act",
+      "evidence": "Existing public route confirmed: enquiries@centralbank.ie, subject EAA alleged non-compliance; firm-first/FSPO advice and encouragement to report systemic issues distinguished. Already in country evidence; no new alert or company-route inference.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-83afcfc66b25402bdddf348f": {
+      "url": "https://www.iaa.ie/consumer-protection/airline-digital-accessibility/accessibility-query-form",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Public EAA concern form and embedded first step",
+      "evidence": "Form loads after cookie consent in local Chrome. Embedded Airline Accessibility Query & Complaint Form shows contact fields and request-nature selector without sign-in. Resolves older missing-controls question. No data entered, no submission, no company/exemption or accepted-language inference.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-d3a3581ead543634254a0faa": {
+      "url": "https://www.ccpc.ie/business/news/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Redirect and current news listing",
+      "evidence": "Reader redirects to https://www.ccpc.ie/news-and-media/news but omits entries; ordinary Chrome renders ten entries dated 19 November–3 December 2026. Visible items concern toys, consumer remedies, competition, financial education and consumer-protection commitments; none identified as an EAA enforcement finding. Earlier price/cancellation alerts remain excluded.",
+      "method": "reader plus ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -730,7 +796,8 @@
         "Resolved 6 December 2026: a readable official as-made S.I. 636/2023 PDF was downloaded and regulations 4 and 14 read. Earlier failed print-page retrieval remains historical. This does not resolve consolidation, sector-specific filing endpoints or a dedicated web-page requirement.",
         "Follow-up: sector statement practice narrowed: ComReg explicitly requires website statements under existing measures, IAA recommends statement documents. No country-wide dedicated-page requirement established; preserve Unknown.",
         "Rerun24 September2026: banking consumer and phone/broadband public routes resolved. Remaining items above were retried and remain unresolved; do not describe all checks as complete.",
-        "IAA route visible on 6 October 2026 after performance-cookie consent; submission and later steps untested. Company reporting remains unknown."
+        "IAA route visible on 6 October 2026 after performance-cookie consent; submission and later steps untested. Company reporting remains unknown.",
+        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-ireland): Bounded Friday discovery complete. CnaM exemption-section email resolved in ordinary Chrome as usersupport@cnam.ie with matching mailto; this is exemption engagement, not approval or a company non-compliance destination. IAA public EAA query/complaint first-step form renders after cookie consent without sign-in. Central Bank public route already recorded; no duplicate discovery. NTA company duty/contact confirmed, public/exemption destination not inferred. CCPC news read in browser after reader omitted dynamic entries; no verified new EAA outcome. Existing correspondence and corrected CCPC address unchanged."
       ]
     },
     "sanctions": {
@@ -781,7 +848,8 @@
         "Original ireland-1 row and its quoted secondary attribution are retained unchanged at base f06450eca836087e73c9295485d52c338996a28b.",
         "ComReg’s consumer-care guidance confirms a route for service-accessibility complaints. This does not independently confirm receipt, investigation or resolution of the reported Three complaint.",
         "The case-specific account remains secondary reporting. Primary confirmation was not located within the bounded searches; absence of a public result is not proof that the complaint does not exist. The verified_on roll-up applies only to the general complaints guidance claim, not the Three case or the whole country.",
-        "All Monitoring agencies research, 25 September 2026: Followed external lead to primary annual report. Downloaded 5.8 MB, extracted and visually checked p 11. 53 complaints/16 claimed exemptions are EAA-specific; general consumer inspection/prosecution totals excluded. Existing ComReg/Three secondary claim retained unchanged."
+        "All Monitoring agencies research, 25 September 2026: Followed external lead to primary annual report. Downloaded 5.8 MB, extracted and visually checked p 11. 53 complaints/16 claimed exemptions are EAA-specific; general consumer inspection/prosecution totals excluded. Existing ComReg/Three secondary claim retained unchanged.",
+        "Bounded Friday discovery complete. CnaM exemption-section email resolved in ordinary Chrome as usersupport@cnam.ie with matching mailto; this is exemption engagement, not approval or a company non-compliance destination. IAA public EAA query/complaint first-step form renders after cookie consent without sign-in. Central Bank public route already recorded; no duplicate discovery. NTA company duty/contact confirmed, public/exemption destination not inferred. CCPC news read in browser after reader omitted dynamic entries; no verified new EAA outcome. Existing correspondence and corrected CCPC address unchanged."
       ],
       "public_entry_ids": [
         "ireland-1"
@@ -1312,6 +1380,54 @@
           "disposition": "not_applicable",
           "reason": "No standards-adoption finding.",
           "next_action": "No public edit."
+        }
+      ]
+    },
+    {
+      "id": "watcher-friday-discovery-20261206-ireland",
+      "country": "Ireland",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-409dcb7d9a34cda9813e12e8",
+        "source-ab1d4b4265386563f03a4e74",
+        "source-85b70cd55a2786ca8ef66e76",
+        "source-382803977b0a4e3ad3151940",
+        "source-83afcfc66b25402bdddf348f",
+        "source-d3a3581ead543634254a0faa"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete. CnaM exemption-section email resolved in ordinary Chrome as usersupport@cnam.ie with matching mailto; this is exemption engagement, not approval or a company non-compliance destination. IAA public EAA query/complaint first-step form renders after cookie consent without sign-in. Central Bank public route already recorded; no duplicate discovery. NTA company duty/contact confirmed, public/exemption destination not inferred. CCPC news read in browser after reader omitted dynamic entries; no verified new EAA outcome. Existing correspondence and corrected CCPC address unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
         }
       ]
     }
