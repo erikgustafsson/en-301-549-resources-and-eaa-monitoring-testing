@@ -15143,7 +15143,10 @@
     "pending": 127,
     "attempted_this_run": 21
   },
-  "lease": null,
+  "lease": {
+    "owner": "close-thursday-atvp-20261206T213629Z",
+    "expires_at": "2026-12-06T22:21:29Z"
+  },
   "updated_at": "2026-12-06T21:12:12Z",
   "source_mapping": {
     "Denmark": {
