@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "evidence-routing-pr119-122-120-2026-12-06T23:24:10.000Z-r6k2m9qx",
+    "expires_at": "2026-12-06T23:54:10.000Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -8647,5 +8650,5 @@
       "note": "Read actual current PR118 head, current main events index, Denmark record and registered per-page dispositions, and all open PR heads. The Denmark reporting-route handoff remains covered and qualified as a public product route, not a company exemption route. PR118 now preserves the merged France and Lithuania events, but PR122 merged after this head and current PR118 events.json omits all 32 newly merged multi-country research-closeout events. Rebase on current main and regenerate the canonical events index before merge. No research/public page, PR, comment, message or form was changed by this safety pass."
     }
   ],
-  "updated_at": "2026-12-06T23:23:30.000Z"
+  "updated_at": "2026-12-06T23:24:10.000Z"
 }
