@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr112-sync-2026-12-06T22:52:06.316Z-03c2xps6",
-    "expires_at": "2026-12-06T23:22:06.316Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3378,6 +3375,82 @@
         }
       ],
       "note": "Actual PR #112 remains the only open PR and is still a draft. The synchronized head adds one explicit queued-presentation delivery plus a review artifact; it adds no source evidence and all four registered public pages remain byte-identical to main. Canonical Latvia deliveries and generated events index match exactly. Current official PTAC report and NEPLP pages were re-read: the report supports 40 accessibility-requirement checks and a separate 2026 supervision plan; the NEPLP page lists exemptions, while generic violation-report instructions do not prove the exemption filing route. The new per-page disposition explicitly keeps these items research-only and says no public wording change is needed, so the previously notified candidate is covered by PR #112 rather than repeated. The review artifact contains an unrelated CvdM/CnaM sentence, but it does not alter routing, evidence, country claims or public pages and was treated as outside this handoff-only pass. No research/public page, PR, comment, message or form was changed."
+    },
+    {
+      "delivery_id": "93d0b6f6-f1c7-11f1-8050-487fe22c9f27",
+      "event": "pull_request.synchronize",
+      "pull_request": 112,
+      "head_sha": "539ad953ee10b766c7348ba90e3ae9c074309d6c",
+      "checked_on": "2026-12-06T22:54:37.938Z",
+      "actual_state": "superseded_by_newer_open_draft_head",
+      "outcome": "superseded_same_run_handoffs_covered",
+      "suggestion_ids": [
+        "latvia-ptac-2026-plan|enforcement|planned-accessibility-supervision",
+        "latvia-ptac-2025-40-checks|enforcement|completed-monitoring-count"
+      ],
+      "note": "Intermediate synchronized head added the Latvia monitoring and enforcement public changes but changed again before the optimistic state write. The later head d9d16aac90cacea1c72f5e2fef16056f84ccdc24 preserves those changes and adds independent review. Recorded as superseded rather than claiming the intermediate head is current."
+    },
+    {
+      "delivery_id": "c5c84872-f1c7-11f1-92ee-a1a3bca42646",
+      "event": "pull_request.synchronize",
+      "pull_request": 112,
+      "head_sha": "d9d16aac90cacea1c72f5e2fef16056f84ccdc24",
+      "checked_on": "2026-12-06T22:54:37.938Z",
+      "actual_state": "open_draft",
+      "outcome": "open_pr_covers_prior_latvia_monitoring_and_enforcement_handoffs",
+      "suggestion_ids": [
+        "latvia-ptac-2026-plan|enforcement|planned-accessibility-supervision",
+        "latvia-neplp-exemptions-20261119|monitoring|published-exemption-status-not-route",
+        "latvia-ptac-2025-40-checks|enforcement|completed-monitoring-count"
+      ],
+      "evidence_fingerprints": [
+        "latvia|monitoring|https://www.neplp.lv/lv/ka-zinot-neplp|publish-general-public-report-route-not-company-exemption-route",
+        "latvia|enforcement|https://www.ptac.gov.lv/lv/media/6596/download?attachment=|publish-2025-40-accessibility-checks-not-outcomes",
+        "latvia|enforcement|https://www.ptac.gov.lv/lv/media/6596/download?attachment=|publish-2026-planned-accessibility-supervision-not-completed-controls"
+      ],
+      "covered_by": [
+        {
+          "country": "Latvia",
+          "target_page": "EAA authorities and reporting by country.md",
+          "exact_change": "Add NEPLP's general written public-report route for audiovisual-access matters; keep company non-compliance and exemption channels Unknown.",
+          "research_record": ".github/agents/research/countries/latvia.json",
+          "source_refs": [
+            "source-194f581c1052cb0bf0614a35",
+            "source-4880e69afb21258b4dcc5ea5"
+          ],
+          "open_pr": 112,
+          "status": "proposed",
+          "limitations": "General suspected-breach reporting route, not a dedicated EAA form or exemption-application route; no reporting-language claim."
+        },
+        {
+          "country": "Latvia",
+          "target_page": "EAA enforcement tracking.md",
+          "exact_change": "Add PTAC's 40 accessibility-requirement checks reported for 2025 and its planned 2026 supervision of selected products and websites.",
+          "research_record": ".github/agents/research/countries/latvia.json",
+          "source_refs": [
+            "source-efbb3e6b282cf2d618e8770f",
+            "source-21a2238a82cab6e25e9ac758"
+          ],
+          "open_pr": 112,
+          "status": "proposed",
+          "limitations": "Checks are not confirmed breaches, fines, businesses or completed remediation; 2026 activity is planned."
+        },
+        {
+          "country": "Latvia",
+          "target_page": "EAA sanctions.md",
+          "open_pr": 112,
+          "status": "not_applicable",
+          "limitations": "No statutory sanction change."
+        },
+        {
+          "country": "Latvia",
+          "target_page": "EN 301 549 adoption.md",
+          "open_pr": 112,
+          "status": "not_applicable",
+          "limitations": "No standards-adoption change."
+        }
+      ],
+      "note": "PR #112 is the only open PR and remains a draft. Current head adds the previously suggested Latvia monitoring and enforcement changes with official links, canonical claims, public-map registration, source-language audit entries, exact generated routing, and a completed independent actual-diff review. Fresh official-page reads confirm NEPLP's audiovisual-access remit and general suspected-breach reporting channels; public wording keeps company non-compliance/exemptions Unknown and does not infer a language or dedicated EAA form. The PTAC report supports 40 accessibility-requirement checks and separately states planned 2026 supervision; public wording distinguishes checks from breaches/fines and plans from completed activity. Existing correspondence is unchanged. Sanctions and adoption pages are unchanged with not-applicable dispositions. The older queued-review artifact is historical; the current public review governs this head. No missed cross-page handoff or new blocker. Do not treat the draft as completed until merged. No repository content, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -7792,5 +7865,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T22:52:06.316Z"
+  "updated_at": "2026-12-06T22:54:37.938Z"
 }
