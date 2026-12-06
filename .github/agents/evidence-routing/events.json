@@ -5064,6 +5064,53 @@
       ]
     },
     {
+      "id": "watcher-thursday-discovery-20261206-slovakia",
+      "country": "Slovakia",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-69671aa2bed94209f43486ff",
+        "source-1c0e2f2009676db14859a616",
+        "source-bbc20a4ce1f2cc90e9033af7",
+        "source-cbae1bdb09bd6ef52e1a680f",
+        "source-22da001954583849483271af"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "SOI form renders without visible failure in Chrome; earlier reader error strings do not establish outage. Public-tip purpose remains distinct from company non-compliance/exemptions. Telecom e-government page now readable; general electronic correspondence is not an expressly verified EAA filing channel. Decree 345/2025 checked in current 1 April 2026 version: general commencement 1 January, real-time text in section 3(a) from 1 April. No new enforcement outcome found in bounded official searches. Existing correspondence unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
       "id": "si-akos-rtv-accessibility-inspection-2026",
       "country": "Slovenia",
       "recorded_on": "2026-09-25",
