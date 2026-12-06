@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr113-open-2026-12-06T22:56:59.857Z-yelj581m",
-    "expires_at": "2026-12-06T23:26:59.857Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3454,6 +3451,67 @@
         }
       ],
       "note": "PR #112 is the only open PR and remains a draft. Current head adds the previously suggested Latvia monitoring and enforcement changes with official links, canonical claims, public-map registration, source-language audit entries, exact generated routing, and a completed independent actual-diff review. Fresh official-page reads confirm NEPLP's audiovisual-access remit and general suspected-breach reporting channels; public wording keeps company non-compliance/exemptions Unknown and does not infer a language or dedicated EAA form. The PTAC report supports 40 accessibility-requirement checks and separately states planned 2026 supervision; public wording distinguishes checks from breaches/fines and plans from completed activity. Existing correspondence is unchanged. Sanctions and adoption pages are unchanged with not-applicable dispositions. The older queued-review artifact is historical; the current public review governs this head. No missed cross-page handoff or new blocker. Do not treat the draft as completed until merged. No repository content, PR, comment, message or form was changed by this safety pass."
+    },
+    {
+      "delivery_id": "3cdbe004-f1c8-11f1-8152-c9dd8c1b7795",
+      "event": "pull_request.opened",
+      "pull_request": 113,
+      "head_sha": "f53323ee242962ec6709eec1d802cbdbec47645b",
+      "checked_on": "2026-12-06T22:58:35.866Z",
+      "actual_state": "open_draft",
+      "outcome": "open_pr_covers_new_netherlands_monitoring_handoffs",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [
+        "netherlands|monitoring|https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid|add-public-digital-accessibility-reporting-company-route-unknown",
+        "netherlands|monitoring|https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/|add-company-noncompliance-and-exemption-notification-purpose"
+      ],
+      "covered_by": [
+        {
+          "country": "Netherlands",
+          "target_page": "EAA authorities and reporting by country.md",
+          "exact_change": "Under Transport — ILT, add the public digital-accessibility reporting instructions: report to the carrier first and also report to ILT, identifying digital accessibility; keep company reporting Unknown.",
+          "research_record": ".github/agents/research/countries/netherlands.json",
+          "source_ref": "source-429c9ae78b2f90cf79f7049d",
+          "open_pr": 113,
+          "status": "proposed",
+          "limitations": "Public traveller route only. The source does not require waiting for a carrier response and does not establish a company self-notification channel."
+        },
+        {
+          "country": "Netherlands",
+          "target_page": "EAA authorities and reporting by country.md",
+          "exact_change": "Under audiovisual access and e-books — CvdM, add the company notification form for non-compliance, disproportionate burden and fundamental alteration.",
+          "research_record": ".github/agents/research/countries/netherlands.json",
+          "source_refs": [
+            "source-80c8dd31258d3694454777e7",
+            "source-56a28ada631644e3b5548aa3"
+          ],
+          "open_pr": 113,
+          "status": "proposed",
+          "limitations": "Ordinary-browser observation established the choices and initial fields, not submission success or approval of an exemption. No form was submitted."
+        },
+        {
+          "country": "Netherlands",
+          "target_page": "EAA enforcement tracking.md",
+          "open_pr": 113,
+          "status": "research_only",
+          "limitations": "Guidance and form routes do not establish a completed enforcement action."
+        },
+        {
+          "country": "Netherlands",
+          "target_page": "EAA sanctions.md",
+          "open_pr": 113,
+          "status": "research_only",
+          "limitations": "No statutory sanction change or imposed fine supported."
+        },
+        {
+          "country": "Netherlands",
+          "target_page": "EN 301 549 adoption.md",
+          "open_pr": 113,
+          "status": "research_only",
+          "limitations": "No standards-adoption change supported."
+        }
+      ],
+      "note": "PR #113 is open and draft. It is the covering PR for the new Netherlands monitoring-page handoffs: ILT's public passenger-transport digital-accessibility reporting instructions and CvdM's company notification form for audiovisual-access/e-book non-compliance or exemption grounds. Fresh ILT and CvdM guidance reads support the authority, sector, audience and purpose. The CvdM form itself was not readable in the automated reader; the canonical record preserves a same-day ordinary-browser interactive preview and explicitly limits the claim to observed choices/initial fields, with no submission or approval. Canonical delivery and generated events index match exactly; all prior country content, including correspondence, is additive and unchanged. Enforcement, sanctions and adoption public pages are unchanged with research-only/not-applicable scope. Open PR #112 concerns Latvia but overlaps the shared monitoring page and generated events index; integration must preserve both additive country changes. No missing cross-page handoff or new blocker found. Do not treat the draft as completed until merged. No repository content, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -7868,5 +7926,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T22:56:59.857Z"
+  "updated_at": "2026-12-06T22:58:35.866Z"
 }
