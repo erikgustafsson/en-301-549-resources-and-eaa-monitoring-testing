@@ -1850,6 +1850,47 @@
       ]
     },
     {
+      "id": "watcher-finland-2025-notifications-retained-20261206",
+      "country": "Finland",
+      "source_refs": [
+        "source-b3b7214f080a429ba7ba0c25"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending.",
+          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending.",
+          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        }
+      ]
+    },
+    {
       "id": "france-dgccrf-20260925",
       "country": "France",
       "recorded_on": "2026-09-25",
