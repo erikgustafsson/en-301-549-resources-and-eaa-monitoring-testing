@@ -333,6 +333,17 @@
       "accessed_on": "2026-09-30",
       "access": "reachable",
       "method": "web reader; relevant passage inspected"
+    },
+    "source-c2282c9262e99773dedba317": {
+      "issuer": "DGCCRF / Démarche numérique",
+      "url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num",
+      "source_type": "official_regulator",
+      "language": "fr",
+      "passage": "Ordinary cloud browser rendered the company non-conformity/exemption landing page and explicit ProConnect prerequisite. No login, account, form completion or submission. SignalConso accessibility first step separately rendered product, terminal, service and online-purchase choices; later steps untested.",
+      "publication_date": null,
+      "accessed_on": "2026-12-06",
+      "access": "reachable",
+      "method": "ordinary browser following reader unsupported-browser warning"
     }
   },
   "domains": {
@@ -679,7 +690,8 @@
         "Follow-up: PARTLY RESOLVED 2026-09-25 — DGCCRF answered the company-platform and language questions: French platform; companies outside France may use it and attach English reports. The contributor's later questions on dedicated website statements, monitoring start, warnings, information about companies under monitoring, WCAG 2.2, dark-mode testing and reporting deadlines are unanswered. Do not treat the outgoing questions or Swedish comparisons as evidence of French practice.",
         "Correspondence update 2026-09-25: the formerly unanswered DGCCRF enquiry received an official reply, recorded above. The earlier 2026-01-21 AccessibleEU-related message remains secondary provenance; it is not reclassified.",
         "Follow-up: Post-login form fields, successful submission, precise foreign-user authentication and languages for fields/attachments other than reports remain untested. Public landing page reached 2026-09-25 but reader displayed an unsupported-browser warning. Official correspondence supports foreign-company use and English report attachments; do not require form submission as verification.",
-        "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5."
+        "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5.",
+        "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment. Evidence: source-c2282c9262e99773dedba317"
       ]
     },
     "sanctions": {
@@ -1326,6 +1338,47 @@
           "reason": "RGAA 5 planning and authority context retained in canonical domains.",
           "next_action": "Recheck final RGAA 5, transitional text and declaration-service launch; preserve law/standard distinctions.",
           "pr": 75
+        }
+      ]
+    },
+    {
+      "id": "watcher-france-routes-browser-20261206",
+      "country": "France",
+      "source_refs": [
+        "source-c2282c9262e99773dedba317"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment.",
+          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
         }
       ]
     }
