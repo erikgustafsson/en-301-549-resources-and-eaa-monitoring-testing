@@ -558,7 +558,8 @@
         "Follow-up: Seek explicit regulator guidance on a dedicated public page; preserve Unknown while public-documentation evidence remains separately recorded.",
         "Before PR: Resolved through separate context-isolated Hungarian-to-English language verification on 2026-09-24. Corrected terms-and-conditions meaning, Office of NMHH label, dedicated e-book software, payment-terminal scope and MNB attachments. Final wording rechecked as Supported. Prior blanket Hungarian-reading-reviewer requirements are superseded, not marked as human-completed; ordinary maintainer review remains.",
         "Unverified discovery lead 2026-12-06: Read NMHH 2026 supervisory plan section HÁF4/2026 and establish its exact EAA scope, covered providers and whether any later report establishes completed work. Search result only; do not promote a plan into completed supervision or publish a new route/statement claim. Queued behind Croatia draft110. Evidence: source-211f22d0361d4e4692b43ea9",
-        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-hungary and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. HÁF4/2026 is now read; the historical search-only evidence remains for provenance. A plan is not completed supervision or a sanction."
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-hungary and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. HÁF4/2026 is now read; the historical search-only evidence remains for provenance. A plan is not completed supervision or a sanction.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-hungary): Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -826,6 +827,47 @@
           "disposition": "not_applicable",
           "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
           "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-hungary",
+      "country": "Hungary",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
