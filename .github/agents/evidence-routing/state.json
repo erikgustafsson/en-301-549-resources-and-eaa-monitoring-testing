@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr114-ready-2026-12-06T23:02:43.904Z-ywspyhgd",
-    "expires_at": "2026-12-06T23:32:43.904Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3617,6 +3614,18 @@
       "delivery_id": "cf5dd02c-f1c8-11f1-9cd2-ada9bbebd10b",
       "event": "pull_request.merged",
       "note": "Actual main contains the final Latvia research record, canonical/generated routing event, monitoring and enforcement public changes, public-map entry and completed review artifact. Existing correspondence is preserved. All previously notified Latvia candidates are either implemented on main or have an explicit reviewed research-only/not-applicable disposition. Open PR #113 (Netherlands content) and #114 (instructions only) remain based on the prior main; their shared-file integration must preserve merged Latvia additions, but neither duplicates or replaces them. No new source research, repository content, PR, comment, message or form was changed by this safety pass."
+    },
+    {
+      "delivery_id": "f504515c-f1c8-11f1-9e82-0641e4c9f01b",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 114,
+      "head_sha": "fef4867dcf36283346f711c560efb1d8cc8c0380",
+      "merge_commit_sha": "25e062f8acea8a11dd961bbd4bd579868d42a921",
+      "checked_on": "2026-12-06T23:03:00.965Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_documentation_only",
+      "suggestion_ids": [],
+      "note": "Actual PR #114 is already merged. Its only changed file is .github/agents/review.md; the change strengthens maintainer-review instructions and introduces no research record, evidence event, factual claim or public-page handoff. The merged process instruction does not complete or replace content PR #113. No country/public-source review was warranted, and no repository content, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -8031,5 +8040,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T23:02:43.904Z"
+  "updated_at": "2026-12-06T23:03:00.965Z"
 }
