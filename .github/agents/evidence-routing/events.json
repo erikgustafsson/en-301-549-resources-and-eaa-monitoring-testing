@@ -1225,6 +1225,94 @@
       ]
     },
     {
+      "id": "watcher-20261206-croatia-hakom-12769",
+      "country": "Croatia",
+      "source_refs": [
+        "source-f6859befe235aa62540ec7b7"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Complaint procedure and sector remit need source-fidelity review and exact filing destination before public wording.",
+          "next_action": "Retain scoped research; verify unresolved route before proposing public change."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Powers and described procedure only; no dated actual enforcement event established.",
+          "next_action": "No public change supported by this source."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "No new statutory maximum or imposed fine established.",
+          "next_action": "No public change supported by this source."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "No national standard adoption or edition evidence.",
+          "next_action": "No public change supported by this source."
+        }
+      ]
+    },
+    {
+      "id": "watcher-monday-closeout-20261206-croatia",
+      "country": "Croatia",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-3ddbf5820701f984653ce14d",
+        "source-f0fb6298f77d67a2d3ed4762"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": 110
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": 110
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": 110
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": 110
+        }
+      ]
+    },
+    {
       "id": "world-discovery-9-2026-09-27-531",
       "country": "Curaçao",
       "destinations": [
@@ -1862,7 +1950,7 @@
           "record": ".github/agents/research/countries/finland.json",
           "disposition": "research_only",
           "reason": "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending.",
-          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
         },
         {
           "domain": "enforcement",
@@ -1870,23 +1958,68 @@
           "record": ".github/agents/research/countries/finland.json",
           "disposition": "research_only",
           "reason": "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending.",
-          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
         },
         {
           "domain": "sanctions",
           "page": "EAA sanctions.md",
-          "record": null,
+          "record": ".github/agents/research/countries/finland.json",
           "disposition": "not_applicable",
           "reason": "No supported change in this domain from this evidence.",
-          "next_action": "No public change."
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
         },
         {
           "domain": "adoption",
           "page": "EN 301 549 adoption.md",
-          "record": null,
+          "record": ".github/agents/research/countries/finland.json",
           "disposition": "not_applicable",
           "reason": "No supported change in this domain from this evidence.",
-          "next_action": "No public change."
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        }
+      ]
+    },
+    {
+      "id": "watcher-tuesday-closeout-20261206-finland",
+      "country": "Finland",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-735fe5bf54a9f9b4913e90b2",
+        "source-79a5e36be86ce38dc105e819",
+        "source-8b7999051c0b83696f5e40ae",
+        "source-6dfb50ca0cad87759d791a23"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
         }
       ]
     },
