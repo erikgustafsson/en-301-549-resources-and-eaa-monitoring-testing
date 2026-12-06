@@ -1225,6 +1225,47 @@
       ]
     },
     {
+      "id": "watcher-20261206-croatia-hakom-12769",
+      "country": "Croatia",
+      "source_refs": [
+        "source-f6859befe235aa62540ec7b7"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Complaint procedure and sector remit need source-fidelity review and exact filing destination before public wording.",
+          "next_action": "Retain scoped research; verify unresolved route before proposing public change."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Powers and described procedure only; no dated actual enforcement event established.",
+          "next_action": "No public change supported by this source."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "No new statutory maximum or imposed fine established.",
+          "next_action": "No public change supported by this source."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No national standard adoption or edition evidence.",
+          "next_action": "No public change supported by this source."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-9-2026-09-27-531",
       "country": "Curaçao",
       "destinations": [
