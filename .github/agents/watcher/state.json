@@ -7260,6 +7260,33 @@
       "reviewed_on": null,
       "omissions": null,
       "selection": "Purposive official-page comparison outside emitted candidate list; not a statistical recall estimate."
+    },
+    "continuation_20261206": {
+      "checks_performed_on": "2026-12-04",
+      "saved_on": "2026-12-06",
+      "status": "partial",
+      "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+      "completed": [
+        "IMT homepage/news recovered; two archive pages screened with snapshot freshness limit; 29 September article excluded as non-EAA evidence",
+        "CMVM October native filter: nine titles screened; 21 October summary read without attributing proceedings to EAA",
+        "Banco de Portugal announcement and linked PDF title accessible in browser; PDF content not verified"
+      ],
+      "blocked": [
+        "ANACOM/ASAE browser navigation automation timeout; not confirmed website outage",
+        "CMVM September filter and document download interrupted by session expiry",
+        "IDiPD DOCX reader failed; no confirmed download",
+        "Banco de Portugal strategy PDF content not extracted"
+      ],
+      "remaining": [
+        "CMVM September and early November plus relevant linked decision detail",
+        "ANACOM/ASAE autumn archive access",
+        "IDiPD and payments strategy document review",
+        "Regional freshness verification",
+        "Canonical handoff reconciliation"
+      ],
+      "maintainer_sample_status": "awaiting_maintainer",
+      "cost": null,
+      "elapsed_research_minutes": null
     }
   },
   "last_run_on": "2026-12-04",
@@ -7269,11 +7296,8 @@
     "pending": 0,
     "attempted_this_run": 12
   },
-  "lease": {
-    "owner": "monthly-followup-20261206-local",
-    "expires_at": "2026-12-06T13:06:16.391Z"
-  },
-  "updated_at": "2026-12-04T11:10:17Z",
+  "lease": null,
+  "updated_at": "2026-12-06T12:22:02.381Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
