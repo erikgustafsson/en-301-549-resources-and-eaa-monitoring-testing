@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr109-110-merge-2026-12-06T17:58:30.709Z-wgc0k1r4",
-    "expires_at": "2026-12-06T18:28:30.709Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3110,6 +3107,51 @@
       "actual_state": "merged",
       "outcome": "ignored_process_only_infrastructure_duplicate",
       "note": "Ready-for-review delivery assessed against actual current state: PR #109 is already merged. Its four changed files are confined to watcher README, rollout validation, inventory and schedule; the PR explicitly states no country facts or public pages changed and registrations are not fresh verification. This is the same process-only infrastructure scope already recorded for the opened event. Open PR #110 is the only country-content draft and is unaffected. No country research, source verification, public/research edits, handoff suggestion, comment, PR or message. Own lease released."
+    },
+    {
+      "delivery_id": "42a2dfd0-f19e-11f1-880e-1dc8e8c28373",
+      "event": "pull_request.closed",
+      "pull_request": 109,
+      "head_sha": "9ded10bb18481a162ec56e301f4cda6044e65939",
+      "merge_commit_sha": "6e4163cd2fe22e8a17323c6285913d3d2cfa1027",
+      "checked_on": "2026-12-06T17:59:01.034Z",
+      "actual_state": "merged",
+      "outcome": "ignored_process_only_infrastructure_duplicate",
+      "note": "PR #109 merged only watcher README, rollout validation, inventory and schedule. No country/public evidence content changed; registrations are not verification. Same process-only scope as prior opened/ready assessments. Merge does not complete any content handoff."
+    },
+    {
+      "delivery_id": "55d12ae4-f19e-11f1-8813-267145f5e7d7",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 110,
+      "head_sha": "9d22081b7bc30807838573503f24a8fbfbf47347",
+      "merge_commit_sha": "4b6ade6e51f6920af6a4dcb9c3a2f61b89abc035",
+      "checked_on": "2026-12-06T17:59:01.034Z",
+      "actual_state": "merged",
+      "outcome": "merged_research_only_no_new_actionable_handoff",
+      "evidence_fingerprints": [
+        "croatia|monitoring|hakom-12769|retain-research-only-until-exact-filing-destination",
+        "croatia|enforcement|hakom-12769|powers-not-actual-action",
+        "croatia|sanctions|hakom-12769|no-new-maximum-or-imposed-fine",
+        "croatia|monitoring|hakom-2026-brochure|general-guidance-research-only"
+      ],
+      "note": "Actual state is merged. Main Croatia record equals reviewed head and both canonical deliveries exactly match the generated routing index. Four public page blobs remain unchanged. HAKOM remit/procedure and brochure evidence is retained as research-only; exact filing destination, accepted languages and prerequisites remain unverified, and no actual enforcement action, imposed fine or adoption evidence is established. No open PR overlaps and no pending suggestion became actionable on merge."
+    },
+    {
+      "delivery_id": "5af26902-f19e-11f1-8f58-e07f52a0de10",
+      "event": "pull_request.closed",
+      "pull_request": 110,
+      "head_sha": "9d22081b7bc30807838573503f24a8fbfbf47347",
+      "merge_commit_sha": "4b6ade6e51f6920af6a4dcb9c3a2f61b89abc035",
+      "checked_on": "2026-12-06T17:59:01.034Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_post_merge_assessment",
+      "evidence_fingerprints": [
+        "croatia|monitoring|hakom-12769|retain-research-only-until-exact-filing-destination",
+        "croatia|enforcement|hakom-12769|powers-not-actual-action",
+        "croatia|sanctions|hakom-12769|no-new-maximum-or-imposed-fine",
+        "croatia|monitoring|hakom-2026-brochure|general-guidance-research-only"
+      ],
+      "note": "Duplicate merged delivery for the same final PR #110 head and evidence fingerprints. Main record/index equality and unchanged monitoring, enforcement, sanctions and adoption pages confirmed in the combined assessment; no new actionable handoff."
     }
   ],
   "suggestions": [
@@ -7524,5 +7566,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T17:58:30.709Z"
+  "updated_at": "2026-12-06T17:59:01.034Z"
 }
