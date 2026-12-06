@@ -1,6 +1,15 @@
 # Monthly discovery follow-up and five-page review sample — 4 December 2026
 
-Status: archive checks advanced; full five-country monthly discovery remains partial. Maintainer review pending.
+Current status, 6 December: Denmark, Sweden, Ireland and Italy have completed bounded discovery passes using the cumulative saved searches and repaired archive intervals. Portugal remains partial for the specific access/content gaps below. The five-page maintainer review is complete. Research reconciliation is in draft PR #108; public pages and schedules are unchanged.
+
+## Current reconciliation — 6 December 2026
+
+- **Completed:** Ireland's official as-made PDF was downloaded and regulations 4/14 read; Italy's adopted 84/2026 regulation and Gazette notice were read; all four IDiPD guides were downloaded and their SHA-256 hashes match the 2 November evidence. ANACOM's highlighted autumn-news archive and CMVM's missing September/November archive intervals were screened.
+- **Stale records corrected:** testing PRs #105 and #106 are merged; Sweden's contacts are no longer queued. The maintainer sample is no longer awaiting review. IMT's prior access incident and the IDiPD unvisited-guide flags are historical. The earlier statement below that Ireland's exact as-made PDF was already in main was incorrect: main held the print URL and an unresolved access question; PR #108 adds the exact PDF evidence.
+- **Still unresolved:** ASAE's autumn archive was not readable in this session; the Banco de Portugal strategy PDF opened but its content could not be extracted/exported. Regional displayed lists remain old, so their completeness/freshness cannot be certified. These are source-specific gaps, not a request to repeat the five-page sample or wait for second-reviewer approval.
+- **Decision:** at least three saved weekly passes are present (20 November, 27 November, 4 December). The sample is reviewed, but a full five-country monthly cycle is still not established. No expansion question or expansion action has been issued.
+
+[Research reconciliation PR #108](https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/108) records the source evidence and cross-page dispositions. It does not publish new legal claims. The sections below preserve the dated 4 December assessment and its subsequent corrections; their former pending tasks are superseded by this current summary.
 
 ## Why this remained incomplete
 
@@ -57,15 +66,15 @@ One per pilot country, selected outside the watcher's emitted candidate list to 
 
 | ID | Page or section | What to check | Agent comparison with pre-follow-up record | Maintainer verdict / omissions |
 |---|---|---|---|---|
-| DK | [Finanstilsynet news archive](https://www.finanstilsynet.dk/nyheder-og-presse/nyheder-og-pressemeddelelser) | Entries from 18 September through 4 December; pages 1–2. Are any authority, filing or EAA supervision changes missed? | Old record said list unavailable. Browser screening closed that interval; no EAA candidate identified. | Pending |
-| SE | [PTS: contacts after the new year, 2 December](https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/) | Effective date, new website/general email and unchanged telephone/postal address. | Future contact detail absent from morning state/current main; queued. Reorganisation itself already known. | Pending |
-| IE | [CCPC: enforcement actions, 9 November](https://www.ccpc.ie/news-and-media/news/article/2026/11/09/pharmacies--retailers-and-pubs-breach-consumer-laws--details-of-new-ccpc-enforcement-actions) | Identify legal subject and whether any action is actually EAA-based. | Price display/cancellation matters; exclude from EAA totals. Not a verified false alert: it was screened out before an alert. | Pending |
-| IT | [AgID news section](https://www.agid.gov.it/it/stampa-e-comunicazione) | News tab, pages 1–2 through 18 September. Look for operational company reporting or supervision updates. | Archive access gap closed; no new candidate in eight in-window entries. Other tabs and determination handoff remain separate. | Pending |
-| PT | [ERC Portuguese news archive](https://www.erc.pt/pt/a-erc/noticias/) | Pages 1–4 through 18 September; compare freshness with English homepage and distinguish media policy from EAA. | Native archive accessible/current. English homepage stale; no EAA candidate identified in screened interval. | Pending |
+| DK | [Finanstilsynet news archive](https://www.finanstilsynet.dk/nyheder-og-presse/nyheder-og-pressemeddelelser) | Entries from 18 September through 4 December; pages 1–2. Are any authority, filing or EAA supervision changes missed? | Old record said list unavailable. Browser screening closed that interval; no EAA candidate identified. | Reviewed 6 December: no omission identified. |
+| SE | [PTS: contacts after the new year, 2 December](https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/) | Effective date, new website/general email and unchanged telephone/postal address. | Future contact detail absent from morning state/current main; queued. Reorganisation itself already known. | Reviewed 6 December: future contacts requested; delivered in testing #106; specialist-contact clarification pending. |
+| IE | [CCPC: enforcement actions, 9 November](https://www.ccpc.ie/news-and-media/news/article/2026/11/09/pharmacies--retailers-and-pubs-breach-consumer-laws--details-of-new-ccpc-enforcement-actions) | Identify legal subject and whether any action is actually EAA-based. | Price display/cancellation matters; exclude from EAA totals. Not a verified false alert: it was screened out before an alert. | Reviewed 6 December: exclusion from EAA agreed. |
+| IT | [AgID news section](https://www.agid.gov.it/it/stampa-e-comunicazione) | News tab, pages 1–2 through 18 September. Look for operational company reporting or supervision updates. | Archive access gap closed; no new candidate in eight in-window entries. Other tabs and determination handoff remain separate. | Reviewed 6 December: declaration notice is public-sector; vigilance regulation includes EAA. |
+| PT | [ERC Portuguese news archive](https://www.erc.pt/pt/a-erc/noticias/) | Pages 1–4 through 18 September; compare freshness with English homepage and distinguish media policy from EAA. | Native archive accessible/current. English homepage stale; no EAA candidate identified in screened interval. | Reviewed 6 December: no EAA information found in the sampled scope. |
 
 For each row, record: **agree / correction needed**, any missed item URL and date, its material fact and proposed disposition. An empty omissions field is not a declaration that no omissions exist. Record reviewer and review date after the user responds.
 
-Maintainer: not yet recorded. Review date: not yet recorded. Omissions: awaiting review.
+Maintainer: Erik Gustafsson. Review date: 6 December 2026. Verdicts and omissions are recorded below; no repeat sample review is pending.
 
 ## Operational disposition
 
@@ -105,3 +114,31 @@ Reviewer: Erik Gustafsson, supplied in chat. Status: reviewed with follow-ups; t
 - Portugal: no EAA information found in the reviewed scope.
 
 Omissions/dispositions: Sweden future contact addition requested, already identified by the preceding follow-up; no new confirmed false alert or recall statistic. No other omission identified by the maintainer in this sample. Review completion does not close the outstanding discovery checks or approve expanded coverage.
+
+
+## Source checks and dispositions — 6 December 2026
+
+### Portugal archive and document checks
+
+- **ANACOM:** ordinary Chrome recovered the homepage; the ordinary in-app browser rendered the highlighted-news archive. Screened 11 entries from 18–30 September (the second September page contains one further 18 September item), all 34 October entries and all 38 November entries, plus the early-December current listing. [October archive](https://www.anacom.pt/render.jsp?categoryId=406877&tab=&year=2026&month=10); [November archive](https://www.anacom.pt/render.jsp?categoryId=406877&tab=&year=2026&month=11). This is title/available-summary screening of highlighted news, not an exhaustive reading of the Other news category or every linked document.
+- The [1 October senior-consumer article](https://www.anacom-consumidor.pt/-/dia-internacional-das-pessoas-idosas-quando-nem-tudo-se-resolve-numa-aplicacao) was read in full: paper bills, non-digital contact and complaint alternatives, not a new EAA-specific route. The [3 December disability-guide reminder](https://www.anacom-consumidor.pt/-/comunicar-sem-barreiras-conhece-o-guia-da-anacom-para-pessoas-com-deficiencia-) was read: existing guidance and rules effective 28 June 2025, not a new case or proved new filing route. The linked consumer-guide PDF was not re-reviewed.
+- **CMVM:** native month filters returned 11 September entries (four within the overlap) and nine November entries. The nine October entries were already screened on 4 December. The 30 September and 25 November decision summaries were read: investment/intermediary duties and auditor documentation, not established EAA outcomes. The [public decision listing](https://www.cmvm.pt/PInstitucional/Content?Input=E2DB1A277466196F2129A2422B83A824D3370C1BB24376B5FE60677B440DDD2D) rendered in the ordinary browser; newest rows are auditor cases, with older investment/intermediary/AML categories. Individual decision PDFs and the quarterly-indicator document were not exhaustively reviewed. No aggregate sanctions total is reclassified as EAA.
+- **IDiPD:** the implementation, in-person service, printed-material and mobile-testing DOCX files all returned HTTP 200 on direct official download. SHA-256 values exactly match the canonical 2 November sources. Implementation authority table visually inspected on rendered PDF page 8. This closes the access/unvisited task, while retaining prior scope qualifications: the mobile example is simulated; standards references are not national-adoption proof. No public Portugal remit edit is included here; the existing separately recorded banking-remit correction remains a publication follow-up.
+- **Banco de Portugal:** 12 November strategy announcement read in native Chrome. Its linked PDF title and asset were visible, but direct download returned 403 and browser asset export failed. No substantive strategy-PDF text was verified. The announcement supports only planned accessibility promotion through 2030, not an enacted obligation or EAA outcome.
+- **ASAE:** reader inaccessible; the ordinary Chrome tab reported a network error. No specific HTTP 403/502 or general origin outage was verified. The earlier maintainer-successful check is preserved. Fresh autumn archive coverage remains unavailable.
+- **Regional freshness:** Madeira ARAE was retrieved again; newest displayed item remained 20 May 2026. Azores' previously reviewed category displayed May 2025; a search lead for a 3 June 2026 regional announcement could not be verified and is not substantive evidence. These limitations are explicitly retained rather than treating an old list as proof of no activity.
+
+### Research handoffs and merged outcomes
+
+- [Ireland official as-made PDF](https://www.irishstatutebook.ie/eli/2023/si/636/made/en/pdf): HTTP 200, 359135 bytes, relevant text read on pages 14 and 23–24. Regulations 4 and 14 support sector authority allocation and written/oral public information plus immediate service non-compliance notification. No consolidated-current-law, dedicated-webpage or operational-endpoint conclusion.
+- [Italy adopted regulation](https://trasparenza.agid.gov.it/download/10212.html) and [Gazette notice](https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26A02536&atto.dataPubblicazioneGazzetta=2026-05-23&tipoSerie=serie_generale&tipoVigenza=originario): determination 84/2026, 15 May; Gazette notice 23 May. EAA is expressly in scope, separately from Law 4/2004. Article 3(4) concerns one service provider per complaint through the designated platform. Article 8(5) refers to DL82/2022 article24; no transfer of the separate Law4/2004 percentage rule. No actual penalty inferred.
+- Testing #105 merged at 5d6f5cb55421da4d015257acb3afc525d8988952; #106 at 666acf9f0bb1fed4c896321a3f67b3f9a0dfd26a. #101 and #107 also verified merged. Live reviewer waits do not make a discovery source unread. No live PR was changed or merged.
+- PR #108 head 4ce51edbe5429e64197b9a730c8f32e351431d71 contains research-only evidence and delivery reconciliation across the five pilot records, as requested, plus the generated routing projection. Prior claims and evidence are preserved; public pages unchanged.
+
+### Validation and measurement limits
+
+Nine synthetic watcher tests pass. The state helper applied five source observations, preserving last-good facts on failure. New content candidates represent improved verification depth, not newly changed laws, and were resolved without duplicate public alerts. The 4 December sample verdict is retained; no statistical recall or false-alert rate is available.
+
+Targeted checks confirm no new schema errors, preserved prior claims/evidence, valid new evidence fingerprints/references and an exact generated routing index. The full country validator already fails on main's Denmark claim ID; Sweden also has existing non-fingerprint IDs. The 12-test country suite reports six errors at the same existing Denmark blocker. These were not silently repaired or waived. No claim of CI success.
+
+Run began 13:52:45 UTC on 6 December. Wall-clock elapsed time includes tools and record preparation and is not measured per-country research time or cost. No cost metric is available. The cumulative source selection is bounded; unknown substantive answers do not themselves keep a checked country pass incomplete. Portugal's unreviewed archive/document content does. All schedules and the existing watcher remain unchanged.
