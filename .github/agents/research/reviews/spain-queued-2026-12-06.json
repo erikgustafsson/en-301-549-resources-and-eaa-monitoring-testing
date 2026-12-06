@@ -8,13 +8,13 @@
   "public_changes": [
     {
       "before": "<li>Public complaints and reports: <a href=\"mailto:utac@dsca.gob.es\">utac@dsca.gob.es</a> (describe the Ley 11/2023 accessibility issue).</li>",
-      "after": "<li>Public complaints and reports: <a href=\"mailto:utac@dsca.gob.es\">utac@dsca.gob.es</a> (describe the Ley 11/2023 accessibility issue).</li>\n        <li>Public complaints (interim procedure): UTAC directs users to the <a href=\"https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones\" hreflang=\"es\">general disability complaint instructions</a> and <a href=\"https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf\" hreflang=\"es\">signed form</a> while its dedicated procedure is forthcoming. Follow the State/autonomous-community competence rules in those instructions.</li>"
+      "after": "<li>Public complaints and reports: <a href=\"mailto:utac@dsca.gob.es\">utac@dsca.gob.es</a> (describe the Ley 11/2023 accessibility issue).</li>\n        <li>Public complaints (interim procedure): <a href=\"https://www.rpdiscapacidad.gob.es/discriminacion/utac-accesibilidad.htm\" hreflang=\"es\">UTAC</a> directs users to the <a href=\"https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones\" hreflang=\"es\">general disability complaint instructions</a> and <a href=\"https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf\" hreflang=\"es\">signed form</a> while its dedicated procedure is forthcoming. Follow the State/autonomous-community competence rules in those instructions.</li>"
     }
   ],
   "exact_public_wording": [
     "Public complaints and reports: utac@dsca.gob.es (describe the Ley 11/2023 accessibility issue).\n        Public complaints (interim procedure): UTAC directs users to the general disability complaint instructions and signed form while its dedicated procedure is forthcoming. Follow the State/autonomous-community competence rules in those instructions."
   ],
-  "public_row_sha256": "04197615996ce775045ca7fa1d442d617872f656e0023c8574f4c53cf152bc90",
+  "public_row_sha256": "b587481ce99689ab699c9fe03bf8c19e29a0d9a1f347fa64728301d55d628a13",
   "claim_ids": [
     "monitoring-7a89d747a9ba28970100e373"
   ],
@@ -44,5 +44,16 @@
     "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit f428182ba26da1555f8efc8a81e0b96d120fbd6d: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
     "ci": "Not claimed; inspect actual PR runs when opened.",
     "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "eaa_connection_recheck": {
+    "date": "2026-12-06",
+    "finding": "6 December 2026 requested EAA-connection recheck: confirmed by UTAC’s own explicit EAA complaint remit and direct interim referral, not inferred from generic consumer/disability terminology. General form uses RDL 1/2013 and statutory registration methods; territorial competence limits remain. Existing correspondence and its mailbox/language claims are unchanged. No complaint submitted and no routing outcome tested.",
+    "source_refs": [
+      "source-dfdfca84d9d42921be9f3039",
+      "source-745616787ecf2220ee54df2c",
+      "source-35a02e0e48954e9d7c16b1c2"
+    ],
+    "public_change": "Added direct UTAC referral link; displayed wording unchanged.",
+    "limits": "Source text retrieved; no form submitted or case-handling outcome verified. No browser or Polypane used."
   }
 }

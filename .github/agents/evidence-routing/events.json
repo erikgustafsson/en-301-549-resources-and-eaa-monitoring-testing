@@ -5274,6 +5274,50 @@
       ]
     },
     {
+      "id": "spain-eaa-complaint-connection-recheck-20261206",
+      "country": "Spain",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-dfdfca84d9d42921be9f3039",
+        "source-745616787ecf2220ee54df2c",
+        "source-35a02e0e48954e9d7c16b1c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "proposed",
+          "reason": "6 December 2026 requested EAA-connection recheck: confirmed by UTAC’s own explicit EAA complaint remit and direct interim referral, not inferred from generic consumer/disability terminology. General form uses RDL 1/2013 and statutory registration methods; territorial competence limits remain. Existing correspondence and its mailbox/language claims are unchanged. No complaint submitted and no routing outcome tested.",
+          "next_action": "Retain qualified interim wording and link UTAC referral directly."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "Complaint intake instructions are not enforcement outcomes.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction claim researched.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "No standards adoption finding.",
+          "next_action": "No public change."
+        }
+      ]
+    },
+    {
       "id": "seed-discovery-2-2026-09-25",
       "country": "Sweden",
       "recorded_on": "2026-09-25",
