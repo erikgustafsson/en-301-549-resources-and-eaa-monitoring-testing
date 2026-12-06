@@ -16431,7 +16431,10 @@
     "pending": 125,
     "attempted_this_run": 31
   },
-  "lease": null,
+  "lease": {
+    "owner": "local-all-batches-presentation-20261206T220655000Z",
+    "expires_at": "2026-12-06T22:51:55.000Z"
+  },
   "updated_at": "2026-12-06T21:53:51Z",
   "source_mapping": {
     "Denmark": {
