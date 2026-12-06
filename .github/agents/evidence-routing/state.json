@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr118sync-2026-12-06T23:22:30.000Z-m8q4v6pz",
-    "expires_at": "2026-12-06T23:52:30.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3748,8 +3745,8 @@
       "pull_request": 118,
       "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
       "checked_on": "2026-12-06T23:22:00.000Z",
-      "actual_state": "open_ready",
-      "outcome": "current_head_country_handoff_covered_shared_events_integration_blocker",
+      "actual_state": "superseded_by_newer_open_ready_head",
+      "outcome": "superseded_sync_country_handoff_covered_shared_events_integration_blocker",
       "suggestion_ids": [
         "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
       ],
@@ -3812,15 +3809,31 @@
       "pull_request": 122,
       "head_sha": "f0b6f5312d9b2ef8b790724e4fb8097ba03b3af2",
       "checked_on": "2026-12-06T23:22:00.000Z",
-      "actual_state": "open_draft",
-      "outcome": "research_handoffs_covered_shared_events_integration_blocker",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_research_handoffs_present",
       "suggestion_ids": [
         "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
       ],
       "evidence_fingerprints": [
         "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
       ],
-      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #122 records research-only findings and explicit per-page dispositions without public-page changes. Its current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+      "note": "Actual PR #122 merged during the later PR118 synchronization check. Its research-only country findings and explicit per-page dispositions are now on main; no public page was changed and no correspondence was altered. No missing country handoff remains from PR122. Subsequent open shared-ledger PRs must preserve its 32 newly merged routing events."
+    },
+    {
+      "delivery_id": "d0a1497a-f1cb-11f1-97f7-bc0d8daac524",
+      "event": "pull_request.synchronize",
+      "pull_request": 118,
+      "head_sha": "4d56c9777e7891da358dc70d1ad5d2a52783a9e2",
+      "checked_on": "2026-12-06T23:23:30.000Z",
+      "actual_state": "open_ready",
+      "outcome": "current_denmark_handoff_covered_newly_merged_bulk_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-121|events.json|preserve-merged-closeout-and-country-deliveries"
+      ],
+      "note": "Read actual current PR118 head, current main events index, Denmark record and registered per-page dispositions, and all open PR heads. The Denmark reporting-route handoff remains covered and qualified as a public product route, not a company exemption route. PR118 now preserves the merged France and Lithuania events, but PR122 merged after this head and current PR118 events.json omits all 32 newly merged multi-country research-closeout events. Rebase on current main and regenerate the canonical events index before merge. No research/public page, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -5396,18 +5409,18 @@
     },
     {
       "id": "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main",
-      "country": "Denmark, Sweden, Ireland, Portugal and multi-country research closeout",
-      "target": "Open PRs #118-#122 shared .github/agents/evidence-routing/events.json integration",
+      "country": "Denmark, Sweden, Ireland and Portugal",
+      "target": "Open PRs #118-#121 shared .github/agents/evidence-routing/events.json integration",
       "status": "open_prs_blocked_pending_rebase",
       "covering_pr": null,
       "created_on": "2026-12-06T23:22:00.000Z",
-      "updated_on": "2026-12-06T23:22:00.000Z",
-      "proposed_change": "Before merging, rebase each still-open PR on current main and regenerate events.json from canonical country deliveries. PR118 must preserve the three Lithuania events merged in PR117. PR119-PR122 must preserve the France event merged in PR116 plus the three Lithuania events merged in PR117. Keep each PR's own new events additive; do not hand-edit away concurrent deliveries.",
+      "updated_on": "2026-12-06T23:23:30.000Z",
+      "proposed_change": "Before merging, rebase each still-open PR on current main and regenerate events.json from canonical country deliveries. PR118 and PR119 must preserve the 32 multi-country research-closeout events merged in PR122. PR120 and PR121 must also preserve the France and Lithuania events merged in PR116/117. Keep each PR's own new events additive; do not hand-edit away concurrent deliveries.",
       "evidence_fingerprints": [
-        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+        "current-main-events-20261206|open-prs-118-121|events.json|preserve-merged-closeout-and-country-deliveries"
       ],
-      "missing_record_handoff": "No country evidence is missing from the open branches themselves; the blocker is loss of already-merged shared routing entries if stale generated ledgers are merged unchanged.",
-      "limitations": "This is integration/deduplication safety, not a new factual public claim. Recheck actual heads because later synchronizations may resolve individual PRs.",
+      "missing_record_handoff": "No country evidence is missing from the open branches themselves. PR122 is now merged and its research-only dispositions are complete. The blocker is loss of already-merged shared routing entries if PR118-PR121's stale generated ledgers are merged unchanged.",
+      "limitations": "Integration/deduplication safety only, not a new factual public claim. Recheck actual heads after each synchronization; PR122 no longer needs action.",
       "notification_status": "new actionable integration blocker"
     }
   ],
@@ -8543,8 +8556,8 @@
       "pull_request": 118,
       "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
       "checked_on": "2026-12-06T23:22:00.000Z",
-      "actual_state": "open_ready",
-      "outcome": "current_head_country_handoff_covered_shared_events_integration_blocker",
+      "actual_state": "superseded_by_newer_open_ready_head",
+      "outcome": "superseded_sync_country_handoff_covered_shared_events_integration_blocker",
       "suggestion_ids": [
         "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
       ],
@@ -8607,16 +8620,32 @@
       "pull_request": 122,
       "head_sha": "f0b6f5312d9b2ef8b790724e4fb8097ba03b3af2",
       "checked_on": "2026-12-06T23:22:00.000Z",
-      "actual_state": "open_draft",
-      "outcome": "research_handoffs_covered_shared_events_integration_blocker",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_research_handoffs_present",
       "suggestion_ids": [
         "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
       ],
       "evidence_fingerprints": [
         "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
       ],
-      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #122 records research-only findings and explicit per-page dispositions without public-page changes. Its current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+      "note": "Actual PR #122 merged during the later PR118 synchronization check. Its research-only country findings and explicit per-page dispositions are now on main; no public page was changed and no correspondence was altered. No missing country handoff remains from PR122. Subsequent open shared-ledger PRs must preserve its 32 newly merged routing events."
+    },
+    {
+      "delivery_id": "d0a1497a-f1cb-11f1-97f7-bc0d8daac524",
+      "event": "pull_request.synchronize",
+      "pull_request": 118,
+      "head_sha": "4d56c9777e7891da358dc70d1ad5d2a52783a9e2",
+      "checked_on": "2026-12-06T23:23:30.000Z",
+      "actual_state": "open_ready",
+      "outcome": "current_denmark_handoff_covered_newly_merged_bulk_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-121|events.json|preserve-merged-closeout-and-country-deliveries"
+      ],
+      "note": "Read actual current PR118 head, current main events index, Denmark record and registered per-page dispositions, and all open PR heads. The Denmark reporting-route handoff remains covered and qualified as a public product route, not a company exemption route. PR118 now preserves the merged France and Lithuania events, but PR122 merged after this head and current PR118 events.json omits all 32 newly merged multi-country research-closeout events. Rebase on current main and regenerate the canonical events index before merge. No research/public page, PR, comment, message or form was changed by this safety pass."
     }
   ],
-  "updated_at": "2026-12-06T23:22:30.000Z"
+  "updated_at": "2026-12-06T23:23:30.000Z"
 }
