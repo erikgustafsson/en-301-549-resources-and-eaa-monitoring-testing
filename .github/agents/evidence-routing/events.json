@@ -849,6 +849,54 @@
       ]
     },
     {
+      "id": "watcher-monday-closeout-20261206-bulgaria",
+      "country": "Bulgaria",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-4481c2747d88158fe7a40a98",
+        "source-987e2c98217c2f45fb9a4ff2",
+        "source-c28d63764c7d40ee56560ffc"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": null
+        }
+      ]
+    },
+    {
       "id": "world-discovery-5-2026-09-27-cameroon",
       "country": "Cameroon",
       "destinations": [
