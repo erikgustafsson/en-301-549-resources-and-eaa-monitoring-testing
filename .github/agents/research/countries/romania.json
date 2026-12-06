@@ -439,7 +439,8 @@
         "Follow-up: Romania / company non-compliance and exemptions — obtain the form, email or postal destination each Article 19 authority expects for Articles 13(2)(e) and 14(7), including accepted language. Owner: researcher.",
         "Follow-up: Romania / 112 — identify the competent authority and future public/company route for the Article 2(5) duty before it applies on 28 June 2027. Owner: researcher.",
         "Follow-up: Romania / official correspondence — the 9 February 2026 ADR email refers to attached official letter ADR 3190/16.01.2026, but that letter is absent from the supplied .eml; add it if recovered and reassess affected claims. Owner: contributor.",
-        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-romania): ANCOM previously failed page recovered in Chrome; Article 27 table concerns statutory offences and fine ranges, not imposed fines or company filing. ANPC public listing loaded but intake behind login and EAA purpose remain unverified. Targeted official searches did not establish purpose-specific company/exemption channels. Missing ADR correspondence attachment remains a knowledge gap and is not rewritten or treated as contradictory evidence. Public discovery completed to accessible boundary; authenticated intake remains a limitation."
+        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-romania): ANCOM previously failed page recovered in Chrome; Article 27 table concerns statutory offences and fine ranges, not imposed fines or company filing. ANPC public listing loaded but intake behind login and EAA purpose remain unverified. Targeted official searches did not establish purpose-specific company/exemption channels. Missing ADR correspondence attachment remains a knowledge gap and is not rewritten or treated as contradictory evidence. Public discovery completed to accessible boundary; authenticated intake remains a limitation.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-romania): Research only: ANCOM statutory fine ranges are not imposed fines; ANPC authenticated intake remains unverified. Missing correspondence attachment is preserved as a limitation, not overwritten. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -595,6 +596,39 @@
           "disposition": "research_only",
           "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
           "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-romania",
+      "country": "Romania",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/romania.json",
+          "disposition": "research_only",
+          "reason": "Research only: ANCOM statutory fine ranges are not imposed fines; ANPC authenticated intake remains unverified. Missing correspondence attachment is preserved as a limitation, not overwritten.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/romania.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/romania.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
