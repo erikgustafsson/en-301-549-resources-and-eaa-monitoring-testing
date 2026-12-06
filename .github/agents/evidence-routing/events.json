@@ -3875,6 +3875,53 @@
       ]
     },
     {
+      "id": "watcher-wednesday-followup-20261206-luxembourg",
+      "country": "Luxembourg",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-e27748c4befe38f6c4f4b4e2",
+        "source-9c8daae45d32127c89e33bd2",
+        "source-db0dea3e7f76d50f9f9a7c11",
+        "source-94f42a9279776c23a33020ae",
+        "source-aa89dd0a7cad089062cc1c59",
+        "source-0f5c823e27f1afe6cb8bfd92"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-2-2026-09-27-malaysia",
       "country": "Malaysia",
       "destinations": [
