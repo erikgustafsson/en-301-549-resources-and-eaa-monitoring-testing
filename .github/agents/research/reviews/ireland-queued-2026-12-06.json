@@ -40,7 +40,7 @@
     "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
     "schema": "No new canonical or expanded monitoring errors against the original branch.",
     "routing": "Generated from canonical deliveries.",
-    "rendered_github_preview": "pending",
+    "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit e1914a1f1277b2320bee27eaa8c241246b87a185: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
     "ci": "Not claimed; inspect actual PR runs when opened.",
     "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
   }
