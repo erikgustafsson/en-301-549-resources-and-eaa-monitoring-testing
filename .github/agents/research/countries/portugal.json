@@ -422,69 +422,69 @@
       "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
       "provenance": "Maintainer-supplied copy,563544bytes; title/date match previously observed official link. Byte identity with a separately downloaded official copy not independently verified."
     },
-    "source-1be12f4dce2b634d3c0ec277": {
+    "source-e1ef34b2a654ed7a6254acf0": {
       "url": "https://www.asae.gov.pt/",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Accepted access exception retry",
       "evidence": "Reader remains unable to retrieve homepage. Prior maintainer mobile/desktop failures and acceptance remain controlling; current homepage/news content unknown. Retry on scheduled Portugal checks without repeatedly requesting the same manual check.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "unknown"
     },
-    "source-63ed1c1ea5d9157fa12354c1": {
+    "source-facffcb69f9079b8b7fc9d61": {
       "url": "https://idipd.mtsss.gov.pt/acessibilidade-a-produtos-e-servicos",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Authority hub and legal scope",
       "evidence": "Hub updated 16 October 2026 remains readable. Authority overview does not establish new purpose-specific company/exemption filing channels or accepted English. Earlier annual report/practical-guide findings are preserved rather than restamped as newly read.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-5dc95b181fa79b797b6efa04": {
+    "source-456a724742b42563895d6101": {
       "url": "https://portal.azores.gov.pt/web/irae/competencias-irae",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "IRAE competencies, paragraph g",
       "evidence": "Ordinary Chrome reads the previously failed source. IRAE explicitly exercises mainland ASAE functions in the Azores, except national functions and functions assigned to other regional bodies. Page labelled 10 July 2020; does not itself verify later legal amendments or a dedicated EAA intake.",
       "method": "reader failure followed by ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-0315a279814eb9247937a8cc": {
+    "source-09d28b8c33d28a5ff8c5ec1f": {
       "url": "https://www.madeira.gov.pt/arae",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "ARAE homepage and visible news",
       "evidence": "Current government page identifies Autoridade Regional das Atividades Económicas and public complaint navigation. Visible news runs to May 2026, so freshness is limited; general inspections/complaint counts are not EAA enforcement totals.",
       "method": "ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-1b80cb79927d4b03e54fe23c": {
+    "source-651cb1dc62b91baa9a85ba39": {
       "url": "https://www.madeira.gov.pt/arae/Estrutura/ARAE/AAutoridade",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Current authority mission",
       "evidence": "Official authority introduction describes economic-inspection duties in Madeira for food and non-food sectors. Generic email is not relabelled as EAA company/exemption intake.",
       "method": "ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-ccaa93e01abf554c61d2c85f": {
+    "source-044d9ca258c98631db41a71f": {
       "url": "https://www.madeira.gov.pt/arae/Estrutura/ARAE/AAutoridade/ctl/Read/mid/9911/InformacaoId/12978/UnidadeOrganicaId/15/CatalogoId/0",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Atribuições, Article 3(l) quotation",
       "evidence": "Official page dated 11 August 2016 quotes Decree 35/2016/M and expressly extends national ASAE powers to ARAE except functions assigned elsewhere regionally. Naming/remit evidence recovered, but current consolidation and EAA-specific intake remain unverified.",
       "method": "ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     }
@@ -1192,12 +1192,12 @@
       "recorded_on": "2026-12-06",
       "status": "research_only",
       "source_refs": [
-        "source-1be12f4dce2b634d3c0ec277",
-        "source-63ed1c1ea5d9157fa12354c1",
-        "source-5dc95b181fa79b797b6efa04",
-        "source-0315a279814eb9247937a8cc",
-        "source-1b80cb79927d4b03e54fe23c",
-        "source-ccaa93e01abf554c61d2c85f"
+        "source-e1ef34b2a654ed7a6254acf0",
+        "source-facffcb69f9079b8b7fc9d61",
+        "source-456a724742b42563895d6101",
+        "source-09d28b8c33d28a5ff8c5ec1f",
+        "source-651cb1dc62b91baa9a85ba39",
+        "source-044d9ca258c98631db41a71f"
       ],
       "destinations": [
         {
