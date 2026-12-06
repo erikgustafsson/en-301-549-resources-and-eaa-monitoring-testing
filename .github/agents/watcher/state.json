@@ -3289,6 +3289,17 @@
         "facts": {
           "bounded_observation": "12 November announcement includes planned promotion of accessibility in payment services; strategy through 2030. Not a new filing route, enacted requirement or EAA enforcement outcome. Linked strategy PDF not reviewed."
         }
+      },
+      "subsequent_document_review": {
+        "reviewed_on": "2026-12-06",
+        "status": "complete_research_only",
+        "source_url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+        "method": "Maintainer-supplied PDF; all15pages text-read; cover and10–11 visually checked",
+        "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+        "finding": "Page11 LA6 proposes promoting accessibility in electronic payments. No specific LA6 deadline, new EAA filing channel or enforcement outcome;2030 is a strategic horizon, not a compliance deadline.",
+        "pr": 108,
+        "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+        "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
       }
     }
   },
@@ -4031,7 +4042,7 @@
       "kind": "discovery_candidate",
       "detected_on": "2026-12-04",
       "run_id": "monthly-gap-review-2026-12-04-local",
-      "review_status": "needs_evidence",
+      "review_status": "draft_pr",
       "notified_on": "2026-12-04",
       "details": {
         "country": "Portugal",
@@ -4043,8 +4054,20 @@
         "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
         "canonical_record_pending": true,
         "impacted_domain": "monitoring",
-        "other_domains": "No established sanctions, enforcement or EN adoption change."
-      }
+        "other_domains": "No established sanctions, enforcement or EN adoption change.",
+        "document_review": {
+          "reviewed_on": "2026-12-06",
+          "status": "complete_research_only",
+          "source_url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+          "method": "Maintainer-supplied PDF; all15pages text-read; cover and10–11 visually checked",
+          "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+          "finding": "Page11 LA6 proposes promoting accessibility in electronic payments. No specific LA6 deadline, new EAA filing channel or enforcement outcome;2030 is a strategic horizon, not a compliance deadline.",
+          "pr": 108,
+          "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+          "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
+        }
+      },
+      "pr": 108
     },
     {
       "id": "96bdb9f2daaa943774e936d60dbac38e7acd5d37bbbdcfd85ff83f60f3cb75e3",
@@ -5517,7 +5540,7 @@
       "Portugal": {
         "status": "partial",
         "last_attempt_on": "2026-12-06",
-        "note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF content not extracted; regional freshness remains limited.",
+        "note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF reviewed from supplied copy, page11 LA6 is a strategic accessibility-promotion action; regional freshness remains limited.",
         "prior_attempts": [
           {
             "last_attempt_on": "2026-10-23",
@@ -5794,10 +5817,9 @@
         ],
         "next_steps": [
           "ASAE autumn archive: external access exception confirmed by maintainer on mobile and desktop. Content remains unknown; retry at a later scheduled check, without repeated manual requests.",
-          "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
           "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
         ],
-        "uncompleted_reason": "ASAE archive and payments-strategy document content remain unchecked; regional freshness limits retained.",
+        "uncompleted_reason": "ASAE autumn archive access remains blocked, also confirmed by maintainer on mobile and desktop. Regional list freshness remains limited.",
         "unvisited_leads": [
           {
             "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Acessibilidade+no+Atendimento+Presencial.docx/8fe3e929-a89d-4984-96f2-7a01fefc58d0",
@@ -5840,6 +5862,17 @@
           "classification": "maintainer_confirmed_access_blocker",
           "limits": "No HTTP status or cause reported; not proof of universal outage. Autumn news content remains unchecked.",
           "next_action": "Retain as an external access exception and retry in a later ordinary scheduled check; no further repeated manual attempt requested."
+        },
+        "payments_strategy_review": {
+          "reviewed_on": "2026-12-06",
+          "status": "complete_research_only",
+          "source_url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+          "method": "Maintainer-supplied PDF; all15pages text-read; cover and10–11 visually checked",
+          "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+          "finding": "Page11 LA6 proposes promoting accessibility in electronic payments. No specific LA6 deadline, new EAA filing channel or enforcement outcome;2030 is a strategic horizon, not a compliance deadline.",
+          "pr": 108,
+          "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+          "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
         }
       }
     },
@@ -7150,8 +7183,7 @@
             "additional_source": "https://idipd.mtsss.gov.pt/acessibilidade-a-produtos-e-servicos",
             "disposition": "IDiPD hub, complaints form and 2025 annual report checked. Encoded annual-report redirect does not change evidence. Prior banking and bounded enforcement handoffs remain queued.",
             "next_step": [
-              "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
-              "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+              "ASAE autumn archive: external access exception confirmed by maintainer on mobile and desktop. Content remains unknown; retry at a later scheduled check, without repeated manual requests.",
               "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
             ],
             "passes": [
@@ -7322,7 +7354,18 @@
               }
             ],
             "reconciliation_note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF content not extracted; regional freshness remains limited.",
-            "followup_run_id": "discovery-closeout-20261206T135245Z"
+            "followup_run_id": "discovery-closeout-20261206T135245Z",
+            "payments_strategy_review": {
+              "reviewed_on": "2026-12-06",
+              "status": "complete_research_only",
+              "source_url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+              "method": "Maintainer-supplied PDF; all15pages text-read; cover and10–11 visually checked",
+              "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+              "finding": "Page11 LA6 proposes promoting accessibility in electronic payments. No specific LA6 deadline, new EAA filing channel or enforcement outcome;2030 is a strategic horizon, not a compliance deadline.",
+              "pr": 108,
+              "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+              "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
+            }
           }
         },
         "reconciled_on": "2026-12-06",
@@ -7428,13 +7471,23 @@
               "https://www.bportugal.pt/"
             ],
             "next_step": [
-              "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
-              "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+              "ASAE autumn archive: external access exception confirmed by maintainer on mobile and desktop. Content remains unknown; retry at a later scheduled check, without repeated manual requests.",
               "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
             ],
             "followup_run_id": "discovery-closeout-20261206T135245Z",
             "review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
-            "reconciliation_note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF content not extracted; regional freshness remains limited."
+            "reconciliation_note": "ANACOM highlighted news checked from 18 September through early December; 34 October and 38 November titles, plus September boundary screened. CMVM September/November archives and decision listing checked. Four IDiPD guides downloaded unchanged versus 2 November. IMT recovery preserved. ASAE autumn archive still unread; strategy PDF content not extracted; regional freshness remains limited.",
+            "payments_strategy_review": {
+              "reviewed_on": "2026-12-06",
+              "status": "complete_research_only",
+              "source_url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+              "method": "Maintainer-supplied PDF; all15pages text-read; cover and10–11 visually checked",
+              "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+              "finding": "Page11 LA6 proposes promoting accessibility in electronic payments. No specific LA6 deadline, new EAA filing channel or enforcement outcome;2030 is a strategic horizon, not a compliance deadline.",
+              "pr": 108,
+              "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+              "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
+            }
           }
         },
         "reconciled_on": "2026-12-06",
@@ -7506,16 +7559,15 @@
         "Four IDiPD DOCX files downloaded HTTP200, unchanged SHA256 compared with 2 November; implementation authority table visually checked.",
         "ANACOM highlighted autumn archive screened; 1 October and 3 December guidance read.",
         "CMVM September and November archives screened; 30 September and25 November decision summaries read; public decision listing screened.",
-        "Madeira displayed list freshly retrieved; IMT previously recovered incident retained as historical."
+        "Madeira displayed list freshly retrieved; IMT previously recovered incident retained as historical.",
+        "Banco de Portugal strategy PDF reviewed from maintainer-supplied copy; LA6 strategic action, no new EAA route or enforcement outcome."
       ],
       "blocked": [
-        "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
-        "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+        "ASAE autumn archive: external access exception confirmed by maintainer on mobile and desktop. Content remains unknown; retry at a later scheduled check, without repeated manual requests.",
         "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
       ],
       "remaining": [
-        "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
-        "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+        "ASAE autumn archive: external access exception confirmed by maintainer on mobile and desktop. Content remains unknown; retry at a later scheduled check, without repeated manual requests.",
         "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
       ],
       "maintainer_sample_status": "reviewed_with_followups",
@@ -7534,11 +7586,23 @@
       "monthly_cycle_complete": false,
       "expansion_question_asked": false,
       "remaining": [
-        "ASAE autumn archive: obtain a readable ordinary-browser result; native Chrome reported network error, not a verified HTTP403/502.",
-        "Banco de Portugal 2030 strategy PDF: substantive text remains unread after direct403 and browser export failure.",
+        "ASAE autumn archive: external access exception confirmed by maintainer on mobile and desktop. Content remains unknown; retry at a later scheduled check, without repeated manual requests.",
         "Regional coverage: old displayed lists are a freshness limitation; newer Azores search lead unverified."
       ],
       "pr_review_not_a_discovery_blocker": true
+    },
+    "completed_document_reviews": {
+      "pt-bdp-payments-2030": {
+        "reviewed_on": "2026-12-06",
+        "status": "complete_research_only",
+        "source_url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+        "method": "Maintainer-supplied PDF; all15pages text-read; cover and10–11 visually checked",
+        "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+        "finding": "Page11 LA6 proposes promoting accessibility in electronic payments. No specific LA6 deadline, new EAA filing channel or enforcement outcome;2030 is a strategic horizon, not a compliance deadline.",
+        "pr": 108,
+        "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+        "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
+      }
     }
   },
   "last_run_on": "2026-12-06",
@@ -7548,11 +7612,8 @@
     "pending": 0,
     "attempted_this_run": 5
   },
-  "lease": {
-    "owner": "bdp-pdf-review-2026-12-06T15:31:17Z",
-    "expires_at": "2026-12-06T16:16:17.000Z"
-  },
-  "updated_at": "2026-12-06T15:30:09Z",
+  "lease": null,
+  "updated_at": "2026-12-06T15:32:52Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -10620,6 +10681,28 @@
       },
       "limits": "Article screening and selected full reads, not exhaustive archive-document audit. No source totals inferred from unchanged historical coverage.",
       "research_pr_head": "398829b02e9dd2648a193e7c2fc25f3bbad852d1"
+    },
+    {
+      "run_id": "bdp-pdf-review-2026-12-06T15:31:17Z",
+      "started_at": "2026-12-06T15:31:17Z",
+      "finished_at": "2026-12-06T15:32:52Z",
+      "status": "Supplied payments-strategy PDF check complete; ASAE archive access exception retained",
+      "document_review": {
+        "reviewed_on": "2026-12-06",
+        "status": "complete_research_only",
+        "source_url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+        "method": "Maintainer-supplied PDF; all15pages text-read; cover and10–11 visually checked",
+        "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+        "finding": "Page11 LA6 proposes promoting accessibility in electronic payments. No specific LA6 deadline, new EAA filing channel or enforcement outcome;2030 is a strategic horizon, not a compliance deadline.",
+        "pr": 108,
+        "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+        "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
+      },
+      "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
+      "metrics": {
+        "cost": null
+      },
+      "expanded_coverage": false
     }
   ],
   "manual_eu27": {
