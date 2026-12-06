@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "evidence-routing-pr118sync-2026-12-06T23:22:30.000Z-m8q4v6pz",
+    "expires_at": "2026-12-06T23:52:30.000Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -8615,5 +8618,5 @@
       "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #122 records research-only findings and explicit per-page dispositions without public-page changes. Its current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
     }
   ],
-  "updated_at": "2026-12-06T23:22:00.000Z"
+  "updated_at": "2026-12-06T23:22:30.000Z"
 }
