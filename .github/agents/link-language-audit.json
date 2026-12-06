@@ -6535,6 +6535,12 @@
       "language": "en",
       "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
       "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2023-206846995",
+      "language": "pt",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
     }
   ]
 }
