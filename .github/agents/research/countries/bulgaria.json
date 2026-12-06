@@ -674,7 +674,8 @@
         "Follow-up: Identify usable public, company-defect and exemption routes for other authorities before publishing them.",
         "Follow-up: Seek a government/monitoring-body instruction on a dedicated EAA public page; authority WAD statements are not evidence for that claim.",
         "Before PR: Separate isolated language check completed 2026-09-24; supported corrections applied and rechecked. See final language-review entry for original excerpts, final wording and limits. Ordinary maintainer review remains.",
-        "Monday closeout 2026-12-06: completed deferred source review; evidence source-4481c2747d88158fe7a40a98, source-987e2c98217c2f45fb9a4ff2, source-c28d63764c7d40ee56560ffc. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status."
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-4481c2747d88158fe7a40a98, source-987e2c98217c2f45fb9a4ff2, source-c28d63764c7d40ee56560ffc. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-bulgaria): Research only: retain coordination news and verified general complaint navigation. No new EAA-specific company route or completed enforcement outcome established. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -916,6 +917,47 @@
           "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
           "next_action": "None for this event.",
           "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-bulgaria",
+      "country": "Bulgaria",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Research only: retain coordination news and verified general complaint navigation. No new EAA-specific company route or completed enforcement outcome established.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
