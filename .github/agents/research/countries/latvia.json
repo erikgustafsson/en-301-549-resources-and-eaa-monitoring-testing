@@ -381,6 +381,40 @@
       "origin_freshness": "Direct local-browser inspection on 2026-12-06.",
       "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
+    },
+    "source-194f581c1052cb0bf0614a35": {
+      "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "Written submissions",
+      "evidence": "Written information about suspected breaches may be submitted by e-address, with eParaksts to neplp@neplp.lv, or by post to Doma laukums 8A, Riga LV-1939."
+    },
+    "source-4880e69afb21258b4dcc5ea5": {
+      "url": "https://www.neplp.lv/lv/pakalpojumu-pieklustamiba",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "Accessibility supervisory remit",
+      "evidence": "NEPLP supervises accessibility of services providing access to audiovisual media services under the Products and Services Accessibility Law."
+    },
+    "source-efbb3e6b282cf2d618e8770f": {
+      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=",
+      "source_type": "official_authority_publication",
+      "reference": "2025 annual report, p. 24 chart",
+      "passage": "Veikto pārbaužu skaits pēc jomas; Piekļūstamības prasību nodrošināšana: 40.",
+      "attempted_on": "2026-12-06",
+      "retrieved_on": "2026-12-06",
+      "access_result": "reachable",
+      "provenance_note": "Official report text; chart alignment also supported by saved source-3f47b0fec394c1b58a7b62e9 browser observation. Source-language review is distinct from legal applicability."
+    },
+    "source-21a2238a82cab6e25e9ac758": {
+      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=",
+      "source_type": "official_authority_publication",
+      "reference": "2025 annual report, pp. 38–39, 2026 priorities",
+      "passage": "Planned supervision of accessibility requirements for general-use products (smartphones, computers, tablets, routers, e-readers) and e-commerce and insurance-service websites.",
+      "attempted_on": "2026-12-06",
+      "retrieved_on": "2026-12-06",
+      "access_result": "reachable",
+      "provenance_note": "Official report text; chart alignment also supported by saved source-3f47b0fec394c1b58a7b62e9 browser observation. Source-language review is distinct from legal applicability."
     }
   },
   "domains": {
@@ -689,6 +723,26 @@
             "source-3bfed82d8ac6d050850da7d7"
           ],
           "id": "monitoring-41d723f6d295b33b4356f776"
+        },
+        {
+          "id": "monitoring-8e090bff32644819b7f8b14e",
+          "field": "public_reporting",
+          "assertion": "Public reports: NEPLP general reporting channel: send a submission with an electronic signature to neplp@neplp.lv, or use e-address or post.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "scope": "Audiovisual access; general written reporting route, not a dedicated EAA form or a company exemption channel.",
+          "source_refs": [
+            "source-194f581c1052cb0bf0614a35",
+            "source-4880e69afb21258b4dcc5ea5"
+          ],
+          "review_note": "Official reporting instructions and EAA remit reread 6 December 2026. Independent Latvian source-fidelity review supported exact public wording. Company statutory filing purposes remain unknown. Earlier research-only dispositions are superseded for this addition only.",
+          "reporting_route": {
+            "authority": "NEPLP",
+            "sector": "Audiovisual access",
+            "channel": "email",
+            "destination": "neplp@neplp.lv (submission with electronic signature)",
+            "eaa_specific": false
+          }
         }
       ],
       "questions": [
@@ -746,16 +800,19 @@
       "jurisdiction_group": "EU",
       "created_on": "2026-09-25",
       "research_state": "partially_researched",
-      "search_result": "not_assessed",
-      "attempted_on": "2026-09-25",
-      "verified_on": null,
+      "search_result": "reportable_activity_found",
+      "attempted_on": "2026-12-06",
+      "verified_on": "2026-12-06",
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
         "All Monitoring agencies research, 25 September 2026: Annual report 2025 text retrieved(47 pages); targeted accessibility-term searches returned no match. Register results concern unfair practices and access blocking, not disability-accessibility cases. Download failed HTTP/2. Text extraction/search limitations prevent a national negative finding; no EAA-specific claim promoted.",
         "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
-        "Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation."
+        "Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation.",
+        "6 December publication disposition supersedes earlier research-only instructions for the PTAC chart and priorities. Existing correspondence and historical observations remain unchanged."
       ],
-      "public_entry_ids": [],
+      "public_entry_ids": [
+        "latvia-ptac-monitoring-2025-2026"
+      ],
       "attempts": [
         {
           "attempted_on": "2026-09-25",
@@ -766,9 +823,71 @@
           ],
           "limitations": "Annual report 2025 text retrieved(47 pages); targeted accessibility-term searches returned no match. Register results concern unfair practices and access blocking, not disability-accessibility cases. Download failed HTTP/2. Text extraction/search limitations prevent a national negative finding; no EAA-specific claim promoted. Sources_checked includes attempted URLs; failed retrievals above are not verification. Limited public-source pass; no correspondence sent.",
           "next_check": "Follow the country-specific source gaps above in a new authorised pass; preserve existing contributor claims pending provenance."
+        },
+        {
+          "attempted_on": "2026-12-06",
+          "scope": "Recheck PTAC annual-report chart and priorities for concise publication.",
+          "sources_checked": [
+            "https://www.ptac.gov.lv/lv/media/6596/download?attachment="
+          ],
+          "limitations": "Text reread; prior saved browser observation establishes chart alignment. Fresh PDF screenshot and download attempts failed. Counts are checks, not infringements or penalties; priorities are plans. No national absence conclusion.",
+          "next_check": "Use later official outcomes before claiming violations, fines or completed 2026 supervision."
         }
       ],
-      "claims": [],
+      "claims": [
+        {
+          "id": "latvia-ptac-2025-accessibility-checks",
+          "kind": "statistics",
+          "text": "PTAC reports 40 accessibility-related checks in 2025. This figure does not show the number of confirmed breaches or fines.",
+          "authority_or_court": "Consumer Rights Protection Centre (PTAC)",
+          "case_identifier": null,
+          "sectors": [],
+          "applicability": "EAA",
+          "legal_basis": "Products and Services Accessibility Law; report category concerns accessibility requirements. The summary does not classify every planned insurance service as EAA-covered.",
+          "action_type": "Accessibility supervision",
+          "procedural_stage": "unknown",
+          "stage_detail": "Completed checks reported for 2025; infringement and penalty outcomes not established.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-06",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2025-12-31",
+            "period": "2025",
+            "units": "checks",
+            "counting_basis": "40 in the accessibility-requirements category; not a count of breaches, fines, businesses or remediation.",
+            "overlap_note": "Do not add this subset to the report-wide 1,211 checks."
+          },
+          "uncertainty": "No case-level outcomes or exhaustive national enforcement totals established.",
+          "next_check": "Later official outcomes needed for any breach or penalty claim.",
+          "source_refs": [
+            "source-efbb3e6b282cf2d618e8770f"
+          ]
+        },
+        {
+          "id": "latvia-ptac-2026-accessibility-priorities",
+          "kind": "monitoring_activity",
+          "text": "Its 2026 priorities include accessibility checks of selected consumer products and websites.",
+          "authority_or_court": "Consumer Rights Protection Centre (PTAC)",
+          "case_identifier": null,
+          "sectors": [],
+          "applicability": "EAA",
+          "legal_basis": "Products and Services Accessibility Law; report category concerns accessibility requirements. The summary does not classify every planned insurance service as EAA-covered.",
+          "action_type": "Accessibility supervision",
+          "procedural_stage": "announced_monitoring",
+          "stage_detail": "Planned 2026 supervision, not completed activity.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-06",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "No case-level outcomes or exhaustive national enforcement totals established.",
+          "next_check": "Later official outcomes needed for any breach or penalty claim.",
+          "source_refs": [
+            "source-21a2238a82cab6e25e9ac758"
+          ]
+        }
+      ],
       "questions": [
         {
           "priority": "Follow-up",
@@ -1077,6 +1196,55 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "latvia-public-reporting-enforcement-20261206",
+      "country": "Latvia",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-194f581c1052cb0bf0614a35",
+        "source-4880e69afb21258b4dcc5ea5",
+        "source-21a2238a82cab6e25e9ac758",
+        "source-efbb3e6b282cf2d618e8770f"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "proposed",
+          "reason": "User requested publication of general NEPLP public reporting route.",
+          "next_action": "Review PR #112.",
+          "pr_number": 112
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "proposed",
+          "reason": "User requested concise PTAC check count and planned supervision.",
+          "next_action": "Review PR #112.",
+          "pr_number": 112
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No statutory sanction change.",
+          "next_action": "None.",
+          "pr_number": 112
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No standards adoption change.",
+          "next_action": "None.",
+          "pr_number": 112
         }
       ]
     }
