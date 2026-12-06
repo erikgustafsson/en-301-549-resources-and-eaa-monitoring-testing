@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr114-115-2026-12-06T23:04:19.272Z-bgx9ekja",
-    "expires_at": "2026-12-06T23:34:19.272Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -8041,7 +8038,120 @@
       "actual_state": "open_draft",
       "outcome": "ignored_process_only_infrastructure",
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
+    },
+    {
+      "delivery_id": "001e0506-f1c9-11f1-98b1-92277fe7b1c0",
+      "event": "pull_request.closed",
+      "pull_request": 114,
+      "head_sha": "fef4867dcf36283346f711c560efb1d8cc8c0380",
+      "merge_commit_sha": "25e062f8acea8a11dd961bbd4bd579868d42a921",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "ignored_documentation_only",
+      "note": "Confirmed actual merged state and one-file diff: only .github/agents/review.md process instructions changed. No country evidence, research record, public claim or cross-page handoff. Main routing instructions and ledger remain available; no research/public edits or messages."
+    },
+    {
+      "delivery_id": "22e2d44a-f1c9-11f1-9620-a1e4af45da02",
+      "event": "pull_request.opened",
+      "pull_request": 115,
+      "head_sha": "1d91d90c502885e0405c58bfb37d70d35fd22e22",
+      "merge_commit_sha": "0488eac92086abe69950f4677695063158b957ea",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "merged_spain_monitoring_handoff_present",
+      "evidence_fingerprints": [
+        "source-9621e9ac7932c3fa2fac0884|Spain|EAA authorities and reporting by country.md|interim-general-complaint-procedure"
+      ],
+      "note": "Read final PR/head, five changed files, current main Spain record, canonical/generated routing events, monitoring row, other registered pages and open PR heads. Direct official reads confirm UTAC's EAA remit, forthcoming dedicated procedure, interim referral to general disability instructions, signature requirement and State/autonomous-community territorial limits. Existing correspondence/mailbox/language claims preserved. General form is not described as EAA-specific or universal; no submission tested. Enforcement, sanctions and adoption remain research_only/not_applicable. Main equals reviewed merged handoff; no new actionable suggestion."
+    },
+    {
+      "delivery_id": "621bca36-f1c9-11f1-8a71-9e064e77201b",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 115,
+      "head_sha": "1d91d90c502885e0405c58bfb37d70d35fd22e22",
+      "merge_commit_sha": "0488eac92086abe69950f4677695063158b957ea",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_spain_handoff_assessment",
+      "evidence_fingerprints": [
+        "source-9621e9ac7932c3fa2fac0884|Spain|EAA authorities and reporting by country.md|interim-general-complaint-procedure"
+      ],
+      "note": "Same final head and merged content as the opened-event assessment. Actual state advanced to merged before review completed. No missing cross-page handoff or new blocker."
+    },
+    {
+      "delivery_id": "69d7d2ec-f1c9-11f1-98b7-0b972b5c7252",
+      "event": "pull_request.closed",
+      "pull_request": 115,
+      "head_sha": "1d91d90c502885e0405c58bfb37d70d35fd22e22",
+      "merge_commit_sha": "0488eac92086abe69950f4677695063158b957ea",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_spain_handoff_assessment",
+      "evidence_fingerprints": [
+        "source-9621e9ac7932c3fa2fac0884|Spain|EAA authorities and reporting by country.md|interim-general-complaint-procedure"
+      ],
+      "note": "Confirmed merged main contains the reviewed Spain claim, research evidence and per-page routing. No open PR remains for Spain and no additional destination change is supported."
+    },
+    {
+      "delivery_id": "6d158e54-f1c9-11f1-94fe-de94e022f09c",
+      "event": "pull_request.synchronize",
+      "pull_request": 113,
+      "head_sha": "bf3298117e9e20cf2ffa16422cdf709eb21ecc07",
+      "merge_commit_sha": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "merged_netherlands_monitoring_handoffs_present",
+      "evidence_fingerprints": [
+        "source-429c9ae78b2f90cf79f7049d|Netherlands|EAA authorities and reporting by country.md|ilt-public-digital-accessibility-reporting",
+        "source-80c8dd31258d3694454777e7|Netherlands|EAA authorities and reporting by country.md|cvdm-company-noncompliance-exception-notification"
+      ],
+      "note": "Read final PR/head, five changed files, current main Netherlands record, canonical/generated routing events and monitoring row. Official ILT page confirms report-to-carrier-first plus optional ILT reporting and digital-accessibility identification. Official CvdM guidance confirms audiovisual/e-book scope, disproportionate-burden notification and a dedicated company notification endpoint; exact non-compliance, burden and fundamental-alteration choices rely on the record's dated ordinary-browser observation because the automated reader cannot open the form. No data entered/submission/approval claimed. Existing correspondence preserved; ILT company reporting stays Unknown. Enforcement/sanctions/adoption remain research_only/not_applicable. Main equals final merged handoff; no new actionable suggestion."
+    },
+    {
+      "delivery_id": "821401be-f1c9-11f1-8db6-ea091820e006",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 113,
+      "head_sha": "bf3298117e9e20cf2ffa16422cdf709eb21ecc07",
+      "merge_commit_sha": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_netherlands_handoff_assessment",
+      "evidence_fingerprints": [
+        "source-429c9ae78b2f90cf79f7049d|Netherlands|EAA authorities and reporting by country.md|ilt-public-digital-accessibility-reporting",
+        "source-80c8dd31258d3694454777e7|Netherlands|EAA authorities and reporting by country.md|cvdm-company-noncompliance-exception-notification"
+      ],
+      "note": "Same final head and merged content as synchronized-event assessment; no additional cross-page evidence or blocker."
+    },
+    {
+      "delivery_id": "9e8fbeaa-f1c9-11f1-9107-df2d8409d1b2",
+      "event": "pull_request.synchronize",
+      "pull_request": 113,
+      "head_sha": "bf3298117e9e20cf2ffa16422cdf709eb21ecc07",
+      "merge_commit_sha": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_netherlands_handoff_assessment",
+      "evidence_fingerprints": [
+        "source-429c9ae78b2f90cf79f7049d|Netherlands|EAA authorities and reporting by country.md|ilt-public-digital-accessibility-reporting",
+        "source-80c8dd31258d3694454777e7|Netherlands|EAA authorities and reporting by country.md|cvdm-company-noncompliance-exception-notification"
+      ],
+      "note": "Same final head and dispositions; no additional handoff or action."
+    },
+    {
+      "delivery_id": "bd841aea-f1c9-11f1-8a09-b5b52c127d60",
+      "event": "pull_request.closed",
+      "pull_request": 113,
+      "head_sha": "bf3298117e9e20cf2ffa16422cdf709eb21ecc07",
+      "merge_commit_sha": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+      "checked_on": "2026-12-06T23:08:30.000Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_netherlands_handoff_assessment",
+      "evidence_fingerprints": [
+        "source-429c9ae78b2f90cf79f7049d|Netherlands|EAA authorities and reporting by country.md|ilt-public-digital-accessibility-reporting",
+        "source-80c8dd31258d3694454777e7|Netherlands|EAA authorities and reporting by country.md|cvdm-company-noncompliance-exception-notification"
+      ],
+      "note": "Confirmed reviewed Netherlands head is merged to main, relevant record/row/routing are present, and no PRs remain open. No new actionable suggestion."
     }
   ],
-  "updated_at": "2026-12-06T23:04:19.272Z"
+  "updated_at": "2026-12-06T23:08:30.000Z"
 }
