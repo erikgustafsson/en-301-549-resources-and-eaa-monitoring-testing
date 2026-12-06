@@ -4786,6 +4786,49 @@
       ]
     },
     {
+      "id": "watcher-queued-presentation-20261206-portugal",
+      "country": "Portugal",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-56b6bc9cb811970b75095976"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "proposed",
+          "reason": "Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-6-2026-09-27-634",
       "country": "Qatar",
       "destinations": [

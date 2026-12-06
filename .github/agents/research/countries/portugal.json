@@ -487,6 +487,13 @@
       "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
+    },
+    "source-56b6bc9cb811970b75095976": {
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-206867079",
+      "accessed_on": "2026-12-06",
+      "source_type": "legislation",
+      "section": "Articles 2(3)(e) and corrected 28(1)(e-f)",
+      "evidence": "Banco de Portugal is allocated i, iii, iv and v: specified credit agreements, payments, payment-account services, electronic money. Investment and ancillary services under ii belong to CMVM. Consolidation reader displayed 22 November 2026 date, last amendment 2 February 2023; rectification item 3 corroborates."
     }
   },
   "domains": {
@@ -791,6 +798,18 @@
             "source-7b47fc49963313aaa1e4fc99",
             "source-4ac4015f174590d38a628808"
           ]
+        },
+        {
+          "id": "monitoring-56014c6971c3e03f2c1bef98",
+          "field": "authority",
+          "assertion": "Banco de Portugal is allocated i, iii, iv and v: specified credit agreements, payments, payment-account services, electronic money. Investment and ancillary services under ii belong to CMVM. Consolidation reader displayed 22 November 2026 date, last amendment 2 February 2023; rectification item 3 corroborates.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-56b6bc9cb811970b75095976"
+          ],
+          "scope": "Banco de Portugal; banking",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/portugal-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed."
         }
       ],
       "questions": [
@@ -806,7 +825,8 @@
         "Historical discovery lead: Unread discovery lead, 2026-10-30: https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Garantir+a+Acessibilidade+em+Materiais+Impressos.docx/e6933797-94df-4038-b228-57cf2383c761 — linked from the official IDiPD EAA hub, but destination not visited and contents/publication date not verified. Owner: future authorised researcher; read within the next bounded pass before drawing any claim. Recheck 2026-11-02: downloaded and paragraph/table text read. Document layout/images were not comprehensively reviewed; source fingerprint and narrow findings are recorded in .github/agents/research/intakes/pr95-recheck-2026-11-02.json.",
         "Historical discovery lead: Unread discovery lead, 2026-10-30: https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Realizar+Testes+de+Acessibilidade+em+Aplica%C3%A7%C3%B5es+M%C3%B3veis.docx/237cfc68-bad6-45a3-886b-a3ba84f08e04 — linked from the official IDiPD EAA hub, but destination not visited and contents/publication date not verified. Owner: future authorised researcher; read within the next bounded pass before drawing any claim. Recheck 2026-11-02: downloaded and paragraph/table text read. Document layout/images were not comprehensively reviewed; source fingerprint and narrow findings are recorded in .github/agents/research/intakes/pr95-recheck-2026-11-02.json.",
         "Follow-up 2026-11-02: Correct the existing public Portugal banking remit in a separate country draft: remove investment/ancillary services from Banco de Portugal, add payment-account-associated services, retain CMVM investment/ancillary remit, and cite the consolidated law/2023 rectification. This is a pre-existing public error, not a new 2026 law. Owner: next authorised Portugal researcher; resolution requires exact-wording isolated Portuguese source-fidelity review and targeted checks. No Portugal public edit is included in PR #95.",
-        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-portugal): Bounded Friday discovery complete with the previously accepted ASAE access exception; current ASAE content remains unknown and scheduled retry is retained. Azores IRAE and Madeira ARAE official remit pages now read, including express ASAE-equivalent powers with exceptions. Older page dates and Madeira news freshness are disclosed; no new EAA intake or case counts inferred. IDiPD hub read. Earlier strategy/report/guide checks remain historical completed work. Agency-specific company/exemption destinations, reporting languages and current regional consolidation remain knowledge questions; existing correspondence unchanged."
+        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-portugal): Bounded Friday discovery complete with the previously accepted ASAE access exception; current ASAE content remains unknown and scheduled retry is retained. Azores IRAE and Madeira ARAE official remit pages now read, including express ASAE-equivalent powers with exceptions. Older page dates and Madeira news freshness are disclosed; no new EAA intake or case counts inferred. IDiPD hub read. Earlier strategy/report/guide checks remain historical completed work. Agency-specific company/exemption destinations, reporting languages and current regional consolidation remain knowledge questions; existing correspondence unchanged.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-portugal): Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -1231,6 +1251,49 @@
           "disposition": "not_applicable",
           "reason": "No independently verified new EN edition/adoption finding.",
           "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-portugal",
+      "country": "Portugal",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-56b6bc9cb811970b75095976"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "proposed",
+          "reason": "Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
