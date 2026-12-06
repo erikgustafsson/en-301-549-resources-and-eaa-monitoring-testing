@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr111-open-2026-12-06T18:13:30.074Z-mzjitw2c",
-    "expires_at": "2026-12-06T18:43:30.074Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3155,6 +3152,51 @@
         "croatia|monitoring|hakom-2026-brochure|general-guidance-research-only"
       ],
       "note": "Duplicate merged delivery for the same final PR #110 head and evidence fingerprints. Main record/index equality and unchanged monitoring, enforcement, sanctions and adoption pages confirmed in the combined assessment; no new actionable handoff."
+    },
+    {
+      "delivery_id": "a4903394-f1a0-11f1-9c00-21620516df82",
+      "event": "pull_request.opened",
+      "pull_request": 111,
+      "head_sha": "545d5e3d326c63f5a85188192a2fb32c6a72d50d",
+      "checked_on": "2026-12-06T18:14:59.623Z",
+      "actual_state": "open_draft",
+      "outcome": "new_actionable_france_monitoring_and_enforcement_handoffs",
+      "suggestion_ids": [
+        "france-arcom-ebook-20261206|monitoring|ebook-reporting-routes",
+        "france-dgccrf-20260625|enforcement|rail-and-three-investigations"
+      ],
+      "evidence_fingerprints": [
+        "france|monitoring|https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre|replace-ebook-reporting-unknown-with-scoped-arcom-routes",
+        "france|enforcement|https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/accessibilite-un-apres-lentree-en-vigueur-de-la-directive-europeenne-bilan-de-laction-de-la-dgccrf|add-2025-2026-rail-and-january-2026-investigations"
+      ],
+      "covered_by": [
+        {
+          "country": "France",
+          "target_page": "EAA authorities and reporting by country.md",
+          "proposed_change": "Replace the E-books public/company reporting Unknown with scoped Arcom public-report, operator non-conformity and exemption routes.",
+          "research_record": ".github/agents/research/countries/france.json",
+          "source_ref": "source-a86968349ae9708fcb968090",
+          "open_research_pr": 111,
+          "publication_pr": null
+        },
+        {
+          "country": "France",
+          "target_page": "EAA enforcement tracking.md",
+          "proposed_change": "Add dated DGCCRF rail investigation and three January 2026 investigations, distinguishing completed/started activity from the planned 2026 total.",
+          "research_record": ".github/agents/research/countries/france.json",
+          "source_ref": "source-3f5116c85eef770c5276e0a4",
+          "open_research_pr": 111,
+          "publication_pr": null
+        },
+        {
+          "country": "France",
+          "target_page": "EAA e-books.md",
+          "proposed_change": "Route reusable Arcom e-book evidence after the existing future-page registry/canonical-record follow-up is resolved.",
+          "existing_suggestion_id": "pr90-ebook-page|future-page|registry-record-routing",
+          "open_research_pr": 111
+        }
+      ],
+      "note": "PR #111 is the only open PR and already preserves seven new official-source records plus exact canonical deliveries. Existing evidence/correspondence is unchanged and all four currently routed public pages are byte-identical to main. Two verified facts remain absent from public destinations: Arcom expressly accepts public e-book/reading-software accessibility reports by email, alert form or post, operator non-conformity by the same email, reading-software exemption declarations by email, and e-book publisher exemptions through restricted campaigns; languages and authenticated portal usability remain unverified. DGCCRF's 25 June 2026 report documents a rail investigation covering 38 establishments from April 2025 to March 2026 and three investigations launched in January 2026; the approximately 100 establishments for 2026 is planned, not completed. No sanctions/adoption change supported. The existing PR #90 e-book-page registry suggestion is referenced, not duplicated. No repository content, PR, comment, message or form changed."
     }
   ],
   "suggestions": [
@@ -7569,5 +7611,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T18:13:30.074Z"
+  "updated_at": "2026-12-06T18:14:59.623Z"
 }
