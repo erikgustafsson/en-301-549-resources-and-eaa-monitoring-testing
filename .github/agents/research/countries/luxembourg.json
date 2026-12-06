@@ -441,7 +441,8 @@
         "Research completed 24 September 2026 within the ten-minute budget. No form submitted and no email sent.",
         "Research intake 30 September 2026: In its reply of 25 September 2026, OSAPS said it was still in the testing phase, had been able to resolve all issues, and had not needed to issue warnings or raise issues as yet. Canonical official-correspondence evidence: source-3cc093ad7e6114680d1233c1. Claim stored under enforcement because the monitoring source schema supports only public URLs. No authority, route or statement change established.",
         "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-luxembourg. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
-        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-luxembourg): Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change."
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-luxembourg): Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-luxembourg): Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -834,6 +835,47 @@
           "disposition": "not_applicable",
           "reason": "No supported adoption or statutory-maximum change from this pass.",
           "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-luxembourg",
+      "country": "Luxembourg",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
