@@ -4223,6 +4223,52 @@
       ]
     },
     {
+      "id": "watcher-wednesday-finish-20261206-netherlands",
+      "country": "Netherlands",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-a6c6ae76330da11a43dc8836",
+        "source-ad2a398c81642763c3e2bf21",
+        "source-7a6d0281461ef6d4b75c67d5",
+        "source-56a28ada631644e3b5548aa3",
+        "source-30ae06c90f15f461b94d5fdc"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-new-zealand-2026-09-27",
       "destinations": [
         {
