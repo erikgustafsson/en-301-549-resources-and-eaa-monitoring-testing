@@ -1858,6 +1858,96 @@
       "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review."
     },
     {
+      "id": "watcher-friday-discovery-20261206-denmark",
+      "country": "Denmark",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-b41d20243ff8f03636651a78",
+        "source-f9803a6c09f52aa7101fa96e",
+        "source-20dd79847211439f46e4e84e",
+        "source-75883a3bad1a24e939bf55a7",
+        "source-b36406a3ba3056792e12e4e8"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-denmark",
+      "country": "Denmark",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-1692fb64029e699fe28922cb"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "proposed",
+          "reason": "Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-5-2026-09-27-egypt",
       "country": "Egypt",
       "destinations": [
