@@ -332,25 +332,25 @@
       "section": "4.5, 5.1–5.3, 6.1; guidance updated 2026-11-23",
       "evidence": "Section 4.5 distinguishes the normal Virk exemption declaration from an optional bulk spreadsheet with documentation for more than 20 products or services. Section 5 separately addresses non-compliance notification. No submission or acceptance tested."
     },
-    "source-054ff3eba720debedae33ebf": {
+    "source-b41d20243ff8f03636651a78": {
       "url": "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Sections 4.5, 5.1, 5.3 and 6",
       "evidence": "Guidance updated 23 November 2026 confirms immediate company notification, no later than 14 days after discovery, to mo@erst.dk for its remit. Optional bulk exemption reporting for more than 20 products/services is already represented by merged PR #105; not a new finding. Authority delegation is distinguished from original statutory responsibility.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-1c51c0e170aa80daf67023c8": {
+    "source-f9803a6c09f52aa7101fa96e": {
       "url": "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Scope, information and exemptions",
       "evidence": "Consumer electronic-communications providers must assess and document claimed exceptions, retain documentation for at least five years and send information to the relevant control authority. The examined section does not designate a purpose-specific filing endpoint; footer email is not relabelled as statutory intake.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
@@ -365,25 +365,25 @@
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-19b2541d95e068db3c2958b1": {
+    "source-75883a3bad1a24e939bf55a7": {
       "url": "https://produkter.dk/anmeldelser",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Accessibility-product scope and anonymity",
       "evidence": "Public reporting introduction expressly includes accessibility of routers/modems, Smart TVs/TV boxes, consumer computers/phones and e-readers, with market-placement date qualification. Anonymous reporting offered by omitting identifying details. This is not a company exemption form.",
       "method": "ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-9cfc7ce6abae004708b1ba7d": {
+    "source-b36406a3ba3056792e12e4e8": {
       "url": "https://produkter.dk/anmeldelser/1",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "First reporting step",
       "evidence": "Product-name and category fields and five-step navigation rendered without sign-in. No data entered or submitted; later-step requirements, accepted languages and delivery not tested.",
       "method": "ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     }
@@ -1223,11 +1223,11 @@
       "recorded_on": "2026-12-06",
       "status": "research_only",
       "source_refs": [
-        "source-054ff3eba720debedae33ebf",
-        "source-1c51c0e170aa80daf67023c8",
+        "source-b41d20243ff8f03636651a78",
+        "source-f9803a6c09f52aa7101fa96e",
         "source-20dd79847211439f46e4e84e",
-        "source-19b2541d95e068db3c2958b1",
-        "source-9cfc7ce6abae004708b1ba7d"
+        "source-75883a3bad1a24e939bf55a7",
+        "source-b36406a3ba3056792e12e4e8"
       ],
       "destinations": [
         {
