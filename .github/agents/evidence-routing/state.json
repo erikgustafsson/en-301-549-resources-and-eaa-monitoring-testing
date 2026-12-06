@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr112-sync-2026-12-06T20:50:15.855Z-yk4hlbx0",
-    "expires_at": "2026-12-06T21:20:15.855Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3278,6 +3275,52 @@
         }
       ],
       "note": "PR #112 is the only open PR and preserves ten new official-source observations plus an exact generated delivery; prior evidence/correspondence is unchanged and all four public pages equal main. The research draft explicitly defers publication. PTAC's 2025 report states a 2026 plan to supervise accessibility compliance for smartphones, computers, tablets, routers, e-readers and e-commerce/insurance websites; this is planned activity, not completed enforcement. NEPLP's current page lists named size-based exemptions and SIA 4.vara under disproportionate burden, but does not establish the filing destination, languages or underlying decision dates. No sanctions/adoption update supported. No repository content, PR, comment, message or form changed."
+    },
+    {
+      "delivery_id": "8b6aa488-f1b6-11f1-85c7-5d98c87ef5a2",
+      "event": "pull_request.synchronize",
+      "pull_request": 112,
+      "head_sha": "e5085ea5ff96929894e3788ae233e5b3bee26f55",
+      "checked_on": "2026-12-06T20:52:11.105Z",
+      "actual_state": "open_draft",
+      "outcome": "new_actionable_latvia_completed_monitoring_count_handoff",
+      "suggestion_ids": [
+        "latvia-ptac-2026-plan|enforcement|planned-accessibility-supervision",
+        "latvia-neplp-exemptions-20261119|monitoring|published-exemption-status-not-route",
+        "latvia-ptac-2025-40-checks|enforcement|completed-monitoring-count"
+      ],
+      "evidence_fingerprints": [
+        "latvia|enforcement|https://www.ptac.gov.lv/lv/media/6596/download?attachment=|add-2026-planned-accessibility-supervision-not-completed-controls",
+        "latvia|monitoring|https://www.neplp.lv/lv/pakalpojumu-pieklustamiba|record-published-exemptions-with-route-unknown",
+        "latvia|enforcement|https://www.ptac.gov.lv/lv/media/6596/download?attachment=|add-2025-completed-40-accessibility-checks-not-infringements-or-fines"
+      ],
+      "covered_by": [
+        {
+          "country": "Latvia",
+          "target_page": "EAA enforcement tracking.md",
+          "proposed_change": "Add a Latvia PTAC completed-activity entry: PTAC's 2025 public report chart records 40 checks in the category for ensuring accessibility requirements.",
+          "research_record": ".github/agents/research/countries/latvia.json",
+          "source_ref": "source-3f47b0fec394c1b58a7b62e9",
+          "open_research_pr": 112,
+          "publication_pr": null,
+          "limitations": "Completed checks only; not 40 infringements, fines or completed remediations. The report's overall 1,211 checks cover multiple fields and must not be attributed to EAA. Combine with the separately recorded 2026 planned-supervision handoff after research review."
+        },
+        {
+          "country": "Latvia",
+          "target_page": "EAA authorities and reporting by country.md",
+          "proposed_change": "Retain the existing published-exemption-status suggestion; keep the exemption filing channel Unknown.",
+          "research_record": ".github/agents/research/countries/latvia.json",
+          "source_refs": [
+            "source-c90e58d1c8368de28a819166",
+            "source-11230f027d1082387e460613",
+            "source-8808d711eace94932ebf158b"
+          ],
+          "open_research_pr": 112,
+          "publication_pr": null,
+          "limitations": "NEPLP Annex 2 and guidance require submission to NEPLP by 1 June but do not state a delivery destination. Generic written violation-report instructions are not expressly an exemption-application route and must not be promoted as one."
+        }
+      ],
+      "note": "Synchronized PR #112 adds visually checked PTAC report-chart and NEPLP form/guidance evidence to the Latvia research record and exact generated routing index. All four public pages remain byte-identical to main and no open publication PR covers the new completed-checks fact. The 40 figure is a count of accessibility-requirement checks, not infringements, fines or remediations; the overall 1,211 multi-field total is not an EAA count. The generic NEPLP violation-report route remains research-only and the exemption filing channel remains Unknown. Prior 2026 planned-supervision and published-exemption suggestions remain pending without duplication. No sanctions or adoption change is supported. No research/public page, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -7692,5 +7735,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T20:50:15.855Z"
+  "updated_at": "2026-12-06T20:52:11.105Z"
 }
