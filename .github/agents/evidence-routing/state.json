@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing108sync-1796567237126",
-    "acquired_at": "2026-12-06T14:27:17.126Z",
-    "expires_at": "2026-12-06T14:57:17.126Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2765,6 +2761,20 @@
         "source-e40dd0672b706f1b5ca752a3|Italy|monitoring|adopted-2026-procedure-reference"
       ],
       "note": "Read main routing instructions, main/head five country records, full PR diff and six-file list, main/head ledger, four registered public pages and open PRs (only108). Canonical new deliveries match index. Directly read AgID regulation arts1,3,5,8,10 and Gazette notice. Ireland PDF reader failed: URL is not accessible via this tool; repository download provenance retained, not independently reconfirmed. Portugal unchanged-byte download and article summaries assessed from research records, not independently repeated. Research-only limits preserved. Existing Portugal public-bank correction/enforcement suggestions and Denmark2.2 gap remain pending; no repeat alert. PR108 covers Sweden/Denmark metadata cleanup, not merged resolution. No content edits, new PR, source messages or submissions. Own lease released."
+    },
+    {
+      "delivery_id": "102ae542-f181-11f1-8c4c-882ad838cf72",
+      "event": "pull_request.synchronize",
+      "pull_request": 108,
+      "head_sha": "398829b02e9dd2648a193e7c2fc25f3bbad852d1",
+      "checked_on": "2026-12-06T14:27:54.774Z",
+      "actual_state": "open_draft",
+      "outcome": "new_portugal_exclusion_evidence_routed_no_new_actionable_suggestion",
+      "suggestion_ids": [
+        "pr108|ireland-italy-portugal|canonical-deliveries|pr-reference",
+        "source-e40dd0672b706f1b5ca752a3|Italy|monitoring|adopted-2026-procedure-reference"
+      ],
+      "note": "Compared actual updated head to previously reviewed head; five domain records unchanged. Portugal adds three CMVM source objects and removes duplicate source refs. Summaries explicitly concern investment/intermediary/auditor/AML matters with no established EAA attribution, and linked decision PDFs remain unread. Canonical Portugal delivery and generated index match; no public claim or EAA totals promoted. Read current main routing README/ledger/public pages and open PR search (only108). Prior public-reference and pr108 metadata suggestions unchanged and not repeated. Source access is repository-reported Chrome observation, not independently repeated here. No new country research, content edits, PRs or messages. Own lease released."
     }
   ],
   "suggestions": [
@@ -7111,7 +7121,21 @@
         "source-e40dd0672b706f1b5ca752a3|Italy|monitoring|adopted-2026-procedure-reference"
       ],
       "note": "Read main routing instructions, main/head five country records, full PR diff and six-file list, main/head ledger, four registered public pages and open PRs (only108). Canonical new deliveries match index. Directly read AgID regulation arts1,3,5,8,10 and Gazette notice. Ireland PDF reader failed: URL is not accessible via this tool; repository download provenance retained, not independently reconfirmed. Portugal unchanged-byte download and article summaries assessed from research records, not independently repeated. Research-only limits preserved. Existing Portugal public-bank correction/enforcement suggestions and Denmark2.2 gap remain pending; no repeat alert. PR108 covers Sweden/Denmark metadata cleanup, not merged resolution. No content edits, new PR, source messages or submissions. Own lease released."
+    },
+    {
+      "delivery_id": "102ae542-f181-11f1-8c4c-882ad838cf72",
+      "event": "pull_request.synchronize",
+      "pull_request": 108,
+      "head_sha": "398829b02e9dd2648a193e7c2fc25f3bbad852d1",
+      "checked_on": "2026-12-06T14:27:54.774Z",
+      "actual_state": "open_draft",
+      "outcome": "new_portugal_exclusion_evidence_routed_no_new_actionable_suggestion",
+      "suggestion_ids": [
+        "pr108|ireland-italy-portugal|canonical-deliveries|pr-reference",
+        "source-e40dd0672b706f1b5ca752a3|Italy|monitoring|adopted-2026-procedure-reference"
+      ],
+      "note": "Compared actual updated head to previously reviewed head; five domain records unchanged. Portugal adds three CMVM source objects and removes duplicate source refs. Summaries explicitly concern investment/intermediary/auditor/AML matters with no established EAA attribution, and linked decision PDFs remain unread. Canonical Portugal delivery and generated index match; no public claim or EAA totals promoted. Read current main routing README/ledger/public pages and open PR search (only108). Prior public-reference and pr108 metadata suggestions unchanged and not repeated. Source access is repository-reported Chrome observation, not independently repeated here. No new country research, content edits, PRs or messages. Own lease released."
     }
   ],
-  "updated_at": "2026-12-06T14:24:09.939Z"
+  "updated_at": "2026-12-06T14:27:54.774Z"
 }
