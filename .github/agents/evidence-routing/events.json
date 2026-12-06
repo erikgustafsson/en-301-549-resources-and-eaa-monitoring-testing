@@ -2463,6 +2463,47 @@
       ]
     },
     {
+      "id": "watcher-hungary-nmhh-plan-unread-20261206",
+      "country": "Hungary",
+      "source_refs": [
+        "source-211f22d0361d4e4692b43ea9"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Unverified discovery lead 2026-12-06: Read NMHH 2026 supervisory plan section HÁF4/2026 and establish its exact EAA scope, covered providers and whether any later report establishes completed work. Search result only; do not promote a plan into completed supervision or publish a new route/statement claim. Queued behind Croatia draft110.",
+          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Unverified discovery lead 2026-12-06: Read NMHH 2026 supervisory plan section HÁF4/2026 and establish its exact EAA scope, covered providers and whether any later report establishes completed work. Search result only; do not promote a plan into completed supervision or publish a new route/statement claim. Queued behind Croatia draft110.",
+          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-iceland-2026-09-27",
       "destinations": [
         {
