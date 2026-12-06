@@ -5143,6 +5143,53 @@
       ]
     },
     {
+      "id": "watcher-thursday-discovery-20261206-slovenia",
+      "country": "Slovenia",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-be1adc92765c8b8c3f4454d3",
+        "source-3ccc28e5c3447b8fdc510836",
+        "source-c71eaa0eca786e9823b52f86",
+        "source-5c70014c4cd4767cd1c74e9e",
+        "source-fe8b7ba35a089c994c28b1e4"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "research_only",
+          "reason": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/slovenia.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-8-2026-09-27-724",
       "country": "Spain",
       "destinations": [
