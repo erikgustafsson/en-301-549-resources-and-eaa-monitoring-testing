@@ -6465,6 +6465,12 @@
       "final_url": "https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/",
       "outcome": "content_retrieved",
       "title": "Snart blir vi Digitaliseringsmyndigheten – så kontaktar du oss efter årsskiftet"
+    },
+    {
+      "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
+      "language": "fr",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
     }
   ]
 }
