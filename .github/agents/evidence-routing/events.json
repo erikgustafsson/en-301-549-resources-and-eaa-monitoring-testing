@@ -3713,6 +3713,51 @@
       ]
     },
     {
+      "id": "watcher-wednesday-finish-20261206-latvia",
+      "country": "Latvia",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-c90e58d1c8368de28a819166",
+        "source-11230f027d1082387e460613",
+        "source-8808d711eace94932ebf158b",
+        "source-3f47b0fec394c1b58a7b62e9"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-8-2026-09-27-438",
       "country": "Liechtenstein",
       "destinations": [
