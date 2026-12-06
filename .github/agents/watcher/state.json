@@ -7612,7 +7612,10 @@
     "pending": 0,
     "attempted_this_run": 5
   },
-  "lease": null,
+  "lease": {
+    "owner": "eu27-config-20261206-1796573583330-x7frnyg2ptf",
+    "expires_at": "2026-12-06T16:58:03.330Z"
+  },
   "updated_at": "2026-12-06T15:32:52Z",
   "source_mapping": {
     "Denmark": {
