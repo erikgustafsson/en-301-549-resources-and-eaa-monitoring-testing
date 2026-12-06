@@ -293,69 +293,69 @@
       "section": "As-made S.I. 636/2023, regulations 4 and 14; PDF pages 14 and 23–24",
       "evidence": "Official PDF downloaded successfully (HTTP 200, 359135 bytes) and relevant pages text-read. Regulation 4(2) allocates service compliance authorities by sector. Regulation 14(2) requires service accessibility information publicly in writing and oral format, accessible to persons with disabilities; 14(4)(b) requires immediate notification to the competent national authorities when a service is non-compliant. This as-made instrument is not a consolidated-current-law check and identifies no new operational filing endpoint."
     },
-    "source-409dcb7d9a34cda9813e12e8": {
+    "source-dabd58c68bec2fb895a74b8e": {
       "url": "https://www.cnam.ie/industry-and-professionals/broadcasting-on-demand-digital/accessibility-of-audiovisual-media-services/industry-obligations/",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Exemptions and contact immediately following the assessment instructions",
       "evidence": "Ordinary Chrome resolves the obfuscated Exemptions contact: visible usersupport@cnam.ie and matching mailto. Economic operators believing an exemption applies are invited to engage proactively and provide assessments. Verified in the section, not inferred from footer; this does not establish approval or a company non-compliance route.",
       "method": "reader plus ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-ab1d4b4265386563f03a4e74": {
+    "source-98686e50c2fd9439d90293b8": {
       "url": "https://www.nationaltransport.ie/about-us/european-accessibility-act-for-public-transport-in-ireland/",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Company non-compliance and EAA contact",
       "evidence": "Page directs a non-compliant service provider to inform NTA immediately with details and corrective measures; EAA contact is euaccessibility@nationaltransport.ie. Public complaint/exemption purpose is not inferred. Unrelated inaccurate legal/terminal-life shorthand on the page is not reused.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-85b70cd55a2786ca8ef66e76": {
+    "source-47b915984d954079d0cace24": {
       "url": "https://www.centralbank.ie/consumer-hub/european-accessibility-act",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Banking supervision and complaint referral",
       "evidence": "Consumer-banking supervision and public information/terms duties read; linked complaint instructions followed. No explicit company/exemption intake established.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-382803977b0a4e3ad3151940": {
+    "source-ff1a42f90fd687edb02873f9": {
       "url": "https://www.centralbank.ie/contact-us/complaints-against-a-financial-service-provider",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "European Accessibility Act",
       "evidence": "Existing public route confirmed: enquiries@centralbank.ie, subject EAA alleged non-compliance; firm-first/FSPO advice and encouragement to report systemic issues distinguished. Already in country evidence; no new alert or company-route inference.",
       "method": "official-page reader",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-83afcfc66b25402bdddf348f": {
+    "source-4d972bc437648bbf406cb10d": {
       "url": "https://www.iaa.ie/consumer-protection/airline-digital-accessibility/accessibility-query-form",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Public EAA concern form and embedded first step",
       "evidence": "Form loads after cookie consent in local Chrome. Embedded Airline Accessibility Query & Complaint Form shows contact fields and request-nature selector without sign-in. Resolves older missing-controls question. No data entered, no submission, no company/exemption or accepted-language inference.",
       "method": "ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     },
-    "source-d3a3581ead543634254a0faa": {
+    "source-68d805d202c417ecfd57e9e2": {
       "url": "https://www.ccpc.ie/business/news/",
       "accessed_on": "2026-12-06",
       "source_type": "official_regulator",
       "section": "Redirect and current news listing",
       "evidence": "Reader redirects to https://www.ccpc.ie/news-and-media/news but omits entries; ordinary Chrome renders ten entries dated 19 November–3 December 2026. Visible items concern toys, consumer remedies, competition, financial education and consumer-protection commitments; none identified as an EAA enforcement finding. Earlier price/cancellation alerts remain excluded.",
       "method": "reader plus ordinary local Chrome",
-      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
     }
@@ -1389,12 +1389,12 @@
       "recorded_on": "2026-12-06",
       "status": "research_only",
       "source_refs": [
-        "source-409dcb7d9a34cda9813e12e8",
-        "source-ab1d4b4265386563f03a4e74",
-        "source-85b70cd55a2786ca8ef66e76",
-        "source-382803977b0a4e3ad3151940",
-        "source-83afcfc66b25402bdddf348f",
-        "source-d3a3581ead543634254a0faa"
+        "source-dabd58c68bec2fb895a74b8e",
+        "source-98686e50c2fd9439d90293b8",
+        "source-47b915984d954079d0cace24",
+        "source-ff1a42f90fd687edb02873f9",
+        "source-4d972bc437648bbf406cb10d",
+        "source-68d805d202c417ecfd57e9e2"
       ],
       "destinations": [
         {
