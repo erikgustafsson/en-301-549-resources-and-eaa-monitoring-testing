@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing107-1796564022685",
-    "acquired_at": "2026-12-06T13:33:42.685Z",
-    "expires_at": "2026-12-06T14:03:42.685Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2693,6 +2689,16 @@
         "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
       ],
       "note": "Confirmed actual merged state, changed filenames, unchanged main routing README, ledger, canonical Sweden record and all four relevant public pages against the post-merge review completed moments earlier. Only open PR105 head unchanged. No new handoff or blocker; metadata-only follow-up already recorded/notified, not repeated. No new source verification or country research. Own lease released."
+    },
+    {
+      "delivery_id": "8d988514-f179-11f1-96da-a682c59bf5dd",
+      "event": "pull_request.opened",
+      "pull_request": 107,
+      "head_sha": "1113c2b498e7cb293c30fbd4c288729c58c49d9a",
+      "checked_on": "2026-12-06T13:34:03.632Z",
+      "actual_state": "open_draft",
+      "outcome": "ignored_documentation_only",
+      "note": "Read actual PR metadata and full diff; changed-file listing confirms only .github/agents/review.md. Changes concern PR description structure and process, not country evidence or public claims. Read main routing README and ledger. No country research or cross-page source verification warranted. No research/public edits, PRs or messages; own lease released."
     }
   ],
   "suggestions": [
@@ -6930,7 +6936,17 @@
         "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
       ],
       "note": "Confirmed actual merged state, changed filenames, unchanged main routing README, ledger, canonical Sweden record and all four relevant public pages against the post-merge review completed moments earlier. Only open PR105 head unchanged. No new handoff or blocker; metadata-only follow-up already recorded/notified, not repeated. No new source verification or country research. Own lease released."
+    },
+    {
+      "delivery_id": "8d988514-f179-11f1-96da-a682c59bf5dd",
+      "event": "pull_request.opened",
+      "pull_request": 107,
+      "head_sha": "1113c2b498e7cb293c30fbd4c288729c58c49d9a",
+      "checked_on": "2026-12-06T13:34:03.632Z",
+      "actual_state": "open_draft",
+      "outcome": "ignored_documentation_only",
+      "note": "Read actual PR metadata and full diff; changed-file listing confirms only .github/agents/review.md. Changes concern PR description structure and process, not country evidence or public claims. Read main routing README and ledger. No country research or cross-page source verification warranted. No research/public edits, PRs or messages; own lease released."
     }
   ],
-  "updated_at": "2026-12-06T13:22:12.010Z"
+  "updated_at": "2026-12-06T13:34:03.632Z"
 }
