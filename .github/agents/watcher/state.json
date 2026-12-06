@@ -7245,7 +7245,7 @@
     },
     "latest_review_report": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
     "sample_review": {
-      "status": "awaiting_maintainer",
+      "status": "reviewed_with_followups",
       "prepared_on": "2026-12-04",
       "report_path": ".github/agents/watcher/reviews/2026-12-04-discovery-and-sample.md",
       "sample_size": 5,
@@ -7256,10 +7256,43 @@
         "Italy",
         "Portugal"
       ],
-      "reviewed_by": null,
-      "reviewed_on": null,
-      "omissions": null,
-      "selection": "Purposive official-page comparison outside emitted candidate list; not a statistical recall estimate."
+      "reviewed_by": "Erik Gustafsson (maintainer, chat review)",
+      "reviewed_on": "2026-12-06",
+      "omissions": [
+        {
+          "country": "Sweden",
+          "description": "Future general contacts require public-page addition; already identified and queued by follow-up, not a newly established detection miss."
+        }
+      ],
+      "selection": "Purposive official-page comparison outside emitted candidate list; not a statistical recall estimate.",
+      "verdicts": {
+        "Denmark": {
+          "verdict": "agree",
+          "omissions": "None identified by maintainer in reviewed scope."
+        },
+        "Sweden": {
+          "verdict": "addition_requested",
+          "finding": "New general email and website noted. Add with From January 2027. Announcement does not specify EAA-specific address or new forms.",
+          "followup": "Maintainer reports sending clarification email asking where to go and whether old contact addresses will remain intact; reply pending."
+        },
+        "Ireland": {
+          "verdict": "agree",
+          "finding": "Price-display and cancellation-rights matters are not EAA enforcement."
+        },
+        "Italy": {
+          "verdict": "scope_clarification",
+          "finding": "Declaration publication/update notice concerns public administration, not EAA; vigilance regulation article includes EAA.",
+          "urls": [
+            "https://www.agid.gov.it/it/notizie/dichiarazione-di-accessibilita-pubblicazione-o-aggiornamento-entro-il-23-settembre",
+            "https://www.agid.gov.it/it/notizie/accessibilita-pubblicato-il-nuovo-regolamento-agid-sulle-attivita-di-vigilanza"
+          ]
+        },
+        "Portugal": {
+          "verdict": "agree",
+          "omissions": "No EAA information found by maintainer in reviewed scope."
+        }
+      },
+      "limits": "Purposive five-page review, not proof of complete coverage or expansion approval. Italy classifications recorded from maintainer; direct reader retrieval failed in this turn. Monthly discovery remains partial."
     },
     "continuation_20261206": {
       "checks_performed_on": "2026-12-04",
@@ -7296,11 +7329,8 @@
     "pending": 0,
     "attempted_this_run": 12
   },
-  "lease": {
-    "owner": "maintainer-sample-20261206",
-    "expires_at": "2026-12-06T13:56:56.852Z"
-  },
-  "updated_at": "2026-12-06T12:22:02.381Z",
+  "lease": null,
+  "updated_at": "2026-12-06T13:13:17.834Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
