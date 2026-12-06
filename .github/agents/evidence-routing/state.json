@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing106sync-1796563130623",
-    "acquired_at": "2026-12-06T13:18:50.623Z",
-    "expires_at": "2026-12-06T13:48:50.623Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2640,6 +2636,45 @@
         }
       ],
       "note": "Read current main routing/shared instructions, ledger, all four changed files, main/head Sweden records and public monitoring row, enforcement/sanctions/adoption public pages, open105 head and current106. Directly read PTS2December announcement. January2027 general contacts and unverified future destination correctly distinguished from current EAA specialist filing routes. Outgoing clarification is maintainer-reported, reply pending. No evidence of new enforcement outcome, sanction or standard-adoption change; existing historical rows retained. Canonical delivery and generated index agree and cite106. Draft105 contains unchanged Sweden record; shared table/index overlap already disclosed, preserve both on integration. No new-country research, content edits, PRs, comments or source-app messages. Own lease released."
+    },
+    {
+      "delivery_id": "3d5237e6-f177-11f1-8562-7842d01e9196",
+      "event": "pull_request.synchronize",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:21:00.149Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_present_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
+      ],
+      "note": "Same previously reviewed head. Actual PR now merged. Re-read main country record, routing ledger and relevant public pages; canonical record, ledger and monitoring page equal reviewed head. No missing substantive handoff. Open draft105 head unchanged; shared additive files require preservation on integration. Proposed/draft-review metadata remains stale after merge. Prior source verification retained, no new-country research or public/content edits. Own lease released."
+    },
+    {
+      "delivery_id": "3ee96020-f177-11f1-9120-81a58a7de292",
+      "event": "pull_request.synchronize",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:21:00.149Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_present_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
+      ],
+      "note": "Same previously reviewed head. Actual PR now merged. Re-read main country record, routing ledger and relevant public pages; canonical record, ledger and monitoring page equal reviewed head. No missing substantive handoff. Open draft105 head unchanged; shared additive files require preservation on integration. Proposed/draft-review metadata remains stale after merge. Prior source verification retained, no new-country research or public/content edits. Own lease released."
+    },
+    {
+      "delivery_id": "a23daea6-f177-11f1-8b6c-e0604e6cbd44",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:21:00.149Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_present_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
+      ],
+      "note": "Same previously reviewed head. Actual PR now merged. Re-read main country record, routing ledger and relevant public pages; canonical record, ledger and monitoring page equal reviewed head. No missing substantive handoff. Open draft105 head unchanged; shared additive files require preservation on integration. Proposed/draft-review metadata remains stale after merge. Prior source verification retained, no new-country research or public/content edits. Own lease released."
     }
   ],
   "suggestions": [
@@ -4132,6 +4167,26 @@
       ],
       "proposed_change": "Add §2.2 as scoped evidence for the service-information claim; after isolated Danish wording review, append to Denmark's existing general-terms note that covered service providers publish accessibility information in written and oral form, and screen-reader-readable text alone is not oral publication according to the authority. Retain original Yes, delivery channels, source qualifiers. In this same draft add pr:105 references to covered destinations and regenerate events.json.",
       "limitations": "Authority guidance for covered services, not a dedicated webpage, compulsory audio file, accepted filing language, product obligation, fine or outcome."
+    },
+    {
+      "id": "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization",
+      "country": "Sweden",
+      "target": ".github/agents/research/countries/sweden.json deliveries and generated .github/agents/evidence-routing/events.json",
+      "status": "followup_required",
+      "created_on": "2026-12-06T13:21:00.149Z",
+      "source_pr": 106,
+      "covering_pr": null,
+      "evidence_fingerprints": [
+        "source-e4209eb88650f887cc08d003"
+      ],
+      "proposed_change": "Include sweden-pts-dmy-contacts-20261202 in a metadata-only follow-up PR: set overall status and monitoring destination disposition to already_present; replace draft-review next actions with merged-delivery notes. Preserve pr:106, the outstanding specialist-channel clarification and not_applicable enforcement/sanctions/adoption dispositions. Regenerate events.json from canonical records.",
+      "missing_record_handoff": "None substantive: current main country record, ledger and public monitoring page equal reviewed PR106 head.",
+      "source_urls": [
+        "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/106",
+        "https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/"
+      ],
+      "limitations": "Metadata only. General contacts effective January2027 do not replace EAA filing routes. Future destination content and specialist-channel continuity remain unverified. No new enforcement, sanction or standards claim.",
+      "notification_status": "new actionable suggestion in originating ChatGPT response"
     }
   ],
   "processed_deliveries": [
@@ -6804,7 +6859,46 @@
         }
       ],
       "note": "Read current main routing/shared instructions, ledger, all four changed files, main/head Sweden records and public monitoring row, enforcement/sanctions/adoption public pages, open105 head and current106. Directly read PTS2December announcement. January2027 general contacts and unverified future destination correctly distinguished from current EAA specialist filing routes. Outgoing clarification is maintainer-reported, reply pending. No evidence of new enforcement outcome, sanction or standard-adoption change; existing historical rows retained. Canonical delivery and generated index agree and cite106. Draft105 contains unchanged Sweden record; shared table/index overlap already disclosed, preserve both on integration. No new-country research, content edits, PRs, comments or source-app messages. Own lease released."
+    },
+    {
+      "delivery_id": "3d5237e6-f177-11f1-8562-7842d01e9196",
+      "event": "pull_request.synchronize",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:21:00.149Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_present_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
+      ],
+      "note": "Same previously reviewed head. Actual PR now merged. Re-read main country record, routing ledger and relevant public pages; canonical record, ledger and monitoring page equal reviewed head. No missing substantive handoff. Open draft105 head unchanged; shared additive files require preservation on integration. Proposed/draft-review metadata remains stale after merge. Prior source verification retained, no new-country research or public/content edits. Own lease released."
+    },
+    {
+      "delivery_id": "3ee96020-f177-11f1-9120-81a58a7de292",
+      "event": "pull_request.synchronize",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:21:00.149Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_present_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
+      ],
+      "note": "Same previously reviewed head. Actual PR now merged. Re-read main country record, routing ledger and relevant public pages; canonical record, ledger and monitoring page equal reviewed head. No missing substantive handoff. Open draft105 head unchanged; shared additive files require preservation on integration. Proposed/draft-review metadata remains stale after merge. Prior source verification retained, no new-country research or public/content edits. Own lease released."
+    },
+    {
+      "delivery_id": "a23daea6-f177-11f1-8b6c-e0604e6cbd44",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:21:00.149Z",
+      "actual_state": "merged",
+      "outcome": "substantive_handoffs_present_post_merge_metadata_followup",
+      "suggestion_ids": [
+        "source-e4209eb88650f887cc08d003|Sweden|canonical-delivery|post-merge-status-normalization"
+      ],
+      "note": "Same previously reviewed head. Actual PR now merged. Re-read main country record, routing ledger and relevant public pages; canonical record, ledger and monitoring page equal reviewed head. No missing substantive handoff. Open draft105 head unchanged; shared additive files require preservation on integration. Proposed/draft-review metadata remains stale after merge. Prior source verification retained, no new-country research or public/content edits. Own lease released."
     }
   ],
-  "updated_at": "2026-12-06T13:18:01.280Z"
+  "updated_at": "2026-12-06T13:21:00.149Z"
 }
