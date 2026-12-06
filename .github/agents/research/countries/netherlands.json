@@ -393,6 +393,61 @@
       "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
       "access_result": "research_only",
       "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten"
+    },
+    "source-a6c6ae76330da11a43dc8836": {
+      "url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Reporting instructions",
+      "evidence": "ILT directs travellers to report first to the carrier and also permits reporting to ILT, describing digital accessibility under the report field. This establishes a public-report purpose; it does not establish company self-notification or exemption acceptance.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-ad2a398c81642763c3e2bf21": {
+      "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/wie-is-verantwoordelijk-voor-toegankelijke-producten",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Market-operator responsibilities",
+      "evidence": "Official guidance explains manufacturer/importer/distributor duties and corrective measures. It does not supply a purpose-specific company non-compliance or exemption destination.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-7a6d0281461ef6d4b75c67d5": {
+      "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/meldpunt-voor-consumenten",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Consumer report form",
+      "evidence": "Form explicitly addresses consumers and includes anonymous reporting, product type, brand, location/experience and attachments. It is not evidence that businesses should use it for statutory self-notifications.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-56a28ada631644e3b5548aa3": {
+      "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Service selection, notification purpose, non-compliance and disproportionate-burden steps",
+      "evidence": "Local browser confirms e-book/audiovisual service choices and explicit non-compliance, disproportionate-burden and fundamental-alteration report choices. Inspected non-compliance fields (affected service, problem, corrective action, expected correction date, impact, alternatives) and burden assessment declaration. This establishes company/exemption notification purpose, not approval of an exemption. Contact/summary steps require substantive data; none supplied and no submission or delivery success claimed.",
+      "method": "local browser interactive preview",
+      "origin_freshness": "Direct local-browser inspection on 2026-12-06.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-30ae06c90f15f461b94d5fdc": {
+      "url": "https://e-loket.ilent.nl/formulier/nl-NL/BasicEnvironment/OverigeOnderwerpen.aspx",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Official restart link and loaded report form",
+      "evidence": "The session-bound deep link initially showed missing session. Following the supplied restart link loaded the general report and embedded form: contact details, required email/subject/report, attachments. This is a working entry alternative, not a site outage. ILT digital-accessibility guidance links it for public reports; company self-notification or exemption acceptance remains unestablished. No data entered or submitted.",
+      "method": "local browser",
+      "origin_freshness": "Direct local-browser inspection on 2026-12-06.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -782,7 +837,8 @@
         "Follow-up: Netherlands / language and authentication — confirm whether non-Dutch reports are accepted at routes other than ACM (ACM confirmed English company reports on 3 December 2025); AFM requires an organisation portal account and ACM forms require JavaScript; owner: contributor or agency; resolved by official guidance or correspondence.",
         "Follow-up: Netherlands / ACM official correspondence — statement-publication, full monitoring scope, monitoring status, warnings, information access, WCAG 2.2 and dark-mode questions sent on 11 December 2025 and reminded on 24 September 2026 remain unanswered. Owner: contributor; resolved on explicit ACM reply. Public ACM website currently independently supports a statement-page claim for its own supervised services.",
         "Follow-up: Emerce 17 November 2026 attributes favourable treatment of self-reporting to ACM. Official guidance corroborates reporting and remediation-plan requirements, but does not establish immunity from sanctions. Confirm the original webinar passage before adding the reported supervisory preference; preserve existing reporting routes. See netherlands-emerce-2026-11-19 intake.",
-        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-netherlands. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-netherlands. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-netherlands): Company-form purpose and substantive steps inspected: CvdM supports non-compliance, disproportionate burden and fundamental alteration. Non-compliance and burden fields read without entering personal/substantive data or submitting. ILT missing-session deep link recovered through its supplied restart entry; contact/report form loaded. ILT/RDI company/exemption acceptance remains unestablished after targeted checks; their public forms are not repurposed."
       ]
     },
     "sanctions": {
@@ -839,7 +895,8 @@
         "All Monitoring agencies research, 25 September 2026: Re-read primary 24 March 2026 publication already mapped. No new dated outcome established by this search. Existing tests/contact plans retained; do not turn risk of enforcement into imposed sanctions.",
         "deque-webinar-2026-09-17, slide 7: re-read ACM source-3c5a146d8f2181c11f560c18; existing nl-acm-tests-20260324 and nl-acm-followup-20260324 already cover supported findings. Secondary NOS lead source-496a670f422a49c44fb5027d gives a June retest plan. Retest completion, individual outcomes and imposed fines remain unverified. Seek a later dated ACM publication; do not infer results from elapsed time.",
         "Emerce intake 19 November 2026: later follow-up details are retained as secondary-source leads, not verified outcomes. See .github/agents/research/intakes/netherlands-emerce-2026-11-19.json. The new account does not supersede the dated March claims or establish imposed penalties, full remediation, or a national absence of enforcement.",
-        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-netherlands. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-netherlands. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "Company-form purpose and substantive steps inspected: CvdM supports non-compliance, disproportionate burden and fundamental alteration. Non-compliance and burden fields read without entering personal/substantive data or submitting. ILT missing-session deep link recovered through its supplied restart entry; contact/report form loaded. ILT/RDI company/exemption acceptance remains unestablished after targeted checks; their public forms are not repurposed."
       ],
       "public_entry_ids": [
         "netherlands-1"
@@ -1221,6 +1278,52 @@
         "source-51302c8abe4b822ae8c7457c",
         "source-f2718b93399621f1819d36c6",
         "source-712b8abecd110f4def60c006"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-finish-20261206-netherlands",
+      "country": "Netherlands",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-a6c6ae76330da11a43dc8836",
+        "source-ad2a398c81642763c3e2bf21",
+        "source-7a6d0281461ef6d4b75c67d5",
+        "source-56a28ada631644e3b5548aa3",
+        "source-30ae06c90f15f461b94d5fdc"
       ],
       "destinations": [
         {
