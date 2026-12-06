@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr116-122-2026-12-06T23:19:00.000Z-q7m4p2rx",
-    "expires_at": "2026-12-06T23:49:00.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3629,6 +3626,198 @@
       "outcome": "superseded_by_merge_documentation_only",
       "suggestion_ids": [],
       "note": "Actual PR #114 is already merged. Its only changed file is .github/agents/review.md; the change strengthens maintainer-review instructions and introduces no research record, evidence event, factual claim or public-page handoff. The merged process instruction does not complete or replace content PR #113. No country/public-source review was warranted, and no repository content, PR, comment, message or form was changed by this safety pass."
+    },
+    {
+      "delivery_id": "1b0dbf62-f1cb-11f1-8050-4179b786a00b",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 116,
+      "head_sha": "5b7365640815d09e1c82331ba31817dc7dcf9344",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_actionable_france_research_handoff_unresolved",
+      "suggestion_ids": [
+        "arcom-accessibilite-du-livre-20261206|France|enforcement-sanctions-research|record-powers-process-and-conditional-fine"
+      ],
+      "evidence_fingerprints": [
+        "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre|France|.github/agents/research/countries/france.json+events.json|record-general-powers-and-conditional-fifth-class-fine"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #116 merged its supported Arcom monitoring routes. The official Arcom page also states complaint/own-initiative control, document requests, corrective-action steps, possible court referral, and conditional fifth-class exposure up to €7,500. Those exact enforcement/sanctions research facts and dispositions remain absent after merge. Existing public sanctions wording already contains the ceiling, and powers are not actions, so no new public enforcement or sanctions wording is proposed."
+    },
+    {
+      "delivery_id": "1e546bda-f1cb-11f1-96e6-ce7e479d2c93",
+      "event": "pull_request.merged",
+      "pull_request": 116,
+      "head_sha": "5b7365640815d09e1c82331ba31817dc7dcf9344",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "merged_monitoring_handoff_present_france_research_handoff_still_missing",
+      "suggestion_ids": [
+        "arcom-accessibilite-du-livre-20261206|France|enforcement-sanctions-research|record-powers-process-and-conditional-fine"
+      ],
+      "evidence_fingerprints": [
+        "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre|France|.github/agents/research/countries/france.json+events.json|record-general-powers-and-conditional-fifth-class-fine"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #116 merged its supported Arcom monitoring routes. The official Arcom page also states complaint/own-initiative control, document requests, corrective-action steps, possible court referral, and conditional fifth-class exposure up to €7,500. Those exact enforcement/sanctions research facts and dispositions remain absent after merge. Existing public sanctions wording already contains the ceiling, and powers are not actions, so no new public enforcement or sanctions wording is proposed."
+    },
+    {
+      "delivery_id": "d184b8be-f1ca-11f1-98fa-56ac52c91fbc",
+      "event": "pull_request.opened",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_lithuania_handoff_present",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "660940cc-f1cb-11f1-9ed7-7dd498f0d7e6",
+      "event": "pull_request.synchronize",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_lithuania_handoff_present",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "872c2a26-f1cb-11f1-83d4-c8690e49ebcd",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_lithuania_handoff_present",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "8ac32b58-f1cb-11f1-8e43-2299f1c85fce",
+      "event": "pull_request.merged",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "merged_lithuania_handoff_present_no_new_actionable_handoff",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "d6557cd4-f1ca-11f1-8bfe-930c96f11545",
+      "event": "pull_request.opened",
+      "pull_request": 118,
+      "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_ready",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Denmark reporting-route evidence is covered. Current head preserves the merged France event but omits three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "780f4352-f1cb-11f1-915b-5ac46df0dc9a",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 118,
+      "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_ready",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Denmark reporting-route evidence is covered. Current head preserves the merged France event but omits three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "9d695e80-f1cb-11f1-87e0-428303af31a9",
+      "event": "pull_request.synchronize",
+      "pull_request": 118,
+      "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_ready",
+      "outcome": "current_head_country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Denmark reporting-route evidence is covered. Current head preserves the merged France event but omits three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "e3f475de-f1ca-11f1-9fda-26e4672b2a6a",
+      "event": "pull_request.opened",
+      "pull_request": 119,
+      "head_sha": "3be3912959ca8d9bd29e1c03f4af3b403ea93fcf",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "country_handoffs_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Sweden monitoring/date handoffs are covered and proposal/adoption distinctions are explicit. Current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "e9351062-f1ca-11f1-9c93-018d8c226bc0",
+      "event": "pull_request.opened",
+      "pull_request": 120,
+      "head_sha": "6bde3312834ae028f679f13391e4cbc4d20305b0",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Ireland's CnaM contact is qualified as exemption engagement, not approval or a company non-compliance route. Current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "ee1e7f00-f1ca-11f1-9918-970ea27027f7",
+      "event": "pull_request.opened",
+      "pull_request": 121,
+      "head_sha": "8183d36130f61fad5af7827359cb0b1476a46ce1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Portugal's corrected Article 28 allocation is covered and adds no filing route. Current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "fd810bca-f1ca-11f1-81e4-329a7a876ecc",
+      "event": "pull_request.opened",
+      "pull_request": 122,
+      "head_sha": "f0b6f5312d9b2ef8b790724e4fb8097ba03b3af2",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "research_handoffs_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #122 records research-only findings and explicit per-page dispositions without public-page changes. Its current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
     }
   ],
   "suggestions": [
@@ -5181,6 +5370,42 @@
       "proposed_change": "Prepare a scoped Italy monitoring follow-up PR: add the adopted determination84/2026 regulation as a current procedural reference in Additional information, distinguish its EAA service scope from Law4/2004 and state one service provider per EAA complaint. Retain existing authenticated public platform and unknown company intake/languages. Identify older material as historical only after checking its precise identity. In PR108 update the monitoring delivery next_action to retain this concrete public follow-up, keeping supporting research_only evidence pending exact Italian source-fidelity review.",
       "missing_record_handoff": "Substantive research exists in PR108; missing proposed public-reference update and concrete delivery next step. Public row currently links March guidance and older Law4/2004 supervision material only.",
       "limitations": "Regulation and Gazette directly read. Art10 uses AgID site publication as effective-date trigger; no exact commencement date independently fixed here. Adopted powers/procedure are not an actual case or imposed fine; no transfer of separate Law4/2004 percentage penalty to EAA. No authenticated intake observed. Exact public wording requires isolated Italian review and targeted checks."
+    },
+    {
+      "id": "arcom-accessibilite-du-livre-20261206|France|enforcement-sanctions-research|record-powers-process-and-conditional-fine",
+      "country": "France",
+      "target": ".github/agents/research/countries/france.json and generated .github/agents/evidence-routing/events.json",
+      "status": "followup_required_after_merge",
+      "source_pr": 116,
+      "covering_pr": null,
+      "created_on": "2026-12-06T23:22:00.000Z",
+      "updated_on": "2026-12-06T23:22:00.000Z",
+      "proposed_change": "Prepare a focused France research/routing follow-up on current main. Add the official Arcom FAQ evidence that Arcom may control on complaint or own initiative, request documents, seek corrective action and refer an unsatisfactory case to court; separately record conditional fifth-class exposure up to €7,500. Mark these as powers/process and conditional statutory exposure, not an enforcement action or imposed fine. Regenerate events.json with explicit enforcement and sanctions research-only dispositions. Do not change the public enforcement page; do not duplicate the public sanctions ceiling already present.",
+      "source_urls": [
+        "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre"
+      ],
+      "evidence_fingerprints": [
+        "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre|France|.github/agents/research/countries/france.json+events.json|record-general-powers-and-conditional-fifth-class-fine"
+      ],
+      "missing_record_handoff": "PR116 merged monitoring routes but did not capture the same source's exact enforcement powers/process and conditional sanction facts in the France research record and canonical/generated dispositions.",
+      "limitations": "General powers are not evidence of an actual investigation, infringement, remediation or court referral. The €7,500 amount is conditional fifth-class exposure, not an imposed fine. No new public enforcement/sanctions wording is supported.",
+      "notification_status": "new actionable follow-up after PR116 merge"
+    },
+    {
+      "id": "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main",
+      "country": "Denmark, Sweden, Ireland, Portugal and multi-country research closeout",
+      "target": "Open PRs #118-#122 shared .github/agents/evidence-routing/events.json integration",
+      "status": "open_prs_blocked_pending_rebase",
+      "covering_pr": null,
+      "created_on": "2026-12-06T23:22:00.000Z",
+      "updated_on": "2026-12-06T23:22:00.000Z",
+      "proposed_change": "Before merging, rebase each still-open PR on current main and regenerate events.json from canonical country deliveries. PR118 must preserve the three Lithuania events merged in PR117. PR119-PR122 must preserve the France event merged in PR116 plus the three Lithuania events merged in PR117. Keep each PR's own new events additive; do not hand-edit away concurrent deliveries.",
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "missing_record_handoff": "No country evidence is missing from the open branches themselves; the blocker is loss of already-merged shared routing entries if stale generated ledgers are merged unchanged.",
+      "limitations": "This is integration/deduplication safety, not a new factual public claim. Recheck actual heads because later synchronizations may resolve individual PRs.",
+      "notification_status": "new actionable integration blocker"
     }
   ],
   "processed_deliveries": [
@@ -8196,7 +8421,199 @@
         }
       ],
       "note": "Read actual open draft PR116, five changed files, main/head France record and routing ledger, all registered public pages, official Arcom source, state and all open PR heads. Monitoring wording is supported and scoped to e-books/reading software; publisher portal remains restricted and no submission is claimed. The same official page also states that Arcom checks on complaint and own initiative, can request documents, seeks corrective measures, and may refer an unsatisfactory case to court, with conditional fifth-class exposure up to €7,500. PR116 does not record those exact powers/process and conditional-sanction facts in France enforcement/sanctions research; its generic research_only dispositions are insufficiently specific. Existing public sanctions row already contains the fifth-class ceiling, and powers are not actions, so no new public enforcement/sanctions wording is supported. Amend open PR116 research record and canonical/generated dispositions; do not open a duplicate PR. Open PRs117-122 do not cover France and must preserve shared additive events/table changes during integration. No research/public edits, comments, messages, forms or submissions."
+    },
+    {
+      "delivery_id": "1b0dbf62-f1cb-11f1-8050-4179b786a00b",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 116,
+      "head_sha": "5b7365640815d09e1c82331ba31817dc7dcf9344",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_actionable_france_research_handoff_unresolved",
+      "suggestion_ids": [
+        "arcom-accessibilite-du-livre-20261206|France|enforcement-sanctions-research|record-powers-process-and-conditional-fine"
+      ],
+      "evidence_fingerprints": [
+        "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre|France|.github/agents/research/countries/france.json+events.json|record-general-powers-and-conditional-fifth-class-fine"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #116 merged its supported Arcom monitoring routes. The official Arcom page also states complaint/own-initiative control, document requests, corrective-action steps, possible court referral, and conditional fifth-class exposure up to €7,500. Those exact enforcement/sanctions research facts and dispositions remain absent after merge. Existing public sanctions wording already contains the ceiling, and powers are not actions, so no new public enforcement or sanctions wording is proposed."
+    },
+    {
+      "delivery_id": "1e546bda-f1cb-11f1-96e6-ce7e479d2c93",
+      "event": "pull_request.merged",
+      "pull_request": 116,
+      "head_sha": "5b7365640815d09e1c82331ba31817dc7dcf9344",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "merged_monitoring_handoff_present_france_research_handoff_still_missing",
+      "suggestion_ids": [
+        "arcom-accessibilite-du-livre-20261206|France|enforcement-sanctions-research|record-powers-process-and-conditional-fine"
+      ],
+      "evidence_fingerprints": [
+        "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre|France|.github/agents/research/countries/france.json+events.json|record-general-powers-and-conditional-fifth-class-fine"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #116 merged its supported Arcom monitoring routes. The official Arcom page also states complaint/own-initiative control, document requests, corrective-action steps, possible court referral, and conditional fifth-class exposure up to €7,500. Those exact enforcement/sanctions research facts and dispositions remain absent after merge. Existing public sanctions wording already contains the ceiling, and powers are not actions, so no new public enforcement or sanctions wording is proposed."
+    },
+    {
+      "delivery_id": "d184b8be-f1ca-11f1-98fa-56ac52c91fbc",
+      "event": "pull_request.opened",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_lithuania_handoff_present",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "660940cc-f1cb-11f1-9ed7-7dd498f0d7e6",
+      "event": "pull_request.synchronize",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_lithuania_handoff_present",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "872c2a26-f1cb-11f1-83d4-c8690e49ebcd",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_lithuania_handoff_present",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "8ac32b58-f1cb-11f1-8e43-2299f1c85fce",
+      "event": "pull_request.merged",
+      "pull_request": 117,
+      "head_sha": "9ea3b7cb7b9d7dfeea5b1a318333d89aacbb31d1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "merged",
+      "outcome": "merged_lithuania_handoff_present_no_new_actionable_handoff",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #117 merged the supported official e-TAR link and preserved RRT research limitations; no new public reporting route, language claim, enforcement outcome or sanction was inferred."
+    },
+    {
+      "delivery_id": "d6557cd4-f1ca-11f1-8bfe-930c96f11545",
+      "event": "pull_request.opened",
+      "pull_request": 118,
+      "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_ready",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Denmark reporting-route evidence is covered. Current head preserves the merged France event but omits three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "780f4352-f1cb-11f1-915b-5ac46df0dc9a",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 118,
+      "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_ready",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Denmark reporting-route evidence is covered. Current head preserves the merged France event but omits three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "9d695e80-f1cb-11f1-87e0-428303af31a9",
+      "event": "pull_request.synchronize",
+      "pull_request": 118,
+      "head_sha": "407a1977fb827b7e13c44778283a3f68278cdc5e",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_ready",
+      "outcome": "current_head_country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Denmark reporting-route evidence is covered. Current head preserves the merged France event but omits three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "e3f475de-f1ca-11f1-9fda-26e4672b2a6a",
+      "event": "pull_request.opened",
+      "pull_request": 119,
+      "head_sha": "3be3912959ca8d9bd29e1c03f4af3b403ea93fcf",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "country_handoffs_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Sweden monitoring/date handoffs are covered and proposal/adoption distinctions are explicit. Current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "e9351062-f1ca-11f1-9c93-018d8c226bc0",
+      "event": "pull_request.opened",
+      "pull_request": 120,
+      "head_sha": "6bde3312834ae028f679f13391e4cbc4d20305b0",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Ireland's CnaM contact is qualified as exemption engagement, not approval or a company non-compliance route. Current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "ee1e7f00-f1ca-11f1-9918-970ea27027f7",
+      "event": "pull_request.opened",
+      "pull_request": 121,
+      "head_sha": "8183d36130f61fad5af7827359cb0b1476a46ce1",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "country_handoff_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. Portugal's corrected Article 28 allocation is covered and adds no filing route. Current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
+    },
+    {
+      "delivery_id": "fd810bca-f1ca-11f1-81e4-329a7a876ecc",
+      "event": "pull_request.opened",
+      "pull_request": 122,
+      "head_sha": "f0b6f5312d9b2ef8b790724e4fb8097ba03b3af2",
+      "checked_on": "2026-12-06T23:22:00.000Z",
+      "actual_state": "open_draft",
+      "outcome": "research_handoffs_covered_shared_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-118-122|events.json|preserve-france-and-lithuania-deliveries"
+      ],
+      "note": "Read actual current PR state, current main routing instructions and events index, changed country records, registered monitoring/enforcement/sanctions/adoption dispositions, official public evidence, and all open PR heads. No repository content, PR, comment, message or form was changed by this suggestion-only pass. PR #122 records research-only findings and explicit per-page dispositions without public-page changes. Its current head omits the merged France event and three Lithuania events now on main; rebase and regenerate canonical routing before merge."
     }
   ],
-  "updated_at": "2026-12-06T23:19:00.000Z"
+  "updated_at": "2026-12-06T23:22:00.000Z"
 }
