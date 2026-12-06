@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr109-ready-2026-12-06T17:56:23.754Z-kmyqy1fb",
-    "expires_at": "2026-12-06T18:26:23.754Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3099,6 +3096,17 @@
         }
       ],
       "note": "Duplicate synchronize delivery assessed against the same current PR head and evidence fingerprints; Actual PR #110 is still an open draft at current head 9d22081b7bc30807838573503f24a8fbfbf47347. Changed files are only Croatia canonical research and the generated routing index. Three official-source leads are preserved additively; canonical deliveries and index match for watcher-20261206-croatia-hakom-12769 and watcher-monday-closeout-20261206-croatia. Monitoring/enforcement remain research-only because exact filing destination/source-fidelity or an actual dated action is not established; sanctions/adoption support no new public claim. Monitoring, enforcement, sanctions and adoption public page blobs equal main. Open PR #109 is watcher infrastructure and does not cover content. No new actionable cross-page suggestion; no source research, public/research edits, PR/comment, or message."
+    },
+    {
+      "delivery_id": "3f9b3300-f19e-11f1-99a2-e22d09ce0c55",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 109,
+      "head_sha": "9ded10bb18481a162ec56e301f4cda6044e65939",
+      "merge_commit_sha": "6e4163cd2fe22e8a17323c6285913d3d2cfa1027",
+      "checked_on": "2026-12-06T17:56:49.775Z",
+      "actual_state": "merged",
+      "outcome": "ignored_process_only_infrastructure_duplicate",
+      "note": "Ready-for-review delivery assessed against actual current state: PR #109 is already merged. Its four changed files are confined to watcher README, rollout validation, inventory and schedule; the PR explicitly states no country facts or public pages changed and registrations are not fresh verification. This is the same process-only infrastructure scope already recorded for the opened event. Open PR #110 is the only country-content draft and is unaffected. No country research, source verification, public/research edits, handoff suggestion, comment, PR or message. Own lease released."
     }
   ],
   "suggestions": [
@@ -7513,5 +7521,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T17:56:23.754Z"
+  "updated_at": "2026-12-06T17:56:49.775Z"
 }
