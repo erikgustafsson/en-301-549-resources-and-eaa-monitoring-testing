@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr112-merge-2026-12-06T23:01:16.171Z-lf4a1yts",
-    "expires_at": "2026-12-06T23:31:16.171Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3526,6 +3523,97 @@
       "outcome": "ignored_documentation_only",
       "suggestion_ids": [],
       "note": "Actual PR #114 is open and draft. Its sole changed file is .github/agents/review.md; the diff tightens maintainer-review instructions for public-content PRs and changes no research record, canonical delivery, source evidence, factual claim or public page. Main routing README and events index were read. Open content PRs #112 and #113 remain distinct and are not completed or covered by this instruction-only change. No country research or public-source verification was warranted. No repository content, PR, comment, message or form was changed by this safety pass."
+    },
+    {
+      "pull_request": 112,
+      "head_sha": "d9d16aac90cacea1c72f5e2fef16056f84ccdc24",
+      "merge_commit_sha": "b5e4e52824e3c6d8a69b1c3f049205b343c8e834",
+      "checked_on": "2026-12-06T23:02:17.279Z",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_latvia_handoffs_present",
+      "suggestion_ids": [
+        "latvia-ptac-2026-plan|enforcement|planned-accessibility-supervision",
+        "latvia-neplp-exemptions-20261119|monitoring|published-exemption-status-not-route",
+        "latvia-ptac-2025-40-checks|enforcement|completed-monitoring-count"
+      ],
+      "resolved_or_disposed": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "result": "merged",
+          "change": "NEPLP general public reporting route added; company non-compliance/exemption route remains Unknown.",
+          "limitation": "Generic suspected-breach route only; no dedicated EAA form or reporting-language claim."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "result": "merged",
+          "change": "PTAC 40 accessibility-requirement checks for 2025 and planned 2026 supervision added.",
+          "limitation": "Checks are not breaches/fines/remediation; 2026 activity is planned."
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "result": "explicit_research_only_disposition",
+          "change": "Published NEPLP exemption listings retained in research rather than public wording.",
+          "limitation": "Listing does not establish the exemption filing route, accepted language or underlying decision dates."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "result": "not_applicable",
+          "limitation": "No statutory sanction change."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "result": "not_applicable",
+          "limitation": "No standards-adoption change."
+        }
+      ],
+      "delivery_id": "cbae5f28-f1c8-11f1-9041-6e314ca928e2",
+      "event": "pull_request.ready_for_review"
+    },
+    {
+      "pull_request": 112,
+      "head_sha": "d9d16aac90cacea1c72f5e2fef16056f84ccdc24",
+      "merge_commit_sha": "b5e4e52824e3c6d8a69b1c3f049205b343c8e834",
+      "checked_on": "2026-12-06T23:02:17.279Z",
+      "actual_state": "merged",
+      "outcome": "merged_latvia_handoffs_present_no_new_actionable_handoff",
+      "suggestion_ids": [
+        "latvia-ptac-2026-plan|enforcement|planned-accessibility-supervision",
+        "latvia-neplp-exemptions-20261119|monitoring|published-exemption-status-not-route",
+        "latvia-ptac-2025-40-checks|enforcement|completed-monitoring-count"
+      ],
+      "resolved_or_disposed": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "result": "merged",
+          "change": "NEPLP general public reporting route added; company non-compliance/exemption route remains Unknown.",
+          "limitation": "Generic suspected-breach route only; no dedicated EAA form or reporting-language claim."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "result": "merged",
+          "change": "PTAC 40 accessibility-requirement checks for 2025 and planned 2026 supervision added.",
+          "limitation": "Checks are not breaches/fines/remediation; 2026 activity is planned."
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "result": "explicit_research_only_disposition",
+          "change": "Published NEPLP exemption listings retained in research rather than public wording.",
+          "limitation": "Listing does not establish the exemption filing route, accepted language or underlying decision dates."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "result": "not_applicable",
+          "limitation": "No statutory sanction change."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "result": "not_applicable",
+          "limitation": "No standards-adoption change."
+        }
+      ],
+      "delivery_id": "cf5dd02c-f1c8-11f1-9cd2-ada9bbebd10b",
+      "event": "pull_request.merged",
+      "note": "Actual main contains the final Latvia research record, canonical/generated routing event, monitoring and enforcement public changes, public-map entry and completed review artifact. Existing correspondence is preserved. All previously notified Latvia candidates are either implemented on main or have an explicit reviewed research-only/not-applicable disposition. Open PR #113 (Netherlands content) and #114 (instructions only) remain based on the prior main; their shared-file integration must preserve merged Latvia additions, but neither duplicates or replaces them. No new source research, repository content, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -7940,5 +8028,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T23:01:16.171Z"
+  "updated_at": "2026-12-06T23:02:17.279Z"
 }
