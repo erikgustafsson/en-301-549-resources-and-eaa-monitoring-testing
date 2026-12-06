@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr118-121-2026-12-06T23:26:15.000Z-t7m3q9vx",
-    "expires_at": "2026-12-06T23:56:15.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3891,6 +3888,68 @@
       ],
       "note": "Current PR120 is rebased on PR122's merged main and its events index preserves every current-main event while adding only the Ireland discovery/presentation events. CnaM wording remains qualified as exemption engagement for audiovisual-access service providers, not approval or a company non-compliance route. No new blocker or missed cross-page handoff.",
       "checked_on": "2026-12-06T23:25:00.000Z"
+    },
+    {
+      "delivery_id": "21a9374c-f1cc-11f1-8179-c2fc05d7a2ea",
+      "event": "pull_request.synchronize",
+      "pull_request": 121,
+      "head_sha": "ff8ace432009380d2655fd9c877ecd88dc31552f",
+      "actual_state": "open_draft",
+      "outcome": "portugal_handoff_covered_new_denmark_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-119-121|events.json|preserve-merged-denmark-and-closeout-events"
+      ],
+      "note": "PR121 preserves the France, Lithuania and PR122 research-closeout events and adds only its Portugal events, but it was synchronized before PR118 merged and now omits the two Denmark events on current main. Portugal's Article28 scope correction remains covered and adds no filing route. Rebase/regenerate before merge; no content or messaging changes made.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
+    },
+    {
+      "delivery_id": "4c8a479e-f1cc-11f1-9edf-694ad8524049",
+      "event": "pull_request.merged",
+      "pull_request": 118,
+      "head_sha": "4d56c9777e7891da358dc70d1ad5d2a52783a9e2",
+      "actual_state": "merged",
+      "outcome": "merged_denmark_handoff_and_all_prior_events_preserved",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [
+        "products.dk/anmeldelser|Denmark|monitoring|public-product-route"
+      ],
+      "note": "Confirmed current main contains PR118's qualified Denmark public product-reporting route plus all prior France, Lithuania and PR122 research-closeout routing events. The route remains public-product reporting, not a company exemption channel. No missed cross-page handoff or new blocker.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
+    },
+    {
+      "delivery_id": "515368f0-f1cc-11f1-8248-5f0ca0d99b7a",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 119,
+      "head_sha": "3d4a65f0850d1e9a7c65b6078dafe6d760b68e49",
+      "actual_state": "open_ready",
+      "outcome": "sweden_handoffs_covered_shared_events_integration_blocker_remains",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-119-121|events.json|preserve-merged-denmark-and-closeout-events"
+      ],
+      "note": "PR119's Sweden transport and qualified e-book-date handoffs remain covered, with proposed legislation distinguished from adopted rules. Its unchanged head omits PR122's 32 research-closeout events and PR118's two Denmark events now on main. Rebase/regenerate before merge.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
+    },
+    {
+      "delivery_id": "54fc38a6-f1cc-11f1-895e-d694931ec123",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 120,
+      "head_sha": "19bb26c3034bc085c5e5abbabc88e482837d1171",
+      "actual_state": "open_ready",
+      "outcome": "ireland_handoff_covered_new_denmark_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-119-121|events.json|preserve-merged-denmark-and-closeout-events"
+      ],
+      "note": "PR120 preserves France, Lithuania and PR122 research-closeout events and keeps CnaM wording qualified as exemption engagement, not approval or a company non-compliance route. It predates PR118's merge and omits the two Denmark events now on main. Rebase/regenerate before merge.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
     }
   ],
   "suggestions": [
@@ -5466,20 +5525,20 @@
     },
     {
       "id": "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main",
-      "country": "Denmark and Sweden",
-      "target": "Open PRs #118 and #119 shared .github/agents/evidence-routing/events.json integration",
+      "country": "Sweden, Ireland and Portugal",
+      "target": "Open PRs #119-#121 shared .github/agents/evidence-routing/events.json integration",
       "status": "open_prs_blocked_pending_rebase",
       "covering_pr": null,
       "created_on": "2026-12-06T23:22:00.000Z",
-      "updated_on": "2026-12-06T23:25:00.000Z",
-      "proposed_change": "Before merging, rebase PR118 and PR119 on current main and regenerate events.json from canonical country deliveries so the 32 multi-country research-closeout events merged in PR122 are preserved. Keep the Denmark/Sweden events additive. PR120 and PR121 now preserve current main and no longer need this integration follow-up.",
+      "updated_on": "2026-12-06T23:27:00.000Z",
+      "proposed_change": "Before merging, rebase PR119-PR121 on current main and regenerate events.json from canonical deliveries. PR119 must preserve PR122's 32 research-closeout events and PR118's two Denmark events. PR120 and PR121 must preserve PR118's two Denmark events. Keep each country PR's own events additive.",
       "evidence_fingerprints": [
-        "current-main-events-20261206|open-prs-118-119|events.json|preserve-merged-closeout-events"
+        "current-main-events-20261206|open-prs-119-121|events.json|preserve-merged-denmark-and-closeout-events"
       ],
-      "missing_record_handoff": "No country evidence is missing. PR122 is merged, and PR120/PR121 preserve its events. The remaining blocker is loss of PR122's 32 routing entries if PR118 or PR119 is merged from its currently stale generated ledger.",
-      "limitations": "Integration/deduplication safety only; not a new public claim. Recheck PR118/PR119 after later synchronizations.",
+      "missing_record_handoff": "No country evidence is missing. PR118 merged successfully with all prior events preserved. The remaining blocker is loss of already-merged routing entries if PR119-PR121's current generated ledgers are merged unchanged.",
+      "limitations": "Integration/deduplication safety only; not a new public claim. Recheck each head after later synchronization.",
       "notification_status": "new actionable integration blocker",
-      "progress": "PR120 and PR121 rebased on merge c4cc745 and their event indexes match current main plus their own country events. PR118/PR119 still omit the 32 PR122 events."
+      "progress": "PR118 merged and current main preserves its Denmark events plus all earlier events. PR119 omits 34 current-main events; PR120 and PR121 each omit the two Denmark events."
     }
   ],
   "processed_deliveries": [
@@ -8757,7 +8816,69 @@
       ],
       "note": "Current PR120 is rebased on PR122's merged main and its events index preserves every current-main event while adding only the Ireland discovery/presentation events. CnaM wording remains qualified as exemption engagement for audiovisual-access service providers, not approval or a company non-compliance route. No new blocker or missed cross-page handoff.",
       "checked_on": "2026-12-06T23:25:00.000Z"
+    },
+    {
+      "delivery_id": "21a9374c-f1cc-11f1-8179-c2fc05d7a2ea",
+      "event": "pull_request.synchronize",
+      "pull_request": 121,
+      "head_sha": "ff8ace432009380d2655fd9c877ecd88dc31552f",
+      "actual_state": "open_draft",
+      "outcome": "portugal_handoff_covered_new_denmark_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-119-121|events.json|preserve-merged-denmark-and-closeout-events"
+      ],
+      "note": "PR121 preserves the France, Lithuania and PR122 research-closeout events and adds only its Portugal events, but it was synchronized before PR118 merged and now omits the two Denmark events on current main. Portugal's Article28 scope correction remains covered and adds no filing route. Rebase/regenerate before merge; no content or messaging changes made.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
+    },
+    {
+      "delivery_id": "4c8a479e-f1cc-11f1-9edf-694ad8524049",
+      "event": "pull_request.merged",
+      "pull_request": 118,
+      "head_sha": "4d56c9777e7891da358dc70d1ad5d2a52783a9e2",
+      "actual_state": "merged",
+      "outcome": "merged_denmark_handoff_and_all_prior_events_preserved",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [
+        "products.dk/anmeldelser|Denmark|monitoring|public-product-route"
+      ],
+      "note": "Confirmed current main contains PR118's qualified Denmark public product-reporting route plus all prior France, Lithuania and PR122 research-closeout routing events. The route remains public-product reporting, not a company exemption channel. No missed cross-page handoff or new blocker.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
+    },
+    {
+      "delivery_id": "515368f0-f1cc-11f1-8248-5f0ca0d99b7a",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 119,
+      "head_sha": "3d4a65f0850d1e9a7c65b6078dafe6d760b68e49",
+      "actual_state": "open_ready",
+      "outcome": "sweden_handoffs_covered_shared_events_integration_blocker_remains",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-119-121|events.json|preserve-merged-denmark-and-closeout-events"
+      ],
+      "note": "PR119's Sweden transport and qualified e-book-date handoffs remain covered, with proposed legislation distinguished from adopted rules. Its unchanged head omits PR122's 32 research-closeout events and PR118's two Denmark events now on main. Rebase/regenerate before merge.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
+    },
+    {
+      "delivery_id": "54fc38a6-f1cc-11f1-895e-d694931ec123",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 120,
+      "head_sha": "19bb26c3034bc085c5e5abbabc88e482837d1171",
+      "actual_state": "open_ready",
+      "outcome": "ireland_handoff_covered_new_denmark_events_integration_blocker",
+      "suggestion_ids": [
+        "open-pr-events-integration-20261206|Denmark-Sweden-Ireland-Portugal-bulk|events.json|preserve-current-main"
+      ],
+      "evidence_fingerprints": [
+        "current-main-events-20261206|open-prs-119-121|events.json|preserve-merged-denmark-and-closeout-events"
+      ],
+      "note": "PR120 preserves France, Lithuania and PR122 research-closeout events and keeps CnaM wording qualified as exemption engagement, not approval or a company non-compliance route. It predates PR118's merge and omits the two Denmark events now on main. Rebase/regenerate before merge.",
+      "checked_on": "2026-12-06T23:27:00.000Z"
     }
   ],
-  "updated_at": "2026-12-06T23:26:15.000Z"
+  "updated_at": "2026-12-06T23:27:00.000Z"
 }
