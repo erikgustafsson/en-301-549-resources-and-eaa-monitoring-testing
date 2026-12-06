@@ -11243,8 +11243,8 @@
     "attempted_this_run": 24
   },
   "lease": {
-    "owner": null,
-    "expires_at": null
+    "owner": "local-monday-closeout-20261206T1743Z",
+    "expires_at": "2026-12-06T18:28:00Z"
   },
   "updated_at": "2026-12-06T17:53:43Z",
   "source_mapping": {
@@ -19689,6 +19689,6 @@
     },
     "unselected_rotation_sources": "Remain on normal scheduled rotation; not restamped.",
     "publication": "Research-only additions; existing claims/correspondence preserved. PR110 stays draft; other country evidence queued.",
-    "elapsed_wall_minutes": 12
+    "elapsed_wall_minutes": 10.72
   }
 }
