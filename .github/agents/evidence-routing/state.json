@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr112-open-2026-12-06T20:18:46.687Z-76mpcffm",
-    "expires_at": "2026-12-06T20:48:46.687Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -3238,6 +3235,46 @@
         "france|enforcement|https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/accessibilite-un-apres-lentree-en-vigueur-de-la-directive-europeenne-bilan-de-laction-de-la-dgccrf|add-2025-2026-rail-and-january-2026-investigations"
       ],
       "note": "Explicit merge delivery confirms the same final PR #111 head already reconciled under ready_for_review. Main France record and generated index remain present, four public page hashes remain unchanged, and no open PR covers the two previously notified France publication suggestions. No new suggestion or blocker; no repeat notification. No research/content edits, PR, comment or message. Own lease released."
+    },
+    {
+      "delivery_id": "25bf584e-f1b2-11f1-9f6a-fb964bb16760",
+      "event": "pull_request.opened",
+      "pull_request": 112,
+      "head_sha": "d88bbe0126663c0f12b17dd175db93ee56bc5bf6",
+      "checked_on": "2026-12-06T20:20:14.970Z",
+      "actual_state": "open_draft",
+      "outcome": "new_actionable_latvia_plan_and_exemption_handoffs",
+      "suggestion_ids": [
+        "latvia-ptac-2026-plan|enforcement|planned-accessibility-supervision",
+        "latvia-neplp-exemptions-20261119|monitoring|published-exemption-status-not-route"
+      ],
+      "evidence_fingerprints": [
+        "latvia|enforcement|https://www.ptac.gov.lv/lv/media/6596/download?attachment=|add-2026-planned-accessibility-supervision-not-completed-controls",
+        "latvia|monitoring|https://www.neplp.lv/lv/pakalpojumu-pieklustamiba|record-published-exemptions-with-route-unknown"
+      ],
+      "covered_by": [
+        {
+          "country": "Latvia",
+          "target_page": "EAA enforcement tracking.md",
+          "proposed_change": "Add a Latvia PTAC planned-activity entry: the 2025 public report identifies 2026 supervision of general-use products and e-commerce/insurance websites.",
+          "research_record": ".github/agents/research/countries/latvia.json",
+          "source_ref": "source-b2481d7031d49e963d48056e",
+          "open_research_pr": 112,
+          "publication_pr": null,
+          "limitations": "Plan only; not completed controls, infringement count, remediation or fine. Do not use the unverified page-24 chart count."
+        },
+        {
+          "country": "Latvia",
+          "target_page": "EAA authorities and reporting by country.md",
+          "proposed_change": "In the audiovisual-access notes, state that NEPLP's page updated 19 November 2026 publishes entities exempt by company size and SIA 4.vara for disproportionate burden; retain company-exemption filing route as Unknown.",
+          "research_record": ".github/agents/research/countries/latvia.json",
+          "source_ref": "source-e3d25d71f7fac13d7d23e8b5",
+          "open_research_pr": 112,
+          "publication_pr": null,
+          "limitations": "Current listing only; underlying decisions and dates were not inspected, and the landing page does not identify a filing destination or accepted language."
+        }
+      ],
+      "note": "PR #112 is the only open PR and preserves ten new official-source observations plus an exact generated delivery; prior evidence/correspondence is unchanged and all four public pages equal main. The research draft explicitly defers publication. PTAC's 2025 report states a 2026 plan to supervise accessibility compliance for smartphones, computers, tablets, routers, e-readers and e-commerce/insurance websites; this is planned activity, not completed enforcement. NEPLP's current page lists named size-based exemptions and SIA 4.vara under disproportionate burden, but does not establish the filing destination, languages or underlying decision dates. No sanctions/adoption update supported. No repository content, PR, comment, message or form changed."
     }
   ],
   "suggestions": [
@@ -7652,5 +7689,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T20:18:46.687Z"
+  "updated_at": "2026-12-06T20:20:14.970Z"
 }
