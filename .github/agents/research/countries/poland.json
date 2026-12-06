@@ -751,7 +751,8 @@
         "Resolution 2026-10-30: the dedicated-page and unanswered-question follow-ups above describe the historical September position. The 26 October reply answers the general separate-statement question, monitoring commencement, conditional dark-mode assessment, information-access limitations and reporting timing. Issued measures and WCAG 2.2 methodology remain unconfirmed. Canonical intake: intakes/poland-official-reply-2026-10-26.json. Sector-specific filing routes and exemption channels remain unresolved.",
         "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
         "Research handoff 2026-11-16: .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json and enforcement claims pl-sejm-18677-*, pl-sejm-18678-* and pl-sejm-18679-* retain the supplied Chrome report. PFRON referrals and Financial Ombudsman supervised-entity self-reports are distinct audiences/purposes. The 853 count does not establish a new usable filing route, language policy, dedicated statement, unique-entity total or broad remit; no existing Yes/No, correspondence fact, channel or verification date changed. Independently inspect purpose-specific official guidance before any route change.",
-        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-poland): Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified."
+        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-poland): Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-poland): Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -1412,6 +1413,47 @@
           "disposition": "not_applicable",
           "reason": "No independently verified new EN edition/adoption finding.",
           "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-poland",
+      "country": "Poland",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
