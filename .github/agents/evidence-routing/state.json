@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "evidence-routing-pr116-122-2026-12-06T23:19:00.000Z-q7m4p2rx",
+    "expires_at": "2026-12-06T23:49:00.000Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -8195,5 +8198,5 @@
       "note": "Read actual open draft PR116, five changed files, main/head France record and routing ledger, all registered public pages, official Arcom source, state and all open PR heads. Monitoring wording is supported and scoped to e-books/reading software; publisher portal remains restricted and no submission is claimed. The same official page also states that Arcom checks on complaint and own initiative, can request documents, seeks corrective measures, and may refer an unsatisfactory case to court, with conditional fifth-class exposure up to €7,500. PR116 does not record those exact powers/process and conditional-sanction facts in France enforcement/sanctions research; its generic research_only dispositions are insufficiently specific. Existing public sanctions row already contains the fifth-class ceiling, and powers are not actions, so no new public enforcement/sanctions wording is supported. Amend open PR116 research record and canonical/generated dispositions; do not open a duplicate PR. Open PRs117-122 do not cover France and must preserve shared additive events/table changes during integration. No research/public edits, comments, messages, forms or submissions."
     }
   ],
-  "updated_at": "2026-12-06T23:18:10.000Z"
+  "updated_at": "2026-12-06T23:19:00.000Z"
 }
