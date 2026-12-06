@@ -9073,6 +9073,26 @@
         "run_id": "local-thursday-discovery-20261206T205753Z",
         "checked_on": "2026-12-06",
         "summary": "Reader failed and local Chrome displayed Cloudflare security verification. No challenge bypass or substantive content read. Previous authority remit and correspondence remain unchanged; current site content unknown."
+      },
+      "access_exception": {
+        "country": "Slovenia",
+        "url": "https://www.atvp.si/",
+        "methods": [
+          "reader: inaccessible",
+          "local Chrome: Cloudflare security verification"
+        ],
+        "unknown": "Current authority homepage/news content. Existing legal remit remains recorded separately.",
+        "maintainer_acceptance": {
+          "accepted_on": "2026-12-06",
+          "recorded_at": "2026-12-06T21:36:29Z",
+          "accepted_by": "maintainer",
+          "basis": "Explicit request to document ATVP's Cloudflare block as an access limitation and close Thursday discovery, as for Luxembourg.",
+          "scope": "https://www.atvp.si/ only; unread current homepage/news content remains unknown."
+        },
+        "next_step": "Retry https://www.atvp.si/ at the next scheduled Slovenia check without bypassing Cloudflare. Preserve unknown content; do not repeatedly request the same manual check unless circumstances change.",
+        "blocks_completion": false,
+        "status": "accepted_access_exception",
+        "closure_run_id": "close-thursday-atvp-20261206T213629Z"
       }
     },
     "discovery-th-c47ee93aacfb87b3": {
@@ -15143,11 +15163,8 @@
     "pending": 127,
     "attempted_this_run": 21
   },
-  "lease": {
-    "owner": "close-thursday-atvp-20261206T213629Z",
-    "expires_at": "2026-12-06T22:21:29Z"
-  },
-  "updated_at": "2026-12-06T21:12:12Z",
+  "lease": null,
+  "updated_at": "2026-12-06T21:36:29Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -19473,6 +19490,17 @@
         "Spain"
       ],
       "remaining_access_gap_country": "Slovenia"
+    },
+    {
+      "run_id": "close-thursday-atvp-20261206T213629Z",
+      "batch": "TH",
+      "recorded_at": "2026-12-06T21:36:29Z",
+      "status": "complete_with_access_exceptions",
+      "kind": "maintainer_access_exception_closure",
+      "source_run_id": "local-thursday-discovery-20261206T205753Z",
+      "new_source_checks": 0,
+      "accepted_exception_url": "https://www.atvp.si/",
+      "reason": "Explicit request to document ATVP's Cloudflare block as an access limitation and close Thursday discovery, as for Luxembourg."
     }
   ],
   "manual_eu27": {
@@ -24602,7 +24630,7 @@
       "started_at": "2026-12-06T20:57:53Z",
       "research_finished_at": "2026-12-06T21:12:22Z",
       "recorded_at": "2026-12-06T21:12:12Z",
-      "status": "partial",
+      "status": "complete_with_access_exceptions",
       "checks_status": "available_bounded_discovery_checks_completed",
       "scope": "December Thursday bounded discovery: Poland, Romania, Slovakia, Slovenia, Spain. Not an exhaustive national audit or a fresh check of every weekly inventory URL.",
       "countries": [
@@ -24902,8 +24930,8 @@
         },
         {
           "country": "Slovenia",
-          "monthly_discovery": "partial",
-          "remaining": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+          "monthly_discovery": "complete_with_access_exceptions",
+          "remaining": "ATVP content remains unknown under the maintainer-accepted access exception. Available bounded checks finished; existing company-route and other knowledge questions remain unchanged.",
           "selected": [
             "eu27-slovenia-edfbd19c6ef7",
             "discovery-th-6dc596b09b846926",
@@ -24911,7 +24939,9 @@
             "discovery-th-97bd84e9ec06a5e6",
             "discovery-th-89a50b6403ae768b"
           ],
-          "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+          "followup_run_id": "local-thursday-discovery-20261206T205753Z",
+          "previous_disposition": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+          "closure_run_id": "close-thursday-atvp-20261206T213629Z"
         },
         {
           "country": "Spain",
@@ -24930,6 +24960,7 @@
         "Poland",
         "Romania",
         "Slovakia",
+        "Slovenia",
         "Spain"
       ],
       "remaining_access_gaps": [
@@ -24941,8 +24972,16 @@
             "local Chrome: Cloudflare security verification"
           ],
           "unknown": "Current authority homepage/news content. Existing legal remit remains recorded separately.",
-          "maintainer_acceptance": null,
-          "next_step": "Retry on next scheduled Slovenia check; no challenge bypass."
+          "maintainer_acceptance": {
+            "accepted_on": "2026-12-06",
+            "recorded_at": "2026-12-06T21:36:29Z",
+            "accepted_by": "maintainer",
+            "basis": "Explicit request to document ATVP's Cloudflare block as an access limitation and close Thursday discovery, as for Luxembourg.",
+            "scope": "https://www.atvp.si/ only; unread current homepage/news content remains unknown."
+          },
+          "next_step": "Retry https://www.atvp.si/ at the next scheduled Slovenia check without bypassing Cloudflare. Preserve unknown content; do not repeatedly request the same manual check unless circumstances change.",
+          "blocks_completion": false,
+          "status": "accepted_access_exception"
         }
       ],
       "knowledge_limitations": [
@@ -24962,7 +25001,383 @@
       "cost_tokens": null,
       "cost_note": "Not instrumented; no estimate invented.",
       "validation": "All five country schemas, fingerprints, routing and full prior-field preservation pass; nine watcher tests pass. Full validator retains pre-existing Denmark claim-ID failure. No public text or isolated language-review claim.",
-      "limitations": "All accessible selected checks completed. Slovenia retains unaccepted ATVP access gap; other unresolved substantive questions are recorded without changing correspondence or legacy Yes/No claims. EU-wide cycle remains partial."
+      "limitations": "All five bounded Thursday discovery passes closed. ATVP Cloudflare access block is a maintainer-accepted exception; its current homepage/news content remains unknown. Other recorded knowledge limitations and correspondence are unchanged. This does not complete the EU-wide month.",
+      "closure_history": [
+        {
+          "run_id": "local-thursday-discovery-20261206T205753Z",
+          "batch": "TH",
+          "started_at": "2026-12-06T20:57:53Z",
+          "research_finished_at": "2026-12-06T21:12:22Z",
+          "recorded_at": "2026-12-06T21:12:12Z",
+          "status": "partial",
+          "checks_status": "available_bounded_discovery_checks_completed",
+          "scope": "December Thursday bounded discovery: Poland, Romania, Slovakia, Slovenia, Spain. Not an exhaustive national audit or a fresh check of every weekly inventory URL.",
+          "countries": [
+            "Poland",
+            "Romania",
+            "Slovakia",
+            "Slovenia",
+            "Spain"
+          ],
+          "selected_urls_attempted": 21,
+          "substantive_observations": 20,
+          "observations": [
+            {
+              "country": "Romania",
+              "url": "https://www.ancom.ro/monitorizare-si-control/legea-prevenirii/",
+              "section": "Section 21: Law 232/2022, Article 27(1)(f)–(j) table",
+              "summary": "Local Chrome recovered the page after the reader failed. Expanded EAA-specific table lists statutory service-provider offences and fine ranges (6,000–12,000; 7,000–15,000; 5,000–10,000 lei depending on the provision), with Article 27(2) measures. These are powers and statutory ranges, not evidence that fines were imposed. The table notification column does not establish a company filing channel.",
+              "method": "reader failure recovered in local browser",
+              "status": "reachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "eu27-romania-f967f30dd34d"
+            },
+            {
+              "country": "Poland",
+              "url": "https://uke.gov.pl/dostepnosc-produktow-i-uslug/dochodzenie-roszczen/",
+              "section": "Consumer redress and PFRON notification",
+              "summary": "Describes provider complaint and public PFRON notification, including dostepnosc@pfron.org.pl and ePUAP /PFRON/SkrytkaESP. This is public redress, not a company self-notification or exemption channel.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "eu27-poland-2e2c3be6edfb"
+            },
+            {
+              "country": "Poland",
+              "url": "https://rf.gov.pl/dostepnosc/dla-uslugodawcow/",
+              "section": "Company non-compliance reporting; assessment duties",
+              "summary": "Retail-banking providers generate a PDF in the linked survey, sign it and send it by ePUAP, e-delivery or dostepnosc@rf.gov.pl. Preparation DOCX is not the submission. Article 21 assessment/notification is discussed but the form is not expressly designated as an exemption channel.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "eu27-poland-4fc394a9f04c"
+            },
+            {
+              "country": "Poland",
+              "url": "https://rf.gov.pl/dostepnosc/dla-uslugodawcow/ankieta-zgloszenia-do-rf-niedostepnosci-swiadczonych-uslug-bankowosci/",
+              "section": "Survey purpose and initial substantive fields",
+              "summary": "Form expressly concerns a provider's inaccessible retail-banking services, new/corrected reporting, company details, barriers and remedial plans. Fields read without submission; no accepted filing language or successful submission inferred.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "discovery-th-e763988e5a978273"
+            },
+            {
+              "country": "Poland",
+              "url": "https://rf.gov.pl/banki-mierza-sie-z-dostepnoscia-raport-rzecznika-finansowego/",
+              "section": "Report announcement dated 29 June 2026",
+              "summary": "Announcement describes 520 notifications in the first month and 472 banks; self-reported barriers and corrective plans are not adjudicated infringements or penalties. This historical cohort must not replace the separately recorded 853 self-reports.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "discovery-th-8a9b211f3245be77"
+            },
+            {
+              "country": "Poland",
+              "url": "https://rf.gov.pl/en/aktualnosci_lokalne/dostepnosc-uslug-finansowych-pokazujemy-jak-reagowac-na-bariery/",
+              "section": "30 October 2026 workshop announcement",
+              "summary": "Describes 23 October workshop on complaints/notifications. Public notification to PFRON is referred to RF for retail banking. Outreach and reporting guidance, not an enforcement decision.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "discovery-th-d08ab420e000e1fd"
+            },
+            {
+              "country": "Romania",
+              "url": "https://eservicii.anpc.ro/Depune-Cerere?serviciufilter-Category=Reclamatii+Consumatori&serviciupagesize=8",
+              "section": "Public pre-login consumer-complaint listing",
+              "summary": "Chrome rendered category filters and Login link, but no intake fields or explicit EAA/company/exemption purpose. Public page access succeeds; authenticated route and acceptance remain unverified. No login or submission.",
+              "method": "local Chrome public-page inspection",
+              "status": "reachable",
+              "freshness": "Live local browser read on 2026-12-06.",
+              "source_id": "eu27-romania-7c76d68ed66e"
+            },
+            {
+              "country": "Slovakia",
+              "url": "https://www.soi.sk/nahlasit-podnet",
+              "section": "Rendered public inspection-tip form",
+              "summary": "Chrome displayed name, trader, goods/services, event description, evidence and send controls without a visible failure. Reader-extracted error strings do not establish failure. General public inspection tips, not a complaint under Act 9/2010 or expressly an EAA company/exemption channel. No submission.",
+              "method": "reader plus local Chrome",
+              "status": "reachable",
+              "freshness": "Live rendered form read on 2026-12-06.",
+              "source_id": "eu27-slovakia-6cca07c63738"
+            },
+            {
+              "country": "Slovakia",
+              "url": "https://www.teleoff.gov.sk/kontakt/vseobecne-kontakty/egovernment/",
+              "section": "Electronic correspondence entry",
+              "summary": "Reader now retrieves the page previously recorded as a certificate-chain failure. E0005755127 is the office electronic box; e-podatelna@teleoff.gov.sk accepts ordinary correspondence without electronic signature, subject to 2 MB. EAA company/exemption purpose is not expressly established; no browser TLS or submission test claimed.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "eu27-slovakia-e00038766314"
+            },
+            {
+              "country": "Slovakia",
+              "url": "https://www.teleoff.gov.sk/urad/aktuality/tlacove-spravy/od-1-1-2026-plati-nova-vyhlaska-uradu-telekomunikacne-sluzby-musia-byt-plne-pristupne-aj-osoby-so-zdravotnym-postihnutim.html",
+              "section": "5 December 2025 announcement of decree 345/2025",
+              "summary": "Regulator describes decree 345/2025, effective 1 January 2026, addressing accessibility of telecom services and disproportionate-burden criteria. Historical enacted-measure guidance, not a new December 2026 measure or imposed sanction. Full decree text checked separately if available.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "discovery-th-985d7fb06c9cb2e3"
+            },
+            {
+              "country": "Slovenia",
+              "url": "https://www.gov.si/novice/2026-03-03-dostopnost-do-proizvodov-in-storitev-za-invalide/",
+              "section": "3 March 2026 announcement",
+              "summary": "Reports amendment adopted 11 February 2026, addressing transport, e-commerce, emergency communications and redress. Already represented by the record's amendment evidence; not a new alert or enforcement outcome.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "eu27-slovenia-edfbd19c6ef7"
+            },
+            {
+              "country": "Slovenia",
+              "url": "https://www.akos-rs.si/zakoni-in-priporocila/podzakonski-akti",
+              "section": "ZDPSI subsection",
+              "summary": "Official index links the rules on accessibility of services providing access to audiovisual media services (PRAV15500). The index establishes the linked subject, not a company filing destination.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "discovery-th-6dc596b09b846926"
+            },
+            {
+              "country": "Spain",
+              "url": "https://www.rpdiscapacidad.gob.es/discriminacion/utac-accesibilidad.htm",
+              "section": "UTAC contact and interim complaint instructions",
+              "summary": "utac@dsca.gob.es is labelled for questions/suggestions. Dedicated electronic complaint procedure is forthcoming; meanwhile the page directs complaints to the general Infracciones y sanciones procedure. Public guidance recorded separately from unchanged correspondence.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "eu27-spain-883536b10eba"
+            },
+            {
+              "country": "Spain",
+              "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/unidad-tecnica-apoyo-coordinacion-autoridades-vigilancia-materia",
+              "section": "UTAC interim route",
+              "summary": "Ministry independently repeats forthcoming dedicated procedure and link to interim general disability complaint instructions. No complete regional roster or purpose-specific company/exemption destination established.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "discovery-th-e3a18f15c38df038"
+            },
+            {
+              "country": "Spain",
+              "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones",
+              "section": "Interim general complaint procedure",
+              "summary": "General disability-law procedure distinguishes State competence for conduct spanning more than one autonomous community from single-community competence. Downloaded form must be signed. It is not expressly an EAA company non-compliance/exemption form; generic fine amounts not reused as new EAA sanctions.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+              "source_id": "eu27-url-404fe98b12f877409657"
+            },
+            {
+              "country": "Spain",
+              "url": "https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf",
+              "section": "One-page complaint model, instructions and signature",
+              "summary": "Model cites RDL 1/2013 and filing via Law 39/2015 Article 16.4; requires signature and repeats territorial limits. Includes complainant/respondent details and facts/evidence. Older model linked by current interim guidance, not a new EAA-specific form.",
+              "method": "official PDF text reader",
+              "status": "reachable",
+              "freshness": "Read actual one-page PDF on 2026-12-06; model filename 13112020 retained.",
+              "source_id": "eu27-url-85240264816af2e9ee6a"
+            },
+            {
+              "country": "Slovenia",
+              "url": "https://www.gov.si/assets/ministrstva/MDDSZ/Invalidi/NOO/ZDPSI.pdf",
+              "section": "Easy-read guide, PDF pages 63–68 (printed 65–70)",
+              "summary": "August 2026 ministry guide identifies TIRS for products/e-commerce, gives a sector-based supervision overview and explains that consumers can report to the competent authority, including AKOS for access to audiovisual content. This is general guidance, not a purpose-specific electronic filing destination, binding remit expansion or evidence of penalties imposed. Simplified emergency/sector descriptions require primary-law comparison before public legal claims.",
+              "method": "reader failed; Chrome reached PDF; downloaded official PDF, extracted relevant complete pages and inspected rendered page 63",
+              "status": "reachable",
+              "freshness": "Official PDF downloaded on 2026-12-06; imprint August 2026.",
+              "source_id": "discovery-th-0f000230c246857b"
+            },
+            {
+              "country": "Slovenia",
+              "url": "https://www.atvp.si/",
+              "section": "Authority homepage access retry",
+              "summary": "Reader failed and local Chrome displayed Cloudflare security verification. No challenge bypass or substantive content read. Previous authority remit and correspondence remain unchanged; current site content unknown.",
+              "method": "reader failure plus local Chrome security-verification page",
+              "status": "unreachable",
+              "freshness": "Two methods attempted on 2026-12-06; no fresh substantive evidence.",
+              "source_id": "discovery-th-97bd84e9ec06a5e6"
+            },
+            {
+              "country": "Slovakia",
+              "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/345/20260101",
+              "section": "Historical version §§1–5 and history selector",
+              "summary": "Initial version applies 1 January–31 March 2026. Section 5 delays §3(a) real-time text until 1 April 2026; other provisions commence 1 January. Historical link from regulator is not the current version.",
+              "method": "reader shell recovered in local Chrome",
+              "status": "reachable",
+              "freshness": "Live Chrome read on 2026-12-06; historical version explicitly identified.",
+              "source_id": "discovery-th-c47ee93aacfb87b3"
+            },
+            {
+              "country": "Slovakia",
+              "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/345/20260401.html",
+              "section": "Current version §§1–5",
+              "summary": "Version effective from 1 April 2026: §2 service information/web/mobile/support requirements; §3(a) real-time text alongside voice and §3(b) total conversation when video is available; §4 disproportionate-burden assessment criteria. Section 5 distinguishes 1 January general commencement and 1 April §3(a). No dedicated company filing channel or enforcement outcome.",
+              "method": "local Chrome, followed official version-history link",
+              "status": "reachable",
+              "freshness": "Live Chrome read on 2026-12-06; current version shown from 1 April 2026.",
+              "source_id": "discovery-th-6447acddf34f7db2"
+            },
+            {
+              "country": "Slovenia",
+              "url": "https://pisrs.si/pregledPredpisa?id=PRAV15500",
+              "section": "Regulation metadata and Articles 1–16",
+              "summary": "Regulation adopted 19 September 2024, published 24 September, applies from 28 June 2025. Specifies audiovisual-access service requirements for electronic programme guides, captions, audio descriptions and signing. Article 15 excludes audiovisual services broadcast or equipped with accessibility services before application. This is existing EAA implementing detail, not a new 2026 enforcement action, complaint form or company notification route.",
+              "method": "reader shell recovered in local Chrome",
+              "status": "reachable",
+              "freshness": "Live PISRS text and metadata read on 2026-12-06.",
+              "source_id": "discovery-th-89a50b6403ae768b"
+            }
+          ],
+          "branches": [
+            {
+              "country": "Poland",
+              "branch": "watcher/thursday-discovery-poland-20261206",
+              "commit": "1663fcfe59fd5901bee93a508ed9941c80c0dc15",
+              "review_status": "queued",
+              "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+            },
+            {
+              "country": "Romania",
+              "branch": "watcher/thursday-discovery-romania-20261206",
+              "commit": "c8c4e24d61435050c746efef5237cbbba40e041b",
+              "review_status": "queued",
+              "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+            },
+            {
+              "country": "Slovakia",
+              "branch": "watcher/thursday-discovery-slovakia-20261206",
+              "commit": "50efd4619c682b80e56a4512e9a28c98a7231942",
+              "review_status": "queued",
+              "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+            },
+            {
+              "country": "Slovenia",
+              "branch": "watcher/thursday-discovery-slovenia-20261206",
+              "commit": "af340922c3aa2c472c4d88ffe91b1f17297d79e7",
+              "review_status": "queued",
+              "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+            },
+            {
+              "country": "Spain",
+              "branch": "watcher/thursday-discovery-spain-20261206",
+              "commit": "f94f0f6b9ecf2da91999f03542a289795945990d",
+              "review_status": "queued",
+              "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+            }
+          ],
+          "country_coverage": [
+            {
+              "country": "Poland",
+              "monthly_discovery": "complete",
+              "remaining": "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
+              "selected": [
+                "eu27-poland-2e2c3be6edfb",
+                "eu27-poland-4fc394a9f04c",
+                "discovery-th-e763988e5a978273",
+                "discovery-th-8a9b211f3245be77",
+                "discovery-th-d08ab420e000e1fd"
+              ],
+              "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+            },
+            {
+              "country": "Romania",
+              "monthly_discovery": "complete",
+              "remaining": "ANCOM previously failed page recovered in Chrome; Article 27 table concerns statutory offences and fine ranges, not imposed fines or company filing. ANPC public listing loaded but intake behind login and EAA purpose remain unverified. Targeted official searches did not establish purpose-specific company/exemption channels. Missing ADR correspondence attachment remains a knowledge gap and is not rewritten or treated as contradictory evidence. Public discovery completed to accessible boundary; authenticated intake remains a limitation.",
+              "selected": [
+                "eu27-romania-f967f30dd34d",
+                "eu27-romania-7c76d68ed66e"
+              ],
+              "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+            },
+            {
+              "country": "Slovakia",
+              "monthly_discovery": "complete",
+              "remaining": "SOI form renders without visible failure in Chrome; earlier reader error strings do not establish outage. Public-tip purpose remains distinct from company non-compliance/exemptions. Telecom e-government page now readable; general electronic correspondence is not an expressly verified EAA filing channel. Decree 345/2025 checked in current 1 April 2026 version: general commencement 1 January, real-time text in section 3(a) from 1 April. No new enforcement outcome found in bounded official searches. Existing correspondence unchanged.",
+              "selected": [
+                "eu27-slovakia-6cca07c63738",
+                "eu27-slovakia-e00038766314",
+                "discovery-th-985d7fb06c9cb2e3",
+                "discovery-th-c47ee93aacfb87b3",
+                "discovery-th-6447acddf34f7db2"
+              ],
+              "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+            },
+            {
+              "country": "Slovenia",
+              "monthly_discovery": "partial",
+              "remaining": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+              "selected": [
+                "eu27-slovenia-edfbd19c6ef7",
+                "discovery-th-6dc596b09b846926",
+                "discovery-th-0f000230c246857b",
+                "discovery-th-97bd84e9ec06a5e6",
+                "discovery-th-89a50b6403ae768b"
+              ],
+              "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+            },
+            {
+              "country": "Spain",
+              "monthly_discovery": "complete",
+              "remaining": "Completed queued interim procedure and actual one-page PDF checks. Current UTAC pages point to general disability complaint instructions while a dedicated procedure is forthcoming. Signed filing under Law 39/2015 Article 16.4 and State/single-community territorial limits are explicit. General mailbox for questions/suggestions is not relabelled as company/exemption intake. Complete regional roster, dedicated company/exemption routes and 112 destination not established by bounded searches. September correspondence and January follow-up unchanged.",
+              "selected": [
+                "eu27-spain-883536b10eba",
+                "discovery-th-e3a18f15c38df038",
+                "eu27-url-404fe98b12f877409657",
+                "eu27-url-85240264816af2e9ee6a"
+              ],
+              "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+            }
+          ],
+          "completed_countries": [
+            "Poland",
+            "Romania",
+            "Slovakia",
+            "Spain"
+          ],
+          "remaining_access_gaps": [
+            {
+              "country": "Slovenia",
+              "url": "https://www.atvp.si/",
+              "methods": [
+                "reader: inaccessible",
+                "local Chrome: Cloudflare security verification"
+              ],
+              "unknown": "Current authority homepage/news content. Existing legal remit remains recorded separately.",
+              "maintainer_acceptance": null,
+              "next_step": "Retry on next scheduled Slovenia check; no challenge bypass."
+            }
+          ],
+          "knowledge_limitations": [
+            "Romania ANPC public listing loads, but no EAA-specific form fields available before login. No authenticated intake or successful submission claimed.",
+            "Company and exemption channels not explicitly established by examined sources remain unknown. Generic public complaints and correspondence addresses are not repurposed.",
+            "Earlier Poland UTK security restriction not bypassed or retried; old observations remain historical.",
+            "Missing ADR correspondence attachment and all existing authority correspondence are unchanged."
+          ],
+          "search_scope": {
+            "Poland": "RF/UKE official guidance, reporting form, report announcement and October workshop; targeted e-commerce company-channel searches yielded no verified purpose-specific route. WAD/unrelated results excluded.",
+            "Romania": "ANCOM prevention table, ANPC public portal and targeted ANCOM/ANPC/ADR/CNA EAA company-notification/news queries. Third-party snippets and old pre-commencement pilot leads not treated as findings.",
+            "Slovakia": "SOI public form, telecom electronic correspondence, decree announcement/index and current legal version; targeted SOI/teleoff/RPMS EAA news search.",
+            "Slovenia": "Government amendment announcement and August guide, AKOS ZDPSI regulation index and PISRS regulation, targeted official discovery queries, ATVP access retry.",
+            "Spain": "Both UTAC guidance pages, interim general procedure and full complaint PDF, targeted official authority/region/company-notification queries."
+          },
+          "lookback": "Initialization/remaining-gap pass: undated guidance and 2026 announcements; older operative sources checked where linked. No claim that all news in the period was captured.",
+          "cost_tokens": null,
+          "cost_note": "Not instrumented; no estimate invented.",
+          "validation": "All five country schemas, fingerprints, routing and full prior-field preservation pass; nine watcher tests pass. Full validator retains pre-existing Denmark claim-ID failure. No public text or isolated language-review claim.",
+          "limitations": "All accessible selected checks completed. Slovenia retains unaccepted ATVP access gap; other unresolved substantive questions are recorded without changing correspondence or legacy Yes/No claims. EU-wide cycle remains partial."
+        }
+      ],
+      "closed_at": "2026-12-06T21:36:29Z",
+      "closure_run_id": "close-thursday-atvp-20261206T213629Z",
+      "completed_with_access_exceptions": [
+        "Slovenia"
+      ],
+      "closure_note": "Status-only maintainer disposition; no new source checks, observations, findings or source freshness dates."
     }
   ],
   "discovery_cycles": {
@@ -26064,11 +26479,43 @@
           "completed_at": "2026-12-06T21:12:22Z"
         },
         "Slovenia": {
-          "status": "partial",
+          "status": "complete_with_access_exceptions",
           "followup_run_id": "local-thursday-discovery-20261206T205753Z",
           "checked_on": "2026-12-06",
-          "limitations": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
-          "next_step": "Retry ATVP on the next scheduled Slovenia check, or obtain maintainer acceptance of the exact access limitation. Do not solve Cloudflare automatically."
+          "limitations": "ATVP content remains unknown under the maintainer-accepted access exception. Available bounded checks finished; existing company-route and other knowledge questions remain unchanged.",
+          "next_step": "Retry https://www.atvp.si/ at the next scheduled Slovenia check without bypassing Cloudflare. Preserve unknown content; do not repeatedly request the same manual check unless circumstances change.",
+          "history": [
+            {
+              "status": "partial",
+              "followup_run_id": "local-thursday-discovery-20261206T205753Z",
+              "checked_on": "2026-12-06",
+              "limitations": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+              "next_step": "Retry ATVP on the next scheduled Slovenia check, or obtain maintainer acceptance of the exact access limitation. Do not solve Cloudflare automatically."
+            }
+          ],
+          "completed_at": "2026-12-06T21:36:29Z",
+          "closure_run_id": "close-thursday-atvp-20261206T213629Z",
+          "accepted_access_exceptions": [
+            {
+              "country": "Slovenia",
+              "url": "https://www.atvp.si/",
+              "methods": [
+                "reader: inaccessible",
+                "local Chrome: Cloudflare security verification"
+              ],
+              "unknown": "Current authority homepage/news content. Existing legal remit remains recorded separately.",
+              "maintainer_acceptance": {
+                "accepted_on": "2026-12-06",
+                "recorded_at": "2026-12-06T21:36:29Z",
+                "accepted_by": "maintainer",
+                "basis": "Explicit request to document ATVP's Cloudflare block as an access limitation and close Thursday discovery, as for Luxembourg.",
+                "scope": "https://www.atvp.si/ only; unread current homepage/news content remains unknown."
+              },
+              "next_step": "Retry https://www.atvp.si/ at the next scheduled Slovenia check without bypassing Cloudflare. Preserve unknown content; do not repeatedly request the same manual check unless circumstances change.",
+              "blocks_completion": false,
+              "status": "accepted_access_exception"
+            }
+          ]
         },
         "Spain": {
           "status": "complete",
@@ -27519,7 +27966,7 @@
     "started_at": "2026-12-06T20:57:53Z",
     "research_finished_at": "2026-12-06T21:12:22Z",
     "recorded_at": "2026-12-06T21:12:12Z",
-    "status": "partial",
+    "status": "complete_with_access_exceptions",
     "checks_status": "available_bounded_discovery_checks_completed",
     "scope": "December Thursday bounded discovery: Poland, Romania, Slovakia, Slovenia, Spain. Not an exhaustive national audit or a fresh check of every weekly inventory URL.",
     "countries": [
@@ -27819,8 +28266,8 @@
       },
       {
         "country": "Slovenia",
-        "monthly_discovery": "partial",
-        "remaining": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+        "monthly_discovery": "complete_with_access_exceptions",
+        "remaining": "ATVP content remains unknown under the maintainer-accepted access exception. Available bounded checks finished; existing company-route and other knowledge questions remain unchanged.",
         "selected": [
           "eu27-slovenia-edfbd19c6ef7",
           "discovery-th-6dc596b09b846926",
@@ -27828,7 +28275,9 @@
           "discovery-th-97bd84e9ec06a5e6",
           "discovery-th-89a50b6403ae768b"
         ],
-        "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+        "followup_run_id": "local-thursday-discovery-20261206T205753Z",
+        "previous_disposition": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+        "closure_run_id": "close-thursday-atvp-20261206T213629Z"
       },
       {
         "country": "Spain",
@@ -27847,6 +28296,7 @@
       "Poland",
       "Romania",
       "Slovakia",
+      "Slovenia",
       "Spain"
     ],
     "remaining_access_gaps": [
@@ -27858,8 +28308,16 @@
           "local Chrome: Cloudflare security verification"
         ],
         "unknown": "Current authority homepage/news content. Existing legal remit remains recorded separately.",
-        "maintainer_acceptance": null,
-        "next_step": "Retry on next scheduled Slovenia check; no challenge bypass."
+        "maintainer_acceptance": {
+          "accepted_on": "2026-12-06",
+          "recorded_at": "2026-12-06T21:36:29Z",
+          "accepted_by": "maintainer",
+          "basis": "Explicit request to document ATVP's Cloudflare block as an access limitation and close Thursday discovery, as for Luxembourg.",
+          "scope": "https://www.atvp.si/ only; unread current homepage/news content remains unknown."
+        },
+        "next_step": "Retry https://www.atvp.si/ at the next scheduled Slovenia check without bypassing Cloudflare. Preserve unknown content; do not repeatedly request the same manual check unless circumstances change.",
+        "blocks_completion": false,
+        "status": "accepted_access_exception"
       }
     ],
     "knowledge_limitations": [
@@ -27879,6 +28337,382 @@
     "cost_tokens": null,
     "cost_note": "Not instrumented; no estimate invented.",
     "validation": "All five country schemas, fingerprints, routing and full prior-field preservation pass; nine watcher tests pass. Full validator retains pre-existing Denmark claim-ID failure. No public text or isolated language-review claim.",
-    "limitations": "All accessible selected checks completed. Slovenia retains unaccepted ATVP access gap; other unresolved substantive questions are recorded without changing correspondence or legacy Yes/No claims. EU-wide cycle remains partial."
-  }
+    "limitations": "All five bounded Thursday discovery passes closed. ATVP Cloudflare access block is a maintainer-accepted exception; its current homepage/news content remains unknown. Other recorded knowledge limitations and correspondence are unchanged. This does not complete the EU-wide month.",
+    "closed_at": "2026-12-06T21:36:29Z",
+    "closure_run_id": "close-thursday-atvp-20261206T213629Z",
+    "completed_with_access_exceptions": [
+      "Slovenia"
+    ],
+    "closure_note": "Status-only maintainer disposition; no new source checks, observations, findings or source freshness dates."
+  },
+  "thursday_closeout_history": [
+    {
+      "run_id": "local-thursday-discovery-20261206T205753Z",
+      "batch": "TH",
+      "started_at": "2026-12-06T20:57:53Z",
+      "research_finished_at": "2026-12-06T21:12:22Z",
+      "recorded_at": "2026-12-06T21:12:12Z",
+      "status": "partial",
+      "checks_status": "available_bounded_discovery_checks_completed",
+      "scope": "December Thursday bounded discovery: Poland, Romania, Slovakia, Slovenia, Spain. Not an exhaustive national audit or a fresh check of every weekly inventory URL.",
+      "countries": [
+        "Poland",
+        "Romania",
+        "Slovakia",
+        "Slovenia",
+        "Spain"
+      ],
+      "selected_urls_attempted": 21,
+      "substantive_observations": 20,
+      "observations": [
+        {
+          "country": "Romania",
+          "url": "https://www.ancom.ro/monitorizare-si-control/legea-prevenirii/",
+          "section": "Section 21: Law 232/2022, Article 27(1)(f)–(j) table",
+          "summary": "Local Chrome recovered the page after the reader failed. Expanded EAA-specific table lists statutory service-provider offences and fine ranges (6,000–12,000; 7,000–15,000; 5,000–10,000 lei depending on the provision), with Article 27(2) measures. These are powers and statutory ranges, not evidence that fines were imposed. The table notification column does not establish a company filing channel.",
+          "method": "reader failure recovered in local browser",
+          "status": "reachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "eu27-romania-f967f30dd34d"
+        },
+        {
+          "country": "Poland",
+          "url": "https://uke.gov.pl/dostepnosc-produktow-i-uslug/dochodzenie-roszczen/",
+          "section": "Consumer redress and PFRON notification",
+          "summary": "Describes provider complaint and public PFRON notification, including dostepnosc@pfron.org.pl and ePUAP /PFRON/SkrytkaESP. This is public redress, not a company self-notification or exemption channel.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "eu27-poland-2e2c3be6edfb"
+        },
+        {
+          "country": "Poland",
+          "url": "https://rf.gov.pl/dostepnosc/dla-uslugodawcow/",
+          "section": "Company non-compliance reporting; assessment duties",
+          "summary": "Retail-banking providers generate a PDF in the linked survey, sign it and send it by ePUAP, e-delivery or dostepnosc@rf.gov.pl. Preparation DOCX is not the submission. Article 21 assessment/notification is discussed but the form is not expressly designated as an exemption channel.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "eu27-poland-4fc394a9f04c"
+        },
+        {
+          "country": "Poland",
+          "url": "https://rf.gov.pl/dostepnosc/dla-uslugodawcow/ankieta-zgloszenia-do-rf-niedostepnosci-swiadczonych-uslug-bankowosci/",
+          "section": "Survey purpose and initial substantive fields",
+          "summary": "Form expressly concerns a provider's inaccessible retail-banking services, new/corrected reporting, company details, barriers and remedial plans. Fields read without submission; no accepted filing language or successful submission inferred.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "discovery-th-e763988e5a978273"
+        },
+        {
+          "country": "Poland",
+          "url": "https://rf.gov.pl/banki-mierza-sie-z-dostepnoscia-raport-rzecznika-finansowego/",
+          "section": "Report announcement dated 29 June 2026",
+          "summary": "Announcement describes 520 notifications in the first month and 472 banks; self-reported barriers and corrective plans are not adjudicated infringements or penalties. This historical cohort must not replace the separately recorded 853 self-reports.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "discovery-th-8a9b211f3245be77"
+        },
+        {
+          "country": "Poland",
+          "url": "https://rf.gov.pl/en/aktualnosci_lokalne/dostepnosc-uslug-finansowych-pokazujemy-jak-reagowac-na-bariery/",
+          "section": "30 October 2026 workshop announcement",
+          "summary": "Describes 23 October workshop on complaints/notifications. Public notification to PFRON is referred to RF for retail banking. Outreach and reporting guidance, not an enforcement decision.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "discovery-th-d08ab420e000e1fd"
+        },
+        {
+          "country": "Romania",
+          "url": "https://eservicii.anpc.ro/Depune-Cerere?serviciufilter-Category=Reclamatii+Consumatori&serviciupagesize=8",
+          "section": "Public pre-login consumer-complaint listing",
+          "summary": "Chrome rendered category filters and Login link, but no intake fields or explicit EAA/company/exemption purpose. Public page access succeeds; authenticated route and acceptance remain unverified. No login or submission.",
+          "method": "local Chrome public-page inspection",
+          "status": "reachable",
+          "freshness": "Live local browser read on 2026-12-06.",
+          "source_id": "eu27-romania-7c76d68ed66e"
+        },
+        {
+          "country": "Slovakia",
+          "url": "https://www.soi.sk/nahlasit-podnet",
+          "section": "Rendered public inspection-tip form",
+          "summary": "Chrome displayed name, trader, goods/services, event description, evidence and send controls without a visible failure. Reader-extracted error strings do not establish failure. General public inspection tips, not a complaint under Act 9/2010 or expressly an EAA company/exemption channel. No submission.",
+          "method": "reader plus local Chrome",
+          "status": "reachable",
+          "freshness": "Live rendered form read on 2026-12-06.",
+          "source_id": "eu27-slovakia-6cca07c63738"
+        },
+        {
+          "country": "Slovakia",
+          "url": "https://www.teleoff.gov.sk/kontakt/vseobecne-kontakty/egovernment/",
+          "section": "Electronic correspondence entry",
+          "summary": "Reader now retrieves the page previously recorded as a certificate-chain failure. E0005755127 is the office electronic box; e-podatelna@teleoff.gov.sk accepts ordinary correspondence without electronic signature, subject to 2 MB. EAA company/exemption purpose is not expressly established; no browser TLS or submission test claimed.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "eu27-slovakia-e00038766314"
+        },
+        {
+          "country": "Slovakia",
+          "url": "https://www.teleoff.gov.sk/urad/aktuality/tlacove-spravy/od-1-1-2026-plati-nova-vyhlaska-uradu-telekomunikacne-sluzby-musia-byt-plne-pristupne-aj-osoby-so-zdravotnym-postihnutim.html",
+          "section": "5 December 2025 announcement of decree 345/2025",
+          "summary": "Regulator describes decree 345/2025, effective 1 January 2026, addressing accessibility of telecom services and disproportionate-burden criteria. Historical enacted-measure guidance, not a new December 2026 measure or imposed sanction. Full decree text checked separately if available.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "discovery-th-985d7fb06c9cb2e3"
+        },
+        {
+          "country": "Slovenia",
+          "url": "https://www.gov.si/novice/2026-03-03-dostopnost-do-proizvodov-in-storitev-za-invalide/",
+          "section": "3 March 2026 announcement",
+          "summary": "Reports amendment adopted 11 February 2026, addressing transport, e-commerce, emergency communications and redress. Already represented by the record's amendment evidence; not a new alert or enforcement outcome.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "eu27-slovenia-edfbd19c6ef7"
+        },
+        {
+          "country": "Slovenia",
+          "url": "https://www.akos-rs.si/zakoni-in-priporocila/podzakonski-akti",
+          "section": "ZDPSI subsection",
+          "summary": "Official index links the rules on accessibility of services providing access to audiovisual media services (PRAV15500). The index establishes the linked subject, not a company filing destination.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "discovery-th-6dc596b09b846926"
+        },
+        {
+          "country": "Spain",
+          "url": "https://www.rpdiscapacidad.gob.es/discriminacion/utac-accesibilidad.htm",
+          "section": "UTAC contact and interim complaint instructions",
+          "summary": "utac@dsca.gob.es is labelled for questions/suggestions. Dedicated electronic complaint procedure is forthcoming; meanwhile the page directs complaints to the general Infracciones y sanciones procedure. Public guidance recorded separately from unchanged correspondence.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "eu27-spain-883536b10eba"
+        },
+        {
+          "country": "Spain",
+          "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/unidad-tecnica-apoyo-coordinacion-autoridades-vigilancia-materia",
+          "section": "UTAC interim route",
+          "summary": "Ministry independently repeats forthcoming dedicated procedure and link to interim general disability complaint instructions. No complete regional roster or purpose-specific company/exemption destination established.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "discovery-th-e3a18f15c38df038"
+        },
+        {
+          "country": "Spain",
+          "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones",
+          "section": "Interim general complaint procedure",
+          "summary": "General disability-law procedure distinguishes State competence for conduct spanning more than one autonomous community from single-community competence. Downloaded form must be signed. It is not expressly an EAA company non-compliance/exemption form; generic fine amounts not reused as new EAA sanctions.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+          "source_id": "eu27-url-404fe98b12f877409657"
+        },
+        {
+          "country": "Spain",
+          "url": "https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf",
+          "section": "One-page complaint model, instructions and signature",
+          "summary": "Model cites RDL 1/2013 and filing via Law 39/2015 Article 16.4; requires signature and repeats territorial limits. Includes complainant/respondent details and facts/evidence. Older model linked by current interim guidance, not a new EAA-specific form.",
+          "method": "official PDF text reader",
+          "status": "reachable",
+          "freshness": "Read actual one-page PDF on 2026-12-06; model filename 13112020 retained.",
+          "source_id": "eu27-url-85240264816af2e9ee6a"
+        },
+        {
+          "country": "Slovenia",
+          "url": "https://www.gov.si/assets/ministrstva/MDDSZ/Invalidi/NOO/ZDPSI.pdf",
+          "section": "Easy-read guide, PDF pages 63–68 (printed 65–70)",
+          "summary": "August 2026 ministry guide identifies TIRS for products/e-commerce, gives a sector-based supervision overview and explains that consumers can report to the competent authority, including AKOS for access to audiovisual content. This is general guidance, not a purpose-specific electronic filing destination, binding remit expansion or evidence of penalties imposed. Simplified emergency/sector descriptions require primary-law comparison before public legal claims.",
+          "method": "reader failed; Chrome reached PDF; downloaded official PDF, extracted relevant complete pages and inspected rendered page 63",
+          "status": "reachable",
+          "freshness": "Official PDF downloaded on 2026-12-06; imprint August 2026.",
+          "source_id": "discovery-th-0f000230c246857b"
+        },
+        {
+          "country": "Slovenia",
+          "url": "https://www.atvp.si/",
+          "section": "Authority homepage access retry",
+          "summary": "Reader failed and local Chrome displayed Cloudflare security verification. No challenge bypass or substantive content read. Previous authority remit and correspondence remain unchanged; current site content unknown.",
+          "method": "reader failure plus local Chrome security-verification page",
+          "status": "unreachable",
+          "freshness": "Two methods attempted on 2026-12-06; no fresh substantive evidence.",
+          "source_id": "discovery-th-97bd84e9ec06a5e6"
+        },
+        {
+          "country": "Slovakia",
+          "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/345/20260101",
+          "section": "Historical version §§1–5 and history selector",
+          "summary": "Initial version applies 1 January–31 March 2026. Section 5 delays §3(a) real-time text until 1 April 2026; other provisions commence 1 January. Historical link from regulator is not the current version.",
+          "method": "reader shell recovered in local Chrome",
+          "status": "reachable",
+          "freshness": "Live Chrome read on 2026-12-06; historical version explicitly identified.",
+          "source_id": "discovery-th-c47ee93aacfb87b3"
+        },
+        {
+          "country": "Slovakia",
+          "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/345/20260401.html",
+          "section": "Current version §§1–5",
+          "summary": "Version effective from 1 April 2026: §2 service information/web/mobile/support requirements; §3(a) real-time text alongside voice and §3(b) total conversation when video is available; §4 disproportionate-burden assessment criteria. Section 5 distinguishes 1 January general commencement and 1 April §3(a). No dedicated company filing channel or enforcement outcome.",
+          "method": "local Chrome, followed official version-history link",
+          "status": "reachable",
+          "freshness": "Live Chrome read on 2026-12-06; current version shown from 1 April 2026.",
+          "source_id": "discovery-th-6447acddf34f7db2"
+        },
+        {
+          "country": "Slovenia",
+          "url": "https://pisrs.si/pregledPredpisa?id=PRAV15500",
+          "section": "Regulation metadata and Articles 1–16",
+          "summary": "Regulation adopted 19 September 2024, published 24 September, applies from 28 June 2025. Specifies audiovisual-access service requirements for electronic programme guides, captions, audio descriptions and signing. Article 15 excludes audiovisual services broadcast or equipped with accessibility services before application. This is existing EAA implementing detail, not a new 2026 enforcement action, complaint form or company notification route.",
+          "method": "reader shell recovered in local Chrome",
+          "status": "reachable",
+          "freshness": "Live PISRS text and metadata read on 2026-12-06.",
+          "source_id": "discovery-th-89a50b6403ae768b"
+        }
+      ],
+      "branches": [
+        {
+          "country": "Poland",
+          "branch": "watcher/thursday-discovery-poland-20261206",
+          "commit": "1663fcfe59fd5901bee93a508ed9941c80c0dc15",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        },
+        {
+          "country": "Romania",
+          "branch": "watcher/thursday-discovery-romania-20261206",
+          "commit": "c8c4e24d61435050c746efef5237cbbba40e041b",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        },
+        {
+          "country": "Slovakia",
+          "branch": "watcher/thursday-discovery-slovakia-20261206",
+          "commit": "50efd4619c682b80e56a4512e9a28c98a7231942",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        },
+        {
+          "country": "Slovenia",
+          "branch": "watcher/thursday-discovery-slovenia-20261206",
+          "commit": "af340922c3aa2c472c4d88ffe91b1f17297d79e7",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        },
+        {
+          "country": "Spain",
+          "branch": "watcher/thursday-discovery-spain-20261206",
+          "commit": "f94f0f6b9ecf2da91999f03542a289795945990d",
+          "review_status": "queued",
+          "reason": "Research-only additive evidence; queued behind open Latvia PR #112 under the one-country-PR rule."
+        }
+      ],
+      "country_coverage": [
+        {
+          "country": "Poland",
+          "monthly_discovery": "complete",
+          "remaining": "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
+          "selected": [
+            "eu27-poland-2e2c3be6edfb",
+            "eu27-poland-4fc394a9f04c",
+            "discovery-th-e763988e5a978273",
+            "discovery-th-8a9b211f3245be77",
+            "discovery-th-d08ab420e000e1fd"
+          ],
+          "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+        },
+        {
+          "country": "Romania",
+          "monthly_discovery": "complete",
+          "remaining": "ANCOM previously failed page recovered in Chrome; Article 27 table concerns statutory offences and fine ranges, not imposed fines or company filing. ANPC public listing loaded but intake behind login and EAA purpose remain unverified. Targeted official searches did not establish purpose-specific company/exemption channels. Missing ADR correspondence attachment remains a knowledge gap and is not rewritten or treated as contradictory evidence. Public discovery completed to accessible boundary; authenticated intake remains a limitation.",
+          "selected": [
+            "eu27-romania-f967f30dd34d",
+            "eu27-romania-7c76d68ed66e"
+          ],
+          "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+        },
+        {
+          "country": "Slovakia",
+          "monthly_discovery": "complete",
+          "remaining": "SOI form renders without visible failure in Chrome; earlier reader error strings do not establish outage. Public-tip purpose remains distinct from company non-compliance/exemptions. Telecom e-government page now readable; general electronic correspondence is not an expressly verified EAA filing channel. Decree 345/2025 checked in current 1 April 2026 version: general commencement 1 January, real-time text in section 3(a) from 1 April. No new enforcement outcome found in bounded official searches. Existing correspondence unchanged.",
+          "selected": [
+            "eu27-slovakia-6cca07c63738",
+            "eu27-slovakia-e00038766314",
+            "discovery-th-985d7fb06c9cb2e3",
+            "discovery-th-c47ee93aacfb87b3",
+            "discovery-th-6447acddf34f7db2"
+          ],
+          "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+        },
+        {
+          "country": "Slovenia",
+          "monthly_discovery": "partial",
+          "remaining": "March 2026 amendment announcement is already represented and is not re-alerted as new. August 2026 easy-read guidance and the existing audiovisual-access regulation PRAV15500 were read; they do not establish purpose-specific filing forms or an imposed penalty. Public/company/exemption destinations remain distinct unknowns. ATVP reader and Chrome retry stopped at Cloudflare verification; current homepage/news content remains unknown. No bypass or accepted exception inferred. Existing WAD-related correspondence and legacy statement flag preserved.",
+          "selected": [
+            "eu27-slovenia-edfbd19c6ef7",
+            "discovery-th-6dc596b09b846926",
+            "discovery-th-0f000230c246857b",
+            "discovery-th-97bd84e9ec06a5e6",
+            "discovery-th-89a50b6403ae768b"
+          ],
+          "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+        },
+        {
+          "country": "Spain",
+          "monthly_discovery": "complete",
+          "remaining": "Completed queued interim procedure and actual one-page PDF checks. Current UTAC pages point to general disability complaint instructions while a dedicated procedure is forthcoming. Signed filing under Law 39/2015 Article 16.4 and State/single-community territorial limits are explicit. General mailbox for questions/suggestions is not relabelled as company/exemption intake. Complete regional roster, dedicated company/exemption routes and 112 destination not established by bounded searches. September correspondence and January follow-up unchanged.",
+          "selected": [
+            "eu27-spain-883536b10eba",
+            "discovery-th-e3a18f15c38df038",
+            "eu27-url-404fe98b12f877409657",
+            "eu27-url-85240264816af2e9ee6a"
+          ],
+          "followup_run_id": "local-thursday-discovery-20261206T205753Z"
+        }
+      ],
+      "completed_countries": [
+        "Poland",
+        "Romania",
+        "Slovakia",
+        "Spain"
+      ],
+      "remaining_access_gaps": [
+        {
+          "country": "Slovenia",
+          "url": "https://www.atvp.si/",
+          "methods": [
+            "reader: inaccessible",
+            "local Chrome: Cloudflare security verification"
+          ],
+          "unknown": "Current authority homepage/news content. Existing legal remit remains recorded separately.",
+          "maintainer_acceptance": null,
+          "next_step": "Retry on next scheduled Slovenia check; no challenge bypass."
+        }
+      ],
+      "knowledge_limitations": [
+        "Romania ANPC public listing loads, but no EAA-specific form fields available before login. No authenticated intake or successful submission claimed.",
+        "Company and exemption channels not explicitly established by examined sources remain unknown. Generic public complaints and correspondence addresses are not repurposed.",
+        "Earlier Poland UTK security restriction not bypassed or retried; old observations remain historical.",
+        "Missing ADR correspondence attachment and all existing authority correspondence are unchanged."
+      ],
+      "search_scope": {
+        "Poland": "RF/UKE official guidance, reporting form, report announcement and October workshop; targeted e-commerce company-channel searches yielded no verified purpose-specific route. WAD/unrelated results excluded.",
+        "Romania": "ANCOM prevention table, ANPC public portal and targeted ANCOM/ANPC/ADR/CNA EAA company-notification/news queries. Third-party snippets and old pre-commencement pilot leads not treated as findings.",
+        "Slovakia": "SOI public form, telecom electronic correspondence, decree announcement/index and current legal version; targeted SOI/teleoff/RPMS EAA news search.",
+        "Slovenia": "Government amendment announcement and August guide, AKOS ZDPSI regulation index and PISRS regulation, targeted official discovery queries, ATVP access retry.",
+        "Spain": "Both UTAC guidance pages, interim general procedure and full complaint PDF, targeted official authority/region/company-notification queries."
+      },
+      "lookback": "Initialization/remaining-gap pass: undated guidance and 2026 announcements; older operative sources checked where linked. No claim that all news in the period was captured.",
+      "cost_tokens": null,
+      "cost_note": "Not instrumented; no estimate invented.",
+      "validation": "All five country schemas, fingerprints, routing and full prior-field preservation pass; nine watcher tests pass. Full validator retains pre-existing Denmark claim-ID failure. No public text or isolated language-review claim.",
+      "limitations": "All accessible selected checks completed. Slovenia retains unaccepted ATVP access gap; other unresolved substantive questions are recorded without changing correspondence or legacy Yes/No claims. EU-wide cycle remains partial."
+    }
+  ]
 }
