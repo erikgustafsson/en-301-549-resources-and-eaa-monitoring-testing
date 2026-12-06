@@ -315,7 +315,8 @@
         "Follow-up: confirm whether the general mailbox accepts statutory non-compliance and exemption notifications, and any required contents, sector routing or exceptions to email acceptance.",
         "Publication review: isolated source-fidelity review was not performed in this session; local public wording is prepared for review, not published. See the intake for exact wording and review limitations.",
         "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
-        "Monday closeout 2026-12-06: completed deferred source review; evidence source-e2740c278998b574a3ba8cb4, source-ab408d416bc12c6c84c55908, source-f4d946d81f8b978fcc10dcd0. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status."
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-e2740c278998b574a3ba8cb4, source-ab408d416bc12c6c84c55908, source-f4d946d81f8b978fcc10dcd0. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-cyprus): Research only: retain consultation as a proposal and original law/archive alternatives as historical text. The live Cyprus law access block remains documented; no enacted amendment or new route is inferred. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -474,6 +475,39 @@
           "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
           "next_action": "None for this event.",
           "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-cyprus",
+      "country": "Cyprus",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Research only: retain consultation as a proposal and original law/archive alternatives as historical text. The live Cyprus law access block remains documented; no enacted amendment or new route is inferred.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
