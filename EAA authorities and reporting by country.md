@@ -642,7 +642,7 @@ For possible penalties and other enforcement measures, see <a href="EAA%20sancti
       <ul><li><a href="https://www.anacom.pt/" hreflang="pt">ANACOM</a> — e-commerce and electronic communications services.</li></ul>
       <p><strong>Banking:</strong></p>
       <ul>
-        <li><a href="https://www.bportugal.pt/">Banco de Portugal</a> — specified consumer credit, investment and ancillary services, payment services, and electronic money.</li>
+        <li><a href="https://www.bportugal.pt/">Banco de Portugal</a>: credit agreements covered by Article 2(3)(e)(i), payment services, services linked to payment accounts, and electronic money (<a href="https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2023-206846995" hreflang="pt">corrected Article 28 remit</a>).</li>
         <li><a href="https://www.cmvm.pt/">Comissão do Mercado de Valores Mobiliários (CMVM)</a> — specified consumer investment and ancillary services.</li>
       </ul>
       <p><strong>Transport:</strong></p>
