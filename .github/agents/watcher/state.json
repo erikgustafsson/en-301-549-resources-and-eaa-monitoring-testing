@@ -10240,7 +10240,10 @@
     "pending": 183,
     "attempted_this_run": 21
   },
-  "lease": null,
+  "lease": {
+    "owner": "manual-eu27-20261206-WE-1796574963000",
+    "expires_at": "2026-12-06T17:21:03.000Z"
+  },
   "updated_at": "2026-12-06T16:35:34Z",
   "source_mapping": {
     "Denmark": {
