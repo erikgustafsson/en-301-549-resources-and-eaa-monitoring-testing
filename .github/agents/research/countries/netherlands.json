@@ -297,6 +297,102 @@
       "source_type": "monitoring_body",
       "section": "Toegankelijkheidsverklaring; Meldplicht voor niet-toegankelijke diensten; Toezicht op toegankelijkheid",
       "evidence": "ACM retains website/app and oral statement guidance. Company reports describe inaccessible elements, impact and a remediation plan. Supervision considers problem severity and remedial steps. Existing public/company destinations were not form-tested in this pass."
+    },
+    "source-90c9135345933eba37a73c6e": {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "June 2025 announcement",
+      "evidence": "Historical EAA commencement announcement, not a newly occurring 2026 action.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "no_material_change",
+      "final_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn"
+    },
+    "source-420e6476f131318b9fe7b5a0": {
+      "url": "https://www.cvdm.nl/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Regulator homepage",
+      "evidence": "Navigation reviewed and followed to substantive EAA supervision guidance.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "navigation_review",
+      "final_url": "https://www.cvdm.nl/"
+    },
+    "source-fc32201bf698065f671ee6ab": {
+      "url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Consumer reporting",
+      "evidence": "Public consumer-report page includes accessibility; JavaScript is needed for interactive operation. Reading instructions is not end-to-end testing or proof of a company self-notification route.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer"
+    },
+    "source-ab2ceb1ef29202c10171a8c5": {
+      "url": "https://toegankelijkheid.cvdm.nl/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Media accessibility consumer complaint",
+      "evidence": "Chrome redirects to an intake offering optional authenticated access, manual contact details and an anonymous route. Anonymous first page opened without entering data or proceeding; login is not mandatory for reaching that page. Submission was not tested.",
+      "method": "local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://eloket.cvdm.nl/f/5007/login"
+    },
+    "source-b92288005baed828bf38a30a": {
+      "url": "https://wetten.overheid.nl/BWBR0049571/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Implementation Act",
+      "evidence": "Chrome rendered the version effective 28 June 2025 after an automatic site check. This amending Act is not a substitute for reading all consolidated sector legislation.",
+      "method": "local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "no_material_change",
+      "final_url": "https://wetten.overheid.nl/BWBR0049571/2025-06-28"
+    },
+    "source-51302c8abe4b822ae8c7457c": {
+      "url": "https://www.cvdm.nl/sector/toezicht-op-toegankelijkheid/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Scope, supervision and company notification",
+      "evidence": "Guidance covers media-access and e-book services, describes graduated supervision and links a separate company notification form. Supervision policy is not proof of an actual case.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.cvdm.nl/sector/toezicht-op-toegankelijkheid/"
+    },
+    "source-f2718b93399621f1819d36c6": {
+      "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Company notification landing",
+      "evidence": "Linked official form renders a choice between e-book and audiovisual media services. Later steps, attachments, authentication and submission were not tested. No exemption filing acceptance inferred.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/"
+    },
+    "source-712b8abecd110f4def60c006": {
+      "url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Business non-compliance guidance",
+      "evidence": "ACM describes notifications and remediation plans, with severity-dependent timing and exceptions where resolved within the specified period. This does not establish immunity from enforcement; existing correspondence remains unchanged.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten"
     }
   },
   "domains": {
@@ -685,7 +781,8 @@
         "Follow-up: Netherlands / statement and service information modes — confirm national sector-specific terms/equivalent publication and authority-on-request provisions where not established by ACM/AFM guidance; owner: researcher; resolved with explicit law or regulator text.",
         "Follow-up: Netherlands / language and authentication — confirm whether non-Dutch reports are accepted at routes other than ACM (ACM confirmed English company reports on 3 December 2025); AFM requires an organisation portal account and ACM forms require JavaScript; owner: contributor or agency; resolved by official guidance or correspondence.",
         "Follow-up: Netherlands / ACM official correspondence — statement-publication, full monitoring scope, monitoring status, warnings, information access, WCAG 2.2 and dark-mode questions sent on 11 December 2025 and reminded on 24 September 2026 remain unanswered. Owner: contributor; resolved on explicit ACM reply. Public ACM website currently independently supports a statement-page claim for its own supervised services.",
-        "Follow-up: Emerce 17 November 2026 attributes favourable treatment of self-reporting to ACM. Official guidance corroborates reporting and remediation-plan requirements, but does not establish immunity from sanctions. Confirm the original webinar passage before adding the reported supervisory preference; preserve existing reporting routes. See netherlands-emerce-2026-11-19 intake."
+        "Follow-up: Emerce 17 November 2026 attributes favourable treatment of self-reporting to ACM. Official guidance corroborates reporting and remediation-plan requirements, but does not establish immunity from sanctions. Confirm the original webinar passage before adding the reported supervisory preference; preserve existing reporting routes. See netherlands-emerce-2026-11-19 intake.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-netherlands. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
       ]
     },
     "sanctions": {
@@ -741,7 +838,8 @@
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
         "All Monitoring agencies research, 25 September 2026: Re-read primary 24 March 2026 publication already mapped. No new dated outcome established by this search. Existing tests/contact plans retained; do not turn risk of enforcement into imposed sanctions.",
         "deque-webinar-2026-09-17, slide 7: re-read ACM source-3c5a146d8f2181c11f560c18; existing nl-acm-tests-20260324 and nl-acm-followup-20260324 already cover supported findings. Secondary NOS lead source-496a670f422a49c44fb5027d gives a June retest plan. Retest completion, individual outcomes and imposed fines remain unverified. Seek a later dated ACM publication; do not infer results from elapsed time.",
-        "Emerce intake 19 November 2026: later follow-up details are retained as secondary-source leads, not verified outcomes. See .github/agents/research/intakes/netherlands-emerce-2026-11-19.json. The new account does not supersede the dated March claims or establish imposed penalties, full remediation, or a national absence of enforcement."
+        "Emerce intake 19 November 2026: later follow-up details are retained as secondary-source leads, not verified outcomes. See .github/agents/research/intakes/netherlands-emerce-2026-11-19.json. The new account does not supersede the dated March claims or establish imposed penalties, full remediation, or a national absence of enforcement.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-netherlands. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
       ],
       "public_entry_ids": [
         "netherlands-1"
@@ -1107,6 +1205,55 @@
           "disposition": "not_applicable",
           "reason": "Generic standards discussion establishes no new edition, adoption or OJ citation.",
           "next_action": "Retain existing standards evidence and unresolved questions."
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-followup-20261206-netherlands",
+      "country": "Netherlands",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-90c9135345933eba37a73c6e",
+        "source-420e6476f131318b9fe7b5a0",
+        "source-fc32201bf698065f671ee6ab",
+        "source-ab2ceb1ef29202c10171a8c5",
+        "source-b92288005baed828bf38a30a",
+        "source-51302c8abe4b822ae8c7457c",
+        "source-f2718b93399621f1819d36c6",
+        "source-712b8abecd110f4def60c006"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
         }
       ]
     }
