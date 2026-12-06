@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr110-2026-12-06T17:50:11.344Z-0w50ny9i",
-    "expires_at": "2026-12-06T18:20:11.344Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2827,6 +2824,278 @@
       "actual_state": "open_draft",
       "outcome": "ignored_process_only_infrastructure",
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
+    },
+    {
+      "delivery_id": "594fe486-f19d-11f1-8d94-ecae5e0de749",
+      "event": "pull_request.synchronize",
+      "pull_request": 110,
+      "head_sha": "9d22081b7bc30807838573503f24a8fbfbf47347",
+      "checked_on": "2026-12-06T17:53:45.477Z",
+      "actual_state": "open_draft",
+      "outcome": "no_new_actionable_handoff",
+      "evidence_fingerprints": [
+        "croatia|monitoring|hakom-12769|retain-research-only-until-exact-filing-destination",
+        "croatia|enforcement|hakom-12769|powers-not-actual-action",
+        "croatia|sanctions|hakom-12769|no-new-maximum-or-imposed-fine",
+        "croatia|adoption|hakom-12769|not-applicable",
+        "croatia|monitoring|hakom-2026-brochure|retain-general-guidance-research-only",
+        "croatia|enforcement|hakom-2026-brochure|no-actual-action"
+      ],
+      "covered_by": [
+        {
+          "country": "Croatia",
+          "target_page": "EAA authorities and reporting by country.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA enforcement tracking.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA sanctions.md",
+          "proposed_change": "none",
+          "disposition": "no_public_change_supported",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EN 301 549 adoption.md",
+          "proposed_change": "none",
+          "disposition": "not_applicable",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        }
+      ],
+      "note": "Actual PR #110 is still an open draft at current head 9d22081b7bc30807838573503f24a8fbfbf47347. Changed files are only Croatia canonical research and the generated routing index. Three official-source leads are preserved additively; canonical deliveries and index match for watcher-20261206-croatia-hakom-12769 and watcher-monday-closeout-20261206-croatia. Monitoring/enforcement remain research-only because exact filing destination/source-fidelity or an actual dated action is not established; sanctions/adoption support no new public claim. Monitoring, enforcement, sanctions and adoption public page blobs equal main. Open PR #109 is watcher infrastructure and does not cover content. No new actionable cross-page suggestion; no source research, public/research edits, PR/comment, or message."
+    },
+    {
+      "delivery_id": "6ef5e9ca-f19d-11f1-81c0-10089e15845e",
+      "event": "pull_request.synchronize",
+      "pull_request": 110,
+      "head_sha": "9d22081b7bc30807838573503f24a8fbfbf47347",
+      "checked_on": "2026-12-06T17:53:45.477Z",
+      "actual_state": "open_draft",
+      "outcome": "duplicate_synchronize_same_current_assessment",
+      "evidence_fingerprints": [
+        "croatia|monitoring|hakom-12769|retain-research-only-until-exact-filing-destination",
+        "croatia|enforcement|hakom-12769|powers-not-actual-action",
+        "croatia|sanctions|hakom-12769|no-new-maximum-or-imposed-fine",
+        "croatia|adoption|hakom-12769|not-applicable",
+        "croatia|monitoring|hakom-2026-brochure|retain-general-guidance-research-only",
+        "croatia|enforcement|hakom-2026-brochure|no-actual-action"
+      ],
+      "covered_by": [
+        {
+          "country": "Croatia",
+          "target_page": "EAA authorities and reporting by country.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA enforcement tracking.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA sanctions.md",
+          "proposed_change": "none",
+          "disposition": "no_public_change_supported",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EN 301 549 adoption.md",
+          "proposed_change": "none",
+          "disposition": "not_applicable",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        }
+      ],
+      "note": "Duplicate synchronize delivery assessed against the same current PR head and evidence fingerprints; Actual PR #110 is still an open draft at current head 9d22081b7bc30807838573503f24a8fbfbf47347. Changed files are only Croatia canonical research and the generated routing index. Three official-source leads are preserved additively; canonical deliveries and index match for watcher-20261206-croatia-hakom-12769 and watcher-monday-closeout-20261206-croatia. Monitoring/enforcement remain research-only because exact filing destination/source-fidelity or an actual dated action is not established; sanctions/adoption support no new public claim. Monitoring, enforcement, sanctions and adoption public page blobs equal main. Open PR #109 is watcher infrastructure and does not cover content. No new actionable cross-page suggestion; no source research, public/research edits, PR/comment, or message."
+    },
+    {
+      "delivery_id": "8ad3b082-f19d-11f1-9ce4-58ed3e770ead",
+      "event": "pull_request.synchronize",
+      "pull_request": 110,
+      "head_sha": "9d22081b7bc30807838573503f24a8fbfbf47347",
+      "checked_on": "2026-12-06T17:53:45.477Z",
+      "actual_state": "open_draft",
+      "outcome": "duplicate_synchronize_same_current_assessment",
+      "evidence_fingerprints": [
+        "croatia|monitoring|hakom-12769|retain-research-only-until-exact-filing-destination",
+        "croatia|enforcement|hakom-12769|powers-not-actual-action",
+        "croatia|sanctions|hakom-12769|no-new-maximum-or-imposed-fine",
+        "croatia|adoption|hakom-12769|not-applicable",
+        "croatia|monitoring|hakom-2026-brochure|retain-general-guidance-research-only",
+        "croatia|enforcement|hakom-2026-brochure|no-actual-action"
+      ],
+      "covered_by": [
+        {
+          "country": "Croatia",
+          "target_page": "EAA authorities and reporting by country.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA enforcement tracking.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA sanctions.md",
+          "proposed_change": "none",
+          "disposition": "no_public_change_supported",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EN 301 549 adoption.md",
+          "proposed_change": "none",
+          "disposition": "not_applicable",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        }
+      ],
+      "note": "Duplicate synchronize delivery assessed against the same current PR head and evidence fingerprints; Actual PR #110 is still an open draft at current head 9d22081b7bc30807838573503f24a8fbfbf47347. Changed files are only Croatia canonical research and the generated routing index. Three official-source leads are preserved additively; canonical deliveries and index match for watcher-20261206-croatia-hakom-12769 and watcher-monday-closeout-20261206-croatia. Monitoring/enforcement remain research-only because exact filing destination/source-fidelity or an actual dated action is not established; sanctions/adoption support no new public claim. Monitoring, enforcement, sanctions and adoption public page blobs equal main. Open PR #109 is watcher infrastructure and does not cover content. No new actionable cross-page suggestion; no source research, public/research edits, PR/comment, or message."
+    },
+    {
+      "delivery_id": "8c6871bc-f19d-11f1-9d30-51cdf9c0b2c4",
+      "event": "pull_request.synchronize",
+      "pull_request": 110,
+      "head_sha": "9d22081b7bc30807838573503f24a8fbfbf47347",
+      "checked_on": "2026-12-06T17:53:45.477Z",
+      "actual_state": "open_draft",
+      "outcome": "duplicate_synchronize_same_current_assessment",
+      "evidence_fingerprints": [
+        "croatia|monitoring|hakom-12769|retain-research-only-until-exact-filing-destination",
+        "croatia|enforcement|hakom-12769|powers-not-actual-action",
+        "croatia|sanctions|hakom-12769|no-new-maximum-or-imposed-fine",
+        "croatia|adoption|hakom-12769|not-applicable",
+        "croatia|monitoring|hakom-2026-brochure|retain-general-guidance-research-only",
+        "croatia|enforcement|hakom-2026-brochure|no-actual-action"
+      ],
+      "covered_by": [
+        {
+          "country": "Croatia",
+          "target_page": "EAA authorities and reporting by country.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA enforcement tracking.md",
+          "proposed_change": "none",
+          "disposition": "research_only",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EAA sanctions.md",
+          "proposed_change": "none",
+          "disposition": "no_public_change_supported",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        },
+        {
+          "country": "Croatia",
+          "target_page": "EN 301 549 adoption.md",
+          "proposed_change": "none",
+          "disposition": "not_applicable",
+          "record": ".github/agents/research/countries/croatia.json",
+          "event_ids": [
+            "watcher-20261206-croatia-hakom-12769",
+            "watcher-monday-closeout-20261206-croatia"
+          ],
+          "pr": 110
+        }
+      ],
+      "note": "Duplicate synchronize delivery assessed against the same current PR head and evidence fingerprints; Actual PR #110 is still an open draft at current head 9d22081b7bc30807838573503f24a8fbfbf47347. Changed files are only Croatia canonical research and the generated routing index. Three official-source leads are preserved additively; canonical deliveries and index match for watcher-20261206-croatia-hakom-12769 and watcher-monday-closeout-20261206-croatia. Monitoring/enforcement remain research-only because exact filing destination/source-fidelity or an actual dated action is not established; sanctions/adoption support no new public claim. Monitoring, enforcement, sanctions and adoption public page blobs equal main. Open PR #109 is watcher infrastructure and does not cover content. No new actionable cross-page suggestion; no source research, public/research edits, PR/comment, or message."
     }
   ],
   "suggestions": [
@@ -7241,5 +7510,5 @@
       "note": "Read actual PR metadata/body/diff and complete four-file list, routing README/shared instructions and main ledger; only open PR is109. Changes confined to watcher README, inventory, schedule and validation report; source registrations explicitly not new verification. No country/public records changed or new public evidence claim established. Original inventory entries preserved; no country/source research initiated for this excluded event. Existing pending handoff suggestions unchanged, not resolved by infrastructure PR. Recorded delivery and released own lease. No comments, content edits, PRs or automation changes."
     }
   ],
-  "updated_at": "2026-12-06T17:50:11.344Z"
+  "updated_at": "2026-12-06T17:53:45.477Z"
 }
