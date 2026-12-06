@@ -1127,9 +1127,10 @@
           "page": "EAA authorities and reporting by country.md",
           "domain": "monitoring",
           "record": ".github/agents/research/countries/denmark.json",
-          "disposition": "proposed",
+          "disposition": "already_present",
           "reason": "Add optional bulk exemption route for more than 20 products or services.",
-          "next_action": "Review narrow reporting-cell addition."
+          "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review.",
+          "pr": 105
         },
         {
           "page": "EAA enforcement tracking.md",
@@ -1155,7 +1156,9 @@
           "reason": "Section 2.3 names V4.1.1; no current EAA OJ or national adoption finding.",
           "next_action": "Retain dated guidance context; independently check primary citation before public use."
         }
-      ]
+      ],
+      "status": "already_present",
+      "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review."
     }
   ]
 }

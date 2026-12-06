@@ -338,6 +338,59 @@
       "accessed_on": "2026-11-02",
       "access": "reachable",
       "method": "Official DOCX downloaded; paragraph/table text extracted and read. Visual review incomplete. 69b325c4617b695b5a75804c7f554ccbd25248e0c7bd7ecab6c64513fec26367"
+    },
+    "source-3cde6507a26bb272e8df4a8d": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 af23ec84f614b7029a6216da0bf1b921062c1295e0e54a44a4aa64cfddb2f4d7 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "af23ec84f614b7029a6216da0bf1b921062c1295e0e54a44a4aa64cfddb2f4d7"
+    },
+    "source-804ae5087281e3f872e1ed17": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Acessibilidade+no+Atendimento+Presencial.docx/8fe3e929-a89d-4984-96f2-7a01fefc58d0",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 55893a8282c6c4483eb439e114a8411c9c785a12dc66218455ee737e1d9618f4 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "55893a8282c6c4483eb439e114a8411c9c785a12dc66218455ee737e1d9618f4"
+    },
+    "source-0019524c919cadb352a3b0cd": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Garantir+a+Acessibilidade+em+Materiais+Impressos.docx/e6933797-94df-4038-b228-57cf2383c761",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 d0bb8c9ab309ca56072cbcdcc00db9a733ef16a7e0d19d5cc98826e87c298b96 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "d0bb8c9ab309ca56072cbcdcc00db9a733ef16a7e0d19d5cc98826e87c298b96"
+    },
+    "source-a8ae1ba018f47a2e9c7cfa04": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Realizar+Testes+de+Acessibilidade+em+Aplica%C3%A7%C3%B5es+M%C3%B3veis.docx/237cfc68-bad6-45a3-886b-a3ba84f08e04",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 69b325c4617b695b5a75804c7f554ccbd25248e0c7bd7ecab6c64513fec26367 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "69b325c4617b695b5a75804c7f554ccbd25248e0c7bd7ecab6c64513fec26367"
+    },
+    "source-5f5035db2b1ebd8e35e57855": {
+      "url": "https://www.anacom-consumidor.pt/-/comunicar-sem-barreiras-conhece-o-guia-da-anacom-para-pessoas-com-deficiencia-",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "3 December 2026 consumer guidance article",
+      "evidence": "Article reminds readers of accessibility rules applicable from 28 June 2025 and promotes an existing guide for people with disabilities, families and caregivers. Accessible information and support are discussed. No identified enforcement case or newly established filing route; linked guide not re-reviewed."
+    },
+    "source-2a587c9f934eb6b8dd801b4e": {
+      "url": "https://www.anacom-consumidor.pt/-/dia-internacional-das-pessoas-idosas-quando-nem-tudo-se-resolve-numa-aplicacao",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "1 October 2026 consumer guidance article",
+      "evidence": "Explains non-digital alternatives for older consumers: paper bills, telephone/store/postal contacts, trusted-person help and paper complaint books. This general consumer guidance does not establish a new EAA-specific notification channel or enforcement outcome."
+    },
+    "source-9b1a9e81cb245d3ca9525bce": {
+      "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-publica-terceira-estrategia-nacional-para-os-pagamentos-de-retalho",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "12 November 2026 announcement; Vector I",
+      "evidence": "Announcement of retail-payments strategy through 2030 includes planned promotion of accessibility. It is not evidence of an enacted new obligation or EAA case outcome. Linked strategy PDF opens with its title but substantive text was not extracted; direct retrieval returned403 and browser asset export failed. Preserve the document as an unverified follow-up."
     }
   },
   "domains": {
@@ -975,6 +1028,59 @@
           "reason": "Explicit guidance references recorded; national adoption and legal effect remain unknown.",
           "next_action": "Verify exact applicability and edition before any public adoption proposal.",
           "pr": 95
+        }
+      ]
+    },
+    {
+      "id": "portugal-discovery-reconciliation-20261206",
+      "country": "Portugal",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-3cde6507a26bb272e8df4a8d",
+        "source-804ae5087281e3f872e1ed17",
+        "source-0019524c919cadb352a3b0cd",
+        "source-a8ae1ba018f47a2e9c7cfa04",
+        "source-0019524c919cadb352a3b0cd",
+        "source-a8ae1ba018f47a2e9c7cfa04",
+        "source-5f5035db2b1ebd8e35e57855",
+        "source-2a587c9f934eb6b8dd801b4e",
+        "source-9b1a9e81cb245d3ca9525bce"
+      ],
+      "reason": "Close stale unvisited-guide flags and record bounded autumn guidance findings; preserve access limitations.",
+      "next_action": "Review research reconciliation; no public wording proposed.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Four unchanged guides and two ANACOM articles establish no new operational intake. Payments strategy PDF remains unreviewed.",
+          "next_action": "Retain current routes and existing separately recorded banking-remit correction; read the strategy PDF before making any claim from it."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "CMVM September/November summaries concern investment/intermediary/auditor duties; no EAA attribution established. ANACOM guidance is not an enforcement outcome.",
+          "next_action": "Do not count these publications as EAA cases. ASAE autumn archive access remains unresolved."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "not_applicable",
+          "reason": "No new EAA penalty or statutory maximum established by these checks.",
+          "next_action": "No public edit."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Unchanged practical guides retain previously recorded EN301549 references and simulated-testing qualification.",
+          "next_action": "No standards-adoption or legal-force inference."
         }
       ]
     }
