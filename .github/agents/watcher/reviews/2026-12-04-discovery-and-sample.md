@@ -92,3 +92,16 @@ The local browser session expired during a document download. No successful down
 5. Reconcile the already-recorded Italy/Ireland handoff dispositions and queued Sweden contacts separately from source discovery.
 
 The five-page maintainer sample above is ready now; its review does not depend on falsely marking these outstanding checks complete. All five verdicts remain pending. No new public claim, PR, schedule change or broader-country work was made in this continuation.
+
+
+## Maintainer review — 6 December 2026
+
+Reviewer: Erik Gustafsson, supplied in chat. Status: reviewed with follow-ups; this supersedes the Pending cells above without erasing the original preparation.
+
+- Denmark: nothing relevant missed that the maintainer could see.
+- Sweden: confirms new email and website; requests a public note beginning **From January 2027**. The notice does not specify a law-specific email or new forms. Maintainer reports sending a clarification email about where to go and whether old contact addresses will remain intact; response pending. Do not treat the outgoing question as authority evidence.
+- Ireland: price-display and cancellation-rights enforcement is unrelated to EAA enforcement; exclusion agreed.
+- Italy: [declaration deadline notice](https://www.agid.gov.it/it/notizie/dichiarazione-di-accessibilita-pubblicazione-o-aggiornamento-entro-il-23-settembre) concerns public administration, not EAA. [Vigilance regulation notice](https://www.agid.gov.it/it/notizie/accessibilita-pubblicato-il-nuovo-regolamento-agid-sulle-attivita-di-vigilanza) includes EAA. These are the maintainer's source classifications; the direct reader failed for both during this recording turn. Retain the existing regulation handoff rather than discarding it as WAD-only.
+- Portugal: no EAA information found in the reviewed scope.
+
+Omissions/dispositions: Sweden future contact addition requested, already identified by the preceding follow-up; no new confirmed false alert or recall statistic. No other omission identified by the maintainer in this sample. Review completion does not close the outstanding discovery checks or approve expanded coverage.
