@@ -891,7 +891,7 @@
         {
           "page": "EN 301 549 adoption.md",
           "domain": "adoption",
-          "record": null,
+          "record": ".github/agents/research/countries/croatia.json",
           "disposition": "not_applicable",
           "reason": "No national standard adoption or edition evidence.",
           "next_action": "No public change supported by this source."
