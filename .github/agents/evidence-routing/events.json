@@ -2008,6 +2008,47 @@
       ]
     },
     {
+      "id": "watcher-france-routes-browser-20261206",
+      "country": "France",
+      "source_refs": [
+        "source-c2282c9262e99773dedba317"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment.",
+          "next_action": "Queued behind draft110; verify source and public wording before proposing any public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "No public change."
+        }
+      ]
+    },
+    {
       "id": "de-mlbf-nationwide-monitoring-2026",
       "country": "Germany",
       "recorded_on": "2026-09-25",
