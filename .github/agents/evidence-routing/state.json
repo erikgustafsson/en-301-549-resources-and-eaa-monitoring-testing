@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing106-1796563027605",
-    "acquired_at": "2026-12-06T13:17:07.605Z",
-    "expires_at": "2026-12-06T13:47:07.605Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2589,6 +2585,57 @@
       "suggestion_ids": [
         "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
       ]
+    },
+    {
+      "delivery_id": "3494bc6e-f177-11f1-9046-2803ddcba86f",
+      "event": "pull_request.opened",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:18:01.280Z",
+      "actual_state": "open_draft",
+      "outcome": "covered_by_existing_pr_no_new_actionable_handoff",
+      "evidence_fingerprints": [
+        "source-e4209eb88650f887cc08d003"
+      ],
+      "dispositions": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "monitoring",
+          "disposition": "proposed",
+          "reason": "Future general contact note; current EAA channels preserved.",
+          "next_action": "Maintainer review of draft.",
+          "pr": 106
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "enforcement",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "sanctions",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "adoption",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        }
+      ],
+      "note": "Read current main routing/shared instructions, ledger, all four changed files, main/head Sweden records and public monitoring row, enforcement/sanctions/adoption public pages, open105 head and current106. Directly read PTS2December announcement. January2027 general contacts and unverified future destination correctly distinguished from current EAA specialist filing routes. Outgoing clarification is maintainer-reported, reply pending. No evidence of new enforcement outcome, sanction or standard-adoption change; existing historical rows retained. Canonical delivery and generated index agree and cite106. Draft105 contains unchanged Sweden record; shared table/index overlap already disclosed, preserve both on integration. No new-country research, content edits, PRs, comments or source-app messages. Own lease released."
     }
   ],
   "suggestions": [
@@ -6702,7 +6749,58 @@
       "suggestion_ids": [
         "erhvervsstyrelsen-guidance-20261123-sec2.2|Denmark|monitoring|written-and-oral-service-information"
       ]
+    },
+    {
+      "delivery_id": "3494bc6e-f177-11f1-9046-2803ddcba86f",
+      "event": "pull_request.opened",
+      "pull_request": 106,
+      "head_sha": "3a0678cba020cf6ae9e60036f7a4f69482f3dc08",
+      "checked_on": "2026-12-06T13:18:01.280Z",
+      "actual_state": "open_draft",
+      "outcome": "covered_by_existing_pr_no_new_actionable_handoff",
+      "evidence_fingerprints": [
+        "source-e4209eb88650f887cc08d003"
+      ],
+      "dispositions": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "monitoring",
+          "disposition": "proposed",
+          "reason": "Future general contact note; current EAA channels preserved.",
+          "next_action": "Maintainer review of draft.",
+          "pr": 106
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "enforcement",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "sanctions",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "adoption",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        }
+      ],
+      "note": "Read current main routing/shared instructions, ledger, all four changed files, main/head Sweden records and public monitoring row, enforcement/sanctions/adoption public pages, open105 head and current106. Directly read PTS2December announcement. January2027 general contacts and unverified future destination correctly distinguished from current EAA specialist filing routes. Outgoing clarification is maintainer-reported, reply pending. No evidence of new enforcement outcome, sanction or standard-adoption change; existing historical rows retained. Canonical delivery and generated index agree and cite106. Draft105 contains unchanged Sweden record; shared table/index overlap already disclosed, preserve both on integration. No new-country research, content edits, PRs, comments or source-app messages. Own lease released."
     }
   ],
-  "updated_at": "2026-12-04T07:54:12.487Z"
+  "updated_at": "2026-12-06T13:18:01.280Z"
 }
