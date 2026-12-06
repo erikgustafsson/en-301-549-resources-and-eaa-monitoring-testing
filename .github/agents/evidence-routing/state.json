@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing108merge-1796571468806",
-    "acquired_at": "2026-12-06T15:37:48.806Z",
-    "expires_at": "2026-12-06T16:07:48.806Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2807,6 +2803,17 @@
         "pr108|ireland-italy-portugal|canonical-deliveries|pr-reference"
       ],
       "note": "Actual PR already merged. Five main country records equal final reviewed head; generated index matches canonical deliveries. Four public page hashes unchanged; no open PRs. Resolved Sweden metadata suggestion and Denmark metadata part; Denmark2.2, Italy procedural reference and existing Portugal public corrections remain pending. PR108 references absent: existing suggestion now requires follow-up rather than editing merged draft. No new source verification, research/public edits or messages. Own lease released."
+    },
+    {
+      "delivery_id": "a7919c4c-f18a-11f1-9bd9-f4a6c0738c2a",
+      "event": "pull_request.closed",
+      "pull_request": 108,
+      "head_sha": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+      "merge_commit_sha": "6cb1f4bc39000005307b4663f9cea81ff18f30cb",
+      "checked_on": "2026-12-06T15:38:14.567Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_post_merge_assessment",
+      "note": "Confirmed same merged head, changed-file list, five main country records equal reviewed head, unchanged routing README/ledger and four public page hashes; no open PRs. Prior post-merge assessment and pending suggestions remain valid; no new actionable handoff. No source checks repeated, content edits, PRs or messages. Own lease released."
     }
   ],
   "suggestions": [
@@ -7198,7 +7205,18 @@
         "pr108|ireland-italy-portugal|canonical-deliveries|pr-reference"
       ],
       "note": "Actual PR already merged. Five main country records equal final reviewed head; generated index matches canonical deliveries. Four public page hashes unchanged; no open PRs. Resolved Sweden metadata suggestion and Denmark metadata part; Denmark2.2, Italy procedural reference and existing Portugal public corrections remain pending. PR108 references absent: existing suggestion now requires follow-up rather than editing merged draft. No new source verification, research/public edits or messages. Own lease released."
+    },
+    {
+      "delivery_id": "a7919c4c-f18a-11f1-9bd9-f4a6c0738c2a",
+      "event": "pull_request.closed",
+      "pull_request": 108,
+      "head_sha": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+      "merge_commit_sha": "6cb1f4bc39000005307b4663f9cea81ff18f30cb",
+      "checked_on": "2026-12-06T15:38:14.567Z",
+      "actual_state": "merged",
+      "outcome": "duplicate_of_completed_post_merge_assessment",
+      "note": "Confirmed same merged head, changed-file list, five main country records equal reviewed head, unchanged routing README/ledger and four public page hashes; no open PRs. Prior post-merge assessment and pending suggestions remain valid; no new actionable handoff. No source checks repeated, content edits, PRs or messages. Own lease released."
     }
   ],
-  "updated_at": "2026-12-06T15:36:24.870Z"
+  "updated_at": "2026-12-06T15:38:14.567Z"
 }
