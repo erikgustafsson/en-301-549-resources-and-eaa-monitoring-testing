@@ -241,6 +241,13 @@
       "origin_freshness": "Read actual one-page PDF on 2026-12-06; model filename 13112020 retained.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
+    },
+    "source-9621e9ac7932c3fa2fac0884": {
+      "url": "https://www.rpdiscapacidad.gob.es/discriminacion/utac-accesibilidad.htm",
+      "accessed_on": "2026-12-06",
+      "source_type": "government",
+      "section": "Contact and interim procedure",
+      "evidence": "Current UTAC page refers to general disability complaint instructions pending dedicated procedure. Instructions and PDF require signature and distinguish State competence beyond one autonomous community from single-community competence. Existing correspondence mailbox is retained unchanged."
     }
   },
   "domains": {
@@ -522,6 +529,25 @@
           "directive_context": "EAA",
           "source_refs": [],
           "id": "monitoring-4d6c2caa1460f62fc9824b1b"
+        },
+        {
+          "id": "monitoring-7a89d747a9ba28970100e373",
+          "field": "public_reporting",
+          "assertion": "Current UTAC page refers to general disability complaint instructions pending dedicated procedure. Instructions and PDF require signature and distinguish State competence beyond one autonomous community from single-community competence. Existing correspondence mailbox is retained unchanged.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-9621e9ac7932c3fa2fac0884"
+          ],
+          "scope": "UTAC interim referral; covered products/services with territorial competence limits",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/spain-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed.",
+          "reporting_route": {
+            "authority": "UTAC interim referral",
+            "sector": "covered products/services with territorial competence limits",
+            "channel": "form",
+            "destination": "https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf",
+            "eaa_specific": false
+          }
         }
       ],
       "questions": [
@@ -531,7 +557,8 @@
         "Follow-up: Verify designated 112 answering-centre oversight and reporting; the Annex I response requirement does not name a route.",
         "Follow-up: UTAC's 25 September 2026 response defers substantive answers until potentially 2027. Revisit the dedicated statement, monitoring start, warnings, access to information about monitored companies, WCAG 2.2, dark mode and reporting-deadline questions; no conclusions about Spanish practices follow from the deferral.",
         "Reminder: 12 January 2027 (Europe/Stockholm) — review this record for a later substantive UTAC answer and remind the contributor to follow up with utac@dsca.gob.es if questions remain unanswered. Date selected for follow-up planning, not promised by UTAC. Owner: contributor/researcher. Do not send correspondence automatically; resolved when a dated answer is supplied and recorded, or the contributor reschedules/closes the follow-up.",
-        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-spain): Completed queued interim procedure and actual one-page PDF checks. Current UTAC pages point to general disability complaint instructions while a dedicated procedure is forthcoming. Signed filing under Law 39/2015 Article 16.4 and State/single-community territorial limits are explicit. General mailbox for questions/suggestions is not relabelled as company/exemption intake. Complete regional roster, dedicated company/exemption routes and 112 destination not established by bounded searches. September correspondence and January follow-up unchanged."
+        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-spain): Completed queued interim procedure and actual one-page PDF checks. Current UTAC pages point to general disability complaint instructions while a dedicated procedure is forthcoming. Signed filing under Law 39/2015 Article 16.4 and State/single-community territorial limits are explicit. General mailbox for questions/suggestions is not relabelled as company/exemption intake. Complete regional roster, dedicated company/exemption routes and 112 destination not established by bounded searches. September correspondence and January follow-up unchanged.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-spain): Add the current interim public complaint instructions and signed form, with territorial competence qualification. Preserve all correspondence-derived mailbox and language information unchanged; do not relabel the mailbox as statutory exemption intake. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -765,6 +792,49 @@
           "disposition": "not_applicable",
           "reason": "No independently verified new EN edition/adoption finding.",
           "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-spain",
+      "country": "Spain",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-9621e9ac7932c3fa2fac0884"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "proposed",
+          "reason": "Add the current interim public complaint instructions and signed form, with territorial competence qualification. Preserve all correspondence-derived mailbox and language information unchanged; do not relabel the mailbox as statutory exemption intake.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
