@@ -14240,11 +14240,8 @@
     "pending": 137,
     "attempted_this_run": 18
   },
-  "lease": {
-    "owner": "local-wednesday-accepted-limitation-20261206T205559Z",
-    "expires_at": "2026-12-06T21:40:59Z"
-  },
-  "updated_at": "2026-12-06T20:51:53Z",
+  "lease": null,
+  "updated_at": "2026-12-06T20:56:52Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -18445,6 +18442,16 @@
         "Netherlands"
       ],
       "remaining_access_gap_country": "Luxembourg"
+    },
+    {
+      "run_id": "local-wednesday-accepted-limitation-20261206T205559Z",
+      "batch": "WE",
+      "kind": "maintainer_accepted_access_exception",
+      "status": "complete_with_access_exceptions",
+      "recorded_at": "2026-12-06T20:56:52Z",
+      "source_research_run_id": "local-wednesday-finish-20261206T203351Z",
+      "new_source_checks": 0,
+      "scope": "Wednesday bounded discovery closure only; other batches and EU-month status unchanged."
     }
   ],
   "manual_eu27": {
@@ -22243,8 +22250,16 @@
           "country": "Luxembourg",
           "url": "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
           "error": "URL is not accessible via this tool.",
-          "next_step": "Related official alternatives read; exact missing-article recommendations remain unconfirmed. Retry at the next Luxembourg check, preserving cached content as historical.",
-          "status": "browser_confirmed_404"
+          "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+          "status": "browser_confirmed_404",
+          "maintainer_acceptance": {
+            "accepted_on": "2026-12-06",
+            "recorded_at": "2026-12-06T20:56:52Z",
+            "accepted_by": "maintainer",
+            "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+            "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+          },
+          "blocks_completion": false
         }
       ],
       "country_coverage": [
@@ -22304,16 +22319,22 @@
             "eu27-luxembourg-7c9d387460e5",
             "eu27-url-69f2c00e8634418b33ac"
           ],
-          "monthly_discovery": "partial",
-          "remaining": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
-          "followup_run_id": "local-wednesday-finish-20261206T203351Z",
+          "monthly_discovery": "complete_with_access_exceptions",
+          "remaining": "Accepted missing-article limitation; no blocking bounded checks remain.",
+          "followup_run_id": "local-wednesday-accepted-limitation-20261206T205559Z",
           "followup_history": [
             {
               "remaining": "Original English and French obligations article return 404. Article 15 extract and Guichet cover specific duties, but a full replacement for the missing article recommendations is not confirmed. No accepted access exception invented.",
               "followup_run_id": "local-wednesday-closeout-20261206T195815Z",
               "monthly_discovery": "partial"
+            },
+            {
+              "remaining": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+              "followup_run_id": "local-wednesday-finish-20261206T203351Z",
+              "monthly_discovery": "partial"
             }
-          ]
+          ],
+          "limitations": "Bounded discovery complete with an accepted access exception. Official Article 15 and Guichet verify legal duties and reporting instructions. The missing OSAPS article’s optional recommendations/template and contemporary standards commentary remain unknown and are excluded from new assertions."
         },
         {
           "country": "Malta",
@@ -22365,7 +22386,7 @@
         "start": "originating chat",
         "outcome": "originating chat"
       },
-      "limitations": "Remaining available checks completed. Four bounded country passes complete; Luxembourg remains partial solely for the missing article content not covered by verified alternatives. Unconfirmed company filing destinations remain substantive knowledge limits. No successful submission claimed.",
+      "limitations": "Bounded discovery complete with an accepted access exception. Official Article 15 and Guichet verify legal duties and reporting instructions. The missing OSAPS article’s optional recommendations/template and contemporary standards commentary remain unknown and are excluded from new assertions.",
       "historical_navigation_only_deferred": [
         {
           "source_id": "eu27-latvia-7d0bfcd68071",
@@ -22506,12 +22527,12 @@
         }
       ],
       "followup": {
-        "run_id": "local-wednesday-finish-20261206T203351Z",
+        "run_id": "local-wednesday-accepted-limitation-20261206T205559Z",
         "started_at": "2026-12-06T20:33:51Z",
         "research_finished_at": "2026-12-06T20:46:57Z",
-        "recorded_at": "2026-12-06T20:51:53Z",
-        "status": "partial",
-        "checks_status": "remaining_available_checks_completed",
+        "recorded_at": "2026-12-06T20:56:52Z",
+        "status": "complete_with_access_exceptions",
+        "checks_status": "bounded_discovery_complete_with_access_exceptions",
         "scope": "Remaining Wednesday bounded discovery checks for five countries; not exhaustive national research or a full EU-month completion.",
         "urls_reviewed": 18,
         "observations": [
@@ -22750,11 +22771,18 @@
             "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
           },
           "Luxembourg": {
-            "status": "partial",
-            "outcome": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+            "status": "complete_with_access_exceptions",
+            "outcome": "Bounded discovery complete with an accepted access exception. Official Article 15 and Guichet verify legal duties and reporting instructions. The missing OSAPS article’s optional recommendations/template and contemporary standards commentary remain unknown and are excluded from new assertions.",
             "unread_checks": [],
             "access_gap": "Missing OSAPS article optional recommendations remain unverified; no full moved copy found.",
-            "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+            "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+            "maintainer_acceptance": {
+              "accepted_on": "2026-12-06",
+              "recorded_at": "2026-12-06T20:56:52Z",
+              "accepted_by": "maintainer",
+              "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+              "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+            }
           },
           "Malta": {
             "status": "complete",
@@ -22774,6 +22802,7 @@
         "completed_countries": [
           "Latvia",
           "Lithuania",
+          "Luxembourg",
           "Malta",
           "Netherlands"
         ],
@@ -22790,13 +22819,49 @@
               "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
             ],
             "unknown": "Optional article recommendations/template and contemporary standards commentary; legal duties and reporting instructions covered by alternatives.",
-            "maintainer_acceptance": null,
-            "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+            "maintainer_acceptance": {
+              "accepted_on": "2026-12-06",
+              "recorded_at": "2026-12-06T20:56:52Z",
+              "accepted_by": "maintainer",
+              "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+              "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+            },
+            "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+            "blocks_completion": false
           }
         ],
         "cost_tokens": null,
         "cost_note": "Not instrumented; no estimate invented.",
-        "validation": "All five country schemas, source fingerprints, routing and full prior-field preservation checks pass; nine watcher tests pass. Existing main Denmark claim-ID validation failure remains. No public-wording or independent language review claimed."
+        "validation": "All five country schemas, source fingerprints, routing and full prior-field preservation checks pass; nine watcher tests pass. Existing main Denmark claim-ID validation failure remains. No public-wording or independent language review claimed.",
+        "source_research_run_id": "local-wednesday-finish-20261206T203351Z",
+        "closure_basis": "Maintainer accepted the sole remaining missing-article limitation after available bounded checks were finished. Administrative closeout; no new source checks or freshness claims.",
+        "countries_with_access_exceptions": [
+          "Luxembourg"
+        ],
+        "accepted_access_exceptions": [
+          {
+            "country": "Luxembourg",
+            "urls": [
+              "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+              "https://accessibilite-produits-services.public.lu/fr/actualites/obligationsdeclaratives.html"
+            ],
+            "prior_attempts": "Reader and local browser; browser-confirmed 404 in preceding follow-up. This run searched for moved/equivalent official content.",
+            "verified_alternatives": [
+              "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+              "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
+            ],
+            "unknown": "Optional article recommendations/template and contemporary standards commentary; legal duties and reporting instructions covered by alternatives.",
+            "maintainer_acceptance": {
+              "accepted_on": "2026-12-06",
+              "recorded_at": "2026-12-06T20:56:52Z",
+              "accepted_by": "maintainer",
+              "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+              "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+            },
+            "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+            "blocks_completion": false
+          }
+        ]
       },
       "followup_history": [
         {
@@ -23212,8 +23277,303 @@
           "cost_note": "Not instrumented. No invented cost estimate.",
           "missing_page_policy": "Search for a moved page or equivalent official evidence. Keep original URL/access history, register alternatives separately, and state exactly which facts the alternative covers. A snippet is a lead, not recovery.",
           "validation": "Changed-country schema, evidence fingerprints, routing and unchanged-claim/correspondence checks pass. Nine watcher tests pass. Full validator reproduces main Denmark claim-ID failure. No new public-wording review claimed."
+        },
+        {
+          "run_id": "local-wednesday-finish-20261206T203351Z",
+          "started_at": "2026-12-06T20:33:51Z",
+          "research_finished_at": "2026-12-06T20:46:57Z",
+          "recorded_at": "2026-12-06T20:51:53Z",
+          "status": "partial",
+          "checks_status": "remaining_available_checks_completed",
+          "scope": "Remaining Wednesday bounded discovery checks for five countries; not exhaustive national research or a full EU-month completion.",
+          "urls_reviewed": 18,
+          "observations": [
+            {
+              "country": "Latvia",
+              "url": "https://www.neplp.lv/lv/media/9315/download?attachment=#page=2",
+              "section": "Annex 2, pages 2–3",
+              "summary": "Remaining form pages visually inspected: financial and staffing data for the provider and related enterprises; exemption justification and attachments; responsible contact, date and signature. No delivery email or address is printed on those pages. This resolves the unread-page gap without inferring the filing channel.",
+              "method": "local browser PDF screenshots",
+              "status": "reachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "discovery-we-7182ad254cda4ee5"
+            },
+            {
+              "country": "Latvia",
+              "url": "https://www.neplp.lv/lv/media/9324/download?attachment",
+              "section": "Guidelines section 4.5, page 14",
+              "summary": "Guidance instructs media providers to submit completed Annex 2 with supporting documents to NEPLP by 1 June each year. It does not specify the delivery channel in this section. Guidance is explanatory, not an external normative act.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "discovery-we-87d9c521792a2d2c"
+            },
+            {
+              "country": "Latvia",
+              "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+              "section": "Written reports, lines 117–124",
+              "summary": "Published reporting instructions accept reports of suspected legal violations via e-address, electronically signed email to neplp@neplp.lv, or post to Doma laukums 8A, Riga LV-1939. These instructions concern violation reports, not expressly exemption applications. The latter remains unknown after the targeted check, not an unread-source task.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "discovery-we-b878d053566e6d23"
+            },
+            {
+              "country": "Latvia",
+              "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24",
+              "section": "2025 public report, page 24 chart",
+              "summary": "Visual chart inspection confirms 40 checks in the category for ensuring accessibility requirements. The overall 1,211 checks cover many fields. Neither number establishes EAA infringements, fines or completed remediation.",
+              "method": "local browser PDF screenshot",
+              "status": "reachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "discovery-we-4d4cb633daba8e40"
+            },
+            {
+              "country": "Malta",
+              "url": "https://legislation.mt/getpdf/6ae31a4b7b5e692510fdbe3b",
+              "section": "Legal Notice 258 of 2026, regulation 59(b), Gazette B2903 (PDF page 31)",
+              "summary": "The amending instrument replaces only the marginal payment-account references in paragraph (d) of the consumer-banking-services definition in EAA regulation 2: S.L. 371.18 becomes S.L. 371.25 and S.L. 376.12. This is not a new EAA reporting route, sanction or supervision power. Download SHA-256: 0728d3cac823a9cba3137f7beaffd0a4cf6fc30d7cef58a974a8cf10e66e1dc1.",
+              "method": "local browser download; PDF text extraction",
+              "status": "reachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "discovery-we-168b486878c4dbbe"
+            },
+            {
+              "country": "Netherlands",
+              "url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
+              "section": "Reporting instructions",
+              "summary": "ILT directs travellers to report first to the carrier and also permits reporting to ILT, describing digital accessibility under the report field. This establishes a public-report purpose; it does not establish company self-notification or exemption acceptance.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "eu27-netherlands-0e79ebaa63f4"
+            },
+            {
+              "country": "Netherlands",
+              "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/wie-is-verantwoordelijk-voor-toegankelijke-producten",
+              "section": "Market-operator responsibilities",
+              "summary": "Official guidance explains manufacturer/importer/distributor duties and corrective measures. It does not supply a purpose-specific company non-compliance or exemption destination.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "discovery-we-c2e01c8b79047ae2"
+            },
+            {
+              "country": "Netherlands",
+              "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/meldpunt-voor-consumenten",
+              "section": "Consumer report form",
+              "summary": "Form explicitly addresses consumers and includes anonymous reporting, product type, brand, location/experience and attachments. It is not evidence that businesses should use it for statutory self-notifications.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "eu27-netherlands-93b67d89aa67"
+            },
+            {
+              "country": "Lithuania",
+              "url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
+              "section": "Non-compliance and exceptions",
+              "summary": "Current provider guidance states notification duties and three-working-day exception information deadline. Its general footer email and enquiry form are not explicitly identified as the statutory company filing route. Targeted channel search did not establish that purpose.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "eu27-lithuania-32ef9752047f"
+            },
+            {
+              "country": "Lithuania",
+              "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/41fe50327d1e11edbdcebd68a7a0df7e",
+              "section": "Current consolidation access",
+              "summary": "Reader failed; local Chrome remained on a Cloudflare security-verification screen. No interaction to bypass it. Search-index edition dating April–June 2026 is not verified as current December law.",
+              "method": "reader then local browser",
+              "status": "unreachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "eu27-lithuania-9eed2dea3fce"
+            },
+            {
+              "country": "Lithuania",
+              "url": "https://www.e-tar.lt/portal/lt/legalAct/8869165081dc11ed8df094f359a60216/asr",
+              "section": "Current consolidation 2026-06-30–2027-06-27; Articles 6, 13(5), 14(7), 30",
+              "summary": "Alternative official register loaded in Chrome after initial verification screen. Current edition explicitly identified. Article 6 assigns VVTAT product and specified service oversight, LTSA transport and rail-component duties, RRT electronic communications and LRTK audiovisual access. Services notify non-compliance within five working days; exception assessment information within three working days, with microenterprise exception. Article 30 contains commencement and transition provisions; no current 112 filing destination established by the reviewed text. Existing correspondence and operational-readiness claims are not overwritten.",
+              "method": "reader failure recovered in local browser",
+              "status": "reachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "discovery-we-fae81d6aa919c3ca"
+            },
+            {
+              "country": "Netherlands",
+              "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
+              "section": "Service selection, notification purpose, non-compliance and disproportionate-burden steps",
+              "summary": "Local browser confirms e-book/audiovisual service choices and explicit non-compliance, disproportionate-burden and fundamental-alteration report choices. Inspected non-compliance fields (affected service, problem, corrective action, expected correction date, impact, alternatives) and burden assessment declaration. This establishes company/exemption notification purpose, not approval of an exemption. Contact/summary steps require substantive data; none supplied and no submission or delivery success claimed.",
+              "method": "local browser interactive preview",
+              "status": "reachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "discovery-we-c95b80016e9a8bcc"
+            },
+            {
+              "country": "Netherlands",
+              "url": "https://e-loket.ilent.nl/formulier/nl-NL/BasicEnvironment/OverigeOnderwerpen.aspx",
+              "section": "Official restart link and loaded report form",
+              "summary": "The session-bound deep link initially showed missing session. Following the supplied restart link loaded the general report and embedded form: contact details, required email/subject/report, attachments. This is a working entry alternative, not a site outage. ILT digital-accessibility guidance links it for public reports; company self-notification or exemption acceptance remains unestablished. No data entered or submitted.",
+              "method": "local browser",
+              "status": "reachable",
+              "freshness": "Direct local-browser inspection on 2026-12-06.",
+              "source_id": "discovery-we-3a58e81a9ae281eb"
+            },
+            {
+              "country": "Luxembourg",
+              "url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+              "section": "Article 15, complete official extract",
+              "summary": "Equivalent official evidence confirms accessible written/oral public service information under Annex II, continuous conformity procedures, immediate non-compliance notification to OSAPS with corrective measures, and cooperation on request. The missing obligations article was searched for in both languages; no full moved copy verified. Legal duties are recovered here, while optional article recommendations/template and contemporary standards commentary remain unverified and are excluded from new assertions.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "discovery-we-7a2c8f33871c5753"
+            },
+            {
+              "country": "Luxembourg",
+              "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html",
+              "section": "Who is concerned; submitting the report; online services",
+              "summary": "Official legal-person reporting guidance provides MyGuichet authenticated and unauthenticated options and permits supporting evidence. It is an alternative for reporting instructions, not proof of every recommendation in the missing OSAPS news article. Original article failures and cached historical observations remain preserved.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "eu27-luxembourg-b120a27149c4"
+            },
+            {
+              "country": "Malta",
+              "url": "https://inclusion.gov.mt/european-accessibility-act/",
+              "section": "EAA authority and user-guidelines sections",
+              "summary": "Ministry identifies CRPD market surveillance and cooperation with MCCAA/MCA; user guidelines are still advertised as forthcoming in the retrieved page. Focused official-source search did not establish a dedicated company self-notification or exemption destination. General discrimination/inaccessible-public-space forms are not relabelled as verified EAA filing routes.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "discovery-we-aecf0275c7d4f0e2"
+            },
+            {
+              "country": "Lithuania",
+              "url": "https://www.rtk.lt/uploads/documents/files/teisine-informacija/20250926%20Gaires%20del%20prieinamumo.pdf",
+              "section": "Guidance paragraphs 27–33",
+              "summary": "Guidance requires assessment/documentation and informing LRTK when relying on an exception; the reviewed provisions do not specify a company filing destination. This supports the duty, not acceptance through a general complaint mailbox.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "eu27-url-023faa7fa3768e334b3f"
+            },
+            {
+              "country": "Lithuania",
+              "url": "https://vvtat.lrv.lt/lt/prieinamumo-reikalavimai/duk/",
+              "section": "Accessibility FAQ and targeted company-channel search",
+              "summary": "FAQ confirms EAA scope and oversight, but no purpose-specific company exemption destination was established in the targeted review. Search results about the authority website accessibility statement concern WAD and were excluded. Existing VVTAT correspondence, pending questions and attributed operational information remain unchanged.",
+              "method": "official-page reader",
+              "status": "reachable",
+              "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+              "source_id": "eu27-lithuania-fc19756555bc"
+            }
+          ],
+          "branches": [
+            {
+              "country": "Latvia",
+              "branch": "watcher/wednesday-followup-latvia-20261206",
+              "commit": "e5085ea5ff96929894e3788ae233e5b3bee26f55",
+              "review_status": "draft_pr",
+              "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+              "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112"
+            },
+            {
+              "country": "Lithuania",
+              "branch": "watcher/wednesday-followup-lithuania-20261206",
+              "commit": "ac64ec2c07c3271bf0b706b0635d1cb7028d3dc4",
+              "review_status": "queued",
+              "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+            },
+            {
+              "country": "Luxembourg",
+              "branch": "watcher/wednesday-followup-luxembourg-20261206",
+              "commit": "22f25494b945f31faa3768992625c39774d1d7a2",
+              "review_status": "queued",
+              "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+            },
+            {
+              "country": "Malta",
+              "branch": "watcher/wednesday-followup-malta-20261206",
+              "commit": "2c24dd74a73628cc9f9f8320c7dd23bceb170ba3",
+              "review_status": "queued",
+              "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+            },
+            {
+              "country": "Netherlands",
+              "branch": "watcher/wednesday-followup-netherlands-20261206",
+              "commit": "17630ef0599540d06b4e3b8d41399da935182e54",
+              "review_status": "queued",
+              "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+            }
+          ],
+          "country_dispositions": {
+            "Latvia": {
+              "status": "complete",
+              "outcome": "Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation.",
+              "unread_checks": [],
+              "access_gap": null,
+              "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+            },
+            "Lithuania": {
+              "status": "complete",
+              "outcome": "Current consolidation recovered from e-TAR: 2026-06-30–2027-06-27 edition, authority allocations and notification deadlines checked. E-Seimas access failure is preserved, with the working official alternative registered. Targeted company-route checks completed; purpose-specific destinations not established by reviewed RRT/LRTK/VVTAT material remain unknown. Existing operational-readiness correspondence and 112 research question remain unchanged; no new 112 route inferred.",
+              "unread_checks": [],
+              "access_gap": null,
+              "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+            },
+            "Luxembourg": {
+              "status": "partial",
+              "outcome": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+              "unread_checks": [],
+              "access_gap": "Missing OSAPS article optional recommendations remain unverified; no full moved copy found.",
+              "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+            },
+            "Malta": {
+              "status": "complete",
+              "outcome": "Legal Notice 258 of 2026 comparison completed: regulation 59(b) replaces payment-account marginal references in the consumer-banking definition of regulation 2 with S.L. 371.25 and 376.12. No new EAA reporting route, sanction or supervision power follows from that clause. Targeted intake check completed; ministry guidance remains forthcoming and purpose-specific company/exemption destination remains unknown.",
+              "unread_checks": [],
+              "access_gap": null,
+              "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+            },
+            "Netherlands": {
+              "status": "complete",
+              "outcome": "Company-form purpose and substantive steps inspected: CvdM supports non-compliance, disproportionate burden and fundamental alteration. Non-compliance and burden fields read without entering personal/substantive data or submitting. ILT missing-session deep link recovered through its supplied restart entry; contact/report form loaded. ILT/RDI company/exemption acceptance remains unestablished after targeted checks; their public forms are not repurposed.",
+              "unread_checks": [],
+              "access_gap": null,
+              "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+            }
+          },
+          "completed_countries": [
+            "Latvia",
+            "Lithuania",
+            "Malta",
+            "Netherlands"
+          ],
+          "remaining_access_gaps": [
+            {
+              "country": "Luxembourg",
+              "urls": [
+                "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+                "https://accessibilite-produits-services.public.lu/fr/actualites/obligationsdeclaratives.html"
+              ],
+              "prior_attempts": "Reader and local browser; browser-confirmed 404 in preceding follow-up. This run searched for moved/equivalent official content.",
+              "verified_alternatives": [
+                "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+                "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
+              ],
+              "unknown": "Optional article recommendations/template and contemporary standards commentary; legal duties and reporting instructions covered by alternatives.",
+              "maintainer_acceptance": null,
+              "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+            }
+          ],
+          "cost_tokens": null,
+          "cost_note": "Not instrumented; no estimate invented.",
+          "validation": "All five country schemas, source fingerprints, routing and full prior-field preservation checks pass; nine watcher tests pass. Existing main Denmark claim-ID validation failure remains. No public-wording or independent language review claimed."
         }
-      ]
+      ],
+      "discovery_status": "complete_with_access_exceptions",
+      "discovery_completed_at": "2026-12-06T20:56:52Z"
     }
   ],
   "discovery_cycles": {
@@ -24212,19 +24572,51 @@
           "completed_at": "2026-12-06T20:46:57Z"
         },
         "Luxembourg": {
-          "status": "partial",
+          "status": "complete_with_access_exceptions",
           "run_id": "manual-eu27-20261206-WE-1796574963000",
-          "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred.",
-          "followup_run_id": "local-wednesday-finish-20261206T203351Z",
+          "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+          "followup_run_id": "local-wednesday-accepted-limitation-20261206T205559Z",
           "history": [
             {
               "status": "partial",
               "run_id": "manual-eu27-20261206-WE-1796574963000",
               "next_step": "Original English and French obligations article return 404. Article 15 extract and Guichet cover specific duties, but a full replacement for the missing article recommendations is not confirmed. No accepted access exception invented.",
               "followup_run_id": "local-wednesday-closeout-20261206T195815Z"
+            },
+            {
+              "status": "partial",
+              "run_id": "manual-eu27-20261206-WE-1796574963000",
+              "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred.",
+              "followup_run_id": "local-wednesday-finish-20261206T203351Z",
+              "limitations": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change."
             }
           ],
-          "limitations": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change."
+          "limitations": "Bounded discovery complete with an accepted access exception. Official Article 15 and Guichet verify legal duties and reporting instructions. The missing OSAPS article’s optional recommendations/template and contemporary standards commentary remain unknown and are excluded from new assertions.",
+          "completed_at": "2026-12-06T20:56:52Z",
+          "accepted_access_exceptions": [
+            {
+              "country": "Luxembourg",
+              "urls": [
+                "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+                "https://accessibilite-produits-services.public.lu/fr/actualites/obligationsdeclaratives.html"
+              ],
+              "prior_attempts": "Reader and local browser; browser-confirmed 404 in preceding follow-up. This run searched for moved/equivalent official content.",
+              "verified_alternatives": [
+                "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+                "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
+              ],
+              "unknown": "Optional article recommendations/template and contemporary standards commentary; legal duties and reporting instructions covered by alternatives.",
+              "maintainer_acceptance": {
+                "accepted_on": "2026-12-06",
+                "recorded_at": "2026-12-06T20:56:52Z",
+                "accepted_by": "maintainer",
+                "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+                "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+              },
+              "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+              "blocks_completion": false
+            }
+          ]
         },
         "Malta": {
           "status": "complete",
@@ -24648,12 +25040,12 @@
     "finished_at": "2026-12-06T18:16:53Z"
   },
   "wednesday_followup": {
-    "run_id": "local-wednesday-finish-20261206T203351Z",
+    "run_id": "local-wednesday-accepted-limitation-20261206T205559Z",
     "started_at": "2026-12-06T20:33:51Z",
     "research_finished_at": "2026-12-06T20:46:57Z",
-    "recorded_at": "2026-12-06T20:51:53Z",
-    "status": "partial",
-    "checks_status": "remaining_available_checks_completed",
+    "recorded_at": "2026-12-06T20:56:52Z",
+    "status": "complete_with_access_exceptions",
+    "checks_status": "bounded_discovery_complete_with_access_exceptions",
     "scope": "Remaining Wednesday bounded discovery checks for five countries; not exhaustive national research or a full EU-month completion.",
     "urls_reviewed": 18,
     "observations": [
@@ -24892,11 +25284,18 @@
         "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
       },
       "Luxembourg": {
-        "status": "partial",
-        "outcome": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+        "status": "complete_with_access_exceptions",
+        "outcome": "Bounded discovery complete with an accepted access exception. Official Article 15 and Guichet verify legal duties and reporting instructions. The missing OSAPS article’s optional recommendations/template and contemporary standards commentary remain unknown and are excluded from new assertions.",
         "unread_checks": [],
         "access_gap": "Missing OSAPS article optional recommendations remain unverified; no full moved copy found.",
-        "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+        "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+        "maintainer_acceptance": {
+          "accepted_on": "2026-12-06",
+          "recorded_at": "2026-12-06T20:56:52Z",
+          "accepted_by": "maintainer",
+          "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+          "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+        }
       },
       "Malta": {
         "status": "complete",
@@ -24916,6 +25315,7 @@
     "completed_countries": [
       "Latvia",
       "Lithuania",
+      "Luxembourg",
       "Malta",
       "Netherlands"
     ],
@@ -24932,13 +25332,49 @@
           "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
         ],
         "unknown": "Optional article recommendations/template and contemporary standards commentary; legal duties and reporting instructions covered by alternatives.",
-        "maintainer_acceptance": null,
-        "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+        "maintainer_acceptance": {
+          "accepted_on": "2026-12-06",
+          "recorded_at": "2026-12-06T20:56:52Z",
+          "accepted_by": "maintainer",
+          "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+          "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+        },
+        "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+        "blocks_completion": false
       }
     ],
     "cost_tokens": null,
     "cost_note": "Not instrumented; no estimate invented.",
-    "validation": "All five country schemas, source fingerprints, routing and full prior-field preservation checks pass; nine watcher tests pass. Existing main Denmark claim-ID validation failure remains. No public-wording or independent language review claimed."
+    "validation": "All five country schemas, source fingerprints, routing and full prior-field preservation checks pass; nine watcher tests pass. Existing main Denmark claim-ID validation failure remains. No public-wording or independent language review claimed.",
+    "source_research_run_id": "local-wednesday-finish-20261206T203351Z",
+    "closure_basis": "Maintainer accepted the sole remaining missing-article limitation after available bounded checks were finished. Administrative closeout; no new source checks or freshness claims.",
+    "countries_with_access_exceptions": [
+      "Luxembourg"
+    ],
+    "accepted_access_exceptions": [
+      {
+        "country": "Luxembourg",
+        "urls": [
+          "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+          "https://accessibilite-produits-services.public.lu/fr/actualites/obligationsdeclaratives.html"
+        ],
+        "prior_attempts": "Reader and local browser; browser-confirmed 404 in preceding follow-up. This run searched for moved/equivalent official content.",
+        "verified_alternatives": [
+          "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+          "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
+        ],
+        "unknown": "Optional article recommendations/template and contemporary standards commentary; legal duties and reporting instructions covered by alternatives.",
+        "maintainer_acceptance": {
+          "accepted_on": "2026-12-06",
+          "recorded_at": "2026-12-06T20:56:52Z",
+          "accepted_by": "maintainer",
+          "basis": "Explicit instruction in originating chat to document the missing article as a limitation and close Wednesday discovery.",
+          "scope": "Missing OSAPS article only; verified legal duties/reporting alternatives retained, optional recommendations remain unknown."
+        },
+        "next_step": "Retry the original English/French article and search official moved/equivalent guidance during the next scheduled Luxembourg check. Preserve unknown content; do not request the same manual check again unless circumstances change.",
+        "blocks_completion": false
+      }
+    ]
   },
   "wednesday_followup_history": [
     {
@@ -25354,6 +25790,299 @@
       "cost_note": "Not instrumented. No invented cost estimate.",
       "missing_page_policy": "Search for a moved page or equivalent official evidence. Keep original URL/access history, register alternatives separately, and state exactly which facts the alternative covers. A snippet is a lead, not recovery.",
       "validation": "Changed-country schema, evidence fingerprints, routing and unchanged-claim/correspondence checks pass. Nine watcher tests pass. Full validator reproduces main Denmark claim-ID failure. No new public-wording review claimed."
+    },
+    {
+      "run_id": "local-wednesday-finish-20261206T203351Z",
+      "started_at": "2026-12-06T20:33:51Z",
+      "research_finished_at": "2026-12-06T20:46:57Z",
+      "recorded_at": "2026-12-06T20:51:53Z",
+      "status": "partial",
+      "checks_status": "remaining_available_checks_completed",
+      "scope": "Remaining Wednesday bounded discovery checks for five countries; not exhaustive national research or a full EU-month completion.",
+      "urls_reviewed": 18,
+      "observations": [
+        {
+          "country": "Latvia",
+          "url": "https://www.neplp.lv/lv/media/9315/download?attachment=#page=2",
+          "section": "Annex 2, pages 2–3",
+          "summary": "Remaining form pages visually inspected: financial and staffing data for the provider and related enterprises; exemption justification and attachments; responsible contact, date and signature. No delivery email or address is printed on those pages. This resolves the unread-page gap without inferring the filing channel.",
+          "method": "local browser PDF screenshots",
+          "status": "reachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "discovery-we-7182ad254cda4ee5"
+        },
+        {
+          "country": "Latvia",
+          "url": "https://www.neplp.lv/lv/media/9324/download?attachment",
+          "section": "Guidelines section 4.5, page 14",
+          "summary": "Guidance instructs media providers to submit completed Annex 2 with supporting documents to NEPLP by 1 June each year. It does not specify the delivery channel in this section. Guidance is explanatory, not an external normative act.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "discovery-we-87d9c521792a2d2c"
+        },
+        {
+          "country": "Latvia",
+          "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+          "section": "Written reports, lines 117–124",
+          "summary": "Published reporting instructions accept reports of suspected legal violations via e-address, electronically signed email to neplp@neplp.lv, or post to Doma laukums 8A, Riga LV-1939. These instructions concern violation reports, not expressly exemption applications. The latter remains unknown after the targeted check, not an unread-source task.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "discovery-we-b878d053566e6d23"
+        },
+        {
+          "country": "Latvia",
+          "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24",
+          "section": "2025 public report, page 24 chart",
+          "summary": "Visual chart inspection confirms 40 checks in the category for ensuring accessibility requirements. The overall 1,211 checks cover many fields. Neither number establishes EAA infringements, fines or completed remediation.",
+          "method": "local browser PDF screenshot",
+          "status": "reachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "discovery-we-4d4cb633daba8e40"
+        },
+        {
+          "country": "Malta",
+          "url": "https://legislation.mt/getpdf/6ae31a4b7b5e692510fdbe3b",
+          "section": "Legal Notice 258 of 2026, regulation 59(b), Gazette B2903 (PDF page 31)",
+          "summary": "The amending instrument replaces only the marginal payment-account references in paragraph (d) of the consumer-banking-services definition in EAA regulation 2: S.L. 371.18 becomes S.L. 371.25 and S.L. 376.12. This is not a new EAA reporting route, sanction or supervision power. Download SHA-256: 0728d3cac823a9cba3137f7beaffd0a4cf6fc30d7cef58a974a8cf10e66e1dc1.",
+          "method": "local browser download; PDF text extraction",
+          "status": "reachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "discovery-we-168b486878c4dbbe"
+        },
+        {
+          "country": "Netherlands",
+          "url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
+          "section": "Reporting instructions",
+          "summary": "ILT directs travellers to report first to the carrier and also permits reporting to ILT, describing digital accessibility under the report field. This establishes a public-report purpose; it does not establish company self-notification or exemption acceptance.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "eu27-netherlands-0e79ebaa63f4"
+        },
+        {
+          "country": "Netherlands",
+          "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/wie-is-verantwoordelijk-voor-toegankelijke-producten",
+          "section": "Market-operator responsibilities",
+          "summary": "Official guidance explains manufacturer/importer/distributor duties and corrective measures. It does not supply a purpose-specific company non-compliance or exemption destination.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "discovery-we-c2e01c8b79047ae2"
+        },
+        {
+          "country": "Netherlands",
+          "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/meldpunt-voor-consumenten",
+          "section": "Consumer report form",
+          "summary": "Form explicitly addresses consumers and includes anonymous reporting, product type, brand, location/experience and attachments. It is not evidence that businesses should use it for statutory self-notifications.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "eu27-netherlands-93b67d89aa67"
+        },
+        {
+          "country": "Lithuania",
+          "url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
+          "section": "Non-compliance and exceptions",
+          "summary": "Current provider guidance states notification duties and three-working-day exception information deadline. Its general footer email and enquiry form are not explicitly identified as the statutory company filing route. Targeted channel search did not establish that purpose.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "eu27-lithuania-32ef9752047f"
+        },
+        {
+          "country": "Lithuania",
+          "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/41fe50327d1e11edbdcebd68a7a0df7e",
+          "section": "Current consolidation access",
+          "summary": "Reader failed; local Chrome remained on a Cloudflare security-verification screen. No interaction to bypass it. Search-index edition dating April–June 2026 is not verified as current December law.",
+          "method": "reader then local browser",
+          "status": "unreachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "eu27-lithuania-9eed2dea3fce"
+        },
+        {
+          "country": "Lithuania",
+          "url": "https://www.e-tar.lt/portal/lt/legalAct/8869165081dc11ed8df094f359a60216/asr",
+          "section": "Current consolidation 2026-06-30–2027-06-27; Articles 6, 13(5), 14(7), 30",
+          "summary": "Alternative official register loaded in Chrome after initial verification screen. Current edition explicitly identified. Article 6 assigns VVTAT product and specified service oversight, LTSA transport and rail-component duties, RRT electronic communications and LRTK audiovisual access. Services notify non-compliance within five working days; exception assessment information within three working days, with microenterprise exception. Article 30 contains commencement and transition provisions; no current 112 filing destination established by the reviewed text. Existing correspondence and operational-readiness claims are not overwritten.",
+          "method": "reader failure recovered in local browser",
+          "status": "reachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "discovery-we-fae81d6aa919c3ca"
+        },
+        {
+          "country": "Netherlands",
+          "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
+          "section": "Service selection, notification purpose, non-compliance and disproportionate-burden steps",
+          "summary": "Local browser confirms e-book/audiovisual service choices and explicit non-compliance, disproportionate-burden and fundamental-alteration report choices. Inspected non-compliance fields (affected service, problem, corrective action, expected correction date, impact, alternatives) and burden assessment declaration. This establishes company/exemption notification purpose, not approval of an exemption. Contact/summary steps require substantive data; none supplied and no submission or delivery success claimed.",
+          "method": "local browser interactive preview",
+          "status": "reachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "discovery-we-c95b80016e9a8bcc"
+        },
+        {
+          "country": "Netherlands",
+          "url": "https://e-loket.ilent.nl/formulier/nl-NL/BasicEnvironment/OverigeOnderwerpen.aspx",
+          "section": "Official restart link and loaded report form",
+          "summary": "The session-bound deep link initially showed missing session. Following the supplied restart link loaded the general report and embedded form: contact details, required email/subject/report, attachments. This is a working entry alternative, not a site outage. ILT digital-accessibility guidance links it for public reports; company self-notification or exemption acceptance remains unestablished. No data entered or submitted.",
+          "method": "local browser",
+          "status": "reachable",
+          "freshness": "Direct local-browser inspection on 2026-12-06.",
+          "source_id": "discovery-we-3a58e81a9ae281eb"
+        },
+        {
+          "country": "Luxembourg",
+          "url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+          "section": "Article 15, complete official extract",
+          "summary": "Equivalent official evidence confirms accessible written/oral public service information under Annex II, continuous conformity procedures, immediate non-compliance notification to OSAPS with corrective measures, and cooperation on request. The missing obligations article was searched for in both languages; no full moved copy verified. Legal duties are recovered here, while optional article recommendations/template and contemporary standards commentary remain unverified and are excluded from new assertions.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "discovery-we-7a2c8f33871c5753"
+        },
+        {
+          "country": "Luxembourg",
+          "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html",
+          "section": "Who is concerned; submitting the report; online services",
+          "summary": "Official legal-person reporting guidance provides MyGuichet authenticated and unauthenticated options and permits supporting evidence. It is an alternative for reporting instructions, not proof of every recommendation in the missing OSAPS news article. Original article failures and cached historical observations remain preserved.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "eu27-luxembourg-b120a27149c4"
+        },
+        {
+          "country": "Malta",
+          "url": "https://inclusion.gov.mt/european-accessibility-act/",
+          "section": "EAA authority and user-guidelines sections",
+          "summary": "Ministry identifies CRPD market surveillance and cooperation with MCCAA/MCA; user guidelines are still advertised as forthcoming in the retrieved page. Focused official-source search did not establish a dedicated company self-notification or exemption destination. General discrimination/inaccessible-public-space forms are not relabelled as verified EAA filing routes.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "discovery-we-aecf0275c7d4f0e2"
+        },
+        {
+          "country": "Lithuania",
+          "url": "https://www.rtk.lt/uploads/documents/files/teisine-informacija/20250926%20Gaires%20del%20prieinamumo.pdf",
+          "section": "Guidance paragraphs 27–33",
+          "summary": "Guidance requires assessment/documentation and informing LRTK when relying on an exception; the reviewed provisions do not specify a company filing destination. This supports the duty, not acceptance through a general complaint mailbox.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "eu27-url-023faa7fa3768e334b3f"
+        },
+        {
+          "country": "Lithuania",
+          "url": "https://vvtat.lrv.lt/lt/prieinamumo-reikalavimai/duk/",
+          "section": "Accessibility FAQ and targeted company-channel search",
+          "summary": "FAQ confirms EAA scope and oversight, but no purpose-specific company exemption destination was established in the targeted review. Search results about the authority website accessibility statement concern WAD and were excluded. Existing VVTAT correspondence, pending questions and attributed operational information remain unchanged.",
+          "method": "official-page reader",
+          "status": "reachable",
+          "freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+          "source_id": "eu27-lithuania-fc19756555bc"
+        }
+      ],
+      "branches": [
+        {
+          "country": "Latvia",
+          "branch": "watcher/wednesday-followup-latvia-20261206",
+          "commit": "e5085ea5ff96929894e3788ae233e5b3bee26f55",
+          "review_status": "draft_pr",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved.",
+          "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112"
+        },
+        {
+          "country": "Lithuania",
+          "branch": "watcher/wednesday-followup-lithuania-20261206",
+          "commit": "ac64ec2c07c3271bf0b706b0635d1cb7028d3dc4",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        },
+        {
+          "country": "Luxembourg",
+          "branch": "watcher/wednesday-followup-luxembourg-20261206",
+          "commit": "22f25494b945f31faa3768992625c39774d1d7a2",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        },
+        {
+          "country": "Malta",
+          "branch": "watcher/wednesday-followup-malta-20261206",
+          "commit": "2c24dd74a73628cc9f9f8320c7dd23bceb170ba3",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        },
+        {
+          "country": "Netherlands",
+          "branch": "watcher/wednesday-followup-netherlands-20261206",
+          "commit": "17630ef0599540d06b4e3b8d41399da935182e54",
+          "review_status": "queued",
+          "reason": "Additive research only; prior correspondence, evidence, claims and verification dates preserved."
+        }
+      ],
+      "country_dispositions": {
+        "Latvia": {
+          "status": "complete",
+          "outcome": "Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation.",
+          "unread_checks": [],
+          "access_gap": null,
+          "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+        },
+        "Lithuania": {
+          "status": "complete",
+          "outcome": "Current consolidation recovered from e-TAR: 2026-06-30–2027-06-27 edition, authority allocations and notification deadlines checked. E-Seimas access failure is preserved, with the working official alternative registered. Targeted company-route checks completed; purpose-specific destinations not established by reviewed RRT/LRTK/VVTAT material remain unknown. Existing operational-readiness correspondence and 112 research question remain unchanged; no new 112 route inferred.",
+          "unread_checks": [],
+          "access_gap": null,
+          "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+        },
+        "Luxembourg": {
+          "status": "partial",
+          "outcome": "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+          "unread_checks": [],
+          "access_gap": "Missing OSAPS article optional recommendations remain unverified; no full moved copy found.",
+          "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+        },
+        "Malta": {
+          "status": "complete",
+          "outcome": "Legal Notice 258 of 2026 comparison completed: regulation 59(b) replaces payment-account marginal references in the consumer-banking definition of regulation 2 with S.L. 371.25 and 376.12. No new EAA reporting route, sanction or supervision power follows from that clause. Targeted intake check completed; ministry guidance remains forthcoming and purpose-specific company/exemption destination remains unknown.",
+          "unread_checks": [],
+          "access_gap": null,
+          "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+        },
+        "Netherlands": {
+          "status": "complete",
+          "outcome": "Company-form purpose and substantive steps inspected: CvdM supports non-compliance, disproportionate burden and fundamental alteration. Non-compliance and burden fields read without entering personal/substantive data or submitting. ILT missing-session deep link recovered through its supplied restart entry; contact/report form loaded. ILT/RDI company/exemption acceptance remains unestablished after targeted checks; their public forms are not repurposed.",
+          "unread_checks": [],
+          "access_gap": null,
+          "next_step": "Resume ordinary scheduled monitoring; retain unresolved knowledge questions without treating completed source reads as pending."
+        }
+      },
+      "completed_countries": [
+        "Latvia",
+        "Lithuania",
+        "Malta",
+        "Netherlands"
+      ],
+      "remaining_access_gaps": [
+        {
+          "country": "Luxembourg",
+          "urls": [
+            "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+            "https://accessibilite-produits-services.public.lu/fr/actualites/obligationsdeclaratives.html"
+          ],
+          "prior_attempts": "Reader and local browser; browser-confirmed 404 in preceding follow-up. This run searched for moved/equivalent official content.",
+          "verified_alternatives": [
+            "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+            "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
+          ],
+          "unknown": "Optional article recommendations/template and contemporary standards commentary; legal duties and reporting instructions covered by alternatives.",
+          "maintainer_acceptance": null,
+          "next_step": "Retry original article and official news/guidance navigation at the next scheduled Luxembourg check; obtain current equivalent guidance before asserting its optional recommendations. No accepted exception inferred."
+        }
+      ],
+      "cost_tokens": null,
+      "cost_note": "Not instrumented; no estimate invented.",
+      "validation": "All five country schemas, source fingerprints, routing and full prior-field preservation checks pass; nine watcher tests pass. Existing main Denmark claim-ID validation failure remains. No public-wording or independent language review claimed."
     }
   ]
 }
