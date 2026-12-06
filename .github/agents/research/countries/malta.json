@@ -280,7 +280,8 @@
         "Follow-up: Malta / Demands statement — seek CRPD or government guidance stating whether the Annex V information must be a dedicated public page comparable to a WAD statement, or whether general terms and conditions/equivalent documents suffice; owner: research agent or contributor; resolved by an explicit official statement.",
         "Follow-up: Malta / 112 reporting — recheck CRPD guidance before regulation 4(8) takes effect on 28 June 2027 and identify a complaint/company route for answering emergency communications to 112; owner: research agent; resolved by official instructions.",
         "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-malta. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
-        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-malta): Legal Notice 258 of 2026 comparison completed: regulation 59(b) replaces payment-account marginal references in the consumer-banking definition of regulation 2 with S.L. 371.25 and 376.12. No new EAA reporting route, sanction or supervision power follows from that clause. Targeted intake check completed; ministry guidance remains forthcoming and purpose-specific company/exemption destination remains unknown."
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-malta): Legal Notice 258 of 2026 comparison completed: regulation 59(b) replaces payment-account marginal references in the consumer-banking definition of regulation 2 with S.L. 371.25 and 376.12. No new EAA reporting route, sanction or supervision power follows from that clause. Targeted intake check completed; ministry guidance remains forthcoming and purpose-specific company/exemption destination remains unknown.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-malta): Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -445,6 +446,39 @@
           "disposition": "not_applicable",
           "reason": "No supported adoption or statutory-maximum change from this pass.",
           "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-malta",
+      "country": "Malta",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
