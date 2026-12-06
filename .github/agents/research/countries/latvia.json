@@ -702,7 +702,8 @@
         "Follow-up: Shared ten-minute research/verification budget reached; remaining channel, translation and complete112 checks not completed. Preparation proceeds with narrowed claims.",
         "2026-10-06 source comparison: Add a dated banking-authority transition note; retain PTAC as current authority and do not invent future reporting channels.",
         "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
-        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-latvia): Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation."
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-latvia): Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-latvia): Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -1035,6 +1036,47 @@
           "disposition": "not_applicable",
           "reason": "No supported adoption or statutory-maximum change from this pass.",
           "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-latvia",
+      "country": "Latvia",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
