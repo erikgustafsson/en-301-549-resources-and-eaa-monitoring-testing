@@ -3662,6 +3662,55 @@
       ]
     },
     {
+      "id": "watcher-wednesday-followup-20261206-latvia",
+      "country": "Latvia",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-2715da061cba48ba1218b54b",
+        "source-29e69a01f90ad95022439ace",
+        "source-0e158002682a1611c022b351",
+        "source-399c66c3ff140b86e36f964f",
+        "source-835921b6f7a37888dd09f7d0",
+        "source-32a4435cc4ae725cb59a9e37",
+        "source-b2481d7031d49e963d48056e",
+        "source-bac33434665a8c75ae0aed2d"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-8-2026-09-27-438",
       "country": "Liechtenstein",
       "destinations": [
