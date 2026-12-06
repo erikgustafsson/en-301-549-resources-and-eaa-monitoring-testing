@@ -4174,6 +4174,55 @@
       ]
     },
     {
+      "id": "watcher-wednesday-followup-20261206-netherlands",
+      "country": "Netherlands",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-90c9135345933eba37a73c6e",
+        "source-420e6476f131318b9fe7b5a0",
+        "source-fc32201bf698065f671ee6ab",
+        "source-ab2ceb1ef29202c10171a8c5",
+        "source-b92288005baed828bf38a30a",
+        "source-51302c8abe4b822ae8c7457c",
+        "source-f2718b93399621f1819d36c6",
+        "source-712b8abecd110f4def60c006"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-new-zealand-2026-09-27",
       "destinations": [
         {
