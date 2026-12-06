@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing108-1796571160826",
-    "acquired_at": "2026-12-06T15:32:40.826Z",
-    "expires_at": "2026-12-06T16:02:40.826Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -2779,6 +2775,20 @@
         "source-e40dd0672b706f1b5ca752a3|Italy|monitoring|adopted-2026-procedure-reference"
       ],
       "note": "Compared actual updated head to previously reviewed head; five domain records unchanged. Portugal adds three CMVM source objects and removes duplicate source refs. Summaries explicitly concern investment/intermediary/auditor/AML matters with no established EAA attribution, and linked decision PDFs remain unread. Canonical Portugal delivery and generated index match; no public claim or EAA totals promoted. Read current main routing README/ledger/public pages and open PR search (only108). Prior public-reference and pr108 metadata suggestions unchanged and not repeated. Source access is repository-reported Chrome observation, not independently repeated here. No new country research, content edits, PRs or messages. Own lease released."
+    },
+    {
+      "delivery_id": "2fdf200c-f18a-11f1-8988-e3d458910b18",
+      "event": "pull_request.synchronize",
+      "pull_request": 108,
+      "head_sha": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+      "checked_on": "2026-12-06T15:33:19.665Z",
+      "actual_state": "open_draft",
+      "outcome": "supplied_portugal_strategy_review_routed_no_new_actionable_handoff",
+      "evidence_fingerprints": [
+        "source-9af5bf516e802070f76ea543",
+        "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71"
+      ],
+      "note": "Read current PR/head, six changed files, main routing README/ledger, compared all five current head records with previously reviewed head, read relevant current Portugal public rows and open PRs (only108). Change adds maintainer-supplied strategy PDF review with exact fingerprint/provenance and updates matching canonical/index dispositions; five domain records unchanged. Accessibility promotion retained as research_only plan, not compliance deadline, new intake, binding requirement, completed enforcement or sanction. Prior failed retrieval retained historically; supplied-copy identity with independently downloaded official original explicitly unverified. Original attachment not accessed in this safety run; assessment is of repository evidence and handoff, not independent PDF verification. Existing metadata/Italy and Portugal banking/enforcement suggestions remain pending, not repeated. No content edits, PR, messages or new-country research. Own lease released."
     }
   ],
   "suggestions": [
@@ -7139,7 +7149,21 @@
         "source-e40dd0672b706f1b5ca752a3|Italy|monitoring|adopted-2026-procedure-reference"
       ],
       "note": "Compared actual updated head to previously reviewed head; five domain records unchanged. Portugal adds three CMVM source objects and removes duplicate source refs. Summaries explicitly concern investment/intermediary/auditor/AML matters with no established EAA attribution, and linked decision PDFs remain unread. Canonical Portugal delivery and generated index match; no public claim or EAA totals promoted. Read current main routing README/ledger/public pages and open PR search (only108). Prior public-reference and pr108 metadata suggestions unchanged and not repeated. Source access is repository-reported Chrome observation, not independently repeated here. No new country research, content edits, PRs or messages. Own lease released."
+    },
+    {
+      "delivery_id": "2fdf200c-f18a-11f1-8988-e3d458910b18",
+      "event": "pull_request.synchronize",
+      "pull_request": 108,
+      "head_sha": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
+      "checked_on": "2026-12-06T15:33:19.665Z",
+      "actual_state": "open_draft",
+      "outcome": "supplied_portugal_strategy_review_routed_no_new_actionable_handoff",
+      "evidence_fingerprints": [
+        "source-9af5bf516e802070f76ea543",
+        "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71"
+      ],
+      "note": "Read current PR/head, six changed files, main routing README/ledger, compared all five current head records with previously reviewed head, read relevant current Portugal public rows and open PRs (only108). Change adds maintainer-supplied strategy PDF review with exact fingerprint/provenance and updates matching canonical/index dispositions; five domain records unchanged. Accessibility promotion retained as research_only plan, not compliance deadline, new intake, binding requirement, completed enforcement or sanction. Prior failed retrieval retained historically; supplied-copy identity with independently downloaded official original explicitly unverified. Original attachment not accessed in this safety run; assessment is of repository evidence and handoff, not independent PDF verification. Existing metadata/Italy and Portugal banking/enforcement suggestions remain pending, not repeated. No content edits, PR, messages or new-country research. Own lease released."
     }
   ],
-  "updated_at": "2026-12-06T14:27:54.774Z"
+  "updated_at": "2026-12-06T15:33:19.665Z"
 }
