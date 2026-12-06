@@ -4468,7 +4468,7 @@
           "disposition": "proposed",
           "reason": "Future general contact note; current EAA channels preserved.",
           "next_action": "Maintainer review of draft.",
-          "pr": null
+          "pr": 106
         },
         {
           "page": "EAA enforcement tracking.md",
