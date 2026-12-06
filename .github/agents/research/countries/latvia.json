@@ -337,6 +337,50 @@
       "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
       "access_result": "research_only",
       "final_url": "https://www.neplp.lv/lv/media/9315/download?attachment=#page=1"
+    },
+    "source-c90e58d1c8368de28a819166": {
+      "url": "https://www.neplp.lv/lv/media/9315/download?attachment=#page=2",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Annex 2, pages 2–3",
+      "evidence": "Remaining form pages visually inspected: financial and staffing data for the provider and related enterprises; exemption justification and attachments; responsible contact, date and signature. No delivery email or address is printed on those pages. This resolves the unread-page gap without inferring the filing channel.",
+      "method": "local browser PDF screenshots",
+      "origin_freshness": "Direct local-browser inspection on 2026-12-06.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-11230f027d1082387e460613": {
+      "url": "https://www.neplp.lv/lv/media/9324/download?attachment",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Guidelines section 4.5, page 14",
+      "evidence": "Guidance instructs media providers to submit completed Annex 2 with supporting documents to NEPLP by 1 June each year. It does not specify the delivery channel in this section. Guidance is explanatory, not an external normative act.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-8808d711eace94932ebf158b": {
+      "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Written reports, lines 117–124",
+      "evidence": "Published reporting instructions accept reports of suspected legal violations via e-address, electronically signed email to neplp@neplp.lv, or post to Doma laukums 8A, Riga LV-1939. These instructions concern violation reports, not expressly exemption applications. The latter remains unknown after the targeted check, not an unread-source task.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-3f47b0fec394c1b58a7b62e9": {
+      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "2025 public report, page 24 chart",
+      "evidence": "Visual chart inspection confirms 40 checks in the category for ensuring accessibility requirements. The overall 1,211 checks cover many fields. Neither number establishes EAA infringements, fines or completed remediation.",
+      "method": "local browser PDF screenshot",
+      "origin_freshness": "Direct local-browser inspection on 2026-12-06.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -657,7 +701,8 @@
         "Follow-up: Monitoring methods and JACOP2027 are dated correspondence, not independently updated September findings.",
         "Follow-up: Shared ten-minute research/verification budget reached; remaining channel, translation and complete112 checks not completed. Preparation proceeds with narrowed claims.",
         "2026-10-06 source comparison: Add a dated banking-authority transition note; retain PTAC as current authority and do not invent future reporting channels.",
-        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-latvia): Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation."
       ]
     },
     "sanctions": {
@@ -706,7 +751,8 @@
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
         "All Monitoring agencies research, 25 September 2026: Annual report 2025 text retrieved(47 pages); targeted accessibility-term searches returned no match. Register results concern unfair practices and access blocking, not disability-accessibility cases. Download failed HTTP/2. Text extraction/search limitations prevent a national negative finding; no EAA-specific claim promoted.",
-        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -911,6 +957,51 @@
         "source-bac33434665a8c75ae0aed2d",
         "source-e3d25d71f7fac13d7d23e8b5",
         "source-e769b5991de47aa9dbb2142a"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/latvia.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-finish-20261206-latvia",
+      "country": "Latvia",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-c90e58d1c8368de28a819166",
+        "source-11230f027d1082387e460613",
+        "source-8808d711eace94932ebf158b",
+        "source-3f47b0fec394c1b58a7b62e9"
       ],
       "destinations": [
         {
