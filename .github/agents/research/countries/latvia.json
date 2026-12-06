@@ -313,6 +313,30 @@
       "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
       "access_result": "access_failure",
       "final_url": "https://www.ptac.gov.lv/lv/ptac-prioritates-2026-gadam"
+    },
+    "source-e3d25d71f7fac13d7d23e8b5": {
+      "url": "https://www.neplp.lv/lv/pakalpojumu-pieklustamiba",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Services guidance and expanded exemption listing",
+      "evidence": "Chrome recovered the page after reader failure. The page links an exemption template and lists named media businesses exempt by size, separately listing SIA 4.vara under disproportionate burden. This is the regulator's published listing, not an infringement or fine; underlying decisions and exact dates were not inspected. The landing does not establish a purpose-specific submission destination.",
+      "method": "local browser, expanded exemption section",
+      "origin_freshness": "Direct Chrome inspection on 2026-12-06; page says updated 19 November 2026.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.neplp.lv/lv/pakalpojumu-pieklustamiba"
+    },
+    "source-e769b5991de47aa9dbb2142a": {
+      "url": "https://www.neplp.lv/lv/media/9315/download?attachment=#page=1",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Annex 2 exemption template, page 1 of 3",
+      "evidence": "The official PDF rendered in Chrome after reader failure and a navigation timeout. Page 1 visually read: media provider identity, audiovisual-access service types, and grounds including company size, disproportionate burden and fundamental alteration. Pages 2–3 and filing destination remain unreviewed; no form was completed or submitted.",
+      "method": "local browser PDF screenshot",
+      "origin_freshness": "Direct Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.neplp.lv/lv/media/9315/download?attachment=#page=1"
     }
   },
   "domains": {
@@ -884,7 +908,9 @@
         "source-835921b6f7a37888dd09f7d0",
         "source-32a4435cc4ae725cb59a9e37",
         "source-b2481d7031d49e963d48056e",
-        "source-bac33434665a8c75ae0aed2d"
+        "source-bac33434665a8c75ae0aed2d",
+        "source-e3d25d71f7fac13d7d23e8b5",
+        "source-e769b5991de47aa9dbb2142a"
       ],
       "destinations": [
         {
