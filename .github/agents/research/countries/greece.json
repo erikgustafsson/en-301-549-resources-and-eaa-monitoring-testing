@@ -280,7 +280,8 @@
         "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
         "Follow-up: Await or request an EETT response on company reporting tools, email submission and English-language acceptance; do not infer an accepted route from the unanswered correspondence.",
         "2026-10-06 source comparison: Read the official amendment and reconcile service-authority allocations before changing public wording.",
-        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-greece and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. Law 5218/2025 official source gap is resolved for Articles 65–69. The earlier service-allocation question is not answered by this amendment."
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-greece and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. Law 5218/2025 official source gap is resolved for Articles 65–69. The earlier service-allocation question is not answered by this amendment.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-greece): Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -559,6 +560,47 @@
           "disposition": "not_applicable",
           "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
           "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-greece",
+      "country": "Greece",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
