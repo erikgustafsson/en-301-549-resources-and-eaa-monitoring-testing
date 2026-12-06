@@ -191,6 +191,78 @@
       "access": "reachable",
       "method": "Read authority reply in connected mailbox; private provenance link, not a public source.",
       "provenance_note": "No public standards claim. See enforcement correspondence evidence source-0fa78ea744ddf67ed9110ebc for reply provenance and excerpt digest."
+    },
+    "source-57a280fdb61cbcb043a57e3e": {
+      "url": "https://socmin.lrv.lt/public/canonical/1749467923/4905/SADM%20Prieinamumo%20istatymo%20gaires.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "May 2026 ministry guidance, pages 15–16, 44–45, 68–69",
+      "evidence": "Guidance reflects April 2026 amendments: interactive audiovisual equipment oversight moved from LRTK to VVTAT; 112 provisions postponed to 28 June 2027. Public service information may be in terms or equivalent documents. These legal allocations do not establish operational readiness or supersede the recorded VVTAT reply.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://socmin.lrv.lt/public/canonical/1749467923/4905/SADM%20Prieinamumo%20istatymo%20gaires.pdf"
+    },
+    "source-7ee2d65ff9be7a372c9b4bbc": {
+      "url": "https://ltsa.lrv.lt/lt/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "News index",
+      "evidence": "Reviewed visible transport-control news; no EAA finding extracted from unrelated vehicle/control-post items.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "navigation_review",
+      "final_url": "https://ltsa.lrv.lt/lt/"
+    },
+    "source-fce3e4c149ccb2fecbed7dd0": {
+      "url": "https://www.rtk.lt/en/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "News index",
+      "evidence": "Reviewed visible news; piracy, information-security and other audiovisual stories are not EAA enforcement evidence.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "navigation_review",
+      "final_url": "https://www.rtk.lt/en/"
+    },
+    "source-f26617eda8936b1b03a8b0e6": {
+      "url": "https://vvtat.lrv.lt/lt/naujienos-ir-pranesimai-ziniasklaidai-377/vvtat-primena-apie-prieinamumo-reikalavimu-isigaliojima/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "June 2025 commencement reminder",
+      "evidence": "Historical commencement guidance and possible liability; not a new 2026 enforcement case.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "no_material_change",
+      "final_url": "https://vvtat.lrv.lt/lt/naujienos-ir-pranesimai-ziniasklaidai-377/vvtat-primena-apie-prieinamumo-reikalavimu-isigaliojima/"
+    },
+    "source-8a096c25a629dbc5c5cd0a36": {
+      "url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Provider guidance and linked document",
+      "evidence": "Public information and exception-assessment guidance read. Linked 23 November DOCX was downloaded in local Chrome after reader failure; the earlier unread-document handoff is resolved.",
+      "method": "reader and local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas"
+    },
+    "source-e18139a9913eb697e3eebdbd": {
+      "url": "https://rrt.lt/upload/files/2026/11/23/rrt-gaires-del-elektroniniu-rysiu-paslaugu-prieinamumo-2026-11-23.docx",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "RRT guidance, non-compliance and assessment paragraphs",
+      "evidence": "The guidance says notify RRT immediately, no later than five working days after learning of non-compliance. It describes five-year retention of burden assessments and at least three working days for responding to an RRT request. No purpose-specific intake destination was established from these passages. This is guidance, not an actual infringement decision.",
+      "method": "local browser download; DOCX paragraph extraction",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://rrt.lt/upload/files/2026/11/23/rrt-gaires-del-elektroniniu-rysiu-paslaugu-prieinamumo-2026-11-23.docx"
     }
   },
   "domains": {
@@ -480,7 +552,8 @@
         "Rerun 24 September 2026: targeted checks completed within the new ten-minute research budget; remaining unknowns are scoped above. No authority contacted and no form submitted.",
         "2026-12-01 reply received (source-0fa78ea744ddf67ed9110ebc): previous unanswered follow-up is now partly answered. Reported activities, complaints and sector boundaries are retained in enforcement research; existing legal remit/contacts unchanged. “Not yet” for terminals/audiovisual-access equipment needs clarification before an operational-sector edit.",
         "2026-12-01: no company-identifying information or exact formal-warning count supplied; treat those as unknown. Request/disclosure limits are attributed correspondence, not a verified blanket legal rule.",
-        "2026-12-01: VVTAT’s stated dark-mode and WCAG 2.2 testing approach is retained in enforcement knowledge notes; it does not change public reporting routes."
+        "2026-12-01: VVTAT’s stated dark-mode and WCAG 2.2 testing approach is retained in enforcement knowledge notes; it does not change public reporting routes.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-lithuania. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
       ]
     },
     "sanctions": {
@@ -532,7 +605,8 @@
         "Question 3 distinguishes preliminary communication and voluntary compliance from formal measures; it does not answer with a zero or positive formal-warning count. Marketplace complaints have no named companies or numerical total.",
         "Question 4 offers general monitoring information and describes restrictions on company-specific/ongoing proceedings; do not infer an independently verified blanket legal prohibition on disclosure.",
         "Question 5 regards WCAG 2.2 as an additional practical assessment reference, not automatic standalone legal obligations for each added criterion. Its EN 301 549 V3.2.1 “harmonised” reference lacks directive-specific citation context; no EAA OJ status is established here.",
-        "Question 6: VVTAT does not currently regard dark mode as a standalone EAA requirement; it focuses on contrast, readability, distinguishability and usability and regards dark mode as potentially useful. This is the authority’s stated approach, not a general exemption from accessibility requirements. The invitation to share Swedish experience is source content, not authority to send a message."
+        "Question 6: VVTAT does not currently regard dark mode as a standalone EAA requirement; it focuses on contrast, readability, distinguishability and usability and regards dark mode as potentially useful. This is the authority’s stated approach, not a general exemption from accessibility requirements. The invitation to share Swedish experience is source content, not authority to send a message.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-lithuania. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified."
       ],
       "public_entry_ids": [
         "lithuania-1"
@@ -706,6 +780,53 @@
           "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
           "next_action": "Review draft and retain stated uncertainties.",
           "pr": 104
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-followup-20261206-lithuania",
+      "country": "Lithuania",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-57a280fdb61cbcb043a57e3e",
+        "source-7ee2d65ff9be7a372c9b4bbc",
+        "source-fce3e4c149ccb2fecbed7dd0",
+        "source-f26617eda8936b1b03a8b0e6",
+        "source-8a096c25a629dbc5c5cd0a36",
+        "source-e18139a9913eb697e3eebdbd"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
         }
       ]
     }
