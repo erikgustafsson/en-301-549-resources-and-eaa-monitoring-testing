@@ -544,7 +544,8 @@
         "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
         "27 September 2026 strategy intake: official MLBF product/service strategies added to shared evidence pool; see enforcement knowledge_notes. Existing authority and reporting routes remain supported; no new route or authority designation established. Retain strategy as research context, with public activity detail routed to enforcement tracking.",
         "2026-10-06 source comparison: Replace audiovisual-access authority Unknown with competent state media authority and add MStV legal basis. Specific reporting forms and the separate TKG/112 allocation still need verification.",
-        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-germany and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified."
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-germany and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-germany): Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -1183,6 +1184,47 @@
           "disposition": "not_applicable",
           "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
           "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-germany",
+      "country": "Germany",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
