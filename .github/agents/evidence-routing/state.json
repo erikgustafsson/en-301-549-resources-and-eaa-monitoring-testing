@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "evidence-routing-pr119-120-2026-12-06T23:29:20.000Z-p6m2v8qx",
+    "expires_at": "2026-12-06T23:59:20.000Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -8908,5 +8911,5 @@
       "note": "Current PR119 is rebased on the Denmark merge and its events index exactly preserves every current-main event while adding only Sweden's discovery/presentation events. Transport reporting and e-book date wording remain qualified, with proposed legislation distinguished from adopted rules. The previous PR119 integration blocker is resolved; no new handoff or blocker."
     }
   ],
-  "updated_at": "2026-12-06T23:28:00.000Z"
+  "updated_at": "2026-12-06T23:29:20.000Z"
 }
