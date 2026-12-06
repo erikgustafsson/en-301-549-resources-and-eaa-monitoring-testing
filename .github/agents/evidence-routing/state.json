@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "evidence-routing-pr121merge-2026-12-06T23:31:30.000Z-v3m7q9kx",
+    "expires_at": "2026-12-07T00:01:30.000Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -8992,5 +8995,5 @@
       "checked_on": "2026-12-06T23:30:00.000Z"
     }
   ],
-  "updated_at": "2026-12-06T23:30:00.000Z"
+  "updated_at": "2026-12-06T23:31:30.000Z"
 }
