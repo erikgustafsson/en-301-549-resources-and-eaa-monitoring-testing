@@ -2295,6 +2295,54 @@
       ]
     },
     {
+      "id": "watcher-tuesday-closeout-20261206-germany",
+      "country": "Germany",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-962f113304c5fc116526ecd1",
+        "source-0952ba091256d56b2472f524",
+        "source-34654da11fe56aa3bc142af7",
+        "source-5b9b9c25ecbca81f4ea25153",
+        "source-e64b2c80281c6a6ce72f6b0f",
+        "source-cec9a778061b50bab69bacc0",
+        "source-9333eaf2fd7d5fbe111eb07e"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-5-2026-09-27-ghana",
       "country": "Ghana",
       "destinations": [
