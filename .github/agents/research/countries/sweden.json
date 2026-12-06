@@ -2266,6 +2266,20 @@
       "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
+    },
+    "source-8d2c04eb6dafe7722e10aac0": {
+      "url": "https://www.konsumentverket.se/om-oss/anmala-till-konsumentverket/",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "Reporting accessibility problems",
+      "evidence": "Page explicitly lists air, train, bus and boat company websites, apps and tickets. No personal assistance promised."
+    },
+    "source-44e54a24bf83b36a8c951df8": {
+      "url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/om-lagen/vanliga-fragor-om-nya-tillganglighetslagen/",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "FAQ, January and June 2027 changes",
+      "evidence": "January constitutional amendments do not automatically apply all requirements. Further Accessibility Act amendments are proposed for 1 June 2027 and have not been adopted."
     }
   },
   "domains": {
@@ -2865,6 +2879,37 @@
             "source-e4209eb88650f887cc08d003"
           ],
           "review_note": "Future authority-wide contacts, not verified EAA statutory reporting destinations. Official announcement re-read 6 December 2026. Preserve current specialist email and forms; continued operation after the transition is unresolved. Maintainer reviewed the source and requested this addition on 6 December. Independent no-history Swedish-to-English reviewer /root/swedish_fidelity supported the exact public wording: From January 2027: Digitaliseringsmyndigheten’s website: digitaliseringsmyndigheten.se; general email: dmy@dmy.se. See PTS’s announcement. The reviewer noted that 1 January is more precise; the maintainer explicitly requested the leading phrase From January 2027. General email is contextual classification, not a literal source label. No destination availability or legal-purpose verification claimed."
+        },
+        {
+          "id": "monitoring-0306eb5aff722f6c67f443fd",
+          "field": "public_reporting",
+          "assertion": "Page explicitly lists air, train, bus and boat company websites, apps and tickets. No personal assistance promised.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-8d2c04eb6dafe7722e10aac0"
+          ],
+          "scope": "Konsumentverket; air, rail, bus and boat companies websites/apps/tickets",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/sweden-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed.",
+          "reporting_route": {
+            "authority": "Konsumentverket",
+            "sector": "air, rail, bus and boat companies websites/apps/tickets",
+            "channel": "form",
+            "destination": "https://www.konsumentverket.se/om-oss/anmala-till-konsumentverket/",
+            "eaa_specific": true
+          }
+        },
+        {
+          "id": "monitoring-583b33ff910052bfc1690824",
+          "field": "additional_information",
+          "assertion": "January constitutional amendments do not automatically apply all requirements. Further Accessibility Act amendments are proposed for 1 June 2027 and have not been adopted.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-44e54a24bf83b36a8c951df8"
+          ],
+          "scope": "MTM; constitutionally protected e-books",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/sweden-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed."
         }
       ],
       "questions": [
@@ -2886,7 +2931,8 @@
         "2026-12-01 handoff: PTS Ellos decision 25-18377 of 24 November interprets equivalent documentation as contractual documentation; a reference and summary in terms were insufficient in that case. Review separately before generalising beyond the case. Enforcement claim se-pts-25-18377-20261124.",
         "2026-12-01 handoff: PTS reply 27 November says service cases close administratively when decisions are sent; follow-up receives a new case after measures are reported. This is not completion of supervision. Enforcement claim se-pts-administrative-closure-20261127.",
         "Follow-up, 6 December 2026: maintainer reports having sent an email asking where EAA enquiries/reports should go after the January 2027 transition and whether the old contact addresses will remain intact. Await the authority reply. This records the maintainer report, not a read or verified outgoing email. No reply is yet supplied; do not infer continued operation of current addresses or designate dmy@dmy.se as a replacement EAA filing route. Existing forms remain unchanged pending explicit guidance.",
-        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-sweden): Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication."
+        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-sweden): Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-sweden): Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -4624,6 +4670,50 @@
           "disposition": "not_applicable",
           "reason": "No independently verified new EN edition/adoption finding.",
           "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-sweden",
+      "country": "Sweden",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-8d2c04eb6dafe7722e10aac0",
+        "source-44e54a24bf83b36a8c951df8"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
