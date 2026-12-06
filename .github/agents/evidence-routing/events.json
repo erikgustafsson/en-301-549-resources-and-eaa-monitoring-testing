@@ -4738,6 +4738,54 @@
       "document_review_source_ref": "source-9af5bf516e802070f76ea543"
     },
     {
+      "id": "watcher-friday-discovery-20261206-portugal",
+      "country": "Portugal",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-1be12f4dce2b634d3c0ec277",
+        "source-63ed1c1ea5d9157fa12354c1",
+        "source-5dc95b181fa79b797b6efa04",
+        "source-0315a279814eb9247937a8cc",
+        "source-1b80cb79927d4b03e54fe23c",
+        "source-ccaa93e01abf554c61d2c85f"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete with the previously accepted ASAE access exception; current ASAE content remains unknown and scheduled retry is retained. Azores IRAE and Madeira ARAE official remit pages now read, including express ASAE-equivalent powers with exceptions. Older page dates and Madeira news freshness are disclosed; no new EAA intake or case counts inferred. IDiPD hub read. Earlier strategy/report/guide checks remain historical completed work. Agency-specific company/exemption destinations, reporting languages and current regional consolidation remain knowledge questions; existing correspondence unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-6-2026-09-27-634",
       "country": "Qatar",
       "destinations": [

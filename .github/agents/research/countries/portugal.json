@@ -421,6 +421,72 @@
       "evidence": "User supplied the PDF following failed automated export. All15 pages text-extracted and read; cover and pages10–11 visually checked. Page11 LA6: Promover a acessibilidade na utilização dos pagamentos eletrónicos. This is a strategic line of action to promote accessibility in electronic payments. Pages5/10 describe the FSP cooperative strategy through2030; no specific LA6 deadline, named responsible implementation body, EAA filing channel, new binding accessibility requirement or actual enforcement outcome is stated in this document. Do not treat the2030 strategy horizon as an EAA compliance deadline.",
       "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
       "provenance": "Maintainer-supplied copy,563544bytes; title/date match previously observed official link. Byte identity with a separately downloaded official copy not independently verified."
+    },
+    "source-1be12f4dce2b634d3c0ec277": {
+      "url": "https://www.asae.gov.pt/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Accepted access exception retry",
+      "evidence": "Reader remains unable to retrieve homepage. Prior maintainer mobile/desktop failures and acceptance remain controlling; current homepage/news content unknown. Retry on scheduled Portugal checks without repeatedly requesting the same manual check.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "unknown"
+    },
+    "source-63ed1c1ea5d9157fa12354c1": {
+      "url": "https://idipd.mtsss.gov.pt/acessibilidade-a-produtos-e-servicos",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Authority hub and legal scope",
+      "evidence": "Hub updated 16 October 2026 remains readable. Authority overview does not establish new purpose-specific company/exemption filing channels or accepted English. Earlier annual report/practical-guide findings are preserved rather than restamped as newly read.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-5dc95b181fa79b797b6efa04": {
+      "url": "https://portal.azores.gov.pt/web/irae/competencias-irae",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "IRAE competencies, paragraph g",
+      "evidence": "Ordinary Chrome reads the previously failed source. IRAE explicitly exercises mainland ASAE functions in the Azores, except national functions and functions assigned to other regional bodies. Page labelled 10 July 2020; does not itself verify later legal amendments or a dedicated EAA intake.",
+      "method": "reader failure followed by ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-0315a279814eb9247937a8cc": {
+      "url": "https://www.madeira.gov.pt/arae",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "ARAE homepage and visible news",
+      "evidence": "Current government page identifies Autoridade Regional das Atividades Económicas and public complaint navigation. Visible news runs to May 2026, so freshness is limited; general inspections/complaint counts are not EAA enforcement totals.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-1b80cb79927d4b03e54fe23c": {
+      "url": "https://www.madeira.gov.pt/arae/Estrutura/ARAE/AAutoridade",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Current authority mission",
+      "evidence": "Official authority introduction describes economic-inspection duties in Madeira for food and non-food sectors. Generic email is not relabelled as EAA company/exemption intake.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-ccaa93e01abf554c61d2c85f": {
+      "url": "https://www.madeira.gov.pt/arae/Estrutura/ARAE/AAutoridade/ctl/Read/mid/9911/InformacaoId/12978/UnidadeOrganicaId/15/CatalogoId/0",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Atribuições, Article 3(l) quotation",
+      "evidence": "Official page dated 11 August 2016 quotes Decree 35/2016/M and expressly extends national ASAE powers to ARAE except functions assigned elsewhere regionally. Naming/remit evidence recovered, but current consolidation and EAA-specific intake remain unverified.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 via reader; origin freshness not independently guaranteed. Publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -739,7 +805,8 @@
         "Historical discovery lead: Unread discovery lead, 2026-10-30: https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Acessibilidade+no+Atendimento+Presencial.docx/8fe3e929-a89d-4984-96f2-7a01fefc58d0 — linked from the official IDiPD EAA hub, but destination not visited and contents/publication date not verified. Owner: future authorised researcher; read within the next bounded pass before drawing any claim. Recheck 2026-11-02: downloaded and paragraph/table text read. Document layout/images were not comprehensively reviewed; source fingerprint and narrow findings are recorded in .github/agents/research/intakes/pr95-recheck-2026-11-02.json.",
         "Historical discovery lead: Unread discovery lead, 2026-10-30: https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Garantir+a+Acessibilidade+em+Materiais+Impressos.docx/e6933797-94df-4038-b228-57cf2383c761 — linked from the official IDiPD EAA hub, but destination not visited and contents/publication date not verified. Owner: future authorised researcher; read within the next bounded pass before drawing any claim. Recheck 2026-11-02: downloaded and paragraph/table text read. Document layout/images were not comprehensively reviewed; source fingerprint and narrow findings are recorded in .github/agents/research/intakes/pr95-recheck-2026-11-02.json.",
         "Historical discovery lead: Unread discovery lead, 2026-10-30: https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Realizar+Testes+de+Acessibilidade+em+Aplica%C3%A7%C3%B5es+M%C3%B3veis.docx/237cfc68-bad6-45a3-886b-a3ba84f08e04 — linked from the official IDiPD EAA hub, but destination not visited and contents/publication date not verified. Owner: future authorised researcher; read within the next bounded pass before drawing any claim. Recheck 2026-11-02: downloaded and paragraph/table text read. Document layout/images were not comprehensively reviewed; source fingerprint and narrow findings are recorded in .github/agents/research/intakes/pr95-recheck-2026-11-02.json.",
-        "Follow-up 2026-11-02: Correct the existing public Portugal banking remit in a separate country draft: remove investment/ancillary services from Banco de Portugal, add payment-account-associated services, retain CMVM investment/ancillary remit, and cite the consolidated law/2023 rectification. This is a pre-existing public error, not a new 2026 law. Owner: next authorised Portugal researcher; resolution requires exact-wording isolated Portuguese source-fidelity review and targeted checks. No Portugal public edit is included in PR #95."
+        "Follow-up 2026-11-02: Correct the existing public Portugal banking remit in a separate country draft: remove investment/ancillary services from Banco de Portugal, add payment-account-associated services, retain CMVM investment/ancillary remit, and cite the consolidated law/2023 rectification. This is a pre-existing public error, not a new 2026 law. Owner: next authorised Portugal researcher; resolution requires exact-wording isolated Portuguese source-fidelity review and targeted checks. No Portugal public edit is included in PR #95.",
+        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-portugal): Bounded Friday discovery complete with the previously accepted ASAE access exception; current ASAE content remains unknown and scheduled retry is retained. Azores IRAE and Madeira ARAE official remit pages now read, including express ASAE-equivalent powers with exceptions. Older page dates and Madeira news freshness are disclosed; no new EAA intake or case counts inferred. IDiPD hub read. Earlier strategy/report/guide checks remain historical completed work. Agency-specific company/exemption destinations, reporting languages and current regional consolidation remain knowledge questions; existing correspondence unchanged."
       ]
     },
     "sanctions": {
@@ -804,7 +871,8 @@
         "All Monitoring agencies research, 25 September 2026: Read IDiPD implementation/complaint context. ANACOM search surfaced legislation and general rules rather than actual accessibility measures. No new entry justified within this narrow source set; other sector publications not exhausted.",
         "2026-10-30 handoff: Newly located official IDiPD 2025 annual report supersedes any inference that the September bounded no-findings result is current. Relevant pages were read and key statistics pages visually inspected. Research-only pending public claim modelling and required reviews: 46 respondent authorities (38/308 municipalities plus 8 national/regional), 190 inspected operators, 15 municipal non-compliance cases, 13 complaints; no fines/proceedings/accessory sanctions reported by respondents for 28 June–31 December 2025. Two Banco de Portugal disproportionate-burden invocations remain under analysis. Preserve response-coverage, mixed municipal scope and unreconciled complaint-subtotal limitations recorded in shared evidence source-1acf7d4b13244b1b1b4f272e. Prepared 31 March 2026; public publication date unknown. No enforcement public entry is added in this monitoring draft.",
         "2026-11-02 PR #95 recheck: the annual PDF is byte-identical to the 30 October download; Table 3 was visually rechecked and inconsistent complaint totals persist. See source-a1ea9291824548dd4697dffc. No nationwide absence, granted exemption or new statutory maximum inferred. No public enforcement claim or review date advanced.",
-        "2026-11-02: the mobile-testing guide source-d919c65aca77a1b26699045f labels its banking-app example a simulation; it is not evidence of an identified real enforcement case or completed remediation."
+        "2026-11-02: the mobile-testing guide source-d919c65aca77a1b26699045f labels its banking-app example a simulation; it is not evidence of an identified real enforcement case or completed remediation.",
+        "Bounded Friday discovery complete with the previously accepted ASAE access exception; current ASAE content remains unknown and scheduled retry is retained. Azores IRAE and Madeira ARAE official remit pages now read, including express ASAE-equivalent powers with exceptions. Older page dates and Madeira news freshness are disclosed; no new EAA intake or case counts inferred. IDiPD hub read. Earlier strategy/report/guide checks remain historical completed work. Agency-specific company/exemption destinations, reporting languages and current regional consolidation remain knowledge questions; existing correspondence unchanged."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -1117,6 +1185,54 @@
       ],
       "document_review_completed_on": "2026-12-06",
       "document_review_source_ref": "source-9af5bf516e802070f76ea543"
+    },
+    {
+      "id": "watcher-friday-discovery-20261206-portugal",
+      "country": "Portugal",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-1be12f4dce2b634d3c0ec277",
+        "source-63ed1c1ea5d9157fa12354c1",
+        "source-5dc95b181fa79b797b6efa04",
+        "source-0315a279814eb9247937a8cc",
+        "source-1b80cb79927d4b03e54fe23c",
+        "source-ccaa93e01abf554c61d2c85f"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete with the previously accepted ASAE access exception; current ASAE content remains unknown and scheduled retry is retained. Azores IRAE and Madeira ARAE official remit pages now read, including express ASAE-equivalent powers with exceptions. Older page dates and Madeira news freshness are disclosed; no new EAA intake or case counts inferred. IDiPD hub read. Earlier strategy/report/guide checks remain historical completed work. Agency-specific company/exemption destinations, reporting languages and current regional consolidation remain knowledge questions; existing correspondence unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
     }
   ]
 }
