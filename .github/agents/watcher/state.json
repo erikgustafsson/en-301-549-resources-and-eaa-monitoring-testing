@@ -15,7 +15,8 @@
     "weekly-2026-11-27-1795765980692",
     "weekly-2026-12-04-1796370373959",
     "monthly-gap-review-2026-12-04-local",
-    "discovery-closeout-20261206T135245Z"
+    "discovery-closeout-20261206T135245Z",
+    "manual-eu27-20261206-MO-1796574045014"
   ],
   "sources": {
     "denmark-01": {
@@ -3301,6 +3302,2171 @@
         "head": "bbd9c83a743bb40f3d8a317fc97efa4d1aad8cfa",
         "limits": "Supplied-copy provenance; title/date match official link, no independent origin-byte comparison."
       }
+    },
+    "eu27-austria-21c51d3583eb": {
+      "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Meldung_der_Nichtkonformitaet/Meldung-der-Nichtkonformitaet.de.html",
+      "country": "Austria",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "company_nonconformity": "Immediate notification with particulars and corrective measures",
+          "sanction_status": "Statutory power; not an imposed fine"
+        },
+        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Meldung_der_Nichtkonformitaet/Meldung-der-Nichtkonformitaet.de.html",
+        "checked_on": "2026-12-06",
+        "fingerprint": "6d1a7ea3d7a074524c645c1eb325558b3f0a88b86452015bba7afd96ebcdebc2"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-austria-21c51d3583eb",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "company_nonconformity": "Immediate notification with particulars and corrective measures",
+          "sanction_status": "Statutory power; not an imposed fine"
+        },
+        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Meldung_der_Nichtkonformitaet/Meldung-der-Nichtkonformitaet.de.html"
+      }
+    },
+    "eu27-belgium-e5ed855a44bb": {
+      "url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf",
+      "country": "Belgium",
+      "status": "unknown",
+      "failure_runs": 1,
+      "last_good": null,
+      "failure_alerted": false,
+      "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-belgium-e5ed855a44bb",
+        "status": "unknown",
+        "facts": null,
+        "method": "automated web reader",
+        "origin_freshness": "Failed reader observation; last-good facts preserved",
+        "evidence_summary": "PDF cover initially readable; subsequent operative-section read returned six-line HTML challenge; operative guidance not verified this run.",
+        "url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf"
+      }
+    },
+    "eu27-bulgaria-9a6d94b088fc": {
+      "url": "https://kzp.bg/bg/potrebiteli/good-to-know/advices",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-croatia-5bac5470cab3": {
+      "url": "https://www.hakom.hr/hr/upoznajte-svoja-prava-novi-digitalni-letak-i-tiskana-brosura-hakom-a/12488",
+      "country": "Croatia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-cyprus-cbe1551ec67e": {
+      "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+      "country": "Cyprus",
+      "status": "unknown",
+      "failure_runs": 1,
+      "last_good": null,
+      "failure_alerted": false,
+      "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-cyprus-cbe1551ec67e",
+        "status": "unknown",
+        "facts": null,
+        "method": "automated web reader",
+        "origin_freshness": "Failed reader observation; last-good facts preserved",
+        "evidence_summary": "URL is not accessible via this tool.",
+        "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4"
+      }
+    },
+    "eu27-czechia-af11de07eab8": {
+      "url": "https://ctu.gov.cz/pristupnost-sluzeb",
+      "country": "Czechia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "scope": "Electronic communications supervision; M2M and microenterprise service exclusions"
+        },
+        "final_url": "https://ctu.gov.cz/pristupnost-sluzeb",
+        "checked_on": "2026-12-06",
+        "fingerprint": "7a262100447dd91cce3d5541363d8be8ba5291803dcfd9e487b593f8c7c8c34c"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-czechia-af11de07eab8",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "scope": "Electronic communications supervision; M2M and microenterprise service exclusions"
+        },
+        "final_url": "https://ctu.gov.cz/pristupnost-sluzeb"
+      }
+    },
+    "eu27-denmark-a975082589a7": {
+      "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026",
+      "country": "Denmark",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-estonia-edf99e868de1": {
+      "url": "https://www.ttja.ee/ariklient/ettevotlus/ligipaasetavus/teenuste-digiligipaasetavus",
+      "country": "Estonia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-9ad3232e3cc9": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/tee-saavutettavuuskantelu-tai-pyyda-selvitysta",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-66e56a4d639a": {
+      "url": "https://www.arcom.fr/nous-connaitre/nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-e4bedc35d22c": {
+      "url": "https://www.mlbf-barrierefrei.de/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-greece-fce6d507972a": {
+      "url": "https://www.eett.gr/en/submit-a-complaint/",
+      "country": "Greece",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-hungary-9320e01b60a0": {
+      "url": "https://www.mnb.hu/fogyasztovedelem/penzugyi-panasz/tajekoztatas-akadalymentesseg",
+      "country": "Hungary",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-italy-c87aade7511e": {
+      "url": "https://www.agid.gov.it/it/agenzia/difensore-civico-il-digitale",
+      "country": "Italy",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-33f21a76740f": {
+      "url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-ae7d02bd06e9": {
+      "url": "https://vvtat.lrv.lt/lt/naujienos-ir-pranesimai-ziniasklaidai-377/vvtat-primena-apie-prieinamumo-reikalavimu-isigaliojima/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-luxembourg-7c9d387460e5": {
+      "url": "https://accessibilite-produits-services.public.lu/fr/actualites/articles/distributeurs.html",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-malta-30494a1f5002": {
+      "url": "https://www.crpd.org.mt/investigations/",
+      "country": "Malta",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-e4a4e0fbbf8d": {
+      "url": "https://www.acm.nl/nl/publicaties/acm-klant-met-beperking-kan-bij-merendeel-grote-webwinkels-niet-terecht",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-2e2c3be6edfb": {
+      "url": "https://uke.gov.pl/dostepnosc-produktow-i-uslug/dochodzenie-roszczen/",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-f967f30dd34d": {
+      "url": "https://www.ancom.ro/monitorizare-si-control/legea-prevenirii/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-e9f61704ef7a": {
+      "url": "https://rpms.sk/formular-na-podavanie-podnetov-tykajucich-sa-multimodalneho-pristupu",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovenia-edfbd19c6ef7": {
+      "url": "https://www.gov.si/novice/2026-03-03-dostopnost-do-proizvodov-in-storitev-za-invalide/",
+      "country": "Slovenia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-spain-18cecd115ab4": {
+      "url": "https://www.dsca.gob.es/en/derechos-sociales/discapacidad/unidad-tecnica-apoyo-coordinacion-autoridades-vigilancia-materia",
+      "country": "Spain",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-ce4bafd22057": {
+      "url": "https://www.pts.se/om-oss/fran-pts-till-digitaliseringsmyndigheten--praktisk-information/",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-d4b5f0abe17b55124c8b": {
+      "url": "https://portal.gov.cz/sluzby-vs/informovani-ceskeho-telekomunikacniho-uradu-ze-strany-poskytovatele-sluzeb-ze-poskytovana-sluzba-nesplnuje-pozadavky-na-pristupnost-S70787",
+      "country": "Czechia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "company_nonconformity": "Immediate provider notification including causes and corrective measures; microenterprise exception",
+          "newness": "Already recorded in manual EU27 history"
+        },
+        "final_url": "https://portal.gov.cz/sluzby-vs/informovani-ceskeho-telekomunikacniho-uradu-ze-strany-poskytovatele-sluzeb-ze-poskytovana-sluzba-nesplnuje-pozadavky-na-pristupnost-S70787",
+        "checked_on": "2026-12-06",
+        "fingerprint": "1300c75b44d47ea6ee668d5af03a9b3cb95fd30eb024b925f4bbf28afa18f5e7"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-url-d4b5f0abe17b55124c8b",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "company_nonconformity": "Immediate provider notification including causes and corrective measures; microenterprise exception",
+          "newness": "Already recorded in manual EU27 history"
+        },
+        "final_url": "https://portal.gov.cz/sluzby-vs/informovani-ceskeho-telekomunikacniho-uradu-ze-strany-poskytovatele-sluzeb-ze-poskytovana-sluzba-nesplnuje-pozadavky-na-pristupnost-S70787"
+      }
+    },
+    "eu27-url-4f76c405525b52c5674d": {
+      "url": "https://portal.gov.cz/sluzby-vs/informovani-ceskeho-telekomunikacniho-uradu-ze-strany-poskytovatele-sluzeb-ze-poskytovana-sluzba-nebude-splnovat-pozadavky-na-pristupnost-S70662",
+      "country": "Czechia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-582950e9869e6cc860fd": {
+      "url": "https://eportal.ctu.gov.cz/form/5",
+      "country": "Czechia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-fa70df2d80f9151734fb": {
+      "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-b85c037486f4751c4015": {
+      "url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-ebe0efce2b771047f9d1": {
+      "url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite/etape-1",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-fb020381933bd4aa832e": {
+      "url": "https://www.arcom.fr/presse/accessibilite-des-livres-larcom-met-en-demeure-les-societes-editions-menges-3l-et-oskar-editeur-de-se-conformer-leurs-obligations-en-faveur-des-personnes-en-situation-de-handicap",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-30d4fc73e93a7f1bc426": {
+      "url": "https://www.arcom.fr/se-documenter/espace-juridique/decisions/decision-du-22-juillet-2026-mettant-en-demeure-la-societe-des-editions-menges",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-26385eabebaf83d86464": {
+      "url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-vartotojams/paslaugu-prieinamumas",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-f7e23982172aa8530688": {
+      "url": "https://rrt.lt/veiklos-sritys/vartotoju-teisiu-apsauga/informacija-del-ginco-nagrinejimo/konsultacijos",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-023faa7fa3768e334b3f": {
+      "url": "https://www.rtk.lt/uploads/documents/files/teisine-informacija/20250926%20Gaires%20del%20prieinamumo.pdf",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-07bc81b9fa2e64f67e32": {
+      "url": "https://www.rtk.lt/lt/paslaugos/informacijos-teikimas-asmenu-prasymu-skundu-ir-pranesimu-priemimas",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-69f2c00e8634418b33ac": {
+      "url": "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-404fe98b12f877409657": {
+      "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones",
+      "country": "Spain",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-85240264816af2e9ee6a": {
+      "url": "https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf",
+      "country": "Spain",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-9c619a3e321a7e1ec44b": {
+      "url": "https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/Barrierefreiheitsgesetz.html",
+      "country": "Austria",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "eaa": "BaFG applicable from 28 June 2025; emergency-call provisions addressed through TKG2021",
+          "limits": "Receiver-side authority not established"
+        },
+        "final_url": "https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/Barrierefreiheitsgesetz.html",
+        "checked_on": "2026-12-06",
+        "fingerprint": "f9fdd7c39e5a9e79856becfaced63fabe2f8deee6f710f987c433783edb904a0"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-url-9c619a3e321a7e1ec44b",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "eaa": "BaFG applicable from 28 June 2025; emergency-call provisions addressed through TKG2021",
+          "limits": "Receiver-side authority not established"
+        },
+        "final_url": "https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/Barrierefreiheitsgesetz.html"
+      }
+    },
+    "eu27-url-2b1b33791461c90b558f": {
+      "url": "https://kzp.bg/bg/kontakti",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-9458faf82f302330ff8f": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/uutisia-saavutettavuudesta/traficomin-saavutettavuusvalvonnan-vuosi-2025-uusi-koti-uudet-vastuut-ja-ennakoivaa-ohjausta",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-89459518e5828e5d2196": {
+      "url": "https://www.agid.gov.it/it/notizie/accessibilita-pubblicato-il-nuovo-regolamento-agid-sulle-attivita-di-vigilanza",
+      "country": "Italy",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-2f5fbd28f203066a9cff": {
+      "url": "https://www.agid.gov.it/sites/agid/files/2026-05/Regolamento_vigilanza_accessibilita.pdf",
+      "country": "Italy",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-df78655b7f964af68825": {
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html",
+      "country": "Croatia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "authority_name": "Agencija za medije",
+          "legal_status": "Adopted amendment NN114/2026 published 7 October 2026; entry into force eighth day after publication",
+          "sanctions": "Statutory offences, not imposed fines"
+        },
+        "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html",
+        "checked_on": "2026-12-06",
+        "fingerprint": "ff369bb31f0da5c42efe8018f56d70669c121ba409d0943a8d2cb1c204bc5eb3"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-url-df78655b7f964af68825",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "legal_status": "Adopted amendment NN114/2026 published 7 October 2026; entry into force eighth day after publication",
+          "authority_name": "Agencija za medije",
+          "sanctions": "Statutory offences, not imposed fines"
+        },
+        "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html"
+      }
+    },
+    "eu27-url-6e6de51b67350f782664": {
+      "url": "https://infocuria.curia.europa.eu/tabs/jurisprudence?lang=EN&logicDocId=id_317920&publishedId=C-646%2F24&searchTerm=%2522C%252D646%252F24%2522",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-f2fc7d07e7d30a2ae444": {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:62024CA0646",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-da9308c5e745efdc6dd9": {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0646",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-url-4e174b9cfb314923ce54": {
+      "url": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-646%2F24&searchTerm=%22C-646%2F24%22",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-austria-ddddd320a733": {
+      "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Informations--und-Dokumentationspflichten.de.html",
+      "country": "Austria",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "product_evidence_language": "German or English product declarations; not complaint languages",
+          "service_information": "Written and oral service information duty; dedicated webpage not inferred"
+        },
+        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Informations--und-Dokumentationspflichten.de.html",
+        "checked_on": "2026-12-06",
+        "fingerprint": "63531f43f4346535e6560687aba31c4d9269d93d31e1bfb58c05a48ebb5dc789"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-austria-ddddd320a733",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "product_evidence_language": "German or English product declarations; not complaint languages",
+          "service_information": "Written and oral service information duty; dedicated webpage not inferred"
+        },
+        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Informations--und-Dokumentationspflichten.de.html"
+      }
+    },
+    "eu27-austria-05fb68d42646": {
+      "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254407&FassungVom=&ShowPrintPreview=True",
+      "country": "Austria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-austria-9c323bb20440": {
+      "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Allgemeine_Informationen_zum_Barrierefreiheitsgesetz/Allgemeine-Informationen-zum-Barrierefreiheitsgesetz.de.html",
+      "country": "Austria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-austria-9b8e84c1c6ef": {
+      "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012316&Paragraf=14",
+      "country": "Austria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-austria-4b9200a87eaf": {
+      "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Verbraucherinnen/Kontakt-fuer-Hinweisgeberinnen-nach-Barrierefreiheitsgesetz/Kontakt-fuer-Hinweisgeber-innen-nach-Barrierefre.de.html",
+      "country": "Austria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-austria-9a7147f3b4c2": {
+      "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Kontakt_fuer_Unternehmen/Kontakt-fuer-Unternehmen.de.html",
+      "country": "Austria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-austria-35de4c7d3297": {
+      "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Kontakt_fuer_Unternehmen/Uebermittlung_schriftlicher_Anbringen/Uebermittlung-schriftlicher-Anbringen.de.html",
+      "country": "Austria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-belgium-81cef0d48255": {
+      "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over",
+      "country": "Belgium",
+      "status": "unknown",
+      "failure_runs": 1,
+      "last_good": null,
+      "failure_alerted": false,
+      "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-belgium-81cef0d48255",
+        "status": "unknown",
+        "facts": null,
+        "method": "automated web reader and one cloud-browser check",
+        "origin_freshness": "Failed reader observation; last-good facts preserved",
+        "evidence_summary": "Reader returned human-verification challenge: Please enable JavaScript. Cloud browser showed the same challenge; not bypassed.",
+        "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over"
+      }
+    },
+    "eu27-belgium-2c22121730e2": {
+      "url": "https://economie.fgov.be/fr/themes/entreprises/guidance/cadre-legal-concernant",
+      "country": "Belgium",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "authority": "DG Inspection économique for banking and e-commerce",
+          "routes": "ConsumerConnect public reporting distinguished from company exception notification"
+        },
+        "final_url": "https://economie.fgov.be/fr/themes/entreprises/guidance/cadre-legal-concernant",
+        "checked_on": "2026-12-06",
+        "fingerprint": "551ed3ff1026d58965f90c42b4d3c560732f8abe7aaaa89a45be3cee5414e635"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-belgium-2c22121730e2",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "authority": "DG Inspection économique for banking and e-commerce",
+          "routes": "ConsumerConnect public reporting distinguished from company exception notification"
+        },
+        "final_url": "https://economie.fgov.be/fr/themes/entreprises/guidance/cadre-legal-concernant"
+      }
+    },
+    "eu27-belgium-138b44387a73": {
+      "url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
+      "country": "Belgium",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "intake": "End-to-end intake not verified",
+          "purpose": "Consumer accessibility information and ConsumerConnect reporting link"
+        },
+        "final_url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
+        "checked_on": "2026-12-06",
+        "fingerprint": "b9a56da11f884399f2fc1bd1ac9a62057a140f628a929fa19e88ff487a200d28"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-belgium-138b44387a73",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "purpose": "Consumer accessibility information and ConsumerConnect reporting link",
+          "intake": "End-to-end intake not verified"
+        },
+        "final_url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid"
+      }
+    },
+    "eu27-belgium-5e1a2fcc16d5": {
+      "url": "https://consumerconnect.be/nl/meld-ons-iets",
+      "country": "Belgium",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-belgium-9855dbf854d6": {
+      "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+      "country": "Belgium",
+      "status": "unknown",
+      "failure_runs": 1,
+      "last_good": null,
+      "failure_alerted": false,
+      "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-belgium-9855dbf854d6",
+        "status": "unknown",
+        "facts": null,
+        "method": "automated web reader and one cloud-browser check",
+        "origin_freshness": "Failed reader observation; last-good facts preserved",
+        "evidence_summary": "Reader returned zero readable lines; cloud browser rendered header/footer without intake.",
+        "url": "https://accessibility-exceptions.economie.fgov.be/fr/index"
+      }
+    },
+    "eu27-belgium-8420b5b0189c": {
+      "url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-toegankelijke-bankdiensten.pdf",
+      "country": "Belgium",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-belgium-7070fd0c78ea": {
+      "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/toegankelijkheid/toegankelijkheid-guidelines-0",
+      "country": "Belgium",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-b46e908f25d5": {
+      "url": "https://kzp.bg/upload/52521/ZAKON_za_iziskvaniqta_za_dostypnost_na_produkti_i_uslugi.pdf",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-ef4953caf885": {
+      "url": "https://kzp.bg/en/contacts",
+      "country": "Bulgaria",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "complaints": "Online complaint form or counter",
+          "email": "Official correspondence with Bulgarian institutions only"
+        },
+        "final_url": "https://kzp.bg/en/contacts",
+        "checked_on": "2026-12-06",
+        "fingerprint": "6a660c75e105d8f872416c2537d6f4ff704edcd865fcabb990ca1c26fb77bdbc"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-bulgaria-ef4953caf885",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "complaints": "Online complaint form or counter",
+          "email": "Official correspondence with Bulgarian institutions only"
+        },
+        "final_url": "https://kzp.bg/en/contacts"
+      }
+    },
+    "eu27-bulgaria-4ee55068db59": {
+      "url": "https://kzp.bg/en/signals",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-4503b3462a40": {
+      "url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-ab9da1861af0": {
+      "url": "https://crc.bg/",
+      "country": "Bulgaria",
+      "status": "unknown",
+      "failure_runs": 1,
+      "last_good": null,
+      "failure_alerted": false,
+      "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-bulgaria-ab9da1861af0",
+        "status": "unknown",
+        "facts": null,
+        "method": "automated web reader",
+        "origin_freshness": "Failed reader observation; last-good facts preserved",
+        "evidence_summary": "URL https://crc.bg/ is not accessible via this tool.",
+        "url": "https://crc.bg/"
+      }
+    },
+    "eu27-bulgaria-b3c5bb4f2413": {
+      "url": "https://www.cem.bg/",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-84ee27c44ef7": {
+      "url": "https://www.caa.bg/bg",
+      "country": "Bulgaria",
+      "status": "unknown",
+      "failure_runs": 1,
+      "last_good": null,
+      "failure_alerted": false,
+      "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-bulgaria-84ee27c44ef7",
+        "status": "unknown",
+        "facts": null,
+        "method": "automated web reader",
+        "origin_freshness": "Failed reader observation; last-good facts preserved",
+        "evidence_summary": "Reader returned only search field (five lines); substantive content unavailable.",
+        "url": "https://www.caa.bg/bg"
+      }
+    },
+    "eu27-bulgaria-342e099fa725": {
+      "url": "https://rta.government.bg/",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-2cfb953197f8": {
+      "url": "https://www.marad.bg/bg",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-c08dc77e38d1": {
+      "url": "https://www.fsc.bg/",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-bulgaria-aff198e433b1": {
+      "url": "https://www.bnb.bg/",
+      "country": "Bulgaria",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-croatia-3d1b73e51190": {
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html",
+      "country": "Croatia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-croatia-20f6ada700ce": {
+      "url": "https://dirh.gov.hr/podnosenje-prijava/83",
+      "country": "Croatia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "eaa_scope": "Not established",
+          "form": "General State Inspectorate report form with attachments and CAPTCHA"
+        },
+        "final_url": "https://dirh.gov.hr/podnosenje-prijava/83",
+        "checked_on": "2026-12-06",
+        "fingerprint": "1ec541a4effc6055726a586bbb12267c72739bc19691c0e293ef1c527ff024cf"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-croatia-20f6ada700ce",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "form": "General State Inspectorate report form with attachments and CAPTCHA",
+          "eaa_scope": "Not established"
+        },
+        "final_url": "https://dirh.gov.hr/podnosenje-prijava/83"
+      }
+    },
+    "eu27-croatia-8e0dbee0f32d": {
+      "url": "https://aem.hr/prituzbe-gradana/",
+      "country": "Croatia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "authority_label": "Agencija za medije",
+          "form_purpose": "Radio, television, on-demand audiovisual and publication-content complaints; not verified EAA intake"
+        },
+        "final_url": "https://aem.hr/prituzbe/",
+        "checked_on": "2026-12-06",
+        "fingerprint": "933f976cf938858948176ec5de9fc3f89b132e305e7658b78fdeb3071f9f2b08"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-croatia-8e0dbee0f32d",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "authority_label": "Agencija za medije",
+          "form_purpose": "Radio, television, on-demand audiovisual and publication-content complaints; not verified EAA intake"
+        },
+        "final_url": "https://aem.hr/prituzbe/"
+      }
+    },
+    "eu27-cyprus-e7e707263b0a": {
+      "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+      "country": "Cyprus",
+      "status": "unknown",
+      "failure_runs": 1,
+      "last_good": null,
+      "failure_alerted": false,
+      "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-cyprus-e7e707263b0a",
+        "status": "unknown",
+        "facts": null,
+        "method": "automated web reader",
+        "origin_freshness": "Failed reader observation; last-good facts preserved",
+        "evidence_summary": "URL https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html is not accessible via this tool.",
+        "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html"
+      }
+    },
+    "eu27-czechia-92cc72658ff5": {
+      "url": "https://mpo.gov.cz/cz/podnikani/pristupnost-vyrobku-a-sluzeb/vzor-prohlaseni-o-pristupnosti--291601/",
+      "country": "Czechia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "template": "Voluntary accessibility-statement template dated 9 February 2026; Section14 information duty remains distinct"
+        },
+        "final_url": "https://mpo.gov.cz/cz/podnikani/pristupnost-vyrobku-a-sluzeb/vzor-prohlaseni-o-pristupnosti--291601/",
+        "checked_on": "2026-12-06",
+        "fingerprint": "e6a5a39f5d8c9589f51f87a21157277d91db93bfcc8c2a02aaf87d2b7e25a981"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-czechia-92cc72658ff5",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "template": "Voluntary accessibility-statement template dated 9 February 2026; Section14 information duty remains distinct"
+        },
+        "final_url": "https://mpo.gov.cz/cz/podnikani/pristupnost-vyrobku-a-sluzeb/vzor-prohlaseni-o-pristupnosti--291601/"
+      }
+    },
+    "eu27-czechia-568d389f02ed": {
+      "url": "https://rrtv.gov.cz/cz/static/prehledy/pozadavky-na-pristupnost-sluzeb/index.htm",
+      "country": "Czechia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "scope": "AV-access services under Act424/2023 effective28June2025; later operative sections not reviewed"
+        },
+        "final_url": "https://rrtv.gov.cz/cz/static/prehledy/pozadavky-na-pristupnost-sluzeb/index.htm",
+        "checked_on": "2026-12-06",
+        "fingerprint": "2b1a77ddbfb7854760f98f9d494cfc2ca4dd6a8c893451dceb7637dfe8be302d"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-czechia-568d389f02ed",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "scope": "AV-access services under Act424/2023 effective28June2025; later operative sections not reviewed"
+        },
+        "final_url": "https://rrtv.gov.cz/cz/static/prehledy/pozadavky-na-pristupnost-sluzeb/index.htm"
+      }
+    },
+    "eu27-czechia-e19f67f1b051": {
+      "url": "https://coi.gov.cz/pro-spotrebitele/pristupnost-vyrobku-a-sluzeb-pro-spotrebitele/",
+      "country": "Czechia",
+      "status": "reachable",
+      "failure_runs": 0,
+      "last_good": {
+        "facts": {
+          "scope": "COI page addresses accessibility of consumer products and services; detailed reporting channel not verified"
+        },
+        "final_url": "https://coi.gov.cz/pro-spotrebitele/pristupnost-vyrobku-a-sluzeb-pro-spotrebitele/",
+        "checked_on": "2026-12-06",
+        "fingerprint": "de6418ee0bdd65ec7f41f15f4583f0d48c0dd6773efe10112a2a9556d530bde5"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-06",
+      "last_observation": {
+        "source_id": "eu27-czechia-e19f67f1b051",
+        "status": "reachable",
+        "method": "automated web reader",
+        "origin_freshness": "Reader cache ranges from today to four months; no live-origin freshness guarantee; accessed 2026-12-06",
+        "evidence_summary": "Bounded official-source observation; first watcher baseline is not proof of new development. Compared with current canonical record and historical manual pass.",
+        "facts": {
+          "scope": "COI page addresses accessibility of consumer products and services; detailed reporting channel not verified"
+        },
+        "final_url": "https://coi.gov.cz/pro-spotrebitele/pristupnost-vyrobku-a-sluzeb-pro-spotrebitele/"
+      }
+    },
+    "eu27-czechia-13bf09a036f1": {
+      "url": "https://coi.gov.cz/podatelna/",
+      "country": "Czechia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-czechia-53b2471e2fd0": {
+      "url": "https://coi.gov.cz/pro-podnikatele/pristupnost-vyrobku-a-sluzeb-pro-podnikatele/",
+      "country": "Czechia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-czechia-b275b60b23f6": {
+      "url": "https://rrtv.gov.cz/files/formulare/AVMSNES.pdf",
+      "country": "Czechia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-czechia-97d6f6371faa": {
+      "url": "https://rrtv.gov.cz/files/formulare/AVMSVYJ.pdf",
+      "country": "Czechia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-czechia-b1bb0e3770e5": {
+      "url": "https://e-sbirka.gov.cz/sb/2023/424",
+      "country": "Czechia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-estonia-1ece8f6d0e81": {
+      "url": "https://www.ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services",
+      "country": "Estonia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-estonia-b1fc16dc5d6e": {
+      "url": "https://www.riigiteataja.ee/en/eli/524082022008/consolide#:~:text=%C2%A7%2016.%20%C2%A0Supervisory%20authority",
+      "country": "Estonia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-estonia-8b30252daa6f": {
+      "url": "https://www.ttja.ee/eraklient/tarbija-oigused/ligipaasetavus/toodete-ligipaasetavus",
+      "country": "Estonia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-estonia-f07810ccbbfd": {
+      "url": "https://www.riigiteataja.ee/en/eli/524082022008/consolide",
+      "country": "Estonia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-84f88887433c": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/palvelukohtaiset-vaatimukset-ja-velvoitteet",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-873820e4e7ab": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/tietoa-saavutettavuusselosteesta",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-c680ca9de651": {
+      "url": "https://traficom.fi/en/tv-and-radio/accessibility-audiovisual-content/new-accessibility-requirements",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-cf42329140fc": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/en/obligation-notify-deficiencies-and-grounds-derogation",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-c9e46326f5d3": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/en/submit-complaint-web-accessibility-or-request-clarification",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-109f1573de21": {
+      "url": "https://finlex.fi/fi/lainsaadanto/2023/102",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-ab5f7e8d98f0": {
+      "url": "https://finlex.fi/fi/lainsaadanto/2019/306",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-3873979cf48a": {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-c6038f338be5": {
+      "url": "https://saavutettavuusvaatimukset.fi/en/service-specific-requirements-and-obligations",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-be457d2e5b9c": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/verkkokaupan-saavutettavuudessa-puutteita-1192026",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-finland-e5f86845a511": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/milloin-markkinapaikka-alusta-verkkokauppa",
+      "country": "Finland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-6ebcce023eaf": {
+      "url": "https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-e606adb4379e": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048178349",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-cab14ac9987d": {
+      "url": "https://acpr.banque-france.fr/fr/declaration-de-non-conformite-ou-invocation-dune-exemption-aux-obligations-daccessibilite",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-660ffa269483": {
+      "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-0a6b7d58005f": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047281777",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-57081770d8b2": {
+      "url": "https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-3f6e4cb198e5": {
+      "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/professionnels-comment-declarer-en-ligne-une-exemption-ou-une-non-conformite-aux-exigences-daccessibilite",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-b2dc8d7fd9d2": {
+      "url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-france-f9fcd49bf83a": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048178413",
+      "country": "France",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-6a58e3b5d774": {
+      "url": "https://www.bundesfachstelle-barrierefreiheit.de/DE/Barrierefreiheitsstaerkungsgesetz/FAQ-Dienstleistungen/faq-dienstleistungen_node.html",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-5ce1796fbcba": {
+      "url": "https://www.gesetze-im-internet.de/bfsg/BJNR297010021.html",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-7a3e514af228": {
+      "url": "https://mlbf-barrierefrei.de/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-cc346318c46e": {
+      "url": "https://www.gesetze-im-internet.de/bfsg/__1.html",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-a61846f698b6": {
+      "url": "https://www.mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Meldung-von-Barrieren/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-45d51138b4ae": {
+      "url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Antrag-nach-Paragraf-32-Absatz-1-BFSG/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-7cc1e0513722": {
+      "url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Unternehmen/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-6940b3d0aa1d": {
+      "url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Unternehmen/Kontaktformular-f%C3%BCr-Unternehmen/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-809789649389": {
+      "url": "https://www.gesetze-im-internet.de/bfsg/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-2b44900d1fab": {
+      "url": "https://www.gesetze-im-internet.de/bfsgv/",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-germany-e9e6274f0eb4": {
+      "url": "https://www.die-medienanstalten.de/fileadmin/user_upload/Rechtsgrundlagen/Gesetze_Staatsvertraege/Medienstaatsvertrag_MStV.pdf",
+      "country": "Germany",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-greece-d4a1c2e7cc01": {
+      "url": "https://api.et.gr/apiLAW/1/2022/4994/pdf",
+      "country": "Greece",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-hungary-08e623acd7e7": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2022-17-00-00",
+      "country": "Hungary",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-hungary-3feb1873560f": {
+      "url": "https://nmhh.hu/cikk/258457/Digitalisan__akadalyok_nelkul",
+      "country": "Hungary",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-hungary-a3adf244d388": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2022-605-20-22",
+      "country": "Hungary",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-hungary-3c79b1aaa010": {
+      "url": "https://nmhh.hu/",
+      "country": "Hungary",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-92897d1a2f7f": {
+      "url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-33088a73d5b1": {
+      "url": "https://likumi.lv/ta/id/340554",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-17968ca41e45": {
+      "url": "https://www.ptac.gov.lv/en/contacts",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-3618307ac2e5": {
+      "url": "https://www.sprk.gov.lv/en/contacts",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-7d0bfcd68071": {
+      "url": "https://www.neplp.lv/en/contacts",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-e6f20c6053c6": {
+      "url": "https://www.caa.gov.lv/en/contacts-authority",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-c4ab6e21fb17": {
+      "url": "https://www.atd.lv/en/road-transport-administration",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-06809a05c363": {
+      "url": "https://www.vda.gov.lv/en/contacts-authority",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-de3dde2e97fe": {
+      "url": "https://www.ptac.gov.lv/lv/sazinai-ar-ptac",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-c348d872df4c": {
+      "url": "https://likumi.lv/ta/id/350121-precu-un-pakalpojumu-pieklustamibas-prasibas",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-latvia-68d5ba0937e5": {
+      "url": "https://m.likumi.lv/ta/id/371278-grozijumi-precu-un-pakalpojumu-pieklustamibas-likuma",
+      "country": "Latvia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-c175706f5da5": {
+      "url": "https://socmin.lrv.lt/public/canonical/1749467923/4905/SADM%20Prieinamumo%20istatymo%20gaires.pdf",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-32ef9752047f": {
+      "url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-fc19756555bc": {
+      "url": "https://vvtat.lrv.lt/lt/prieinamumo-reikalavimai/duk/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-a795d7c294cf": {
+      "url": "https://vvtat.lrv.lt/lt/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-d1306a84af01": {
+      "url": "https://vvtat.lrv.lt/lt/prieinamumo-reikalavimai/bendra-informacija/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-83741e9f59d7": {
+      "url": "https://ltsa.lrv.lt/lt/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-52948bc61bf3": {
+      "url": "https://rrt.lt/en/about-rrt/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-275dc524af23": {
+      "url": "https://www.rtk.lt/en/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-d3c6c2afa739": {
+      "url": "https://vvtat.lrv.lt/en/how-to-submit-a-request/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-f7d468268841": {
+      "url": "https://ltsa.lrv.lt/lt/struktura-ir-kontaktine-informacija/asmenu-priemimas/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-9eed2dea3fce": {
+      "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/41fe50327d1e11edbdcebd68a7a0df7e",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-lithuania-e4bcefe721fd": {
+      "url": "https://socmin.lrv.lt/lt/naujienos/isigaliojo-privalomi-gaminiu-ir-paslaugu-prieinamumo-reikalavimai/",
+      "country": "Lithuania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-luxembourg-697cf0035d3d": {
+      "url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/en-loi-du-8-mars-2023.pdf",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-luxembourg-89e4e99dcb8f": {
+      "url": "https://accessibilite-produits-services.public.lu/en/osaps.html",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-luxembourg-593752e15857": {
+      "url": "https://guichet.public.lu/en/citoyens/citoyennete/accessibilite/accessibilite-produits-services/declaration-non-conformite-accessibilite-pp.html",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-luxembourg-b120a27149c4": {
+      "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-luxembourg-a25cb3c04496": {
+      "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/derogation-exigences-accessibilite.html",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-luxembourg-501530d192cd": {
+      "url": "https://legilux.public.lu/eli/etat/leg/loi/2023/03/08/a133/jo",
+      "country": "Luxembourg",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-malta-b645cc12aad0": {
+      "url": "https://legislation.mt/eli/sl/627.3/eng",
+      "country": "Malta",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-ec5f046ee382": {
+      "url": "https://wetten.overheid.nl/BWBR0049571/",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-a7b5f5a2d42c": {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-b39f4985b2c0": {
+      "url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-b79d29227b92": {
+      "url": "https://www.afm.nl/nl-nl/sector/themas/dienstverlening-aan-consumenten/toegankelijkheid",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-0c99b1e49361": {
+      "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-0e79ebaa63f4": {
+      "url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-07ac752c4f1b": {
+      "url": "https://www.cvdm.nl/",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-0163a4f2f2ca": {
+      "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/alarmnummer-112/waar-kan-ik-terecht-met-een-klacht-over-alarmnummer-112",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-93b67d89aa67": {
+      "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/meldpunt-voor-consumenten",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-ba3645deeeaa": {
+      "url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-010fadc1cc1a": {
+      "url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten/meldplicht-bij-niet-voldoen-aan-toegankelijkheid",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-0ad8fbd11ae7": {
+      "url": "https://www.afm.nl/nl-nl/consumenten/themas/toegankelijke-online-dienstverlening/ontoegankelijkheid-melden-bij-de-afm",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-dcef282528c4": {
+      "url": "https://www.afm.nl/nl-nl/sector/themas/dienstverlening-aan-consumenten/toegankelijkheid/eaa-meldingen",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-53a9d8c35692": {
+      "url": "https://www.cvdm.nl/doe-een-melding/",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-netherlands-b5a9e853852b": {
+      "url": "https://toegankelijkheid.cvdm.nl/",
+      "country": "Netherlands",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-fc76e01143d4": {
+      "url": "https://eli.gov.pl/api/acts/DU/2024/731/text.html",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-c64e594ec74f": {
+      "url": "https://rf.gov.pl/dostepnosc/dla-konsumentow/",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-75a39acd2391": {
+      "url": "https://www.gov.pl/web/dostepnosc-cyfrowa/obowiazki-informacyjne-w-pad",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-b46693e12a9c": {
+      "url": "https://dostepnosc.pfron.org.pl/dostepnosc-produktow-i-uslug/prawa-konsumentow/informacja",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-02ea1ccbe5f8": {
+      "url": "https://uke.gov.pl/dostepnosc-produktow-i-uslug/nadzor/",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-287e8e7a743b": {
+      "url": "https://www.gov.pl/web/kas/sluzba-celno-skarbowa",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-2e76bf2efcdb": {
+      "url": "https://dostepnosc.pfron.org.pl/dostepnosc-produktow-i-uslug/prawa-konsumentow/zawiadomienie",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-e3a597f34151": {
+      "url": "https://www.gov.pl/web/gov/zloz-zawiadomienie-o-braku-dostepnosci-produktu-lub-uslugi",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-poland-4fc394a9f04c": {
+      "url": "https://rf.gov.pl/dostepnosc/dla-uslugodawcow/",
+      "country": "Poland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-08b3df27188a": {
+      "url": "https://legislatie.just.ro/public/DetaliiDocument/257778",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-f6783c5e1a44": {
+      "url": "https://anpc.ro/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-332bc9ade864": {
+      "url": "https://economie.gov.ro/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-c930da6d7408": {
+      "url": "https://www.ancom.ro/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-905c8ca51035": {
+      "url": "https://www.adr.gov.ro/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-8aa727b8f485": {
+      "url": "https://www.cna.ro/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-175115dad3e2": {
+      "url": "https://www.mt.ro/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-512af66bd303": {
+      "url": "https://www.consiliulconcurentei.ro/en/",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-romania-7c76d68ed66e": {
+      "url": "https://eservicii.anpc.ro/Depune-Cerere?serviciufilter-Category=Reclamatii+Consumatori&serviciupagesize=8",
+      "country": "Romania",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-018ccf8c9878": {
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2022/351/20260530.print.html",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-8012fe40d184": {
+      "url": "https://www.soi.sk/soi/opravnenia-soi",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-34a3b6e15200": {
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2021/452/20260530.print.html",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-6c58250c14cd": {
+      "url": "https://www.teleoff.gov.sk/kontakt/",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-681d382a23f8": {
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2022/264/20251101.print.html",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-f529879240ed": {
+      "url": "https://rpms.sk/",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-d02a1b3db9a6": {
+      "url": "https://www.soi.sk/contact",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-d1382d3feabb": {
+      "url": "https://rpms.sk/formular-na-podanie-podnetu-tykajuceho-sa-multimodalneho-pristupu",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-6cca07c63738": {
+      "url": "https://www.soi.sk/nahlasit-podnet",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-7b14f9170347": {
+      "url": "https://www.teleoff.gov.sk/urad/informacie-urade/vseobecne-informacie-zo-zakona/",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovakia-e00038766314": {
+      "url": "https://www.teleoff.gov.sk/kontakt/vseobecne-kontakty/egovernment/",
+      "country": "Slovakia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovenia-368b24d3c2aa": {
+      "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2023-01-0238",
+      "country": "Slovenia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovenia-b3a57e7a7004": {
+      "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2026-01-0563",
+      "country": "Slovenia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovenia-5e43e1a33f09": {
+      "url": "https://e-uprava.gov.si/si/podrocja/drzava-druzba/inspekcijski-postopki/prijava-trzni-inspekciji?lang=si&view_mode=2",
+      "country": "Slovenia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-slovenia-dc671f065635": {
+      "url": "https://www.akos-rs.si/uporabniki-storitev/raziscite/prijava-krsitev/obrazec",
+      "country": "Slovenia",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-spain-6f00deee6936": {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-11022",
+      "country": "Spain",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-spain-7d12a9820217": {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4520",
+      "country": "Spain",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-spain-883536b10eba": {
+      "url": "https://www.rpdiscapacidad.gob.es/discriminacion/utac-accesibilidad.htm",
+      "country": "Spain",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-2f4a643ef985": {
+      "url": "https://mtmportal.ondemand.formpipe.com/rapportering-av-brister",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-f2dde489d614": {
+      "url": "https://mtmportal.ondemand.formpipe.com/aberopande-av-undantag",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-8550bc58d0e1": {
+      "url": "https://mtmportal.ondemand.formpipe.com/anmalan-av-klagomal",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-66f82177b39f": {
+      "url": "https://pts.se/contentassets/bfb6f7c0428e4df5beb0e9a6d211cefd/tillsyn-for-ett-fungerande-digitalt-samhalle-2025.pdf",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-dd08949668c3": {
+      "url": "https://www.digg.se/analys-och-uppfoljning/lagen-om-tillganglighet-till-digital-offentlig-service-dos-lagen",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-af788be040ea": {
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20181937-om-tillganglighet-till-digital_sfs-2018-1937/",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-b4029061bcff": {
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/05/digg-och-pts-blir-digitaliseringsmyndigheten/",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-14924e2dd1b2": {
+      "url": "https://www.digg.se/om-oss/nyheter/ovriga-nyheter-fran-digg/nyheter/2025-12-18-uppdrag-till-digg-och-pts-att-ga-samman",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-3bf85402f76c": {
+      "url": "https://pts.se/nyheter-och-pressmeddelanden/pts-och-digg-blir-digitaliseringsmyndigheten/",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-df42b7783627": {
+      "url": "https://www.pts.se/contentassets/1537cfeb7c0940b2aebe438ef16f81b7/ptsfs-2026-6.pdf",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-48f98648d2cc": {
+      "url": "https://lptt.pts.se/",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-sweden-d32c22c51d3f": {
+      "url": "https://lptt-rapportering.pts.se/",
+      "country": "Sweden",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-ireland-32aa3e205f43": {
+      "url": "https://www.ccpc.ie/",
+      "country": "Ireland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-ireland-9422656fe6db": {
+      "url": "https://www.iaa.ie/consumer-protection/airline-digital-accessibility/accessibility-query-form",
+      "country": "Ireland",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-italy-b031fec79297": {
+      "url": "https://segnalazioni.agid.gov.it/auth/login",
+      "country": "Italy",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-portugal-ce8965339d2e": {
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-206867079",
+      "country": "Portugal",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
+    },
+    "eu27-portugal-8037046ec79b": {
+      "url": "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2023-206846995",
+      "country": "Portugal",
+      "status": "pending",
+      "failure_runs": 0,
+      "last_good": null,
+      "failure_alerted": false
     }
   },
   "events": [
@@ -4133,6 +6299,23 @@
         "reconciliation": "Access/verification-depth update, not proof of changed legal content. Canonical research in PR108; no duplicate public alert."
       },
       "reviewed_on": "2026-12-06"
+    },
+    {
+      "id": "watcher-20261206-croatia-hakom-12769",
+      "kind": "discovery_candidate",
+      "country": "Croatia",
+      "source_id": "discovery-croatia-hakom-12769",
+      "url": "https://www.hakom.hr/hr/pristupacnost-i-nadzor-trzista-u-podrucju-djelokruga-hakom-a/12769",
+      "detected_on": "2026-12-06",
+      "run_id": "manual-eu27-20261206-MO-1796574045014",
+      "review_status": "draft_pr",
+      "pr": 110,
+      "details": {
+        "source_id": "source-f6859befe235aa62540ec7b7",
+        "record": ".github/agents/research/countries/croatia.json",
+        "limits": "Research-only scoped procedure and remit; no confirmed filing destination/language or actual case/fine. Public claims unchanged."
+      },
+      "notification_date": "2026-12-06"
     }
   ],
   "discovery": {
@@ -7607,16 +9790,13 @@
   },
   "last_run_on": "2026-12-06",
   "coverage": {
-    "registered": 98,
-    "readable_baselines": 93,
-    "pending": 0,
-    "attempted_this_run": 5
+    "registered": 323,
+    "readable_baselines": 107,
+    "pending": 204,
+    "attempted_this_run": 21
   },
-  "lease": {
-    "owner": "manual-eu27-20261206-MO-1796574045014",
-    "expires_at": "2026-12-06T17:05:45.014Z"
-  },
-  "updated_at": "2026-12-06T16:13:49.699Z",
+  "lease": null,
+  "updated_at": "2026-12-06T16:29:55Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -8277,6 +10457,13 @@
       "claim_indices": [],
       "claim_ids": [],
       "baseline_origin": "discovery"
+    },
+    {
+      "id": "discovery-croatia-hakom-12769",
+      "country": "Croatia",
+      "url": "https://www.hakom.hr/hr/pristupacnost-i-nadzor-trzista-u-podrucju-djelokruga-hakom-a/12769",
+      "registered_on": "2026-12-06",
+      "reason": "Official source read; research-only draft110; not inventory-wide fresh verification."
     }
   ],
   "catalog_additions_note": "Registered in this run's offline helper inventory and proposed in the single monitoring draft. Preserve these source IDs and runtime history if the draft is pending; never rebind URLs. Current main legacy indices were not rewritten.",
@@ -10706,6 +12893,204 @@
         "cost": null
       },
       "expanded_coverage": false
+    },
+    {
+      "run_id": "manual-eu27-20261206-MO-1796574045014",
+      "batch": "MO",
+      "mode": "human-authorized manual staggered EU27",
+      "started_at": "2026-12-06T16:20:45.014Z",
+      "finished_at": "2026-12-06T16:29:55Z",
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia"
+      ],
+      "selected_urls_attempted": 30,
+      "additional_discovery_sources_read": 1,
+      "substantive_observations": 14,
+      "failed_reader_destinations": 7,
+      "navigation_only_deferred": [
+        {
+          "source_id": "eu27-bulgaria-4503b3462a40",
+          "url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-b3c5bb4f2413",
+          "url": "https://www.cem.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-342e099fa725",
+          "url": "https://rta.government.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-2cfb953197f8",
+          "url": "https://www.marad.bg/bg",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-c08dc77e38d1",
+          "url": "https://www.fsc.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-aff198e433b1",
+          "url": "https://www.bnb.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-9a6d94b088fc",
+          "url": "https://kzp.bg/bg/potrebiteli/good-to-know/advices",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-url-2b1b33791461c90b558f",
+          "url": "https://kzp.bg/bg/kontakti",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-croatia-5bac5470cab3",
+          "url": "https://www.hakom.hr/hr/upoznajte-svoja-prava-novi-digitalni-letak-i-tiskana-brosura-hakom-a/12488",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        }
+      ],
+      "reader_failures": [
+        {
+          "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over",
+          "error": "Reader returned human-verification challenge: Please enable JavaScript. Cloud browser showed the same challenge; not bypassed.",
+          "country": "Belgium",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+          "error": "Reader returned zero readable lines; cloud browser rendered header/footer without intake.",
+          "country": "Belgium",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf",
+          "error": "PDF cover initially readable; subsequent operative-section read returned six-line HTML challenge; operative guidance not verified this run.",
+          "country": "Belgium",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://crc.bg/",
+          "error": "URL https://crc.bg/ is not accessible via this tool.",
+          "country": "Bulgaria",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://www.caa.bg/bg",
+          "error": "Reader returned only search field (five lines); substantive content unavailable.",
+          "country": "Bulgaria",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+          "error": "URL is not accessible via this tool.",
+          "country": "Cyprus",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+          "error": "URL https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html is not accessible via this tool.",
+          "country": "Cyprus",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        }
+      ],
+      "country_coverage": [
+        {
+          "country": "Austria",
+          "record_sha": "ceeed8136fdaf1efdd9d3f3c496cadd94f2cd5c3",
+          "selected": [
+            "eu27-austria-ddddd320a733",
+            "eu27-austria-21c51d3583eb",
+            "eu27-url-9c619a3e321a7e1ec44b"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Belgium",
+          "record_sha": "11d2c18a7ad9ce724a827371c6e8174ea04cc56e",
+          "selected": [
+            "eu27-belgium-81cef0d48255",
+            "eu27-belgium-138b44387a73",
+            "eu27-belgium-9855dbf854d6",
+            "eu27-belgium-e5ed855a44bb",
+            "eu27-belgium-2c22121730e2"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Bulgaria",
+          "record_sha": "1faa3809e884a89f4b2971797d392e2093f88c4a",
+          "selected": [
+            "eu27-bulgaria-ef4953caf885",
+            "eu27-bulgaria-4503b3462a40",
+            "eu27-bulgaria-ab9da1861af0",
+            "eu27-bulgaria-b3c5bb4f2413",
+            "eu27-bulgaria-84ee27c44ef7",
+            "eu27-bulgaria-342e099fa725",
+            "eu27-bulgaria-2cfb953197f8",
+            "eu27-bulgaria-c08dc77e38d1",
+            "eu27-bulgaria-aff198e433b1",
+            "eu27-bulgaria-9a6d94b088fc",
+            "eu27-url-2b1b33791461c90b558f"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Croatia",
+          "record_sha": "64ad5f4e69188c21464a1b50d42aacb488f8a6ce",
+          "selected": [
+            "eu27-croatia-20f6ada700ce",
+            "eu27-croatia-8e0dbee0f32d",
+            "eu27-croatia-5bac5470cab3",
+            "eu27-url-df78655b7f964af68825"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Cyprus",
+          "record_sha": "b8c65fba7461d98062d966e359505c7ee3ac0ab6",
+          "selected": [
+            "eu27-cyprus-cbe1551ec67e",
+            "eu27-cyprus-e7e707263b0a"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Czechia",
+          "record_sha": "6bbfae46dbea29edfb8e96abf1db0c1470c2ecd9",
+          "selected": [
+            "eu27-czechia-92cc72658ff5",
+            "eu27-czechia-568d389f02ed",
+            "eu27-czechia-e19f67f1b051",
+            "eu27-czechia-af11de07eab8",
+            "eu27-url-d4b5f0abe17b55124c8b"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        }
+      ],
+      "candidate_disposition": "HAKOM12769 retained in canonical Croatia record and per-page deliveries in draft110; previously known manual candidates remain pending.",
+      "pr": 110,
+      "notifications": {
+        "start": "originating chat",
+        "outcome": "originating chat",
+        "pr_created": 110
+      },
+      "limitations": "Cached reader content; 9 navigation-only pages not factual baselines; no global or national no-change/completeness claim."
     }
   ],
   "manual_eu27": {
@@ -13650,5 +16035,1092 @@
       "rollout_rule": "Until PR109 merges, use rollout branch only for watcher README/inventory/schedule/validation report; current main for shared instructions, country data and state.py. If closed unmerged, stop expanded runs and report mismatch without disabling recurring trigger.",
       "limitation": "Draft infrastructure remains unmerged; country evidence/public edits require separate verification, review and human PR gates; budgets may defer countries/URLs; notification delivery to the originating local thread is not confirmed by configuration."
     }
-  ]
+  ],
+  "manual_batch_runs": [
+    {
+      "run_id": "manual-eu27-20261206-MO-1796574045014",
+      "batch": "MO",
+      "mode": "human-authorized manual staggered EU27",
+      "started_at": "2026-12-06T16:20:45.014Z",
+      "finished_at": "2026-12-06T16:29:55Z",
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia"
+      ],
+      "selected_urls_attempted": 30,
+      "additional_discovery_sources_read": 1,
+      "substantive_observations": 14,
+      "failed_reader_destinations": 7,
+      "navigation_only_deferred": [
+        {
+          "source_id": "eu27-bulgaria-4503b3462a40",
+          "url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-b3c5bb4f2413",
+          "url": "https://www.cem.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-342e099fa725",
+          "url": "https://rta.government.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-2cfb953197f8",
+          "url": "https://www.marad.bg/bg",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-c08dc77e38d1",
+          "url": "https://www.fsc.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-aff198e433b1",
+          "url": "https://www.bnb.bg/",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-bulgaria-9a6d94b088fc",
+          "url": "https://kzp.bg/bg/potrebiteli/good-to-know/advices",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-url-2b1b33791461c90b558f",
+          "url": "https://kzp.bg/bg/kontakti",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        },
+        {
+          "source_id": "eu27-croatia-5bac5470cab3",
+          "url": "https://www.hakom.hr/hr/upoznajte-svoja-prava-novi-digitalni-letak-i-tiskana-brosura-hakom-a/12488",
+          "reason": "Page/navigation read but substantive EAA section not verified; deferred, no factual baseline."
+        }
+      ],
+      "reader_failures": [
+        {
+          "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over",
+          "error": "Reader returned human-verification challenge: Please enable JavaScript. Cloud browser showed the same challenge; not bypassed.",
+          "country": "Belgium",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+          "error": "Reader returned zero readable lines; cloud browser rendered header/footer without intake.",
+          "country": "Belgium",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf",
+          "error": "PDF cover initially readable; subsequent operative-section read returned six-line HTML challenge; operative guidance not verified this run.",
+          "country": "Belgium",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://crc.bg/",
+          "error": "URL https://crc.bg/ is not accessible via this tool.",
+          "country": "Bulgaria",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://www.caa.bg/bg",
+          "error": "Reader returned only search field (five lines); substantive content unavailable.",
+          "country": "Bulgaria",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+          "error": "URL is not accessible via this tool.",
+          "country": "Cyprus",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        },
+        {
+          "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+          "error": "URL https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html is not accessible via this tool.",
+          "country": "Cyprus",
+          "next_step": "Ordinary-browser check in browser-enabled local chat; no claim of website outage."
+        }
+      ],
+      "country_coverage": [
+        {
+          "country": "Austria",
+          "record_sha": "ceeed8136fdaf1efdd9d3f3c496cadd94f2cd5c3",
+          "selected": [
+            "eu27-austria-ddddd320a733",
+            "eu27-austria-21c51d3583eb",
+            "eu27-url-9c619a3e321a7e1ec44b"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Belgium",
+          "record_sha": "11d2c18a7ad9ce724a827371c6e8174ea04cc56e",
+          "selected": [
+            "eu27-belgium-81cef0d48255",
+            "eu27-belgium-138b44387a73",
+            "eu27-belgium-9855dbf854d6",
+            "eu27-belgium-e5ed855a44bb",
+            "eu27-belgium-2c22121730e2"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Bulgaria",
+          "record_sha": "1faa3809e884a89f4b2971797d392e2093f88c4a",
+          "selected": [
+            "eu27-bulgaria-ef4953caf885",
+            "eu27-bulgaria-4503b3462a40",
+            "eu27-bulgaria-ab9da1861af0",
+            "eu27-bulgaria-b3c5bb4f2413",
+            "eu27-bulgaria-84ee27c44ef7",
+            "eu27-bulgaria-342e099fa725",
+            "eu27-bulgaria-2cfb953197f8",
+            "eu27-bulgaria-c08dc77e38d1",
+            "eu27-bulgaria-aff198e433b1",
+            "eu27-bulgaria-9a6d94b088fc",
+            "eu27-url-2b1b33791461c90b558f"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Croatia",
+          "record_sha": "64ad5f4e69188c21464a1b50d42aacb488f8a6ce",
+          "selected": [
+            "eu27-croatia-20f6ada700ce",
+            "eu27-croatia-8e0dbee0f32d",
+            "eu27-croatia-5bac5470cab3",
+            "eu27-url-df78655b7f964af68825"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Cyprus",
+          "record_sha": "b8c65fba7461d98062d966e359505c7ee3ac0ab6",
+          "selected": [
+            "eu27-cyprus-cbe1551ec67e",
+            "eu27-cyprus-e7e707263b0a"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        },
+        {
+          "country": "Czechia",
+          "record_sha": "6bbfae46dbea29edfb8e96abf1db0c1470c2ecd9",
+          "selected": [
+            "eu27-czechia-92cc72658ff5",
+            "eu27-czechia-568d389f02ed",
+            "eu27-czechia-e19f67f1b051",
+            "eu27-czechia-af11de07eab8",
+            "eu27-url-d4b5f0abe17b55124c8b"
+          ],
+          "monthly_discovery": "partial",
+          "remaining": "Complete undated guidance and remaining unresolved-question searches; unselected rotation sources deferred. Empty/irrelevant search results not completion."
+        }
+      ],
+      "candidate_disposition": "HAKOM12769 retained in canonical Croatia record and per-page deliveries in draft110; previously known manual candidates remain pending.",
+      "pr": 110,
+      "notifications": {
+        "start": "originating chat",
+        "outcome": "originating chat",
+        "pr_created": 110
+      },
+      "limitations": "Cached reader content; 9 navigation-only pages not factual baselines; no global or national no-change/completeness claim."
+    }
+  ],
+  "discovery_cycles": {
+    "2026-12-eu27": {
+      "scope": [
+        {
+          "name": "Denmark",
+          "slug": "denmark",
+          "group": "established",
+          "record_path": ".github/agents/research/countries/denmark.json",
+          "record_blob_sha": "c21e069926a2cbed0b46ae6628bb61632a426737",
+          "open_questions": [
+            "Follow-up: Identify usable complaint, company-defect and exemption channels for other sectors before proposing new routes.",
+            "Follow-up: Seek explicit authority guidance on a dedicated public-page mandate; preserve the existing Yes meanwhile.",
+            "Follow-up: Inspect the existing Produkter.dk form in a normal browser without submitting; record audience, login and language requirements. Its current preservation does not depend on this check."
+          ],
+          "discovery_domains": [
+            "sik.dk",
+            "retsinformation.dk",
+            "digst.dk",
+            "trafikstyrelsen.dk",
+            "soefartsstyrelsen.dk",
+            "finanstilsynet.dk",
+            "kfst.dk",
+            "politi.dk",
+            "ens.dk",
+            "virk.dk"
+          ],
+          "discovery_terms": [
+            "tilgængelighed orienteringspligt nyheder",
+            "tilgængelighed anmeld undtagelser"
+          ],
+          "legacy_record_path": ".github/agents/research/denmark.json",
+          "record_domain": "monitoring",
+          "scheduled_day": "FR"
+        },
+        {
+          "name": "Sweden",
+          "slug": "sweden",
+          "group": "established",
+          "record_path": ".github/agents/research/countries/sweden.json",
+          "record_blob_sha": "348f0162fadd0c444511a1c90f5f74cc47b976ed",
+          "open_questions": [
+            "Follow-up: Inspect existing PTS forms and proposed MTM/Mediemyndigheten destinations without submitting; record actual login and language requirements before adding new form claims.",
+            "Follow-up: Find Transportstyrelsen routes and Konsumentverket public/exemption routes before publishing them.",
+            "Follow-up: Track current English/API policy and the requested updated PTS process file; historical correspondence is retained as dated evidence.",
+            "Follow-up: Establish any all-sector dedicated-page mandate and final enactment of proposed 2027 media changes before making new claims.",
+            "Follow-up: If revising the existing two-week/fixed-defect sentence, use the 21/25 August 2025 PTS exchange to distinguish initial reporting from later corrective-measure updates. The contributor's existing sentence is unchanged.",
+            "Follow-up: Before revising the existing two-week/fixed-defect sentence, compare the original 21/25 August PTS email with the service-only immediate-reporting guidance. Language agent did not receive that original email; clause not newly verified or disproven."
+          ],
+          "discovery_domains": [
+            "pts.se",
+            "mediemyndigheten.se",
+            "konsumentverket.se",
+            "transportstyrelsen.se",
+            "mtm.se",
+            "data.riksdagen.se",
+            "e-tjanst.mediemyndigheten.se",
+            "riksdagen.se"
+          ],
+          "discovery_terms": [
+            "tillgänglighetslagen rapportering nyheter",
+            "tillgänglighet föreskrifter undantag"
+          ],
+          "legacy_record_path": ".github/agents/research/sweden.json",
+          "record_domain": "monitoring",
+          "scheduled_day": "FR"
+        },
+        {
+          "name": "Ireland",
+          "slug": "ireland",
+          "group": "reporting_gaps",
+          "record_path": ".github/agents/research/countries/ireland.json",
+          "record_blob_sha": "d3ec30a62734f872dc653a01d037ea04d1e4d4e0",
+          "open_questions": [
+            "Research task: establish an official email contact for Ireland research correspondence. Contributor confirms no official correspondence contact yet. Identify responsible authority/team and appropriate query mailbox; record official source, sector, purpose and any response. Existing reporting mailboxes do not prove a correspondence relationship. Owner: researcher; resolved when a suitable official contact is documented. Sending email requires contributor authorization.",
+            "Follow-up: obtain original contributor evidence that access@ccpc.ie accepts company noncompliance reports in English; published CCPC page establishes queries only. Existing entry retained.",
+            "Follow-up: banking public route resolved in rerun; company/exemption intake remains unknown. Identify explicit official instructions; do not reuse consumer email without support.",
+            "Follow-up: IAA query page still lacks retrievable form controls. Reviewer can inspect in a browser and record destination, intended public/company audience and login requirements; air reporting remains Unknown until verified.",
+            "Follow-up: establish a ComReg route specifically for112 answering complaints/company reports; ECAS operator form is not a regulator route.",
+            "Follow-up: resolve CnaM exemption email from the official Exemptions section and verify company noncompliance intake; obfuscated email/link and403 prevented verification.",
+            "Follow-up: NTA public complaint and exemption routes remain unverified after rereading its EAA page.",
+            "Follow-up: official statute remained inaccessible after two rerun attempts. Obtain a readable official copy on a later run; regulator evidence remains separately recorded.",
+            "Follow-up: sector statement practice narrowed: ComReg explicitly requires website statements under existing measures, IAA recommends statement documents. No country-wide dedicated-page requirement established; preserve Unknown."
+          ],
+          "discovery_domains": [
+            "ccpc.ie",
+            "centralbank.ie",
+            "comreg.ie",
+            "cnam.ie",
+            "nationaltransport.ie",
+            "iaa.ie"
+          ],
+          "discovery_terms": [
+            "European Accessibility Act reporting exemption news",
+            "accessibility company notification"
+          ],
+          "legacy_record_path": ".github/agents/research/ireland.json",
+          "record_domain": "monitoring",
+          "scheduled_day": "FR"
+        },
+        {
+          "name": "Italy",
+          "slug": "italy",
+          "group": "reporting_gaps",
+          "record_path": ".github/agents/research/countries/italy.json",
+          "record_blob_sha": "78b025cfebd4994bde04a26e8d6b76a7b1c9d897",
+          "open_questions": [
+            "Follow-up: inspect current AgID operational complaint/company/exemption intake, including login and accepted languages; portal shell and institutional403 responses prevented verification.",
+            "Follow-up: identify MIMIT product public/company/exemption channels with official purpose-specific instructions.",
+            "Follow-up: identify public offices responsible for transport terminals by sector and their reporting channels; statutory class is verified.",
+            "Follow-up: establish112 emergency answering authority and reporting routes.",
+            "Research task: follow up on unanswered AgID correspondence to direzione.generale@agid.gov.it; latest reminder15 April2026, no answer reported as of24 September2026. Confirm the responsible team for the outstanding Italy questions and record any reply. Published information mailbox accessibilita@agid.gov.it is an alternative enquiry contact, not a verified statutory reporting route. Owner: contributor/researcher; resolved when a substantive official response or confirmed responsible contact is documented. Do not send correspondence without authorization.",
+            "Follow-up: establish whether a regulator requires an EAA public page comparable to a statement beyond terms/equivalent document; current sources establish public information and removal of old declaration for specified private EAA providers.",
+            "Follow-up: review consolidated legislation and June2026 vigilance regulation when institutional access succeeds. No full completeness claim; ten-minute shared research/verification limit observed."
+          ],
+          "discovery_domains": [
+            "accessibilita.agid.gov.it",
+            "gazzettaufficiale.it",
+            "trasparenza.agid.gov.it"
+          ],
+          "discovery_terms": [
+            "accessibilità servizi segnalazioni notizie",
+            "decreto 82/2022 vigilanza esenzioni"
+          ],
+          "legacy_record_path": ".github/agents/research/italy.json",
+          "record_domain": "monitoring",
+          "scheduled_day": "FR"
+        },
+        {
+          "name": "Portugal",
+          "slug": "portugal",
+          "group": "reporting_gaps",
+          "record_path": ".github/agents/research/countries/portugal.json",
+          "record_blob_sha": "5f13cfbbcf825634a89020895f6042446e67f9a9",
+          "open_questions": [
+            "Follow-up: Portugal / accessibility-statement Yes — awaiting an official email answer. Preserve contributor's existing Yes (Source needed); once the Portuguese competent monitoring body or government responds, verify whether it explicitly requires a dedicated public page comparable to a WAD accessibility declaration, rather than only public terms or an equivalent document under Art. 13/Annex II. Owner: researcher; nonblocking for this PR; resolved by dated official reply or direct government guidance recorded with provenance.",
+            "Follow-up: Portugal / company non-compliance and exemptions — obtain purpose-specific form, email or postal routes from ANACOM, ASAE, Banco de Portugal, CMVM, ERC, AMT, ANAC, IMT and IGAC; IDiPD email confirms forwarding but supplies no designated intake; owner: researcher; resolved with direct destination and audience/purpose.",
+            "Follow-up: Portugal / reporting languages — IDiPD 27 May 2026 email states no formal English rule; confirm each agency's accepted language, plus any login requirement or deadline. Owner: researcher; resolved by official guidance/correspondence.",
+            "Follow-up: Portugal / Banco de Portugal payment-account service — Art. 28(1)(e) omits the Art. 2(3)(e)(iv) account-associated service subparagraph. Confirm supervisor assignment from competent authority before saying complete coverage. Owner: researcher; resolved by explicit statutory or agency source.",
+            "Follow-up: Portugal / 112 — ANACOM is assigned a legal remit, but accessibility obligations begin 28 June 2027; verify eventual consumer and company channels closer to commencement. Owner: researcher; resolved by current official instructions.",
+            "Follow-up: Portugal / Art. 28 regional ASAE substitutes — check official regional service names and links for Azores and Madeira, which Art. 28(5) assigns ASAE-equivalent functions. Owner: researcher; resolved by regional official designation and relevant scope.",
+            "Follow-up: Portugal / IDiPD complaint form prerequisite — verify whether the prior provider complaint prerequisite applies also when reporting product inaccessibility with no direct customer relationship; form expressly requires it. Owner: agency; resolved by official clarification."
+          ],
+          "discovery_domains": [
+            "diariodarepublica.pt",
+            "anacom.pt",
+            "asae.gov.pt",
+            "erc.pt",
+            "amt-autoridade.pt",
+            "imt-ip.pt",
+            "bportugal.pt",
+            "cmvm.pt",
+            "igac.gov.pt",
+            "idipd.mtsss.gov.pt"
+          ],
+          "discovery_terms": [
+            "acessibilidade produtos serviços notícias",
+            "incumprimento comunicação empresas isenção"
+          ],
+          "legacy_record_path": ".github/agents/research/portugal.json",
+          "record_domain": "monitoring",
+          "scheduled_day": "FR"
+        },
+        {
+          "name": "Austria",
+          "slug": "austria",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/austria.json",
+          "record_blob_sha": "ceeed8136fdaf1efdd9d3f3c496cadd94f2cd5c3",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: Resolved — reporting mailbox typo corrected using two official sources; text and mailto must both contain sozialministeriumservice.gv.at.",
+            "Before merge: None identified beyond ordinary maintainer evidence/diff review.",
+            "Resolved: Official correspondence dated 10/17 November 2025 now supports the public-statement claim and dated English company-reporting acceptance. No further request for that correspondence is needed.",
+            "Follow-up: The 10 November 2025 correspondence confirms prior exemption reports by email. Verify current exemption-specific submission instructions before updating that table channel.",
+            "Follow-up: Establish current 112 emergency-answering accessibility supervisory authority and reporting route; do not infer them from operational emergency-service information.",
+            "Follow-up: Revisit unavailable RIS pages for current consolidated law, full exceptions/transitions and any regulator-specific page-versus-terms/on-request practice.",
+            "Follow-up: Inspect public form login and full input requirements without submission; extraction confirms purpose, not end-to-end operation.",
+            "2026-10-06 source comparison: Verify relevant TKG provisions and 112 scope; avoid adding an unqualified law link."
+          ],
+          "discovery_domains": [
+            "www.ris.bka.gv.at",
+            "www.sozialministeriumservice.gv.at"
+          ],
+          "discovery_terms": [
+            "Barrierefreiheitsgesetz Meldung Ausnahmen Neuigkeiten"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "MO"
+        },
+        {
+          "name": "Belgium",
+          "slug": "belgium",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/belgium.json",
+          "record_blob_sha": "11d2c18a7ad9ce724a827371c6e8174ea04cc56e",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: RESOLVED WITH PRIMARY CORRESPONDENCE — 19 December 2025 reply confirms company non-compliance/exemption form and email purposes plus English email. General Report Point retained in historical notes.",
+            "Before PR: RESOLVED BY PRESERVATION — preserve statement Yes, flag secondary basis; do not add a new mandatory public-page assertion from inaccessible guideline content.",
+            "Follow-up: Obtain official guideline sections 4.1–4.2 and determine dedicated page, public terms/equivalent, public-on-request and authority-on-request separately.",
+            "Follow-up: Identify named monitoring offices within each Community/Region, especially the German-speaking Community parliament contact; compare updated laws/rosters before claiming exhaustive coverage.",
+            "Follow-up: Replace or supplement EUR-Lex index with verified official Belgian implementing texts for each sector; statutory retrieval failed.",
+            "Follow-up: Retrieve specific reporting routes for products, electronic communications, audiovisual access, e-books, transport and 112 oversight; do not use emergency number as complaint channel.",
+            "Before merge: Ordinary maintainer evidence/diff review; no additional manual accuracy gate identified for narrowed additions.",
+            "Run scope: merged main a288041bbd7665d61056d447bcd929110fff3add includes merged Austria PR17 via PR16. One-country rollout; no workflows/events date script changed. Research/verification limited to ten minutes; unsuccessful access/search attempts not extended.",
+            "Research cutoff: substantive research and two-pass evidence review stopped at approximately seven minutes; required isolated language recheck completed within the ten-minute shared budget. Publication/validation continue without further country research. Unknown does not mean absent. No full-country-verification claim.",
+            "Follow-up: Check live form operation/login and reporting deadline; correspondence settles purpose and English email, not technical availability or an unstated deadline. Public-statement question remains unanswered.",
+            "2026-10-06 source comparison: Reconcile the consolidated decree and any subsequent delegation/amendment before changing the verified product authority entry.",
+            "2026-10-06 update: September 28 and October 6 replies resolve mandatory public availability in terms/equivalent; earlier unanswered-question notes are historical. Dedicated webpage and exact oral delivery method remain unestablished. Product-authority conflict remains unrelated and unresolved.",
+            "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits."
+          ],
+          "discovery_domains": [
+            "accessibility-exceptions.economie.fgov.be",
+            "consumerconnect.be",
+            "economie.fgov.be"
+          ],
+          "discovery_terms": [
+            "accessibilité services produits notification dérogation actualités",
+            "toegankelijkheid producten diensten melding vrijstelling nieuws"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "MO"
+        },
+        {
+          "name": "Bulgaria",
+          "slug": "bulgaria",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/bulgaria.json",
+          "record_blob_sha": "1faa3809e884a89f4b2971797d392e2093f88c4a",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: No unresolved blocker identified in the proposed additions. Rechecked Article 34(1) for ДАМТН's product role. Existing bilingual service descriptions and the qualified general KZP reporting entry are preserved.",
+            "Before PR: Omitted: unverified railway/culture hyperlinks and new company-reporting routes. Banking/transport translation refinements are not part of this diff and have not been silently approved.",
+            "Follow-up: Verify railway and culture website destinations in a later run; previous retrieval failures do not disprove their statutory remit.",
+            "Follow-up: Check KZP's logged-in general form for EAA intake and accepted languages without submitting; the existing entry remains qualified as a general route.",
+            "Follow-up: Identify usable public, company-defect and exemption routes for other authorities before publishing them.",
+            "Follow-up: Seek a government/monitoring-body instruction on a dedicated EAA public page; authority WAD statements are not evidence for that claim.",
+            "Before PR: Separate isolated language check completed 2026-09-24; supported corrections applied and rechecked. See final language-review entry for original excerpts, final wording and limits. Ordinary maintainer review remains."
+          ],
+          "discovery_domains": [
+            "crc.bg",
+            "kzp.bg",
+            "rta.government.bg",
+            "www.bnb.bg",
+            "www.caa.bg",
+            "www.cem.bg",
+            "www.damtn.government.bg",
+            "www.fsc.bg",
+            "www.marad.bg"
+          ],
+          "discovery_terms": [
+            "достъпност продукти услуги уведомяване изключения новини"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "MO"
+        },
+        {
+          "name": "Croatia",
+          "slug": "croatia",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/croatia.json",
+          "record_blob_sha": "64ad5f4e69188c21464a1b50d42aacb488f8a6ce",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: RESOLVED — State Inspectorate all-other-services claim conflicts with law Article25; corrected to statute-based sectors, original statement No untouched.",
+            "Before PR: OMITTED — generic DIRH/AEM forms lack established EAA intake scope; reporting entries remain Unknown.",
+            "Before PR: NARROWED — 112 receiver-side oversight not established from cross-referenced communications law; authority remains Unknown rather than inferred.",
+            "Before merge: No additional accuracy checks identified for narrowed additions; ordinary maintainer evidence/diff review remains required.",
+            "Follow-up: Ask relevant regulators whether service information requires a separate public page. Preserve No until explicit official contradiction; Article15/AnnexV duties are separate.",
+            "Follow-up: Establish public complaint, company non-compliance and Exemptions routes with purpose, authority, sector, accepted languages and login requirements.",
+            "Follow-up: Resolve 112 competent oversight body and applicable date from electronic-communications legislation; distinguish network/provider obligations from emergency response.",
+            "Follow-up: Resolve HNB/HANFA detailed product/provider allocation under their separate statutory competences; present shared limitation meanwhile.",
+            "Run scope: baseline main ef277200cf90a84bb9dccd42036c7e9bac539245 includes merged Belgium PR18 and record. Five pilots and Austria skipped. Only Croatia research/table changed; workflows deferred and events date script untouched. Maximum ten-minute shared research/verification/language budget and two attempts per failing URL.",
+            "Research cutoff: evidence checks and isolated language recheck completed within six minutes of shared ten-minute limit; follow-up searches for unconfirmed routes/statement practice produced no explicit usable confirmation. No full-verification claim. Draft preparation and local checks continue without new research."
+          ],
+          "discovery_domains": [
+            "aem.hr",
+            "dirh.gov.hr",
+            "narodne-novine.nn.hr"
+          ],
+          "discovery_terms": [
+            "pristupačnost proizvoda usluga prijava izuzeća vijesti"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "MO"
+        },
+        {
+          "name": "Cyprus",
+          "slug": "cyprus",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/cyprus.json",
+          "record_blob_sha": "b8c65fba7461d98062d966e359505c7ee3ac0ab6",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: NARROWED — the law identifies the Deputy Minister of Social Welfare as competent authority, but the current complete roster of supporting market-surveillance departments was not verified; no sector departments were invented.",
+            "Before PR: OMITTED — no EAA-purpose complaint, company non-compliance or Exemptions submission channel was verified; generic contacts were not promoted.",
+            "Before PR: PRESERVED — statement remains Unknown. Article 14/Annex III public-information duties do not prove that the monitoring authority demands a dedicated public page.",
+            "Follow-up: Verify the current Council of Ministers designation of departments/services supporting EAA market surveillance, if available, and link each official site.",
+            "Follow-up: Verify at least one usable EAA-purpose route (form, email or postal address) for public complaints, company non-compliance and Exemptions; record sector, accepted languages and authentication.",
+            "Follow-up: Ask the competent authority whether it requires a dedicated public page comparable to a WAD accessibility statement, and preserve Unknown until explicit official evidence supports Yes or No.",
+            "Run scope: baseline main includes merged Croatia PR #19. Only Cyprus research/table files are proposed; workflows deferred and .github/scripts/check-verification-dates.py untouched.",
+            "Research cutoff: bounded research and evidence/language verification completed within the ten-minute shared budget; unsupported details were narrowed or omitted.",
+            "Follow-up: Email contact awaiting reply. Erik reported on 2026-09-24 that no response has been received to email contact for Cyprus. The email date, recipient and original message were not supplied.",
+            "Update 2026-10-30: the historical awaiting-reply and no-route notes above are superseded in part by the supplied May and October replies. The general email route and English acceptance are now documented; purpose-specific formal complaint, non-compliance and exemption procedures remain unconfirmed.",
+            "Follow-up: confirm whether the general mailbox accepts statutory non-compliance and exemption notifications, and any required contents, sector routing or exceptions to email acceptance.",
+            "Publication review: isolated source-fidelity review was not performed in this session; local public wording is prepared for review, not published. See the intake for exact wording and review limitations.",
+            "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits."
+          ],
+          "discovery_domains": [
+            "cylaw.org"
+          ],
+          "discovery_terms": [
+            "προσβασιμότητα προϊόντων υπηρεσιών κοινοποίηση εξαιρέσεις νέα"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "MO"
+        },
+        {
+          "name": "Czechia",
+          "slug": "czechia",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/czechia.json",
+          "record_blob_sha": "6bbfae46dbea29edfb8e96abf1db0c1470c2ecd9",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: RESOLVED — existing statement Unknown replaced with No only after MPO and RRTV explicitly confirmed that no specific statement form is required and the government template is voluntary.",
+            "Before PR: NARROWED — ČTÚ emergency-communications guidance does not establish receiver-side 112 oversight; 112 authority remains Unknown.",
+            "Before PR: OMITTED — general RRTV and other authority complaint pages were not treated as EAA routes without explicit scope.",
+            "Before merge: Compare the No statement wording with MPO's 9 February 2026 voluntary-template notice and confirm the separate section 14 public-information duty remains visible.",
+            "Before merge: Compare the detailed transport authority mapping with the ČOI roster; confirm decentralized regional and municipal authority types are not presented as a single body.",
+            "Follow-up: Verify EAA-purpose public complaint and company reporting routes for ČTÚ and each transport authority, including accepted languages and authentication.",
+            "Follow-up: Establish the competent authority and usable reporting route for accessibility of the response to 112 emergency calls.",
+            "Run scope: baseline main includes merged Cyprus PR #20. Only Czechia research/table files are proposed; workflows deferred and .github/scripts/check-verification-dates.py untouched.",
+            "Research cutoff: official-source research and verification stopped within the ten-minute country budget; unsupported routes remain Unknown.",
+            "Follow-up: Email contact awaiting reply. Erik reported on 2026-09-24 that no response has been received to email contact for Czechia. The email date, recipient and original message were not supplied."
+          ],
+          "discovery_domains": [
+            "coi.gov.cz",
+            "ctu.gov.cz",
+            "e-sbirka.gov.cz",
+            "mpo.gov.cz",
+            "rrtv.gov.cz"
+          ],
+          "discovery_terms": [
+            "přístupnost výrobků služeb oznámení výjimky aktuality"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "MO"
+        },
+        {
+          "name": "Estonia",
+          "slug": "estonia",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/estonia.json",
+          "record_blob_sha": "ae9b5707aa2ac89bc82d3a6506a7ba877ee887ac",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: RESOLVED — existing statement No changed to Yes only after TTJA explicitly stated that the accessibility information document must be public and is similar in purpose to the public-sector accessibility statement.",
+            "Before PR: VERIFIED — § 16 assigns supervision of the Act’s covered products and services to TTJA.",
+            "Before PR: NARROWED — info@ttja.ee is preserved as a public reporting/contact route, but TTJA has not explicitly labelled it formal EAA complaint intake.",
+            "Before merge: RESOLVED — Erik reviewed the supplied TTJA FAQ passage on 2026-09-24 and accepted Yes based on the required public document, comparison with the public-sector statement and recommended common practice. The audio/video recording question is a separate nonblocking follow-up.",
+            "Before merge: Open both TTJA exemption form links and confirm that the product and service forms remain distinct and usable, and that the submission address remains info@ttja.ee.",
+            "Follow-up: Partly resolved 2026-09-25 — TTJA confirms public accessibility complaints/reports through regular channels. Identify the precise formal complaint procedure and any planned dedicated intake; do not infer it from the general company email.",
+            "Follow-up: Partly resolved 2026-09-25 — general company communication through info@ttja.ee is confirmed; verify procedural requirements and purpose-specific acceptance for statutory service non-compliance notices.",
+            "Follow-up: Partly resolved 2026-09-25 — English company communication, including other EU Member States, is confirmed. Formal-document language, authentication and signature requirements beyond existing exemption instructions remain unresolved.",
+            "Run scope: baseline main includes merged Czechia PR #21. Only Estonia research/table files are proposed; workflows deferred and .github/scripts/check-verification-dates.py untouched.",
+            "Research cutoff: official-source research and verification stopped within the ten-minute country budget; unsupported routes remain Unknown.",
+            "Follow-up: Ask TTJA whether the requirement to provide the accessibility information document in an oral accessible format requires a published audio or video recording, or whether oral provision on request is sufficient. Record TTJA’s answer and the accepted delivery formats.",
+            "Follow-up: PARTLY RESOLVED by TTJA's second reply on 25 September 2026 — active monitoring sectors, provider contacts and corrective-action plans, general nondisclosure of ongoing procedures, reported testing standards, dark-mode position and user reporting deadline answered. A mandatory separate website statement page, formal warning/fine status, process for requesting supervisory information, and company statutory reporting deadlines are not established by this reply. See the dated correspondence claims; do not transfer the users' deadline answer to companies.",
+            "Enforcement-project follow-up: The second 25 September 2026 TTJA reply supports a dated Estonia monitoring entry: e-commerce, audiovisual-access and financial services; provider contacts and corrective-action plans. Coordinate with the open enforcement-tracking audit before editing that separate page. Do not label these contacts formal warnings, fines or completed remediation without further evidence.",
+            "Follow-up: Confirm company non-compliance notification deadlines separately. TTJA's answer is explicitly about users reporting after discovering an issue and cannot resolve economic-operator duties."
+          ],
+          "discovery_domains": [
+            "www.riigiteataja.ee",
+            "www.ttja.ee"
+          ],
+          "discovery_terms": [
+            "ligipääsetavus tooted teenused teavitamine erandid uudised"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TU"
+        },
+        {
+          "name": "Finland",
+          "slug": "finland",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/finland.json",
+          "record_blob_sha": "0dd6813ecec38d99525aa220e696df0a6cfb28e0",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Follow-up: Finland / public complaints — find official accepted product and non-digital-service channels; confirm 112 reporting route with Interior. Owner: next researcher; resolved by sector-specific official form/email/postal acceptance.",
+            "Follow-up: Finland / language acceptance — contributor can supply dated provenance for existing English acceptance and correspondence qualification. Preserve entry until contrary official evidence.",
+            "Follow-up: Finland / forms — inspect login requirements and form controls without submission; current retrieval returned empty shells. Official instructions verify purpose, not end-to-end operation.",
+            "Follow-up: Finland / law and information modes — retrieve full consolidated texts; check sector implementing instruments, authority-on-request provisions and any permitted terms/public-on-request alternatives. Current extraction incomplete.",
+            "Before PR: Resolved by wording correction and isolated recheck: 112 (answering and accessibility); Exemptions (invoking derogation grounds). No unresolved new assertion retained. Subsequent user instruction standardizes the final label as Exemptions:; explanation retained only in research.",
+            "Before merge: None identified beyond ordinary maintainer evidence/diff review.",
+            "2026-10-06 source comparison: Check whether supplementary instruments add useful requirements beyond the consolidated-law link; not evidence that the core EAA law is missing.",
+            "Metamatrix source-6aedc317cf378d9bcd061e94: verify the claimed Finnish/Swedish boundary between marketing and concluding consumer contracts against current consolidated laws and competent-authority interpretation. The Finnish decision supports only its own marketplace finding; reader retrieval of Finlex returned a shell. Do not publish a comparative rule yet.",
+            "Metamatrix source-6aedc317cf378d9bcd061e94: identify and read the precise five-year-old accessibility-statement case before adding that example. The Swedish index was accessible, but related detailed pages failed. Existing statement-updating guidance remains unchanged.",
+            "Metamatrix source-6aedc317cf378d9bcd061e94: single-authority wording is broader than existing repo remit data, which separately assigns 112 emergency answering to the Ministry of the Interior. Do not replace the authority roster based on the blog."
+          ],
+          "discovery_domains": [
+            "eur-lex.europa.eu",
+            "finlex.fi",
+            "saavutettavuusvaatimukset.fi",
+            "traficom.fi",
+            "www.saavutettavuusvaatimukset.fi"
+          ],
+          "discovery_terms": [
+            "esteettömyys saavutettavuus tuotteet palvelut ilmoitus poikkeus uutiset",
+            "tillgänglighet produkter tjänster anmälan undantag nyheter"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TU"
+        },
+        {
+          "name": "France",
+          "slug": "france",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/france.json",
+          "record_blob_sha": "dd2e4bdfb4dd4743a86f6447c2215c1ad9f0e62e",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: NARROWED — preserve existing Yes/RGAA link but explicitly distinguish Article 47 from EAA terms/equivalent-document obligations.",
+            "Before PR: RESOLVED — E-books assigned to Arcom under Article 16/Article 48; e-reader hardware remains Products.",
+            "Before PR: NARROWED — shared banking powers qualified; no claim that each body supervises all banking aspects.",
+            "Before PR: NARROWED — no unverified sector-regulator portal is promoted to a usable new reporting route.",
+            "Before merge: RESOLVED — France / existing DGCCRF company declaration link. Contributor browser review recorded 2026-09-24: Erik reports that the destination appears correct and identifies FranceConnect as a government identity/authentication service for accessing an online service. Together with the previously verified DGCCRF instructions establishing non-compliance and Exemptions purposes, this resolves the retained-link manual check. FranceConnect was identified as an authentication option; mandatory use, alternative login methods, foreign-user eligibility, post-login sector coverage and successful submission were not established. No submission claimed.",
+            "Follow-up: Establish independent EAA-specific publication requirements beyond Article 47/RGAA and obtain official clarification; AccessibleEU correspondence is now recorded separately and existing Yes preserved.",
+            "Follow-up: Verify sector-regulator complaint/company/Exemptions channels, especially the ACPR portal handoff, and accepted languages, authentication and deadlines.",
+            "Follow-up: Identify authority and routes for accessibility of answering 112 calls; complete sector-specific law/transition review.",
+            "Follow-up: Recheck AMF homepage reachability; 403 after two attempts does not invalidate its statutory remit.",
+            "Coverage: existing six authorities retained; missing E-books remit added. Products, E-commerce, Transport, Electronic communications, Audiovisual access and Banking mapped; 112 remains Unknown. Not a complete-country certification.",
+            "Baseline: merged Estonia PR22 reached main at a2a39b7cfe4d88c26beaa6e24805ccf6e8395c20. France is first table country without a merged record; no open PR or France branch at start. All agency/research information remains beneath .github; Actions deferred and events date script untouched.",
+            "Budget: one bounded research run on 2026-09-24, up to ten minutes shared with verification and isolated language review; two failed-form/AMF attempts, no submissions or correspondence.",
+            "Correspondence provenance (recorded 2026-09-24): Contributor supplied 'Question on contacting the EAA enforcement authority in France.eml'. The reply is dated 2026-01-21, following an AccessibleEU enquiry dated 2026-01-16. The contributor identifies the respondent as an AccessibleEU representative, not an official government contact. Treat substantive email claims as other_unverified / unverified_source leads, not monitoring-body confirmation. Retain only this factual summary; do not publish the raw email, signatures or personal contact details.",
+            "Correspondence summary: The AccessibleEU-related reply describes DGCCRF coordination with sector regulators and Arcom responsibility for e-books/reading software. Those remits have separate official evidence in existing claims. It also supplies an Arcom e-books contact lead; the correspondence alone does not establish an accepted complaint, company non-compliance or Exemptions route.",
+            "Follow-up: Check the correspondence's Arcom e-books contact lead against https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre before adding any route to the public table; verify intended audience and reporting purpose.",
+            "Contact status (contributor report, recorded 2026-09-24): The contributor has contacted the DGCCRF government contact again and reports no reply since 14 August 2026 (year confirmed by the contributor). The exact date of the renewed contact was not specified. This is an unanswered enquiry, not evidence of any substantive government position.",
+            "Follow-up: PARTLY RESOLVED 2026-09-25 — DGCCRF answered the company-platform and language questions: French platform; companies outside France may use it and attach English reports. The contributor's later questions on dedicated website statements, monitoring start, warnings, information about companies under monitoring, WCAG 2.2, dark-mode testing and reporting deadlines are unanswered. Do not treat the outgoing questions or Swedish comparisons as evidence of French practice.",
+            "Correspondence update 2026-09-25: the formerly unanswered DGCCRF enquiry received an official reply, recorded above. The earlier 2026-01-21 AccessibleEU-related message remains secondary provenance; it is not reclassified.",
+            "Follow-up: Post-login form fields, successful submission, precise foreign-user authentication and languages for fields/attachments other than reports remain untested. Public landing page reached 2026-09-25 but reader displayed an unsupported-browser warning. Official correspondence supports foreign-company use and English report attachments; do not require form submission as verification.",
+            "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5."
+          ],
+          "discovery_domains": [
+            "accessibilite.numerique.gouv.fr",
+            "acpr.banque-france.fr",
+            "demarche.numerique.gouv.fr",
+            "signal.conso.gouv.fr",
+            "www.economie.gouv.fr",
+            "www.legifrance.gouv.fr"
+          ],
+          "discovery_terms": [
+            "accessibilité produits services signalement dérogation actualités"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TU"
+        },
+        {
+          "name": "Germany",
+          "slug": "germany",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/germany.json",
+          "record_blob_sha": "10c2f1969c6a6efe6eea5b8ead5ea6ab9af71d2d",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: RESOLVED — preserved Yes is qualified: BFSG information is legally distinct from the BGG/WAD statement, while official guidance recommends a comparable dedicated public page.",
+            "Before PR: RESOLVED — MLBF's nationwide remit is mapped to every BFSG sector; 112 is limited to answering emergency communications directed to 112 under BFSGV §14(2).",
+            "Before PR: NARROWED — company non-compliance and Exemptions use the general official MLBF company form; no claim of a dedicated filing workflow, English acceptance or successful submission.",
+            "Before PR: RESOLVED — outdated prospective startup wording and the secondary audit article are removed from the public row because MLBF now operates and publishes live forms.",
+            "Follow-up: Ask MLBF whether company non-compliance and Exemptions should use a more specific subject, attachment set or route, and whether English reports are accepted.",
+            "Follow-up: Verify whether receiver-side 112 accessibility beyond telecommunications falls under another authority; table wording is limited to emergency communications.",
+            "Coverage: MLBF is the single current nationwide BFSG market-surveillance body presented by official sources across covered products and services; no additional sector authority established in this bounded run.",
+            "Baseline: France PR #23 verified merged directly into main at 85a430fea9698ceadc8f47dd1359b2af2d65d4ce. No open PR, Germany record or pending Germany branch existed at start.",
+            "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
+            "27 September 2026 strategy intake: official MLBF product/service strategies added to shared evidence pool; see enforcement knowledge_notes. Existing authority and reporting routes remain supported; no new route or authority designation established. Retain strategy as research context, with public activity detail routed to enforcement tracking.",
+            "2026-10-06 source comparison: Replace audiovisual-access authority Unknown with competent state media authority and add MStV legal basis. Specific reporting forms and the separate TKG/112 allocation still need verification."
+          ],
+          "discovery_domains": [
+            "mlbf-barrierefrei.de",
+            "www.bundesfachstelle-barrierefreiheit.de",
+            "www.die-medienanstalten.de",
+            "www.gesetze-im-internet.de",
+            "www.mlbf-barrierefrei.de"
+          ],
+          "discovery_terms": [
+            "Barrierefreiheitsstärkungsgesetz Meldung Ausnahmen Neuigkeiten"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TU"
+        },
+        {
+          "name": "Greece",
+          "slug": "greece",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/greece.json",
+          "record_blob_sha": "841a22405f31763e12ee8e58c03dc8e7c1463343",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: RESOLVED — PR #24 accidentally deleted the Greece row while replacing Germany; this PR restores Greece from the pre-merge row as a fully audited entry.",
+            "Before PR: RESOLVED — existing No is preserved and scoped to the absence of an express dedicated accessibility-statement page; the separate public service-information duty is stated in Additional information.",
+            "Before PR: RESOLVED — product authority mappings, EETT service oversight and ESR sanction authority were verified against Law 4994/2022 and checked by an isolated Greek-language reviewer.",
+            "Before PR: NARROWED — Bank of Greece and the General Secretariat for Commerce/Consumer Protection were removed as unverified Law 4994/2022 monitoring assignments; affected sectors are Unknown.",
+            "Manual checks before merge: None identified.",
+            "Correspondence: Non-government NCDP/ESAEA reply dated 19 January 2026, obtained through an AccessibleEU contact, corroborates the statutory Article 19(2) product-authority roster and supplies possible contact people. It is retained as an unverified source and does not support public-table reporting routes.",
+            "Correspondence: Official EETT questions sent 15 April 2026 and followed up 14 August 2026 had no reply in the supplied thread as of 24 September 2026.",
+            "Follow-up: Ask the Ministry of Development which authorities monitor E-commerce, Banking, Transport services and E-books under Law 4994/2022, and which body handles 112 accessibility.",
+            "Follow-up: Ask each verified authority for concrete public, company non-compliance and Exemptions reporting destinations, including whether EETT's general form accepts Law 4994/2022 reports.",
+            "Follow-up: Confirm whether Greece has issued the Article 27 implementing measures for joint product-surveillance teams and product sanctions.",
+            "Coverage: all common sectors were checked; unsupported service-sector authorities and unverified reporting routes are shown as Unknown.",
+            "Baseline: Germany PR #24 verified merged directly into main at 2599885348db509337ae775ab438be3fead6817d. No open PR, Greece record or pending Greece branch existed at start.",
+            "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
+            "Follow-up: Await or request an EETT response on company reporting tools, email submission and English-language acceptance; do not infer an accepted route from the unanswered correspondence.",
+            "2026-10-06 source comparison: Read the official amendment and reconcile service-authority allocations before changing public wording."
+          ],
+          "discovery_domains": [
+            "api.et.gr",
+            "www.eett.gr"
+          ],
+          "discovery_terms": [
+            "προσβασιμότητα προϊόντων υπηρεσιών κοινοποίηση εξαιρέσεις νέα"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TU"
+        },
+        {
+          "name": "Hungary",
+          "slug": "hungary",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/hungary.json",
+          "record_blob_sha": "0d332a344d391bbb354ba3bb6cbfbc654bcc936d",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: Resolved: rechecked decree §1 and Act XVII §1 cross-references. Labelled generic entries as statutory authority classes, limited transport wording to covered elements and retained the fact that local offices/websites are unknown.",
+            "Before PR: Narrowed: made MNB complaint eligibility explicit through its linked conditions and retained the provider-first prerequisite and postal destination. Rechecked MNB II.1; accepted languages remain unknown.",
+            "Before PR: Resolved: decree §2 gives a place-based competence rule, with nationwide competence for Budapest Főváros Kormányhivatala. This does not identify every current local office; those mappings remain follow-up work.",
+            "Follow-up: Map statutory consumer/transport authority classes to current offices and official sites, applying decree §2 territorial competence; do not invent an office from a generic title.",
+            "Follow-up: Establish public reporting outside MNB and company-defect/exemption destinations before adding routes.",
+            "Follow-up: Obtain an explicit MNB accepted-language statement before publishing a language claim.",
+            "Follow-up: Seek explicit regulator guidance on a dedicated public page; preserve Unknown while public-documentation evidence remains separately recorded.",
+            "Before PR: Resolved through separate context-isolated Hungarian-to-English language verification on 2026-09-24. Corrected terms-and-conditions meaning, Office of NMHH label, dedicated e-book software, payment-terminal scope and MNB attachments. Final wording rechecked as Supported. Prior blanket Hungarian-reading-reviewer requirements are superseded, not marked as human-completed; ordinary maintainer review remains."
+          ],
+          "discovery_domains": [
+            "njt.jog.gov.hu",
+            "nmhh.hu",
+            "www.mnb.hu"
+          ],
+          "discovery_terms": [
+            "akadálymentesség termékek szolgáltatások bejelentés kivételek hírek"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TU"
+        },
+        {
+          "name": "Latvia",
+          "slug": "latvia",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/latvia.json",
+          "record_blob_sha": "30ce3e944151b0148b06244c02b70c07e7a4b93e",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: Dedicated-page inference avoided; retain Yes with public website-information evidence and explicit WAD distinction.",
+            "Before PR: Unverified sector reporting destinations omitted; Unknown shown instead. No specific manual accuracy blocker remains for narrowed additions.",
+            "Follow-up: Verify public/company/exemption channels, accepted languages, authentication and deadlines for SPRK, NEPLP, CAA, ATD, VDA and municipalities; do not use general contacts as reporting routes without confirmation.",
+            "Research task: Identify responsible112 office and named municipal offices; PTAC suggested the regional-development ministry functional mailbox for municipal-contact enquiries, not reporting.",
+            "Follow-up: Confirm company-email signature requirements and reconcile any current operational timing guidance with immediate statutory notification; July answer only rules out a specified numeric window.",
+            "Follow-up: Verify whether official English translations now exist; May correspondence is historical.",
+            "Follow-up: Monitoring methods and JACOP2027 are dated correspondence, not independently updated September findings.",
+            "Follow-up: Shared ten-minute research/verification budget reached; remaining channel, translation and complete112 checks not completed. Preparation proceeds with narrowed claims.",
+            "2026-10-06 source comparison: Add a dated banking-authority transition note; retain PTAC as current authority and do not invent future reporting channels."
+          ],
+          "discovery_domains": [
+            "likumi.lv",
+            "m.likumi.lv",
+            "www.atd.lv",
+            "www.caa.gov.lv",
+            "www.neplp.lv",
+            "www.ptac.gov.lv",
+            "www.sprk.gov.lv",
+            "www.vda.gov.lv"
+          ],
+          "discovery_terms": [
+            "piekļūstamība preces pakalpojumi paziņošana izņēmumi jaunumi"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "WE"
+        },
+        {
+          "name": "Lithuania",
+          "slug": "lithuania",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/lithuania.json",
+          "record_blob_sha": "94f2367abad328a31bc35648891a180022c96954",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: Rerun narrowed RRT public reporting to unsigned consultations; LRTK provider-first wording is encouragement, not a mandatory prerequisite. Language corrections applied. Existing No and correspondence facts preserved.",
+            "Follow-up: Await VVTAT’s reply to the statement/monitoring questions reminded 24 September 2026; published guidance does not answer the pending correspondence.",
+            "Follow-up: Ask LTSA to confirm EAA public, company and exemption filing routes; konsultavimas@ltsa.lt is an official consultation contact, not an established EAA filing route.",
+            "Follow-up: Confirm RRT and LRTK company non-compliance and exemption destinations; do not infer them from public-consultation/complaint routes. Confirm accepted languages, signature/login requirements and filing deadlines for each route.",
+            "Follow-up: Ask VVTAT whether its known official email tarnyba@vvtat.lt accepts exemption notifications and which requirements apply.",
+            "Research task: Identify current 112 oversight and reporting from enacted law/designation, not the emergency operator or amendment proposals.",
+            "Follow-up: Retrieve the current consolidated Act XIV-1633 (official index lists 2026-06-30–2027-06-27); check amendments, transitions, exemption conditions and authority-on-request duties outside RRT. Direct text access failed on retry.",
+            "Follow-up: Run full rendered HTML validation when tidy is available; package download attempt could not locate tidy/libtidy5deb1. Full JSON Schema validation passed on this rerun.",
+            "Rerun 24 September 2026: targeted checks completed within the new ten-minute research budget; remaining unknowns are scoped above. No authority contacted and no form submitted.",
+            "2026-12-01 reply received (source-0fa78ea744ddf67ed9110ebc): previous unanswered follow-up is now partly answered. Reported activities, complaints and sector boundaries are retained in enforcement research; existing legal remit/contacts unchanged. “Not yet” for terminals/audiovisual-access equipment needs clarification before an operational-sector edit.",
+            "2026-12-01: no company-identifying information or exact formal-warning count supplied; treat those as unknown. Request/disclosure limits are attributed correspondence, not a verified blanket legal rule.",
+            "2026-12-01: VVTAT’s stated dark-mode and WCAG 2.2 testing approach is retained in enforcement knowledge notes; it does not change public reporting routes."
+          ],
+          "discovery_domains": [
+            "e-seimas.lrs.lt",
+            "ltsa.lrv.lt",
+            "rrt.lt",
+            "socmin.lrv.lt",
+            "vvtat.lrv.lt",
+            "www.rtk.lt"
+          ],
+          "discovery_terms": [
+            "prieinamumas gaminiai paslaugos pranešimas išimtys naujienos"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "WE"
+        },
+        {
+          "name": "Luxembourg",
+          "slug": "luxembourg",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/luxembourg.json",
+          "record_blob_sha": "21885b03fb8530d8a187f14cd987df189cf0427a",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: Existing No is supported by explicit OSAPS guidance and official correspondence; the separate public information-sheet duty is recorded without relabelling it as a WAD statement.",
+            "Before PR: Public, company and Exemptions routes are separated and link their intended MyGuichet procedures; email is not promoted as a company filing route.",
+            "Resolved intake 30 September 2026: OSAPS reply of 25 September 2026 is recorded. Follow-up remains: establish whether any decisions have actually been published; reply does not explicitly answer that question.",
+            "Follow-up: Confirm whether OSAPS provides a general public-on-request route for oral or alternative-format service information; Article 15(2) establishes public written/oral availability but not the mechanics.",
+            "Follow-up: Identify the authority responsible for monitoring accessibility of reception of 112 and other national emergency communications; MyGuichet reporting to OSAPS is verified, but the legal authority clauses checked refer to Article 1(1)–(2), not the separate Article 1(3) scope.",
+            "Research completed 24 September 2026 within the ten-minute budget. No form submitted and no email sent.",
+            "Research intake 30 September 2026: In its reply of 25 September 2026, OSAPS said it was still in the testing phase, had been able to resolve all issues, and had not needed to issue warnings or raise issues as yet. Canonical official-correspondence evidence: source-3cc093ad7e6114680d1233c1. Claim stored under enforcement because the monitoring source schema supports only public URLs. No authority, route or statement change established."
+          ],
+          "discovery_domains": [
+            "accessibilite-produits-services.public.lu",
+            "guichet.public.lu",
+            "legilux.public.lu"
+          ],
+          "discovery_terms": [
+            "accessibilité produits services notification dérogation actualités",
+            "Barrierefreiheit Produkte Dienstleistungen Meldung Ausnahmen"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "WE"
+        },
+        {
+          "name": "Malta",
+          "slug": "malta",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/malta.json",
+          "record_blob_sha": "7ff094798dd61e345cc805924c1acbd41761a0b7",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Follow-up: Malta / Public complaints — ask CRPD or find explicit current CRPD guidance identifying the EAA complaint/report form, email or postal route, including whether the general investigations page accepts EAA product and service matters; owner: research agent or contributor; resolved when official instructions name a usable route and audience.",
+            "Follow-up: Malta / Company non-compliance and exemptions — identify separate or shared CRPD destinations, accepted languages, authentication/signature requirements and any deadlines; owner: research agent or contributor; resolved when official guidance or correspondence confirms each purpose.",
+            "Follow-up: Malta / Demands statement — seek CRPD or government guidance stating whether the Annex V information must be a dedicated public page comparable to a WAD statement, or whether general terms and conditions/equivalent documents suffice; owner: research agent or contributor; resolved by an explicit official statement.",
+            "Follow-up: Malta / 112 reporting — recheck CRPD guidance before regulation 4(8) takes effect on 28 June 2027 and identify a complaint/company route for answering emergency communications to 112; owner: research agent; resolved by official instructions."
+          ],
+          "discovery_domains": [
+            "legislation.mt",
+            "www.crpd.org.mt"
+          ],
+          "discovery_terms": [
+            "aċċessibbiltà prodotti servizzi notifiki eżenzjonijiet aħbarijiet",
+            "accessibility products services notification exemptions news"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "WE"
+        },
+        {
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/netherlands.json",
+          "record_blob_sha": "b6e110ea07046bbdd34a801053c3865839c1068d",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Follow-up: Netherlands / Transport ILT public reports — open the ILT digital-accessibility guidance's reporting form in an ordinary browser; the linked e-loket returned a missing-session error on two attempts. Owner: researcher or contributor; resolved when a usable official route and any login requirement are confirmed.",
+            "Follow-up: Netherlands / RDI, ILT, CvdM and 112 company non-compliance/exemptions — find current authority instructions and purpose-specific form/email/postal route; owner: researcher; resolved when official source identifies destination and audience.",
+            "Follow-up: Netherlands / statement and service information modes — confirm national sector-specific terms/equivalent publication and authority-on-request provisions where not established by ACM/AFM guidance; owner: researcher; resolved with explicit law or regulator text.",
+            "Follow-up: Netherlands / language and authentication — confirm whether non-Dutch reports are accepted at routes other than ACM (ACM confirmed English company reports on 3 December 2025); AFM requires an organisation portal account and ACM forms require JavaScript; owner: contributor or agency; resolved by official guidance or correspondence.",
+            "Follow-up: Netherlands / ACM official correspondence — statement-publication, full monitoring scope, monitoring status, warnings, information access, WCAG 2.2 and dark-mode questions sent on 11 December 2025 and reminded on 24 September 2026 remain unanswered. Owner: contributor; resolved on explicit ACM reply. Public ACM website currently independently supports a statement-page claim for its own supervised services.",
+            "Follow-up: Emerce 17 November 2026 attributes favourable treatment of self-reporting to ACM. Official guidance corroborates reporting and remediation-plan requirements, but does not establish immunity from sanctions. Confirm the original webinar passage before adding the reported supervisory preference; preserve existing reporting routes. See netherlands-emerce-2026-11-19 intake."
+          ],
+          "discovery_domains": [
+            "consument.acm.nl",
+            "toegankelijkheid.cvdm.nl",
+            "wetten.overheid.nl",
+            "www.acm.nl",
+            "www.afm.nl",
+            "www.cvdm.nl",
+            "www.ilent.nl",
+            "www.rdi.nl",
+            "www.rijksoverheid.nl"
+          ],
+          "discovery_terms": [
+            "toegankelijkheid producten diensten melding vrijstelling nieuws"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "WE"
+        },
+        {
+          "name": "Poland",
+          "slug": "poland",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/poland.json",
+          "record_blob_sha": "165a2b69456dffdedc9dc9c491305263ac6a57c3",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Follow-up: Poland / dedicated public page — ask a competent EAA regulator whether it explicitly requires a standalone accessibility-information page comparable to a WAD declaration, beyond the statutory terms/equivalent publication; owner: researcher or agency; resolved by explicit official instruction.",
+            "Follow-up: Poland / company non-compliance — identify official purpose-specific form/email/postal routes for UKE products and services, Minister of Digital Affairs e-commerce, and provincial/rail/air/sea/inland passenger-transport regulators; owner: researcher; resolved when each destination and audience is explicit.",
+            "Follow-up: Poland / company exemptions — confirm Art. 21 notification scope and each regulator's accepted channel without inferring one from a general mailbox; owner: researcher; resolved by law plus purpose-specific regulator guidance.",
+            "Follow-up: Poland / 112 emergency calls — confirm applicable Polish EAA 112 implementation and competent authority outside Art. 38(3); owner: researcher; resolved by official sector law/roster and link.",
+            "Follow-up: Poland / Bydgoszcz direct office site — post-draft browser check on 2026-09-24 returned 502 with 'Certificate verify failed: certificate has expired' for https://bydg.uzs.gov.pl/. Table now links to UKE's official roster naming the Bydgoszcz office. Owner: researcher; resolved when the direct official office site opens with valid certificate, or an alternate official office destination is confirmed.",
+            "Follow-up: Poland / languages/login — PFRON official reply of 2026-09-04 says Polish is appropriate for Article 67 and does not establish an English filing right; verify Financial Ombudsman/company regulator language policies and any login prerequisites individually. Owner: researcher or authority; resolved by explicit official guidance/correspondence.",
+            "Follow-up: Poland / customs offices — confirm whether individual border-inspection authorities should be listed separately or the statutory customs-authority class suffices; owner: researcher; resolved by an official EAA roster.",
+            "Follow-up: Poland / unanswered PFRON questions — user asked PFRON on 2026-09-24 whether a public company-site accessibility statement is required, monitoring has begun, warnings have been issued, company-monitoring information can be requested, WCAG 2.2/dark mode are tested and time constraints apply; no response appears in the supplied thread. Owner: researcher or PFRON; resolved by dated official reply on each point.",
+            "Resolution 2026-10-30: the dedicated-page and unanswered-question follow-ups above describe the historical September position. The 26 October reply answers the general separate-statement question, monitoring commencement, conditional dark-mode assessment, information-access limitations and reporting timing. Issued measures and WCAG 2.2 methodology remain unconfirmed. Canonical intake: intakes/poland-official-reply-2026-10-26.json. Sector-specific filing routes and exemption channels remain unresolved.",
+            "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
+            "Research handoff 2026-11-16: .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json and enforcement claims pl-sejm-18677-*, pl-sejm-18678-* and pl-sejm-18679-* retain the supplied Chrome report. PFRON referrals and Financial Ombudsman supervised-entity self-reports are distinct audiences/purposes. The 853 count does not establish a new usable filing route, language policy, dedicated statement, unique-entity total or broad remit; no existing Yes/No, correspondence fact, channel or verification date changed. Independently inspect purpose-specific official guidance before any route change."
+          ],
+          "discovery_domains": [
+            "dostepnosc.pfron.org.pl",
+            "eli.gov.pl",
+            "rf.gov.pl",
+            "uke.gov.pl",
+            "www.gov.pl"
+          ],
+          "discovery_terms": [
+            "dostępność produktów usług zgłoszenie wyłączenia aktualności"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TH"
+        },
+        {
+          "name": "Romania",
+          "slug": "romania",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/romania.json",
+          "record_blob_sha": "a37fb5d28c3aa0b9a936506316c0e54f3362a943",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Follow-up: Romania / dedicated accessibility statement — obtain the missing official ADR letter no. 3190/16.01.2026 or a dated reply to the 16 February and 24 September 2026 questions; preserve the existing Yes until explicit official evidence confirms or contradicts it. Owner: researcher; nonblocking for this PR.",
+            "Follow-up: Romania / ANPC portal — the 2026-09-24 post-draft browser pass reached the consumer-complaint-filtered page and observed a login return path, but the intake fields and EAA purpose were not visible before authentication. Verify through official ANPC guidance or an authorized authenticated observation; do not submit during research. Owner: researcher.",
+            "Follow-up: Romania / public complaint routes — identify purpose-specific usable routes for ADR, ANCOM, CNA, the Ministry of Economy and the Ministry of Transport, with exact audience, sector and purpose. Owner: researcher.",
+            "Follow-up: Romania / company non-compliance and exemptions — obtain the form, email or postal destination each Article 19 authority expects for Articles 13(2)(e) and 14(7), including accepted language. Owner: researcher.",
+            "Follow-up: Romania / 112 — identify the competent authority and future public/company route for the Article 2(5) duty before it applies on 28 June 2027. Owner: researcher.",
+            "Follow-up: Romania / official correspondence — the 9 February 2026 ADR email refers to attached official letter ADR 3190/16.01.2026, but that letter is absent from the supplied .eml; add it if recovered and reassess affected claims. Owner: contributor."
+          ],
+          "discovery_domains": [
+            "anpc.ro",
+            "economie.gov.ro",
+            "eservicii.anpc.ro",
+            "legislatie.just.ro",
+            "www.adr.gov.ro",
+            "www.ancom.ro",
+            "www.cna.ro",
+            "www.consiliulconcurentei.ro",
+            "www.mt.ro"
+          ],
+          "discovery_terms": [
+            "accesibilitate produse servicii notificare derogări noutăți"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TH"
+        },
+        {
+          "name": "Slovakia",
+          "slug": "slovakia",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/slovakia.json",
+          "record_blob_sha": "bcb922d8531419d4cc92a492756ef805a19b87b1",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before PR: Resolved by narrowing: SOI info@soi.sk direct official company correspondence is broad reports, not explicitly §6 non-compliance or §7 exemption filing; table uses Company reports and leaves purposes unassigned.",
+            "Before PR: Resolved by narrowing: SOI public form displayed an error; use the official public reporting email and queue form usability rather than claiming successful submission.",
+            "Before merge: Slovakia / company reports email and accepted English/Slovak — maintainer inspect 19 February 2026 reply in supplied 'Questions about reporting for the EAA (7).eml'; resolved when provenance and exact wording are accepted.",
+            "Follow-up: SOI did not answer 19 February dedicated accessibility-statement and monitoring questions; 24 September reminder sent by contributor; retain Unknown until explicit official answer.",
+            "Follow-up: Determine whether info@soi.sk specifically accepts §6(1)(d) non-compliance and §7(5) exemptions; broad reporting confirmation alone does not distinguish these.",
+            "Follow-up: Official telecom pages indexed e-podatelna@teleoff.gov.sk for general inspection requests and correspondence, but direct page access still yielded certificate-chain 502; maintainer may verify page/link availability and ask whether the inbox accepts EAA-specific company non-compliance and exemption filings.",
+            "Follow-up: SOI general public-inspection-tip form has visible goods/service fields and is included as such; EAA-specific purpose and successful submission remain unverified.",
+            "Follow-up: Identify the competent authority and usable route for 112 answering/handling accessibility; do not extend telecom remit automatically.",
+            "Follow-up: Confirm the Council's multimodal-access form covers accessibility of access-to-AVMS services beyond broadcast subtitles/signing/audio-description; current publication stays within the displayed form purpose."
+          ],
+          "discovery_domains": [
+            "rpms.sk",
+            "static.slov-lex.sk",
+            "www.soi.sk",
+            "www.teleoff.gov.sk"
+          ],
+          "discovery_terms": [
+            "prístupnosť výrobkov služieb oznámenie výnimky aktuality"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TH"
+        },
+        {
+          "name": "Slovenia",
+          "slug": "slovenia",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/slovenia.json",
+          "record_blob_sha": "9bfa7fcaca03b1de1c7a03c5967ba3088478e7ef",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Research task (Before merge): Slovenia / existing ✔️ Yes — distinguish IRSID's WAD statement reply (21 and 26 January 2026 official correspondence) from any dedicated EAA private-service statement requirement; obtain an explicit answer or official EAA source from a competent EAA authority, or document the maintainer decision to revise/retain the legacy Yes with source-needed qualification.",
+            "Follow-up: Identify official company non-compliance and Company exemptions intake routes separately for TIRS, AKOS and banking/transport authorities; statutory duties alone do not establish an email/form for each sector.",
+            "Follow-up: Verify banking and transport public complaint channels and whether 112/113/116000 answering centre oversight has a designated authority; do not use AKOS communications supervision as evidence for centre supervision.",
+            "Follow-up: Retry the Securities Market Agency authority link outside this cloud browser; the text reader returned 403 and the post-draft browser remained on Cloudflare human verification after one reload on 24 September 2026. The Information Commissioner homepage opened successfully in the post-draft browser; statutory remit remains verified separately.",
+            "Follow-up: Confirm with TIRS and AKOS whether their general public forms process ZDPSI reports. Post-draft browser checks found no ZDPSI label. AKOS's selector explicitly supports electronic communications; 'electronic media' is too broad to establish an audiovisual-accessibility route, and no option explicitly names e-books. Audiovisual-access and e-book public routes therefore remain Unknown."
+          ],
+          "discovery_domains": [
+            "e-uprava.gov.si",
+            "www.akos-rs.si",
+            "www.uradni-list.si"
+          ],
+          "discovery_terms": [
+            "dostopnost proizvodov storitev obvestilo izjeme novice"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TH"
+        },
+        {
+          "name": "Spain",
+          "slug": "spain",
+          "group": "eu27_expansion",
+          "record_path": ".github/agents/research/countries/spain.json",
+          "record_blob_sha": "86bd7b6614d8500edb6ce719d2727a1da6dbb32e",
+          "record_domain": "monitoring",
+          "open_questions": [
+            "Before merge: Spain / existing ✔️ Yes dedicated public EAA statement — manually verify the contributor's prior source or obtain an explicit competent authority answer to the 24 September 2026 email question. Law Art. 13 requires terms/equivalent and public accessibility information but does not establish a separate website statement page. Preserve Yes with source-needed note until supported or explicitly corrected. Update 2026-09-25: UTAC hopes to answer in 2027; this remains a research follow-up pending substantive evidence, not a new prerequisite for publishing this correspondence-only update.",
+            "Follow-up: Locate current designated surveillance authorities for every autonomous community and Ceuta/Melilla, with sector boundaries and official agency links; Art. 27 names the designation mechanism, not a complete roster. Determine whether UTAC's Art. 3(h) fallback applies to any specific undesignated area.",
+            "Follow-up: Confirm which regional authority and route receives formal Art. 13(7) company non-compliance and Art. 16(7) exemption notifications, distinguishing UTAC's general email contact and microenterprise exception.",
+            "Follow-up: Verify designated 112 answering-centre oversight and reporting; the Annex I response requirement does not name a route.",
+            "Follow-up: UTAC's 25 September 2026 response defers substantive answers until potentially 2027. Revisit the dedicated statement, monitoring start, warnings, access to information about monitored companies, WCAG 2.2, dark mode and reporting-deadline questions; no conclusions about Spanish practices follow from the deferral.",
+            "Reminder: 12 January 2027 (Europe/Stockholm) — review this record for a later substantive UTAC answer and remind the contributor to follow up with utac@dsca.gob.es if questions remain unanswered. Date selected for follow-up planning, not promised by UTAC. Owner: contributor/researcher. Do not send correspondence automatically; resolved when a dated answer is supplied and recorded, or the contributor reschedules/closes the follow-up."
+          ],
+          "discovery_domains": [
+            "www.boe.es",
+            "www.rpdiscapacidad.gob.es"
+          ],
+          "discovery_terms": [
+            "accesibilidad productos servicios comunicación exenciones noticias"
+          ],
+          "onboarding_status": "registered_not_newly_verified",
+          "scheduled_day": "TH"
+        }
+      ],
+      "status": "partial",
+      "countries": {
+        "Austria": {
+          "status": "partial",
+          "run_id": "manual-eu27-20261206-MO-1796574045014",
+          "next_step": "Resume unresolved-question/topic discovery and deferred source sections; historical manual pass retained without fresh restamp."
+        },
+        "Belgium": {
+          "status": "partial",
+          "run_id": "manual-eu27-20261206-MO-1796574045014",
+          "next_step": "Resume unresolved-question/topic discovery and deferred source sections; historical manual pass retained without fresh restamp."
+        },
+        "Bulgaria": {
+          "status": "partial",
+          "run_id": "manual-eu27-20261206-MO-1796574045014",
+          "next_step": "Resume unresolved-question/topic discovery and deferred source sections; historical manual pass retained without fresh restamp."
+        },
+        "Croatia": {
+          "status": "partial",
+          "run_id": "manual-eu27-20261206-MO-1796574045014",
+          "next_step": "Resume unresolved-question/topic discovery and deferred source sections; historical manual pass retained without fresh restamp."
+        },
+        "Cyprus": {
+          "status": "partial",
+          "run_id": "manual-eu27-20261206-MO-1796574045014",
+          "next_step": "Resume unresolved-question/topic discovery and deferred source sections; historical manual pass retained without fresh restamp."
+        },
+        "Czechia": {
+          "status": "partial",
+          "run_id": "manual-eu27-20261206-MO-1796574045014",
+          "next_step": "Resume unresolved-question/topic discovery and deferred source sections; historical manual pass retained without fresh restamp."
+        }
+      }
+    }
+  }
 }
