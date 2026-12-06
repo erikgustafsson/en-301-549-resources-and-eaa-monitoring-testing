@@ -3960,6 +3960,49 @@
       ]
     },
     {
+      "id": "watcher-wednesday-finish-20261206-malta",
+      "country": "Malta",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-64e2e26edb6d49707fb18d6a",
+        "source-7269014262bbb76a2affde7d"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-mexico-2026-09-27",
       "destinations": [
         {
