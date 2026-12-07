@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-routing-pr123-open-2026-12-07T07:54:30.000Z-v8m2q6kx",
-    "expires_at": "2026-12-07T08:24:30.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4057,6 +4054,18 @@
         "portugal-pr121|events.json|merged-preserving-all-212-main-events"
       ],
       "note": "Confirmed current main contains PR121's corrected Portugal Article28 banking-scope handoff plus all 212 routing events, including France, Lithuania, the multi-country research closeout, Denmark, Sweden and Ireland. No filing route, reporting language, enforcement action or imposed fine was inferred. No open PR remains; the shared-ledger integration blocker is resolved."
+    },
+    {
+      "delivery_id": "48ebf08c-f213-11f1-8b14-62a83f9f68d0",
+      "event": "pull_request.opened",
+      "pull_request": 123,
+      "head_sha": "e81a9276f0d18e54cab95fe87fa6b2a428cfc736",
+      "checked_on": "2026-12-07T07:55:15.000Z",
+      "actual_state": "open_draft",
+      "outcome": "ignored_watcher_infrastructure_only_no_evidence_handoff",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Actual PR123 is an open draft changing only .github/agents/watcher/README.md and schedule.json to consolidate the existing EU27 watcher into one Tuesday run. It changes no country research record, canonical evidence delivery, correspondence, factual claim or public page. Main evidence-routing instructions and the 212-event ledger remain available; no destination-page review or new-country research was warranted. No repository content, PR, comment, message or form was changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -9090,7 +9099,19 @@
         "portugal-pr121|events.json|merged-preserving-all-212-main-events"
       ],
       "note": "Confirmed current main contains PR121's corrected Portugal Article28 banking-scope handoff plus all 212 routing events, including France, Lithuania, the multi-country research closeout, Denmark, Sweden and Ireland. No filing route, reporting language, enforcement action or imposed fine was inferred. No open PR remains; the shared-ledger integration blocker is resolved."
+    },
+    {
+      "delivery_id": "48ebf08c-f213-11f1-8b14-62a83f9f68d0",
+      "event": "pull_request.opened",
+      "pull_request": 123,
+      "head_sha": "e81a9276f0d18e54cab95fe87fa6b2a428cfc736",
+      "checked_on": "2026-12-07T07:55:15.000Z",
+      "actual_state": "open_draft",
+      "outcome": "ignored_watcher_infrastructure_only_no_evidence_handoff",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "note": "Actual PR123 is an open draft changing only .github/agents/watcher/README.md and schedule.json to consolidate the existing EU27 watcher into one Tuesday run. It changes no country research record, canonical evidence delivery, correspondence, factual claim or public page. Main evidence-routing instructions and the 212-event ledger remain available; no destination-page review or new-country research was warranted. No repository content, PR, comment, message or form was changed by this safety pass."
     }
   ],
-  "updated_at": "2026-12-07T07:54:30.000Z"
+  "updated_at": "2026-12-07T07:55:15.000Z"
 }
