@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "evidence-routing-pr123-open-2026-12-07T07:54:30.000Z-v8m2q6kx",
+    "expires_at": "2026-12-07T08:24:30.000Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -9089,5 +9092,5 @@
       "note": "Confirmed current main contains PR121's corrected Portugal Article28 banking-scope handoff plus all 212 routing events, including France, Lithuania, the multi-country research closeout, Denmark, Sweden and Ireland. No filing route, reporting language, enforcement action or imposed fine was inferred. No open PR remains; the shared-ledger integration blocker is resolved."
     }
   ],
-  "updated_at": "2026-12-06T23:32:15.000Z"
+  "updated_at": "2026-12-07T07:54:30.000Z"
 }
