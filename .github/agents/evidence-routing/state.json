@@ -1,12 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "routing-124-sync-20261208T09203-z3fcjw",
-    "acquired_at": "2026-12-08T09:20:36.343Z",
-    "expires_at": "2026-12-08T09:50:36.343Z",
-    "delivery_id": "8cb9cc32-f2e8-11f1-991a-22725d37e2a7",
-    "pull_request": 124
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4093,6 +4087,24 @@
         "source-328ca42ea463d70cfda26115|Finland|enforcement|5-5-0-0-23-3-0-14-reply-2026-08-28"
       ],
       "note": "Actual PR124 is an open draft adding 15 country research deliveries and regenerating events.json. Its head preserves all 212 main events and adds 15 research-only intake events. Open PR123 is watcher infrastructure and does not cover these factual changes. PR124 preserves the new correspondence in canonical research/knowledge notes, but Austria's unsupported broad public bullets, Denmark's mixed-date 148/165 error and Finland's 9 September attribution remain unresolved in EAA enforcement tracking. No public/research content, PR, comment or message was changed by this safety pass."
+    },
+    {
+      "delivery_id": "8cb9cc32-f2e8-11f1-991a-22725d37e2a7",
+      "event": "pull_request.synchronize",
+      "pull_request": 124,
+      "head_sha": "2dfb03161d63dd3e0f42477a384f587d845f850e",
+      "checked_on": "2026-12-08T09:21:15.153Z",
+      "actual_state": "open_draft",
+      "outcome": "traceability_updated_existing_three_enforcement_followups_unchanged",
+      "suggestion_ids": [
+        "retired-sheet-pr124|Austria|EAA enforcement tracking.md|replace-unsupported-broad-bullets-with-dated-authority-account",
+        "retired-sheet-pr124|Denmark|EAA enforcement tracking.md|correct-2026-09-16-online-inspection-breakdown",
+        "retired-sheet-pr124|Finland|EAA enforcement tracking.md|correct-snapshot-date-and-scope"
+      ],
+      "evidence_fingerprints": [
+        "pr124-sync-2dfb03161d63dd3e0f42477a384f587d845f850e|events.json|preserves-212-main-adds-15-pr124-references"
+      ],
+      "note": "The synchronized head adds pr:124 references to all new per-page dispositions and preserves every current-main routing event. It does not change public Markdown or resolve the previously recorded Austria, Denmark and Finland enforcement corrections. Open PR123 remains infrastructure-only. No new suggestion or blocker; no repository content, PR, comment or message changed by this safety pass."
     }
   ],
   "suggestions": [
@@ -5697,7 +5709,9 @@
       ],
       "proposed_change": "After PR124 merges, prepare a focused enforcement correction. Add a structured dated Austria enforcement claim: the Sozialministeriumservice / Marktüberwachung-BaFG reply of 17 November 2025 said selected product/service monitoring had begun under its plan, consumer tips were prioritised, and no warnings had yet been needed because companies cooperated. Replace or remove the current public row's unsupported broad bullets about quarterly progress reports, market-share/disability-organisation selection and monitoring never closing until conformity, unless their separate primary provenance is supplied. Regenerate events.json from the country delivery.",
       "missing_record_handoff": "PR124 preserves the correspondence and adds an enforcement knowledge note/research-only disposition, but does not add a structured enforcement claim or correct the broader unsupported public row.",
-      "limitations": "Historical attributed reply, not present-day policy or exhaustive activity. Cooperation/no-warning statement is dated, authority-specific and not proof of national absence of enforcement, sanctions or later warnings. WCAG/EN testing criteria are monitoring methodology, not national adoption."
+      "limitations": "Historical attributed reply, not present-day policy or exhaustive activity. Cooperation/no-warning statement is dated, authority-specific and not proof of national absence of enforcement, sanctions or later warnings. WCAG/EN testing criteria are monitoring methodology, not national adoption.",
+      "updated_on": "2026-12-08T09:21:15.153Z",
+      "progress": "PR124 synchronized at 2dfb03161d63dd3e0f42477a384f587d845f850e: all new delivery destinations now cite pr:124 and the generated ledger preserves all 212 main events plus 15 intake events. Public enforcement Markdown and inherited structured claims remain unchanged; this existing follow-up remains actionable after merge."
     },
     {
       "id": "retired-sheet-pr124|Denmark|EAA enforcement tracking.md|correct-2026-09-16-online-inspection-breakdown",
@@ -5713,7 +5727,9 @@
       ],
       "proposed_change": "After PR124 merges, prepare a Denmark enforcement correction. Change the public 16 September 2026 online-inspection breakdown from 148 to 165 e-commerce, retaining 179 total, 12 e-book and 2 banking. Record 33 product controls and 73 company-based market-surveillance activities as separate reported metrics; do not add them or infer unique-company counts/overlap. Add structured enforcement claims linked to the new correspondence. The 6 January reply supports that monitoring had started and non-compliance was identified, but not that a formal warning was issued; retain the existing warning sentence only if its separate provenance supports it. Regenerate events.json.",
       "missing_record_handoff": "PR124 adds the two official correspondence sources and enforcement knowledge notes, explicitly identifying the mixed-date 148/165 error, but leaves the incorrect public row and inherited structured statistics unchanged.",
-      "limitations": "Historical attributed replies. No sanctions count, unique-company count or category-overlap conclusion. The January response did not explicitly confirm formal warnings."
+      "limitations": "Historical attributed replies. No sanctions count, unique-company count or category-overlap conclusion. The January response did not explicitly confirm formal warnings.",
+      "updated_on": "2026-12-08T09:21:15.153Z",
+      "progress": "PR124 synchronized at 2dfb03161d63dd3e0f42477a384f587d845f850e: all new delivery destinations now cite pr:124 and the generated ledger preserves all 212 main events plus 15 intake events. Public enforcement Markdown and inherited structured claims remain unchanged; this existing follow-up remains actionable after merge."
     },
     {
       "id": "retired-sheet-pr124|Finland|EAA enforcement tracking.md|correct-snapshot-date-and-scope",
@@ -5728,7 +5744,9 @@
       ],
       "proposed_change": "After PR124 merges, prepare a Finland enforcement correction. Attribute the existing four service/product complaint and monitoring counts to Traficom's reply dated 28 August 2026 instead of presenting them as a 9 September snapshot unless a separate primary source supports that later cutoff. Update the inherited structured claims' provenance/counting basis to source-328ca42ea463d70cfda26115 and state the two-unit remit and exclusions: outside-EAA complaints and inspections not specifically selected as EAA inspections were excluded. Clarify that resolved does not mean compliant. Keep later public complaint decisions separate. Regenerate events.json.",
       "missing_record_handoff": "PR124 adds the original reply and an enforcement knowledge note, but the public row and inherited statistics still state 2026-09-09 and keep unverified source/date wording.",
-      "limitations": "The reply date is verified; no distinct statistics cutoff is established. Counts are not infringements, fines, unique companies or national totals and must not be combined with the separate over-200 deficiency/24 exemption notifications."
+      "limitations": "The reply date is verified; no distinct statistics cutoff is established. Counts are not infringements, fines, unique companies or national totals and must not be combined with the separate over-200 deficiency/24 exemption notifications.",
+      "updated_on": "2026-12-08T09:21:15.153Z",
+      "progress": "PR124 synchronized at 2dfb03161d63dd3e0f42477a384f587d845f850e: all new delivery destinations now cite pr:124 and the generated ledger preserves all 212 main events plus 15 intake events. Public enforcement Markdown and inherited structured claims remain unchanged; this existing follow-up remains actionable after merge."
     }
   ],
   "processed_deliveries": [
@@ -9205,7 +9223,25 @@
         "source-328ca42ea463d70cfda26115|Finland|enforcement|5-5-0-0-23-3-0-14-reply-2026-08-28"
       ],
       "note": "Actual PR124 is an open draft adding 15 country research deliveries and regenerating events.json. Its head preserves all 212 main events and adds 15 research-only intake events. Open PR123 is watcher infrastructure and does not cover these factual changes. PR124 preserves the new correspondence in canonical research/knowledge notes, but Austria's unsupported broad public bullets, Denmark's mixed-date 148/165 error and Finland's 9 September attribution remain unresolved in EAA enforcement tracking. No public/research content, PR, comment or message was changed by this safety pass."
+    },
+    {
+      "delivery_id": "8cb9cc32-f2e8-11f1-991a-22725d37e2a7",
+      "event": "pull_request.synchronize",
+      "pull_request": 124,
+      "head_sha": "2dfb03161d63dd3e0f42477a384f587d845f850e",
+      "checked_on": "2026-12-08T09:21:15.153Z",
+      "actual_state": "open_draft",
+      "outcome": "traceability_updated_existing_three_enforcement_followups_unchanged",
+      "suggestion_ids": [
+        "retired-sheet-pr124|Austria|EAA enforcement tracking.md|replace-unsupported-broad-bullets-with-dated-authority-account",
+        "retired-sheet-pr124|Denmark|EAA enforcement tracking.md|correct-2026-09-16-online-inspection-breakdown",
+        "retired-sheet-pr124|Finland|EAA enforcement tracking.md|correct-snapshot-date-and-scope"
+      ],
+      "evidence_fingerprints": [
+        "pr124-sync-2dfb03161d63dd3e0f42477a384f587d845f850e|events.json|preserves-212-main-adds-15-pr124-references"
+      ],
+      "note": "The synchronized head adds pr:124 references to all new per-page dispositions and preserves every current-main routing event. It does not change public Markdown or resolve the previously recorded Austria, Denmark and Finland enforcement corrections. Open PR123 remains infrastructure-only. No new suggestion or blocker; no repository content, PR, comment or message changed by this safety pass."
     }
   ],
-  "updated_at": "2026-12-08T09:17:22.499Z"
+  "updated_at": "2026-12-08T09:21:15.153Z"
 }
