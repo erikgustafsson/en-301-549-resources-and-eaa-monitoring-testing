@@ -25,7 +25,8 @@
     "local-wednesday-finish-20261206T203351Z",
     "local-thursday-discovery-20261206T205753Z",
     "local-friday-discovery-20261206T213801Z",
-    "eu27-20261208-xsz54vqom8-MO"
+    "eu27-20261208-xsz54vqom8-MO",
+    "eu27-20261208-xsz54vqom8-TU"
   ],
   "sources": {
     "denmark-01": {
@@ -3659,20 +3660,20 @@
           "complaints": "Consumer complaint information separate from operator interference complaints; not verified company EAA filing"
         },
         "final_url": "https://www.eett.gr/en/submit-a-complaint/",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "46b3c8960b526f180bc2a58898ceb74ab637ad54e30710c6c7287ba1e2f25353"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-greece-fce6d507972a",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "complaints": "Consumer complaint information separate from operator interference complaints; not verified company EAA filing"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://www.eett.gr/en/submit-a-complaint/"
       }
     },
@@ -4141,18 +4142,56 @@
     "eu27-url-b85c037486f4751c4015": {
       "url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite",
       "country": "France",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "Arcom distinguishes its Article 47 digital accessibility remit from private service EAA oversight, and separately describes its Article 48 ebooks/reading software remit."
+        },
+        "final_url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite",
+        "checked_on": "2026-12-08",
+        "fingerprint": "ad6a6c3b55057a40ce70fd4322205e44faa6bf7232e9f085b0fee8fe423dce11"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-url-b85c037486f4751c4015",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "4 days ago; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "Arcom distinguishes its Article 47 digital accessibility remit from private service EAA oversight, and separately describes its Article 48 ebooks/reading software remit."
+        },
+        "final_url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite"
+      }
     },
     "eu27-url-ebe0efce2b771047f9d1": {
       "url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite/etape-1",
       "country": "France",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "intake": "Arcom step 1 renders digital-service description and ebook-specific fields. Later stages, submission and resulting action not tested."
+        },
+        "final_url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite/etape-1",
+        "checked_on": "2026-12-08",
+        "fingerprint": "1a28c01a9d90b6f8f03374696906b240fed28bf85149d25be7670449b21b6e47"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-url-ebe0efce2b771047f9d1",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "last month; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "intake": "Arcom step 1 renders digital-service description and ebook-specific fields. Later stages, submission and resulting action not tested."
+        },
+        "final_url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite/etape-1"
+      }
     },
     "eu27-url-fb020381933bd4aa832e": {
       "url": "https://www.arcom.fr/presse/accessibilite-des-livres-larcom-met-en-demeure-les-societes-editions-menges-3l-et-oskar-editeur-de-se-conformer-leurs-obligations-en-faveur-des-personnes-en-situation-de-handicap",
@@ -5456,20 +5495,20 @@
           "scope": "Service accessibility guidance applies from28June2025, qualified transitions; no separate webpage/language inference"
         },
         "final_url": "https://www.ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "daf3893a151eb6e9d897b457a717d5edbda00765fcff472280e4e78b0635b88f"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-estonia-1ece8f6d0e81",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "Service accessibility guidance applies from28June2025, qualified transitions; no separate webpage/language inference"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://www.ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services"
       }
     },
@@ -5508,18 +5547,46 @@
     "eu27-estonia-8b30252daa6f": {
       "url": "https://www.ttja.ee/eraklient/tarbija-oigused/ligipaasetavus/toodete-ligipaasetavus",
       "country": "Estonia",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "TTJA product accessibility guidance covers instructions and accessible product features; not a consumer complaint form."
+        },
+        "final_url": "https://www.ttja.ee/eraklient/tarbija-oigused/ligipaasetavus/toodete-ligipaasetavus",
+        "checked_on": "2026-12-08",
+        "fingerprint": "b10f664b02c467b9f6e73f9e790dcdd686f6075b2e143397e6779007b7603ebd"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-estonia-8b30252daa6f",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "last month; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "TTJA product accessibility guidance covers instructions and accessible product features; not a consumer complaint form."
+        },
+        "final_url": "https://www.ttja.ee/eraklient/tarbija-oigused/ligipaasetavus/toodete-ligipaasetavus"
+      }
     },
     "eu27-estonia-f07810ccbbfd": {
       "url": "https://www.riigiteataja.ee/en/eli/524082022008/consolide",
       "country": "Estonia",
-      "status": "pending",
-      "failure_runs": 0,
+      "status": "unknown",
+      "failure_runs": 1,
       "last_good": null,
-      "failure_alerted": false
+      "failure_alerted": false,
+      "failure_started_run": "eu27-20261208-xsz54vqom8-TU",
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-estonia-f07810ccbbfd",
+        "status": "unknown",
+        "method": "web reader",
+        "evidence_summary": "Reader displayed only ‘You need Javascript enabled to use this site’ after redirect.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+      }
     },
     "eu27-finland-84f88887433c": {
       "url": "https://www.saavutettavuusvaatimukset.fi/fi/palvelukohtaiset-vaatimukset-ja-velvoitteet",
@@ -5531,30 +5598,49 @@
           "statement": "Covered digital-service accessibility statements include service description and service-specific compliance information"
         },
         "final_url": "https://www.saavutettavuusvaatimukset.fi/fi/palvelukohtaiset-vaatimukset-ja-velvoitteet",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "7c02c87955a35930d81b1d93f0e99a5ccc15ee587869758c10559e978ccf574f"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-finland-84f88887433c",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "statement": "Covered digital-service accessibility statements include service description and service-specific compliance information"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://www.saavutettavuusvaatimukset.fi/fi/palvelukohtaiset-vaatimukset-ja-velvoitteet"
       }
     },
     "eu27-finland-873820e4e7ab": {
       "url": "https://www.saavutettavuusvaatimukset.fi/fi/tietoa-saavutettavuusselosteesta",
       "country": "Finland",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "Traficom guidance for organisations subject to the digital-services law covers preparation of a website/mobile-app accessibility statement; no blanket private-sector inference."
+        },
+        "final_url": "https://www.saavutettavuusvaatimukset.fi/fi/tietoa-saavutettavuusselosteesta",
+        "checked_on": "2026-12-08",
+        "fingerprint": "0570f7c7a81ebefe3990ade58bed330cbdb9a5fe315343693fe9d48c496a9548"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-finland-873820e4e7ab",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "Traficom guidance for organisations subject to the digital-services law covers preparation of a website/mobile-app accessibility statement; no blanket private-sector inference."
+        },
+        "final_url": "https://www.saavutettavuusvaatimukset.fi/fi/tietoa-saavutettavuusselosteesta"
+      }
     },
     "eu27-finland-c680ca9de651": {
       "url": "https://traficom.fi/en/tv-and-radio/accessibility-audiovisual-content/new-accessibility-requirements",
@@ -5566,30 +5652,49 @@
           "scope": "Products and covered consumer services from28June2025; general scope guidance"
         },
         "final_url": "https://www.traficom.fi/en/tv-and-radio/accessibility-audiovisual-content/new-accessibility-requirements",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "a8a6f26fc3873191bf5b963b7f29b639f8f7f01fcd64993d91a6c9f3a61e74a5"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-finland-c680ca9de651",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "Products and covered consumer services from28June2025; general scope guidance"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://www.traficom.fi/en/tv-and-radio/accessibility-audiovisual-content/new-accessibility-requirements"
       }
     },
     "eu27-finland-cf42329140fc": {
       "url": "https://www.saavutettavuusvaatimukset.fi/en/obligation-notify-deficiencies-and-grounds-derogation",
       "country": "Finland",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "Traficom directs covered operators to report deficiencies/corrective action and grounds for derogation, linking an e-service. Service microenterprise exception stated; authenticated intake not tested."
+        },
+        "final_url": "https://www.saavutettavuusvaatimukset.fi/en/obligation-notify-deficiencies-and-grounds-derogation",
+        "checked_on": "2026-12-08",
+        "fingerprint": "2560acbb913d54a71fab97789654cd9dfe960d0d296541374f70982734e16e32"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-finland-cf42329140fc",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "Traficom directs covered operators to report deficiencies/corrective action and grounds for derogation, linking an e-service. Service microenterprise exception stated; authenticated intake not tested."
+        },
+        "final_url": "https://www.saavutettavuusvaatimukset.fi/en/obligation-notify-deficiencies-and-grounds-derogation"
+      }
     },
     "eu27-finland-c9e46326f5d3": {
       "url": "https://www.saavutettavuusvaatimukset.fi/en/submit-complaint-web-accessibility-or-request-clarification",
@@ -5633,20 +5738,20 @@
           "scope": "Service-specific obligations from28June2025"
         },
         "final_url": "https://www.saavutettavuusvaatimukset.fi/en/service-specific-requirements-and-obligations",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "93fb66028408193bf8530043aa9c3c534af90839ba15844e4b6862cad30a3e6a"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-finland-c6038f338be5",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "Service-specific obligations from28June2025"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://www.saavutettavuusvaatimukset.fi/en/service-specific-requirements-and-obligations"
       }
     },
@@ -5676,20 +5781,20 @@
           "rgaa": "RGAA4.1.2 page; version5 still planned for end2026; no EAA-wide statement inference"
         },
         "final_url": "https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "75964cf6301e2bf4aeba42ad7062c442ab219d3e959f79a51b9a67f1ce452dda"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-france-6ebcce023eaf",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "rgaa": "RGAA4.1.2 page; version5 still planned for end2026; no EAA-wide statement inference"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/"
       }
     },
@@ -5711,20 +5816,20 @@
           "company_reporting": "Démarche.Numérique declaration then ACPR portal request; banking nonconformity/exemption purposes distinguished"
         },
         "final_url": "https://acpr.banque-france.fr/fr/declaration-de-non-conformite-ou-invocation-dune-exemption-aux-obligations-daccessibilite",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "5e39191edbca19259798b5c6a2fab08c17d8ea4c1792637efe50e8166e1ac032"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-france-cab14ac9987d",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "company_reporting": "Démarche.Numérique declaration then ACPR portal request; banking nonconformity/exemption purposes distinguished"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://acpr.banque-france.fr/fr/declaration-de-non-conformite-ou-invocation-dune-exemption-aux-obligations-daccessibilite"
       }
     },
@@ -5739,22 +5844,22 @@
           "reviewed_section": "Professional obligations and exemptions"
         },
         "final_url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "f7a82b47545c5bcf5b9f04e049e76e01172ed5606a2a0575bdef527596edc5b9"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-france-660ffa269483",
         "status": "reachable",
-        "method": "automated official-page reader",
-        "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
-        "evidence_summary": "Professional obligations and exemptions: DGCCRF guidance links company non-conformity and exemption declarations and requires public service-conformity information. Its summary is not a new dedicated-statement mandate or evidence of actual sanctions.",
-        "final_url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Professional obligations and exemptions",
-          "bounded_observation": "DGCCRF guidance links company non-conformity and exemption declarations and requires public service-conformity information. Its summary is not a new dedicated-statement mandate or evidence of actual sanctions."
-        }
+          "bounded_observation": "DGCCRF guidance links company non-conformity and exemption declarations and requires public service-conformity information. Its summary is not a new dedicated-statement mandate or evidence of actual sanctions.",
+          "reviewed_section": "Professional obligations and exemptions"
+        },
+        "final_url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite"
       }
     },
     "eu27-france-0a6b7d58005f": {
@@ -5768,8 +5873,8 @@
     "eu27-france-57081770d8b2": {
       "url": "https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement",
       "country": "France",
-      "status": "reachable",
-      "failure_runs": 0,
+      "status": "unknown",
+      "failure_runs": 1,
       "last_good": {
         "facts": {
           "intake": "SignalConso accessibility first-step categories rendered in ordinary browser; later steps/submission untested"
@@ -5779,19 +5884,15 @@
         "fingerprint": "b29c5540f18a87727a102bffcd9c0b8becc83ae98c72df0019cb313dbef71662"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-france-57081770d8b2",
-        "status": "reachable",
-        "facts": {
-          "intake": "SignalConso accessibility first-step categories rendered in ordinary browser; later steps/submission untested"
-        },
-        "method": "ordinary browser following reader limitation",
-        "origin_freshness": "Browser observation2026-12-06; historical translation date distinct",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
-        "final_url": "https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement",
-        "reader_status": "reader_failed/browser_accessible"
-      }
+        "status": "unknown",
+        "method": "web reader",
+        "evidence_summary": "SignalConso reader showed the step-one title, next-step label and footer but not the problem categories.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+      },
+      "failure_started_run": "eu27-20261208-xsz54vqom8-TU"
     },
     "eu27-france-3f6e4cb198e5": {
       "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/professionnels-comment-declarer-en-ligne-une-exemption-ou-une-non-conformite-aux-exigences-daccessibilite",
@@ -5832,22 +5933,21 @@
           "intake": "Nonconformity/exemption landing page browser-accessible; ProConnect mandatory; no authenticated intake observed"
         },
         "final_url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "c8e27facea1f611dcd8e0ea8dc0949c6eace15a08a7d992b386f140703c47ce5"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-france-b2dc8d7fd9d2",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "intake": "Nonconformity/exemption landing page browser-accessible; ProConnect mandatory; no authenticated intake observed"
         },
-        "method": "ordinary browser following reader limitation",
-        "origin_freshness": "Browser observation2026-12-06; historical translation date distinct",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
-        "final_url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num",
-        "reader_status": "reader_failed/browser_accessible"
+        "final_url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num"
       }
     },
     "eu27-france-f9fcd49bf83a": {
@@ -5868,20 +5968,20 @@
           "information": "BFSG Annex3 service information distinct from public-body BGG statement"
         },
         "final_url": "https://www.bundesfachstelle-barrierefreiheit.de/DE/Barrierefreiheitsstaerkungsgesetz/FAQ-Dienstleistungen/faq-dienstleistungen_node.html",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "1e47fce1449dec86439e2dae691ff015111529a37f8416e17d2097b632c9fd69"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-germany-6a58e3b5d774",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "information": "BFSG Annex3 service information distinct from public-body BGG statement"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://www.bundesfachstelle-barrierefreiheit.de/DE/Barrierefreiheitsstaerkungsgesetz/FAQ-Dienstleistungen/faq-dienstleistungen_node.html"
       }
     },
@@ -5922,30 +6022,49 @@
           "authority": "Common Länder authority for BFSG functions"
         },
         "final_url": "https://mlbf-barrierefrei.de/",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "8674e5f962ff6ac5819e2ee8df97ddcc9f473f4df9e1a127b30d3b33e1c5b102"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-germany-7a3e514af228",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "authority": "Common Länder authority for BFSG functions"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://mlbf-barrierefrei.de/"
       }
     },
     "eu27-germany-cc346318c46e": {
       "url": "https://www.gesetze-im-internet.de/bfsg/__1.html",
       "country": "Germany",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "BFSG section 1 lists covered consumer services supplied after 28 June 2025, including consumer banking; no channel inference."
+        },
+        "final_url": "https://www.gesetze-im-internet.de/bfsg/__1.html",
+        "checked_on": "2026-12-08",
+        "fingerprint": "76c4da62c2fce73dba16811c6eb1477ef8094c387cab3e434447574637fd7f7f"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-germany-cc346318c46e",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "BFSG section 1 lists covered consumer services supplied after 28 June 2025, including consumer banking; no channel inference."
+        },
+        "final_url": "https://www.gesetze-im-internet.de/bfsg/__1.html"
+      }
     },
     "eu27-germany-a61846f698b6": {
       "url": "https://www.mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Meldung-von-Barrieren/",
@@ -5957,30 +6076,49 @@
           "public_reporting": "MLBF form expressly accepts covered-product/service barriers; end-to-end submission untested"
         },
         "final_url": "https://www.mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Meldung-von-Barrieren/",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "2f8da484e2edcc72a547a3c891df55eeb991cd5d46772c54a165204b22615963"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-germany-a61846f698b6",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "public_reporting": "MLBF form expressly accepts covered-product/service barriers; end-to-end submission untested"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://www.mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Meldung-von-Barrieren/"
       }
     },
     "eu27-germany-45d51138b4ae": {
       "url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Antrag-nach-Paragraf-32-Absatz-1-BFSG/",
       "country": "Germany",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "MLBF provides a consumer application under section 32(1) BFSG distinct from ordinary barrier reporting; submission not tested."
+        },
+        "final_url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Antrag-nach-Paragraf-32-Absatz-1-BFSG/",
+        "checked_on": "2026-12-08",
+        "fingerprint": "69aecbd8af305c12442277826ffae2a8e38b6ac99bb44da91134e5b3955511c7"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-germany-45d51138b4ae",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "MLBF provides a consumer application under section 32(1) BFSG distinct from ordinary barrier reporting; submission not tested."
+        },
+        "final_url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Antrag-nach-Paragraf-32-Absatz-1-BFSG/"
+      }
     },
     "eu27-germany-7cc1e0513722": {
       "url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Unternehmen/",
@@ -6032,20 +6170,20 @@
           "law": "Official Law4994/2022 EAA transposition PDF readable; amendment reconciliation deferred"
         },
         "final_url": "https://api.et.gr/apiLAW/1/2022/4994/pdf",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "c3e7843114337dd8039d7f425b78a55fd481075cf5983451fdcadb6dba06545e"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-greece-d4a1c2e7cc01",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "law": "Official Law4994/2022 EAA transposition PDF readable; amendment reconciliation deferred"
         },
-        "method": "automated web reader",
-        "origin_freshness": "Reader cached today to two weeks; not live-origin guarantee",
-        "evidence_summary": "Scoped observation compared to current record and manual history; no automatic public update; first baseline not new event.",
         "final_url": "https://api.et.gr/apiLAW/1/2022/4994/pdf"
       }
     },
@@ -6089,39 +6227,77 @@
           "reviewed_section": "Article body, 20 March 2026"
         },
         "final_url": "https://nmhh.hu/cikk/258457/Digitalisan__akadalyok_nelkul",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "050eac96656579ec5b537b7af3f50124b1c58cc7834727d5f9e85c4118471b91"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-hungary-3feb1873560f",
         "status": "reachable",
-        "method": "automated official-page reader",
-        "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
-        "evidence_summary": "Article body, 20 March 2026: Article describes an 18 March conference and future cooperation, including a proposed European digital-networks law. Outreach and proposals are not completed EAA enforcement or a new reporting channel.",
-        "final_url": "https://nmhh.hu/cikk/258457/Digitalisan__akadalyok_nelkul",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Article body, 20 March 2026",
-          "bounded_observation": "Article describes an 18 March conference and future cooperation, including a proposed European digital-networks law. Outreach and proposals are not completed EAA enforcement or a new reporting channel."
-        }
+          "bounded_observation": "Article describes an 18 March conference and future cooperation, including a proposed European digital-networks law. Outreach and proposals are not completed EAA enforcement or a new reporting channel.",
+          "reviewed_section": "Article body, 20 March 2026"
+        },
+        "final_url": "https://nmhh.hu/cikk/258457/Digitalisan__akadalyok_nelkul"
       }
     },
     "eu27-hungary-a3adf244d388": {
       "url": "https://njt.jog.gov.hu/jogszabaly/2022-605-20-22",
       "country": "Hungary",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "Hungarian implementing decree 605/2022 assigns supervisory functions and describes possible measures, not documented individual actions."
+        },
+        "final_url": "https://njt.jog.gov.hu/jogszabaly/2022-605-20-22",
+        "checked_on": "2026-12-08",
+        "fingerprint": "c59836497fa1f1fb8cc2741605875586cfd03955b09ebd4411cf5fa365ecc57c"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-hungary-a3adf244d388",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "Hungarian implementing decree 605/2022 assigns supervisory functions and describes possible measures, not documented individual actions."
+        },
+        "final_url": "https://njt.jog.gov.hu/jogszabaly/2022-605-20-22"
+      }
     },
     "eu27-hungary-3c79b1aaa010": {
       "url": "https://nmhh.hu/",
       "country": "Hungary",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "NMHH news includes media law preparation and platform complaint handling; neither is evidence of an operational EAA provider notification route."
+        },
+        "final_url": "https://nmhh.hu/",
+        "checked_on": "2026-12-08",
+        "fingerprint": "557f66ca90e2822cf31f2a5e59a2cda288dbb693d10c5c0fd2b41cf1a1a5f7f3"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-hungary-3c79b1aaa010",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "NMHH news includes media law preparation and platform complaint handling; neither is evidence of an operational EAA provider notification route."
+        },
+        "final_url": "https://nmhh.hu/"
+      }
     },
     "eu27-latvia-92897d1a2f7f": {
       "url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem",
@@ -17231,7 +17407,7 @@
     "owner": "eu27-20261208-xsz54vqom8",
     "expires_at": "2026-12-08T08:45:01.000Z"
   },
-  "updated_at": "2026-12-08 08:04:59 UTC",
+  "updated_at": "2026-12-08 08:05:44 UTC",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -18003,6 +18179,378 @@
         "eu27-czechia-b1bb0e3770e5": [
           "monitoring-bd71f1a27299136798a146d5"
         ]
+      }
+    },
+    "Estonia": {
+      "record_path": ".github/agents/research/countries/estonia.json",
+      "record_ref": "main",
+      "record_blob_sha": "ae9b5707aa2ac89bc82d3a6506a7ba877ee887ac",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: RESOLVED — existing statement No changed to Yes only after TTJA explicitly stated that the accessibility information document must be public and is similar in purpose to the public-sector accessibility statement.",
+        "Before PR: VERIFIED — § 16 assigns supervision of the Act’s covered products and services to TTJA.",
+        "Before PR: NARROWED — info@ttja.ee is preserved as a public reporting/contact route, but TTJA has not explicitly labelled it formal EAA complaint intake.",
+        "Before merge: RESOLVED — Erik reviewed the supplied TTJA FAQ passage on 2026-09-24 and accepted Yes based on the required public document, comparison with the public-sector statement and recommended common practice. The audio/video recording question is a separate nonblocking follow-up.",
+        "Before merge: Open both TTJA exemption form links and confirm that the product and service forms remain distinct and usable, and that the submission address remains info@ttja.ee.",
+        "Follow-up: Partly resolved 2026-09-25 — TTJA confirms public accessibility complaints/reports through regular channels. Identify the precise formal complaint procedure and any planned dedicated intake; do not infer it from the general company email.",
+        "Follow-up: Partly resolved 2026-09-25 — general company communication through info@ttja.ee is confirmed; verify procedural requirements and purpose-specific acceptance for statutory service non-compliance notices.",
+        "Follow-up: Partly resolved 2026-09-25 — English company communication, including other EU Member States, is confirmed. Formal-document language, authentication and signature requirements beyond existing exemption instructions remain unresolved.",
+        "Run scope: baseline main includes merged Czechia PR #21. Only Estonia research/table files are proposed; workflows deferred and .github/scripts/check-verification-dates.py untouched.",
+        "Research cutoff: official-source research and verification stopped within the ten-minute country budget; unsupported routes remain Unknown.",
+        "Follow-up: Ask TTJA whether the requirement to provide the accessibility information document in an oral accessible format requires a published audio or video recording, or whether oral provision on request is sufficient. Record TTJA’s answer and the accepted delivery formats.",
+        "Follow-up: PARTLY RESOLVED by TTJA's second reply on 25 September 2026 — active monitoring sectors, provider contacts and corrective-action plans, general nondisclosure of ongoing procedures, reported testing standards, dark-mode position and user reporting deadline answered. A mandatory separate website statement page, formal warning/fine status, process for requesting supervisory information, and company statutory reporting deadlines are not established by this reply. See the dated correspondence claims; do not transfer the users' deadline answer to companies.",
+        "Enforcement-project follow-up: The second 25 September 2026 TTJA reply supports a dated Estonia monitoring entry: e-commerce, audiovisual-access and financial services; provider contacts and corrective-action plans. Coordinate with the open enforcement-tracking audit before editing that separate page. Do not label these contacts formal warnings, fines or completed remediation without further evidence.",
+        "Follow-up: Confirm company non-compliance notification deadlines separately. TTJA's answer is explicitly about users reporting after discovering an issue and cannot resolve economic-operator duties."
+      ],
+      "source_to_claim_ids": {
+        "eu27-estonia-edf99e868de1": [],
+        "eu27-estonia-1ece8f6d0e81": [
+          "monitoring-684f7113e6c84063f19438e1",
+          "monitoring-ab2565d3c5ee37e306880271",
+          "monitoring-1edad197996b848a94424ca6",
+          "monitoring-4d3cedf2d3d0d9691bd71d32",
+          "monitoring-b5bdeb13eb8cfa397ebf1db4"
+        ],
+        "eu27-estonia-b1fc16dc5d6e": [
+          "monitoring-1edad197996b848a94424ca6"
+        ],
+        "eu27-estonia-8b30252daa6f": [
+          "monitoring-719c5746b4d3453206090169",
+          "monitoring-eb49eea77a203b9f7d37fd84",
+          "monitoring-4d3cedf2d3d0d9691bd71d32"
+        ],
+        "eu27-estonia-f07810ccbbfd": [
+          "monitoring-b5bdeb13eb8cfa397ebf1db4"
+        ],
+        "discovery-tu-6f72c6e4bd25dee9": [],
+        "discovery-tu-8450594973229dce": []
+      }
+    },
+    "Finland": {
+      "record_path": ".github/agents/research/countries/finland.json",
+      "record_ref": "main",
+      "record_blob_sha": "9a6e3d298276b0bbae85e20c3fb4f29f21bd32ee",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Follow-up: Finland / public complaints — find official accepted product and non-digital-service channels; confirm 112 reporting route with Interior. Owner: next researcher; resolved by sector-specific official form/email/postal acceptance.",
+        "Follow-up: Finland / language acceptance — contributor can supply dated provenance for existing English acceptance and correspondence qualification. Preserve entry until contrary official evidence.",
+        "Follow-up: Finland / forms — inspect login requirements and form controls without submission; current retrieval returned empty shells. Official instructions verify purpose, not end-to-end operation.",
+        "Follow-up: Finland / law and information modes — retrieve full consolidated texts; check sector implementing instruments, authority-on-request provisions and any permitted terms/public-on-request alternatives. Current extraction incomplete.",
+        "Before PR: Resolved by wording correction and isolated recheck: 112 (answering and accessibility); Exemptions (invoking derogation grounds). No unresolved new assertion retained. Subsequent user instruction standardizes the final label as Exemptions:; explanation retained only in research.",
+        "Before merge: None identified beyond ordinary maintainer evidence/diff review.",
+        "2026-10-06 source comparison: Check whether supplementary instruments add useful requirements beyond the consolidated-law link; not evidence that the core EAA law is missing.",
+        "Metamatrix source-6aedc317cf378d9bcd061e94: verify the claimed Finnish/Swedish boundary between marketing and concluding consumer contracts against current consolidated laws and competent-authority interpretation. The Finnish decision supports only its own marketplace finding; reader retrieval of Finlex returned a shell. Do not publish a comparative rule yet.",
+        "Metamatrix source-6aedc317cf378d9bcd061e94: identify and read the precise five-year-old accessibility-statement case before adding that example. The Swedish index was accessible, but related detailed pages failed. Existing statement-updating guidance remains unchanged.",
+        "Metamatrix source-6aedc317cf378d9bcd061e94: single-authority wording is broader than existing repo remit data, which separately assigns 112 emergency answering to the Ministry of the Interior. Do not replace the authority roster based on the blog.",
+        "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending. Evidence: source-b3b7214f080a429ba7ba0c25",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-finland): Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-finland-9ad3232e3cc9": [],
+        "eu27-url-9458faf82f302330ff8f": [],
+        "eu27-finland-84f88887433c": [
+          "monitoring-62fe86abd8ca62b81d3f4b6b",
+          "monitoring-aa80dc34300d33faf1f2d98b",
+          "monitoring-3c83932cccec69e0c41ab9cd",
+          "monitoring-41ca9f1985ab9a03bc5e7819"
+        ],
+        "eu27-finland-873820e4e7ab": [
+          "monitoring-62fe86abd8ca62b81d3f4b6b",
+          "monitoring-105d57e54d6ec576d6d917f3"
+        ],
+        "eu27-finland-c680ca9de651": [
+          "monitoring-949fd526bf125758d463634b",
+          "monitoring-9f11768ea340b41961023678"
+        ],
+        "eu27-finland-cf42329140fc": [
+          "monitoring-e1e42447222fefb05366b7b7",
+          "monitoring-04c480158529926f599fed2a"
+        ],
+        "eu27-finland-c9e46326f5d3": [
+          "monitoring-8b1cc6500b95b1273de6a3f8"
+        ],
+        "eu27-finland-109f1573de21": [
+          "monitoring-aa80dc34300d33faf1f2d98b"
+        ],
+        "eu27-finland-ab5f7e8d98f0": [
+          "monitoring-aa80dc34300d33faf1f2d98b"
+        ],
+        "eu27-finland-3873979cf48a": [
+          "monitoring-50ae788f0c0b7713560f0ea9"
+        ],
+        "eu27-finland-c6038f338be5": [
+          "monitoring-759a16ca161f3147b0439f58"
+        ],
+        "eu27-finland-be457d2e5b9c": [
+          "monitoring-e3c58ba5d9d1977bde25c2ef"
+        ],
+        "eu27-finland-e5f86845a511": [
+          "monitoring-fa67eb940c9c32a3ee5636ee"
+        ],
+        "discovery-tu-0342731bff4d6f78": [],
+        "discovery-tu-fa71b58d23eab0df": [],
+        "discovery-tu-8c3651d7060841d9": []
+      }
+    },
+    "France": {
+      "record_path": ".github/agents/research/countries/france.json",
+      "record_ref": "main",
+      "record_blob_sha": "0a38a18e5a02ed5c51ee75e20c7ad5f182dfc543",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: NARROWED — preserve existing Yes/RGAA link but explicitly distinguish Article 47 from EAA terms/equivalent-document obligations.",
+        "Before PR: RESOLVED — E-books assigned to Arcom under Article 16/Article 48; e-reader hardware remains Products.",
+        "Before PR: NARROWED — shared banking powers qualified; no claim that each body supervises all banking aspects.",
+        "Before PR: NARROWED — no unverified sector-regulator portal is promoted to a usable new reporting route.",
+        "Before merge: RESOLVED — France / existing DGCCRF company declaration link. Contributor browser review recorded 2026-09-24: Erik reports that the destination appears correct and identifies FranceConnect as a government identity/authentication service for accessing an online service. Together with the previously verified DGCCRF instructions establishing non-compliance and Exemptions purposes, this resolves the retained-link manual check. FranceConnect was identified as an authentication option; mandatory use, alternative login methods, foreign-user eligibility, post-login sector coverage and successful submission were not established. No submission claimed.",
+        "Follow-up: Establish independent EAA-specific publication requirements beyond Article 47/RGAA and obtain official clarification; AccessibleEU correspondence is now recorded separately and existing Yes preserved.",
+        "Follow-up: Verify sector-regulator complaint/company/Exemptions channels, especially the ACPR portal handoff, and accepted languages, authentication and deadlines.",
+        "Follow-up: Identify authority and routes for accessibility of answering 112 calls; complete sector-specific law/transition review.",
+        "Follow-up: Recheck AMF homepage reachability; 403 after two attempts does not invalidate its statutory remit.",
+        "Coverage: existing six authorities retained; missing E-books remit added. Products, E-commerce, Transport, Electronic communications, Audiovisual access and Banking mapped; 112 remains Unknown. Not a complete-country certification.",
+        "Baseline: merged Estonia PR22 reached main at a2a39b7cfe4d88c26beaa6e24805ccf6e8395c20. France is first table country without a merged record; no open PR or France branch at start. All agency/research information remains beneath .github; Actions deferred and events date script untouched.",
+        "Budget: one bounded research run on 2026-09-24, up to ten minutes shared with verification and isolated language review; two failed-form/AMF attempts, no submissions or correspondence.",
+        "Correspondence provenance (recorded 2026-09-24): Contributor supplied 'Question on contacting the EAA enforcement authority in France.eml'. The reply is dated 2026-01-21, following an AccessibleEU enquiry dated 2026-01-16. The contributor identifies the respondent as an AccessibleEU representative, not an official government contact. Treat substantive email claims as other_unverified / unverified_source leads, not monitoring-body confirmation. Retain only this factual summary; do not publish the raw email, signatures or personal contact details.",
+        "Correspondence summary: The AccessibleEU-related reply describes DGCCRF coordination with sector regulators and Arcom responsibility for e-books/reading software. Those remits have separate official evidence in existing claims. It also supplies an Arcom e-books contact lead; the correspondence alone does not establish an accepted complaint, company non-compliance or Exemptions route.",
+        "Follow-up: Check the correspondence's Arcom e-books contact lead against https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre before adding any route to the public table; verify intended audience and reporting purpose.",
+        "Contact status (contributor report, recorded 2026-09-24): The contributor has contacted the DGCCRF government contact again and reports no reply since 14 August 2026 (year confirmed by the contributor). The exact date of the renewed contact was not specified. This is an unanswered enquiry, not evidence of any substantive government position.",
+        "Follow-up: PARTLY RESOLVED 2026-09-25 — DGCCRF answered the company-platform and language questions: French platform; companies outside France may use it and attach English reports. The contributor's later questions on dedicated website statements, monitoring start, warnings, information about companies under monitoring, WCAG 2.2, dark-mode testing and reporting deadlines are unanswered. Do not treat the outgoing questions or Swedish comparisons as evidence of French practice.",
+        "Correspondence update 2026-09-25: the formerly unanswered DGCCRF enquiry received an official reply, recorded above. The earlier 2026-01-21 AccessibleEU-related message remains secondary provenance; it is not reclassified.",
+        "Follow-up: Post-login form fields, successful submission, precise foreign-user authentication and languages for fields/attachments other than reports remain untested. Public landing page reached 2026-09-25 but reader displayed an unsupported-browser warning. Official correspondence supports foreign-company use and English report attachments; do not require form submission as verification.",
+        "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5.",
+        "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment. Evidence: source-c2282c9262e99773dedba317",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-france): Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-france-66e56a4d639a": [],
+        "eu27-url-fa70df2d80f9151734fb": [
+          "monitoring-b7c0dbc7a5c1201a30b104f1",
+          "monitoring-51b36f1fc2dc3b6a88589755",
+          "monitoring-d946cd0ee80ca8460c88ab93",
+          "monitoring-5e07f3b4aa9d26ad9984e035"
+        ],
+        "eu27-url-b85c037486f4751c4015": [],
+        "eu27-url-ebe0efce2b771047f9d1": [],
+        "eu27-url-fb020381933bd4aa832e": [],
+        "eu27-url-30d4fc73e93a7f1bc426": [],
+        "eu27-france-6ebcce023eaf": [
+          "monitoring-d21109572a24ab904f998299"
+        ],
+        "eu27-france-e606adb4379e": [
+          "monitoring-6a0a517c5947c828fdf89051",
+          "monitoring-e777e981c007d634ed6ee3bf"
+        ],
+        "eu27-france-cab14ac9987d": [
+          "monitoring-63fc7544b2593802c850ec97",
+          "monitoring-466f7de5298dfa2b00a43f1a"
+        ],
+        "eu27-france-660ffa269483": [
+          "monitoring-48e01d8179cbb52a3a9be8a5",
+          "monitoring-d314d1734496284a50f15cf8",
+          "monitoring-a2b642ed45c5314227e6eaca",
+          "monitoring-8cdbaf4e747ad06684af882a"
+        ],
+        "eu27-france-0a6b7d58005f": [
+          "monitoring-e065c3459c4e43044ef23dd7",
+          "monitoring-e8a38ed6d94cb54e2064f4e3",
+          "monitoring-ebe8a162342267b07367d6a9",
+          "monitoring-bd495d893abcf5e07a38c0f4",
+          "monitoring-09d41e9cc11c7d4c8c168741",
+          "monitoring-d8c9d4e45957916d84c9373d",
+          "monitoring-e777e981c007d634ed6ee3bf"
+        ],
+        "eu27-france-57081770d8b2": [
+          "monitoring-9ef9c2296e73c7436cd834b4"
+        ],
+        "eu27-france-3f6e4cb198e5": [
+          "monitoring-2c1734f6d1e7deb3a1485a09",
+          "monitoring-082928bd2f67d0a5c24ddab4"
+        ],
+        "eu27-france-b2dc8d7fd9d2": [
+          "monitoring-2c1734f6d1e7deb3a1485a09",
+          "monitoring-082928bd2f67d0a5c24ddab4"
+        ],
+        "eu27-france-f9fcd49bf83a": [
+          "monitoring-e777e981c007d634ed6ee3bf"
+        ],
+        "discovery-tu-d62f213061cc4341": [],
+        "discovery-tu-d654d3c5511081fd": []
+      }
+    },
+    "Germany": {
+      "record_path": ".github/agents/research/countries/germany.json",
+      "record_ref": "main",
+      "record_blob_sha": "98c93dfa566d34df9e2eb08f1b39bf9947029094",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: RESOLVED — preserved Yes is qualified: BFSG information is legally distinct from the BGG/WAD statement, while official guidance recommends a comparable dedicated public page.",
+        "Before PR: RESOLVED — MLBF's nationwide remit is mapped to every BFSG sector; 112 is limited to answering emergency communications directed to 112 under BFSGV §14(2).",
+        "Before PR: NARROWED — company non-compliance and Exemptions use the general official MLBF company form; no claim of a dedicated filing workflow, English acceptance or successful submission.",
+        "Before PR: RESOLVED — outdated prospective startup wording and the secondary audit article are removed from the public row because MLBF now operates and publishes live forms.",
+        "Follow-up: Ask MLBF whether company non-compliance and Exemptions should use a more specific subject, attachment set or route, and whether English reports are accepted.",
+        "Follow-up: Verify whether receiver-side 112 accessibility beyond telecommunications falls under another authority; table wording is limited to emergency communications.",
+        "Coverage: MLBF is the single current nationwide BFSG market-surveillance body presented by official sources across covered products and services; no additional sector authority established in this bounded run.",
+        "Baseline: France PR #23 verified merged directly into main at 85a430fea9698ceadc8f47dd1359b2af2d65d4ce. No open PR, Germany record or pending Germany branch existed at start.",
+        "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
+        "27 September 2026 strategy intake: official MLBF product/service strategies added to shared evidence pool; see enforcement knowledge_notes. Existing authority and reporting routes remain supported; no new route or authority designation established. Retain strategy as research context, with public activity detail routed to enforcement tracking.",
+        "2026-10-06 source comparison: Replace audiovisual-access authority Unknown with competent state media authority and add MStV legal basis. Specific reporting forms and the separate TKG/112 allocation still need verification.",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-germany and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-germany): Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-germany-e4bedc35d22c": [],
+        "eu27-germany-6a58e3b5d774": [
+          "monitoring-391fc20a33c0bc690875a2a7",
+          "monitoring-0d725f5201f74e6b4d68bf8c"
+        ],
+        "eu27-germany-5ce1796fbcba": [
+          "monitoring-15be5be45bb64185282f8034",
+          "monitoring-84a6b3ba47205aeff6078096"
+        ],
+        "eu27-germany-7a3e514af228": [
+          "monitoring-83918e197289f54359e94508"
+        ],
+        "eu27-germany-cc346318c46e": [
+          "monitoring-83918e197289f54359e94508",
+          "monitoring-697f203972224b6ebc84079b",
+          "monitoring-e567dba6338e6f80c2be9078",
+          "monitoring-596206588c3c9caf470bd8e1",
+          "monitoring-84a6b3ba47205aeff6078096",
+          "monitoring-d1d475f7f0f4cc3e3eea8969",
+          "monitoring-d487b4e1d05c3e54df14f8c6",
+          "monitoring-60450c7d2ddfa78e2d01377f",
+          "monitoring-f658e995fde5717d2a6b678e",
+          "monitoring-7b0cddafd6ce4a1650edef43",
+          "monitoring-30b09c931e2751925f9ce0c3"
+        ],
+        "eu27-germany-a61846f698b6": [
+          "monitoring-697f203972224b6ebc84079b"
+        ],
+        "eu27-germany-45d51138b4ae": [
+          "monitoring-e567dba6338e6f80c2be9078"
+        ],
+        "eu27-germany-7cc1e0513722": [
+          "monitoring-596206588c3c9caf470bd8e1"
+        ],
+        "eu27-germany-6940b3d0aa1d": [
+          "monitoring-596206588c3c9caf470bd8e1",
+          "monitoring-84a6b3ba47205aeff6078096"
+        ],
+        "eu27-germany-809789649389": [
+          "monitoring-686fb41b00cf6c9e1f95efa7"
+        ],
+        "eu27-germany-2b44900d1fab": [
+          "monitoring-686fb41b00cf6c9e1f95efa7"
+        ],
+        "eu27-germany-e9e6274f0eb4": [
+          "monitoring-11bd62592d41162333f51e8e"
+        ],
+        "discovery-tu-39b5b4522d4d029f": [],
+        "discovery-tu-19913ae7dfda73cb": [],
+        "discovery-tu-3176f43998a3d389": [],
+        "discovery-tu-55ccbf312f4c9937": [],
+        "discovery-tu-30e30930e6f781a5": [],
+        "discovery-tu-200e15ff46dd37a0": []
+      }
+    },
+    "Greece": {
+      "record_path": ".github/agents/research/countries/greece.json",
+      "record_ref": "main",
+      "record_blob_sha": "02b07c45c4e48e9ccb6629e9c98fce75f0deebfb",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: RESOLVED — PR #24 accidentally deleted the Greece row while replacing Germany; this PR restores Greece from the pre-merge row as a fully audited entry.",
+        "Before PR: RESOLVED — existing No is preserved and scoped to the absence of an express dedicated accessibility-statement page; the separate public service-information duty is stated in Additional information.",
+        "Before PR: RESOLVED — product authority mappings, EETT service oversight and ESR sanction authority were verified against Law 4994/2022 and checked by an isolated Greek-language reviewer.",
+        "Before PR: NARROWED — Bank of Greece and the General Secretariat for Commerce/Consumer Protection were removed as unverified Law 4994/2022 monitoring assignments; affected sectors are Unknown.",
+        "Manual checks before merge: None identified.",
+        "Correspondence: Non-government NCDP/ESAEA reply dated 19 January 2026, obtained through an AccessibleEU contact, corroborates the statutory Article 19(2) product-authority roster and supplies possible contact people. It is retained as an unverified source and does not support public-table reporting routes.",
+        "Correspondence: Official EETT questions sent 15 April 2026 and followed up 14 August 2026 had no reply in the supplied thread as of 24 September 2026.",
+        "Follow-up: Ask the Ministry of Development which authorities monitor E-commerce, Banking, Transport services and E-books under Law 4994/2022, and which body handles 112 accessibility.",
+        "Follow-up: Ask each verified authority for concrete public, company non-compliance and Exemptions reporting destinations, including whether EETT's general form accepts Law 4994/2022 reports.",
+        "Follow-up: Confirm whether Greece has issued the Article 27 implementing measures for joint product-surveillance teams and product sanctions.",
+        "Coverage: all common sectors were checked; unsupported service-sector authorities and unverified reporting routes are shown as Unknown.",
+        "Baseline: Germany PR #24 verified merged directly into main at 2599885348db509337ae775ab438be3fead6817d. No open PR, Greece record or pending Greece branch existed at start.",
+        "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
+        "Follow-up: Await or request an EETT response on company reporting tools, email submission and English-language acceptance; do not infer an accepted route from the unanswered correspondence.",
+        "2026-10-06 source comparison: Read the official amendment and reconcile service-authority allocations before changing public wording.",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-greece and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. Law 5218/2025 official source gap is resolved for Articles 65–69. The earlier service-allocation question is not answered by this amendment.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-greece): Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-greece-fce6d507972a": [
+          "monitoring-447387da0255d0d53c0d1ceb"
+        ],
+        "eu27-greece-d4a1c2e7cc01": [
+          "monitoring-1a47abf0ff206eecfc42cbbd",
+          "monitoring-cbffaad34c7bdcf7f36ee619",
+          "monitoring-b74385f71b515c49262b922a",
+          "monitoring-b0b7f49d5aa2bd79a8cc4b46",
+          "monitoring-723e644f535de26c6abb764d",
+          "monitoring-db0450787d3fbf746eb9fd2f"
+        ],
+        "discovery-tu-6fb5dd8887152b08": [],
+        "discovery-tu-a7f5f92868036e3f": [],
+        "discovery-tu-6a780382f5571546": [],
+        "discovery-tu-a60b650a30691e93": []
+      }
+    },
+    "Hungary": {
+      "record_path": ".github/agents/research/countries/hungary.json",
+      "record_ref": "main",
+      "record_blob_sha": "052aa368da4a52b5010a2c10f0ecb7c750b759aa",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: Resolved: rechecked decree §1 and Act XVII §1 cross-references. Labelled generic entries as statutory authority classes, limited transport wording to covered elements and retained the fact that local offices/websites are unknown.",
+        "Before PR: Narrowed: made MNB complaint eligibility explicit through its linked conditions and retained the provider-first prerequisite and postal destination. Rechecked MNB II.1; accepted languages remain unknown.",
+        "Before PR: Resolved: decree §2 gives a place-based competence rule, with nationwide competence for Budapest Főváros Kormányhivatala. This does not identify every current local office; those mappings remain follow-up work.",
+        "Follow-up: Map statutory consumer/transport authority classes to current offices and official sites, applying decree §2 territorial competence; do not invent an office from a generic title.",
+        "Follow-up: Establish public reporting outside MNB and company-defect/exemption destinations before adding routes.",
+        "Follow-up: Obtain an explicit MNB accepted-language statement before publishing a language claim.",
+        "Follow-up: Seek explicit regulator guidance on a dedicated public page; preserve Unknown while public-documentation evidence remains separately recorded.",
+        "Before PR: Resolved through separate context-isolated Hungarian-to-English language verification on 2026-09-24. Corrected terms-and-conditions meaning, Office of NMHH label, dedicated e-book software, payment-terminal scope and MNB attachments. Final wording rechecked as Supported. Prior blanket Hungarian-reading-reviewer requirements are superseded, not marked as human-completed; ordinary maintainer review remains.",
+        "Unverified discovery lead 2026-12-06: Read NMHH 2026 supervisory plan section HÁF4/2026 and establish its exact EAA scope, covered providers and whether any later report establishes completed work. Search result only; do not promote a plan into completed supervision or publish a new route/statement claim. Queued behind Croatia draft110. Evidence: source-211f22d0361d4e4692b43ea9",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-hungary and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. HÁF4/2026 is now read; the historical search-only evidence remains for provenance. A plan is not completed supervision or a sanction.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-hungary): Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-hungary-9320e01b60a0": [
+          "monitoring-11462ea1a6d8d6bf9d5e7a59",
+          "monitoring-5dc608214015e38aa466dede",
+          "monitoring-9da2011e96707f2c2c174d31",
+          "monitoring-1f2de197e2b9900df1fd4b7a"
+        ],
+        "eu27-hungary-08e623acd7e7": [
+          "monitoring-b9cd649ff2fc40e1e1cfedf0",
+          "monitoring-b1452f5d807069fecf754f06",
+          "monitoring-0490ebc2d15ede600dbf011c",
+          "monitoring-4a15c662c08a201a82677e81",
+          "monitoring-6f586385d4d5c8a4f158c293",
+          "monitoring-9da2011e96707f2c2c174d31",
+          "monitoring-1f2de197e2b9900df1fd4b7a"
+        ],
+        "eu27-hungary-3feb1873560f": [
+          "monitoring-b1452f5d807069fecf754f06"
+        ],
+        "eu27-hungary-a3adf244d388": [
+          "monitoring-eba3a48733597bd9e6e12b25",
+          "monitoring-f22d2fa6fc1923b8a6bcac47",
+          "monitoring-e0a37576c632e5ce5998edf0",
+          "monitoring-75ae99f48e83c6120fcdb3a7",
+          "monitoring-6c5796907c31410eaf786aba",
+          "monitoring-998bb58921a2103ef6784906",
+          "monitoring-f22004c4f39eb803cdedf871",
+          "monitoring-11462ea1a6d8d6bf9d5e7a59",
+          "monitoring-ec085751804a367ca1358c64",
+          "monitoring-9da2011e96707f2c2c174d31",
+          "monitoring-1f2de197e2b9900df1fd4b7a"
+        ],
+        "eu27-hungary-3c79b1aaa010": [
+          "monitoring-eba3a48733597bd9e6e12b25"
+        ],
+        "discovery-tu-ce5326b488e844d6": []
       }
     }
   },
@@ -33355,6 +33903,253 @@
           "reader_error": "Reader displayed ‘Formulář se připravuje’ and ‘Došlo k chybě’; intake fields unavailable.",
           "claim_comparison": "blocked_last_good_preserved",
           "next_step": "Ordinary-browser access check unless accepted ASAE exception; preserve last-good facts.",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        }
+      ],
+      "monthly_discovery": "Prior December cycle retained; no new completion.",
+      "unselected_rotation": "Not checked in this batch"
+    },
+    "eu27-20261208-xsz54vqom8-TU": {
+      "run_id": "eu27-20261208-xsz54vqom8",
+      "batch": "TU",
+      "checked_on": "2026-12-08",
+      "checkpointed_at": "2026-12-08 08:05:44 UTC",
+      "countries": [
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary"
+      ],
+      "review": [
+        {
+          "source_id": "eu27-estonia-1ece8f6d0e81",
+          "country": "Estonia",
+          "url": "https://www.ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services",
+          "final_url": "https://www.ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-estonia-8b30252daa6f",
+          "country": "Estonia",
+          "url": "https://www.ttja.ee/eraklient/tarbija-oigused/ligipaasetavus/toodete-ligipaasetavus",
+          "final_url": "https://www.ttja.ee/eraklient/tarbija-oigused/ligipaasetavus/toodete-ligipaasetavus",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "last month; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-estonia-f07810ccbbfd",
+          "country": "Estonia",
+          "url": "https://www.riigiteataja.ee/en/eli/524082022008/consolide",
+          "final_url": "https://www.riigiteataja.ee/en/akt/524082022008",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader displayed only ‘You need Javascript enabled to use this site’ after redirect.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check unless accepted ASAE exception; preserve last-good facts.",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-finland-84f88887433c",
+          "country": "Finland",
+          "url": "https://www.saavutettavuusvaatimukset.fi/fi/palvelukohtaiset-vaatimukset-ja-velvoitteet",
+          "final_url": "https://www.saavutettavuusvaatimukset.fi/fi/palvelukohtaiset-vaatimukset-ja-velvoitteet",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-finland-c680ca9de651",
+          "country": "Finland",
+          "url": "https://traficom.fi/en/tv-and-radio/accessibility-audiovisual-content/new-accessibility-requirements",
+          "final_url": "https://www.traficom.fi/en/tv-and-radio/accessibility-audiovisual-content/new-accessibility-requirements",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-finland-c6038f338be5",
+          "country": "Finland",
+          "url": "https://saavutettavuusvaatimukset.fi/en/service-specific-requirements-and-obligations",
+          "final_url": "https://www.saavutettavuusvaatimukset.fi/en/service-specific-requirements-and-obligations",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-finland-873820e4e7ab",
+          "country": "Finland",
+          "url": "https://www.saavutettavuusvaatimukset.fi/fi/tietoa-saavutettavuusselosteesta",
+          "final_url": "https://www.saavutettavuusvaatimukset.fi/fi/tietoa-saavutettavuusselosteesta",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-finland-cf42329140fc",
+          "country": "Finland",
+          "url": "https://www.saavutettavuusvaatimukset.fi/en/obligation-notify-deficiencies-and-grounds-derogation",
+          "final_url": "https://www.saavutettavuusvaatimukset.fi/en/obligation-notify-deficiencies-and-grounds-derogation",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-france-6ebcce023eaf",
+          "country": "France",
+          "url": "https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/",
+          "final_url": "https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-france-cab14ac9987d",
+          "country": "France",
+          "url": "https://acpr.banque-france.fr/fr/declaration-de-non-conformite-ou-invocation-dune-exemption-aux-obligations-daccessibilite",
+          "final_url": "https://acpr.banque-france.fr/fr/declaration-de-non-conformite-ou-invocation-dune-exemption-aux-obligations-daccessibilite",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-france-660ffa269483",
+          "country": "France",
+          "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
+          "final_url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-france-57081770d8b2",
+          "country": "France",
+          "url": "https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement",
+          "final_url": "https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement",
+          "reader_status": "reader_failed",
+          "reader_error": "SignalConso reader showed the step-one title, next-step label and footer but not the problem categories.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check unless accepted ASAE exception; preserve last-good facts.",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-france-b2dc8d7fd9d2",
+          "country": "France",
+          "url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num",
+          "final_url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-url-b85c037486f4751c4015",
+          "country": "France",
+          "url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite",
+          "final_url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "4 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-url-ebe0efce2b771047f9d1",
+          "country": "France",
+          "url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite/etape-1",
+          "final_url": "https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite/etape-1",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "last month; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-germany-6a58e3b5d774",
+          "country": "Germany",
+          "url": "https://www.bundesfachstelle-barrierefreiheit.de/DE/Barrierefreiheitsstaerkungsgesetz/FAQ-Dienstleistungen/faq-dienstleistungen_node.html",
+          "final_url": "https://www.bundesfachstelle-barrierefreiheit.de/DE/Barrierefreiheitsstaerkungsgesetz/FAQ-Dienstleistungen/faq-dienstleistungen_node.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-germany-7a3e514af228",
+          "country": "Germany",
+          "url": "https://mlbf-barrierefrei.de/",
+          "final_url": "https://mlbf-barrierefrei.de/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-germany-a61846f698b6",
+          "country": "Germany",
+          "url": "https://www.mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Meldung-von-Barrieren/",
+          "final_url": "https://www.mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Meldung-von-Barrieren/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-germany-cc346318c46e",
+          "country": "Germany",
+          "url": "https://www.gesetze-im-internet.de/bfsg/__1.html",
+          "final_url": "https://www.gesetze-im-internet.de/bfsg/__1.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-germany-45d51138b4ae",
+          "country": "Germany",
+          "url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Antrag-nach-Paragraf-32-Absatz-1-BFSG/",
+          "final_url": "https://mlbf-barrierefrei.de/Informationen-f%C3%BCr-Verbraucherinnen-und-Verbraucher/Antrag-nach-Paragraf-32-Absatz-1-BFSG/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-greece-fce6d507972a",
+          "country": "Greece",
+          "url": "https://www.eett.gr/en/submit-a-complaint/",
+          "final_url": "https://www.eett.gr/en/submit-a-complaint/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-greece-d4a1c2e7cc01",
+          "country": "Greece",
+          "url": "https://api.et.gr/apiLAW/1/2022/4994/pdf",
+          "final_url": "https://api.et.gr/apiLAW/1/2022/4994/pdf",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-hungary-3feb1873560f",
+          "country": "Hungary",
+          "url": "https://nmhh.hu/cikk/258457/Digitalisan__akadalyok_nelkul",
+          "final_url": "https://nmhh.hu/cikk/258457/Digitalisan__akadalyok_nelkul",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-hungary-a3adf244d388",
+          "country": "Hungary",
+          "url": "https://njt.jog.gov.hu/jogszabaly/2022-605-20-22",
+          "final_url": "https://njt.jog.gov.hu/jogszabaly/2022-605-20-22",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-hungary-3c79b1aaa010",
+          "country": "Hungary",
+          "url": "https://nmhh.hu/",
+          "final_url": "https://nmhh.hu/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
           "origin_freshness": "today; reader cache, no origin freshness guarantee."
         }
       ],
