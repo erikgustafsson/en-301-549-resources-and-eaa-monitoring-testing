@@ -26,7 +26,8 @@
     "local-thursday-discovery-20261206T205753Z",
     "local-friday-discovery-20261206T213801Z",
     "eu27-20261208-xsz54vqom8-MO",
-    "eu27-20261208-xsz54vqom8-TU"
+    "eu27-20261208-xsz54vqom8-TU",
+    "eu27-20261208-xsz54vqom8-WE"
   ],
   "sources": {
     "denmark-01": {
@@ -3849,8 +3850,8 @@
     "eu27-malta-30494a1f5002": {
       "url": "https://www.crpd.org.mt/investigations/",
       "country": "Malta",
-      "status": "reachable",
-      "failure_runs": 0,
+      "status": "unknown",
+      "failure_runs": 1,
       "last_good": {
         "facts": {
           "bounded_observation": "Readable in Chrome after reader failure. Describes disability-discrimination investigations under Cap. 413, amicable resolution and court action. This general service does not explicitly establish a purpose-specific EAA company or exemption route.",
@@ -3861,19 +3862,14 @@
         "fingerprint": "6cabe7ce99f9de16f57ec0cb0e843a059386b90c9d47bf3e0cf0bb0dee32afc0"
       },
       "failure_alerted": false,
-      "failure_started_run": "manual-eu27-20261206-WE-1796574963000",
-      "last_checked_on": "2026-12-06",
+      "failure_started_run": "eu27-20261208-xsz54vqom8-WE",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-malta-30494a1f5002",
-        "status": "reachable",
-        "method": "local browser",
-        "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
-        "evidence_summary": "Investigations: Readable in Chrome after reader failure. Describes disability-discrimination investigations under Cap. 413, amicable resolution and court action. This general service does not explicitly establish a purpose-specific EAA company or exemption route.",
-        "final_url": "https://www.crpd.org.mt/investigations/",
-        "facts": {
-          "reviewed_section": "Investigations",
-          "bounded_observation": "Readable in Chrome after reader failure. Describes disability-discrimination investigations under Cap. 413, amicable resolution and court action. This general service does not explicitly establish a purpose-specific EAA company or exemption route."
-        }
+        "status": "unknown",
+        "method": "web reader",
+        "evidence_summary": "URL https://www.crpd.org.mt/investigations/ is not accessible via this tool.",
+        "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -4239,10 +4235,29 @@
     "eu27-url-f7e23982172aa8530688": {
       "url": "https://rrt.lt/veiklos-sritys/vartotoju-teisiu-apsauga/informacija-del-ginco-nagrinejimo/konsultacijos",
       "country": "Lithuania",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "RRT dispute consultation form gives an unsigned enquiry, not a written signed request or a verified company EAA filing."
+        },
+        "final_url": "https://rrt.lt/veiklos-sritys/vartotoju-teisiu-apsauga/informacija-del-ginco-nagrinejimo/konsultacijos",
+        "checked_on": "2026-12-08",
+        "fingerprint": "fa0e0b0fac13e8d3e139da56443e887422b36a8be3e091cdf6d36c26d536149d"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-url-f7e23982172aa8530688",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "RRT dispute consultation form gives an unsigned enquiry, not a written signed request or a verified company EAA filing."
+        },
+        "final_url": "https://rrt.lt/veiklos-sritys/vartotoju-teisiu-apsauga/informacija-del-ginco-nagrinejimo/konsultacijos"
+      }
     },
     "eu27-url-023faa7fa3768e334b3f": {
       "url": "https://www.rtk.lt/uploads/documents/files/teisine-informacija/20250926%20Gaires%20del%20prieinamumo.pdf",
@@ -4281,10 +4296,29 @@
     "eu27-url-07bc81b9fa2e64f67e32": {
       "url": "https://www.rtk.lt/lt/paslaugos/informacijos-teikimas-asmenu-prasymu-skundu-ir-pranesimu-priemimas",
       "country": "Lithuania",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "LRTK accepts general enquiries, complaints and requests for investigation; not proof of statutory EAA provider intake."
+        },
+        "final_url": "https://www.rtk.lt/lt/paslaugos/informacijos-teikimas-asmenu-prasymu-skundu-ir-pranesimu-priemimas",
+        "checked_on": "2026-12-08",
+        "fingerprint": "335cf013a9f176ddd3f2deabb66daac9a8bfa2630cd300e3f932af48ddde5120"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-url-07bc81b9fa2e64f67e32",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "LRTK accepts general enquiries, complaints and requests for investigation; not proof of statutory EAA provider intake."
+        },
+        "final_url": "https://www.rtk.lt/lt/paslaugos/informacijos-teikimas-asmenu-prasymu-skundu-ir-pranesimu-priemimas"
+      }
     },
     "eu27-url-69f2c00e8634418b33ac": {
       "url": "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
@@ -6302,8 +6336,8 @@
     "eu27-latvia-92897d1a2f7f": {
       "url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem",
       "country": "Latvia",
-      "status": "reachable",
-      "failure_runs": 0,
+      "status": "unknown",
+      "failure_runs": 1,
       "last_good": {
         "facts": {
           "bounded_observation": "Guidance describes accessible public information in terms or equivalent material, continuing compliance and corrective action/authority notification. This does not establish a newly introduced dedicated WAD-style statement.",
@@ -6314,25 +6348,21 @@
         "fingerprint": "81e4f9ff95befdc89111bffaad96076ab608860c2503bb4b52dc1231c4fa65ec"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-latvia-92897d1a2f7f",
-        "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
-        "evidence_summary": "Service-provider duties: Guidance describes accessible public information in terms or equivalent material, continuing compliance and corrective action/authority notification. This does not establish a newly introduced dedicated WAD-style statement.",
-        "final_url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem",
-        "facts": {
-          "reviewed_section": "Service-provider duties",
-          "bounded_observation": "Guidance describes accessible public information in terms or equivalent material, continuing compliance and corrective action/authority notification. This does not establish a newly introduced dedicated WAD-style statement."
-        }
+        "status": "unknown",
+        "method": "web reader",
+        "evidence_summary": "URL https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem is not accessible via this tool.",
+        "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
         "checked_on": "2026-12-06",
         "disposition": "research_only",
         "summary": "Guidance describes accessible public information in terms or equivalent material, continuing compliance and corrective action/authority notification. This does not establish a newly introduced dedicated WAD-style statement."
-      }
+      },
+      "failure_started_run": "eu27-20261208-xsz54vqom8-WE"
     },
     "eu27-latvia-33088a73d5b1": {
       "url": "https://likumi.lv/ta/id/340554",
@@ -6364,10 +6394,29 @@
     "eu27-latvia-17968ca41e45": {
       "url": "https://www.ptac.gov.lv/en/contacts",
       "country": "Latvia",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "PTAC general contact page explains official electronic address; no specific EAA filing or language inference."
+        },
+        "final_url": "https://www.ptac.gov.lv/en/contacts",
+        "checked_on": "2026-12-08",
+        "fingerprint": "82eb26d9df65f7129517a547ade393b8438b90377c5ad686c65e85d295bea180"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-latvia-17968ca41e45",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "PTAC general contact page explains official electronic address; no specific EAA filing or language inference."
+        },
+        "final_url": "https://www.ptac.gov.lv/en/contacts"
+      }
     },
     "eu27-latvia-3618307ac2e5": {
       "url": "https://www.sprk.gov.lv/en/contacts",
@@ -6379,20 +6428,20 @@
           "scope": "SPRK publishes general contacts and official e-address; no EAA-specific filing purpose established by contact page."
         },
         "final_url": "https://www.sprk.gov.lv/en/contacts",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "8fb66513309d58016a9b0e60657aaec1ed67b1155df15d598a09edbdb43ba4a0"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-latvia-3618307ac2e5",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "SPRK publishes general contacts and official e-address; no EAA-specific filing purpose established by contact page."
         },
-        "method": "automated web reader",
-        "origin_freshness": "Cached reader: today to recent crawl, not live-origin guarantee",
-        "evidence_summary": "Scoped passage observation; first readable baseline is not proof of new change. Public wording unchanged.",
         "final_url": "https://www.sprk.gov.lv/en/contacts"
       }
     },
@@ -6407,22 +6456,22 @@
           "reviewed_section": "Contacts"
         },
         "final_url": "https://www.neplp.lv/en/contacts",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "fcf7a398f00bce0c3d90651a55e9365d93c65ae190f463cc9a9f8ab88864e7dd"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-latvia-7d0bfcd68071",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
-        "evidence_summary": "Contacts: General regulator contacts read; no EAA-specific company non-compliance or exemption filing purpose, accepted language or authentication established.",
-        "final_url": "https://www.neplp.lv/en/contacts",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Contacts",
-          "bounded_observation": "General regulator contacts read; no EAA-specific company non-compliance or exemption filing purpose, accepted language or authentication established."
-        }
+          "bounded_observation": "General regulator contacts read; no EAA-specific company non-compliance or exemption filing purpose, accepted language or authentication established.",
+          "reviewed_section": "Contacts"
+        },
+        "final_url": "https://www.neplp.lv/en/contacts"
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -6442,22 +6491,22 @@
           "reviewed_section": "Contacts"
         },
         "final_url": "https://www.caa.gov.lv/en/contacts-authority",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "13c909795b9607d2b967e415b505f4112c71e38c4d05883bca9f70c4137a9756"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-latvia-e6f20c6053c6",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
-        "evidence_summary": "Contacts: General CAA contacts read; not proof of a purpose-specific EAA filing route.",
-        "final_url": "https://www.caa.gov.lv/en/contacts-authority",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Contacts",
-          "bounded_observation": "General CAA contacts read; not proof of a purpose-specific EAA filing route."
-        }
+          "bounded_observation": "General CAA contacts read; not proof of a purpose-specific EAA filing route.",
+          "reviewed_section": "Contacts"
+        },
+        "final_url": "https://www.caa.gov.lv/en/contacts-authority"
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -6477,22 +6526,22 @@
           "reviewed_section": "Mandate and contacts"
         },
         "final_url": "https://www.atd.lv/en/road-transport-administration",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "a0d6155cfb37454c4be3dea37c2dd117a9a80e3331238cc69dded9d105694cd4"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-latvia-c4ab6e21fb17",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
-        "evidence_summary": "Mandate and contacts: General transport functions and contact information read; EAA filing workflow remains unverified.",
-        "final_url": "https://www.atd.lv/en/road-transport-administration",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Mandate and contacts",
-          "bounded_observation": "General transport functions and contact information read; EAA filing workflow remains unverified."
-        }
+          "bounded_observation": "General transport functions and contact information read; EAA filing workflow remains unverified.",
+          "reviewed_section": "Mandate and contacts"
+        },
+        "final_url": "https://www.atd.lv/en/road-transport-administration"
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -6511,30 +6560,49 @@
           "scope": "VDA contact page provides general contacts; no dedicated EAA route inferred."
         },
         "final_url": "https://www.vda.gov.lv/en/contacts-authority",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "0a83b0b66c7ceeeb7e6a309fe6254aec98a59becc99f0ba49c5aa7db106784dd"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-latvia-06809a05c363",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "VDA contact page provides general contacts; no dedicated EAA route inferred."
         },
-        "method": "automated web reader",
-        "origin_freshness": "Cached reader: today to recent crawl, not live-origin guarantee",
-        "evidence_summary": "Scoped passage observation; first readable baseline is not proof of new change. Public wording unchanged.",
         "final_url": "https://www.vda.gov.lv/en/contacts-authority"
       }
     },
     "eu27-latvia-de3dde2e97fe": {
       "url": "https://www.ptac.gov.lv/lv/sazinai-ar-ptac",
       "country": "Latvia",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "PTAC contacts notice updated 1 December 2026 announces individual financial-service complaints moving to Latvijas Banka from 1 January 2027; separate from company EAA filings."
+        },
+        "final_url": "https://www.ptac.gov.lv/lv/sazinai-ar-ptac",
+        "checked_on": "2026-12-08",
+        "fingerprint": "98eecb824d78fa046871b50520469f66dc9ce5139b9843fd9109bb4424587e10"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-latvia-de3dde2e97fe",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "PTAC contacts notice updated 1 December 2026 announces individual financial-service complaints moving to Latvijas Banka from 1 January 2027; separate from company EAA filings."
+        },
+        "final_url": "https://www.ptac.gov.lv/lv/sazinai-ar-ptac"
+      }
     },
     "eu27-latvia-c348d872df4c": {
       "url": "https://likumi.lv/ta/id/350121-precu-un-pakalpojumu-pieklustamibas-prasibas",
@@ -6598,22 +6666,22 @@
           "reviewed_section": "Non-compliance and exceptions"
         },
         "final_url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "f6e6865ef984dcd7ae359a8437de5769c58141609a6737db1229d9b4e11df341"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-lithuania-32ef9752047f",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
-        "evidence_summary": "Non-compliance and exceptions: Current provider guidance states notification duties and three-working-day exception information deadline. Its general footer email and enquiry form are not explicitly identified as the statutory company filing route. Targeted channel search did not establish that purpose.",
-        "final_url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Non-compliance and exceptions",
-          "bounded_observation": "Current provider guidance states notification duties and three-working-day exception information deadline. Its general footer email and enquiry form are not explicitly identified as the statutory company filing route. Targeted channel search did not establish that purpose."
-        }
+          "bounded_observation": "Current provider guidance states notification duties and three-working-day exception information deadline. Its general footer email and enquiry form are not explicitly identified as the statutory company filing route. Targeted channel search did not establish that purpose.",
+          "reviewed_section": "Non-compliance and exceptions"
+        },
+        "final_url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas"
       },
       "followup_review": {
         "run_id": "local-wednesday-finish-20261206T203351Z",
@@ -6674,15 +6742,34 @@
     "eu27-lithuania-83741e9f59d7": {
       "url": "https://ltsa.lrv.lt/lt/",
       "country": "Lithuania",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
+      "last_good": {
+        "facts": {
+          "scope": "LTSA transport authority homepage and news; not a verified EAA filing workflow."
+        },
+        "final_url": "https://ltsa.lrv.lt/lt/",
+        "checked_on": "2026-12-08",
+        "fingerprint": "2c4b964f323da99e7b3dfaefd9878041c8d7dbdbf9ab880e877aa8b21272df20"
+      },
       "failure_alerted": false,
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
         "checked_on": "2026-12-06",
         "disposition": "navigation_review",
         "summary": "Reviewed visible transport-control news; no EAA finding extracted from unrelated vehicle/control-post items."
+      },
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-lithuania-83741e9f59d7",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "LTSA transport authority homepage and news; not a verified EAA filing workflow."
+        },
+        "final_url": "https://ltsa.lrv.lt/lt/"
       }
     },
     "eu27-lithuania-52948bc61bf3": {
@@ -6696,15 +6783,34 @@
     "eu27-lithuania-275dc524af23": {
       "url": "https://www.rtk.lt/en/",
       "country": "Lithuania",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
+      "last_good": {
+        "facts": {
+          "scope": "LRTK authority homepage provides administrative contacts; not an EAA company notification route."
+        },
+        "final_url": "https://www.rtk.lt/en/",
+        "checked_on": "2026-12-08",
+        "fingerprint": "95684dd6828b946cdd5ffee228760fc29311d906a99212e56a390e7b5a516308"
+      },
       "failure_alerted": false,
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
         "checked_on": "2026-12-06",
         "disposition": "navigation_review",
         "summary": "Reviewed visible news; piracy, information-security and other audiovisual stories are not EAA enforcement evidence."
+      },
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-lithuania-275dc524af23",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "LRTK authority homepage provides administrative contacts; not an EAA company notification route."
+        },
+        "final_url": "https://www.rtk.lt/en/"
       }
     },
     "eu27-lithuania-d3c6c2afa739": {
@@ -6756,10 +6862,29 @@
     "eu27-luxembourg-697cf0035d3d": {
       "url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/en-loi-du-8-mars-2023.pdf",
       "country": "Luxembourg",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "English rendering of Luxembourg products/services accessibility law includes service microenterprise exemption; not proof of enforcement."
+        },
+        "final_url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/en-loi-du-8-mars-2023.pdf",
+        "checked_on": "2026-12-08",
+        "fingerprint": "0738a14010ed4af74a4693167ef530bb255b955ce8fb3d50dafabe43e257110e"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-luxembourg-697cf0035d3d",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "last week; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "English rendering of Luxembourg products/services accessibility law includes service microenterprise exemption; not proof of enforcement."
+        },
+        "final_url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/en-loi-du-8-mars-2023.pdf"
+      }
     },
     "eu27-luxembourg-89e4e99dcb8f": {
       "url": "https://accessibilite-produits-services.public.lu/en/osaps.html",
@@ -6771,20 +6896,20 @@
           "scope": "OSAPS is Luxembourg accessibility-products/services surveillance office under law8March2023; no112authority inferred."
         },
         "final_url": "https://accessibilite-produits-services.public.lu/en/osaps.html",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "e91e63d2e687f10f2fe32797a3c8b90e837c69ac417b026a9fa528f848dd1fe1"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-luxembourg-89e4e99dcb8f",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "OSAPS is Luxembourg accessibility-products/services surveillance office under law8March2023; no112authority inferred."
         },
-        "method": "automated web reader",
-        "origin_freshness": "Cached reader: today to recent crawl, not live-origin guarantee",
-        "evidence_summary": "Scoped passage observation; first readable baseline is not proof of new change. Public wording unchanged.",
         "final_url": "https://accessibilite-produits-services.public.lu/en/osaps.html"
       }
     },
@@ -6798,20 +6923,20 @@
           "scope": "Guichet public reporting guidance offers MyGuichet with or without authentication, free attachments and signal@osaps.etat.lu; info mailbox for enquiries."
         },
         "final_url": "https://guichet.public.lu/en/citoyens/citoyennete/accessibilite/accessibilite-produits-services/declaration-non-conformite-accessibilite-pp.html",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "0e4565d19a09bc85aa2321dea1c6775ef30512aad903a0d971cd86ff979adae8"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-luxembourg-593752e15857",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "Guichet public reporting guidance offers MyGuichet with or without authentication, free attachments and signal@osaps.etat.lu; info mailbox for enquiries."
         },
-        "method": "automated web reader",
-        "origin_freshness": "Cached reader: today to recent crawl, not live-origin guarantee",
-        "evidence_summary": "Scoped passage observation; first readable baseline is not proof of new change. Public wording unchanged.",
         "final_url": "https://guichet.public.lu/en/citoyens/citoyennete/accessibilite/accessibilite-produits-services/declaration-non-conformite-accessibilite-pp.html"
       }
     },
@@ -6852,10 +6977,29 @@
     "eu27-luxembourg-a25cb3c04496": {
       "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/derogation-exigences-accessibilite.html",
       "country": "Luxembourg",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "Guichet explains manufacturer/service provider assessment of disproportionate burden or fundamental alteration; not public complaint intake."
+        },
+        "final_url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/derogation-exigences-accessibilite.html",
+        "checked_on": "2026-12-08",
+        "fingerprint": "0dd4939986f90eb2fe3a6e77adc3ffb3735774d1c25658abec92048b431070e9"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-luxembourg-a25cb3c04496",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "Guichet explains manufacturer/service provider assessment of disproportionate burden or fundamental alteration; not public complaint intake."
+        },
+        "final_url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/derogation-exigences-accessibilite.html"
+      }
     },
     "eu27-luxembourg-501530d192cd": {
       "url": "https://legilux.public.lu/eli/etat/leg/loi/2023/03/08/a133/jo",
@@ -6868,8 +7012,8 @@
     "eu27-malta-b645cc12aad0": {
       "url": "https://legislation.mt/eli/sl/627.3/eng",
       "country": "Malta",
-      "status": "reachable",
-      "failure_runs": 0,
+      "status": "unknown",
+      "failure_runs": 1,
       "last_good": {
         "facts": {
           "bounded_observation": "Official portal PDF identifies Legal Notice 214 of 2022 as amended by Legal Notice 258 of 2026. Definitions designate CRPD; regulations 13–14 address public service information, corrective action, non-compliance notification and assessments. The exact changes made by the 2026 amendment still require comparison; no new powers are inferred.",
@@ -6880,19 +7024,14 @@
         "fingerprint": "751b126d2b7e5c6102a89ecdb3d0e76baf71c9d5648d30f7f78be5b6557df241"
       },
       "failure_alerted": false,
-      "failure_started_run": "manual-eu27-20261206-WE-1796574963000",
-      "last_checked_on": "2026-12-06",
+      "failure_started_run": "eu27-20261208-xsz54vqom8-WE",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-malta-b645cc12aad0",
-        "status": "reachable",
-        "method": "local browser PDF",
-        "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
-        "evidence_summary": "S.L. 627.3, pages 1–2, 5, 15–17: Official portal PDF identifies Legal Notice 214 of 2022 as amended by Legal Notice 258 of 2026. Definitions designate CRPD; regulations 13–14 address public service information, corrective action, non-compliance notification and assessments. The exact changes made by the 2026 amendment still require comparison; no new powers are inferred.",
-        "final_url": "https://legislation.mt/eli/sl/627.3/eng/portalpdf",
-        "facts": {
-          "reviewed_section": "S.L. 627.3, pages 1–2, 5, 15–17",
-          "bounded_observation": "Official portal PDF identifies Legal Notice 214 of 2022 as amended by Legal Notice 258 of 2026. Definitions designate CRPD; regulations 13–14 address public service information, corrective action, non-compliance notification and assessments. The exact changes made by the 2026 amendment still require comparison; no new powers are inferred."
-        }
+        "status": "unknown",
+        "method": "web reader",
+        "evidence_summary": "Portal returned title/metadata and a PDF iframe link, not the regulation text for comparing amendments.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee."
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -6948,22 +7087,22 @@
           "reviewed_section": "June 2025 announcement"
         },
         "final_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "40545fcf78bdc6da3c9f12f79be1d4a8650d68e78e6fc153d1cf7bf6e676ea07"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-netherlands-a7b5f5a2d42c",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
-        "evidence_summary": "June 2025 announcement: Historical EAA commencement announcement, not a newly occurring 2026 action.",
-        "final_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "June 2025 announcement",
-          "bounded_observation": "Historical EAA commencement announcement, not a newly occurring 2026 action."
-        }
+          "bounded_observation": "Historical EAA commencement announcement, not a newly occurring 2026 action.",
+          "reviewed_section": "June 2025 announcement"
+        },
+        "final_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn"
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -6983,22 +7122,22 @@
           "reviewed_section": "Business non-compliance guidance"
         },
         "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "5fec42c92b10ed47837b62e417b7be4c1fdd5111ec58c7d0a2f0745307b73db5"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-netherlands-b39f4985b2c0",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
-        "evidence_summary": "Business non-compliance guidance: ACM describes notifications and remediation plans, with severity-dependent timing and exceptions where resolved within the specified period. This does not establish immunity from enforcement; existing correspondence remains unchanged.",
-        "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Business non-compliance guidance",
-          "bounded_observation": "ACM describes notifications and remediation plans, with severity-dependent timing and exceptions where resolved within the specified period. This does not establish immunity from enforcement; existing correspondence remains unchanged."
-        }
+          "bounded_observation": "ACM describes notifications and remediation plans, with severity-dependent timing and exceptions where resolved within the specified period. This does not establish immunity from enforcement; existing correspondence remains unchanged.",
+          "reviewed_section": "Business non-compliance guidance"
+        },
+        "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten"
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -7017,20 +7156,20 @@
           "scope": "AFM banking guidance requires service accessibility information and notification; no inference of a dedicated statement-page requirement."
         },
         "final_url": "https://www.afm.nl/nl-nl/sector/themas/dienstverlening-aan-consumenten/toegankelijkheid",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "aa9b5c212901acabd5cb2057619551068c8164642d2416af5026c81946e1ce84"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-netherlands-b79d29227b92",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "AFM banking guidance requires service accessibility information and notification; no inference of a dedicated statement-page requirement."
         },
-        "method": "automated web reader",
-        "origin_freshness": "Cached reader: today to recent crawl, not live-origin guarantee",
-        "evidence_summary": "Scoped passage observation; first readable baseline is not proof of new change. Public wording unchanged.",
         "final_url": "https://www.afm.nl/nl-nl/sector/themas/dienstverlening-aan-consumenten/toegankelijkheid"
       }
     },
@@ -7044,20 +7183,20 @@
           "scope": "RDI guidance covers product oversight and links consumer reporting; linked intake not tested."
         },
         "final_url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "6454ca247b8af24ff44d22032a38b0cb92c5c1a1d49774764cbf50df54592546"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-netherlands-0c99b1e49361",
         "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
           "scope": "RDI guidance covers product oversight and links consumer reporting; linked intake not tested."
         },
-        "method": "automated web reader",
-        "origin_freshness": "Cached reader: today to recent crawl, not live-origin guarantee",
-        "evidence_summary": "Scoped passage observation; first readable baseline is not proof of new change. Public wording unchanged.",
         "final_url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn"
       }
     },
@@ -7072,22 +7211,22 @@
           "reviewed_section": "Reporting instructions"
         },
         "final_url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "7f5c23f199e227bbfc7ac7381532f564db250e30a81ed2993d8e263a63fad54c"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-netherlands-0e79ebaa63f4",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
-        "evidence_summary": "Reporting instructions: ILT directs travellers to report first to the carrier and also permits reporting to ILT, describing digital accessibility under the report field. This establishes a public-report purpose; it does not establish company self-notification or exemption acceptance.",
-        "final_url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Reporting instructions",
-          "bounded_observation": "ILT directs travellers to report first to the carrier and also permits reporting to ILT, describing digital accessibility under the report field. This establishes a public-report purpose; it does not establish company self-notification or exemption acceptance."
-        }
+          "bounded_observation": "ILT directs travellers to report first to the carrier and also permits reporting to ILT, describing digital accessibility under the report field. This establishes a public-report purpose; it does not establish company self-notification or exemption acceptance.",
+          "reviewed_section": "Reporting instructions"
+        },
+        "final_url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid"
       },
       "followup_review": {
         "run_id": "local-wednesday-finish-20261206T203351Z",
@@ -7098,24 +7237,62 @@
     "eu27-netherlands-07ac752c4f1b": {
       "url": "https://www.cvdm.nl/",
       "country": "Netherlands",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
+      "last_good": {
+        "facts": {
+          "scope": "Commissariaat news and supervisory homepage, not proof of EAA case or fine."
+        },
+        "final_url": "https://www.cvdm.nl/",
+        "checked_on": "2026-12-08",
+        "fingerprint": "6f73d5a56e4f1b1d8150fdb078146ce60c84e22d097ab9beb8100e0abe3a5c4f"
+      },
       "failure_alerted": false,
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
         "checked_on": "2026-12-06",
         "disposition": "navigation_review",
         "summary": "Navigation reviewed and followed to substantive EAA supervision guidance."
+      },
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-netherlands-07ac752c4f1b",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "Commissariaat news and supervisory homepage, not proof of EAA case or fine."
+        },
+        "final_url": "https://www.cvdm.nl/"
       }
     },
     "eu27-netherlands-0163a4f2f2ca": {
       "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/alarmnummer-112/waar-kan-ik-terecht-met-een-klacht-over-alarmnummer-112",
       "country": "Netherlands",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "Dutch central government directs complaints about 112 accessibility for disabled people to Inspectie Justitie en Veiligheid, not a company filing."
+        },
+        "final_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/alarmnummer-112/waar-kan-ik-terecht-met-een-klacht-over-alarmnummer-112",
+        "checked_on": "2026-12-08",
+        "fingerprint": "86a7e2999e3252e5e79aaa35e4e2a9ea747b333d85ce0b9c2946c6738b6e0d0b"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-netherlands-0163a4f2f2ca",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "last month; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "Dutch central government directs complaints about 112 accessibility for disabled people to Inspectie Justitie en Veiligheid, not a company filing."
+        },
+        "final_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/alarmnummer-112/waar-kan-ik-terecht-met-een-klacht-over-alarmnummer-112"
+      }
     },
     "eu27-netherlands-93b67d89aa67": {
       "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn/meldpunt-voor-consumenten",
@@ -7162,22 +7339,22 @@
           "reviewed_section": "Consumer reporting"
         },
         "final_url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "fingerprint": "964f521a505b1522f155d3f34aefe02cd0e5bbc18e30c3e21bc0cc94a59120be"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-netherlands-ba3645deeeaa",
         "status": "reachable",
-        "method": "official-page reader",
-        "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
-        "evidence_summary": "Consumer reporting: Public consumer-report page includes accessibility; JavaScript is needed for interactive operation. Reading instructions is not end-to-end testing or proof of a company self-notification route.",
-        "final_url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "facts": {
-          "reviewed_section": "Consumer reporting",
-          "bounded_observation": "Public consumer-report page includes accessibility; JavaScript is needed for interactive operation. Reading instructions is not end-to-end testing or proof of a company self-notification route."
-        }
+          "bounded_observation": "Public consumer-report page includes accessibility; JavaScript is needed for interactive operation. Reading instructions is not end-to-end testing or proof of a company self-notification route.",
+          "reviewed_section": "Consumer reporting"
+        },
+        "final_url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer"
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -7189,10 +7366,29 @@
     "eu27-netherlands-010fadc1cc1a": {
       "url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten/meldplicht-bij-niet-voldoen-aan-toegankelijkheid",
       "country": "Netherlands",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
-      "last_good": null,
-      "failure_alerted": false
+      "last_good": {
+        "facts": {
+          "scope": "ACM form expressly covers e-commerce/electronic communications noncompliance and qualifying disproportionate-burden or fundamental-alteration notifications; interactive stages require JavaScript, no submission tested."
+        },
+        "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten/meldplicht-bij-niet-voldoen-aan-toegankelijkheid",
+        "checked_on": "2026-12-08",
+        "fingerprint": "5dd725815346e85fde4ea1c2d45353d31a09b5e1080ac7b37245bd42451b8a63"
+      },
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-08",
+      "last_observation": {
+        "source_id": "eu27-netherlands-010fadc1cc1a",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "facts": {
+          "scope": "ACM form expressly covers e-commerce/electronic communications noncompliance and qualifying disproportionate-burden or fundamental-alteration notifications; interactive stages require JavaScript, no submission tested."
+        },
+        "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten/meldplicht-bij-niet-voldoen-aan-toegankelijkheid"
+      }
     },
     "eu27-netherlands-0ad8fbd11ae7": {
       "url": "https://www.afm.nl/nl-nl/consumenten/themas/toegankelijke-online-dienstverlening/ontoegankelijkheid-melden-bij-de-afm",
@@ -7221,8 +7417,8 @@
     "eu27-netherlands-b5a9e853852b": {
       "url": "https://toegankelijkheid.cvdm.nl/",
       "country": "Netherlands",
-      "status": "reachable",
-      "failure_runs": 0,
+      "status": "unknown",
+      "failure_runs": 1,
       "last_good": {
         "facts": {
           "bounded_observation": "Chrome redirects to an intake offering optional authenticated access, manual contact details and an anonymous route. Anonymous first page opened without entering data or proceeding; login is not mandatory for reaching that page. Submission was not tested.",
@@ -7233,19 +7429,14 @@
         "fingerprint": "1aa55423a9e7f4a7d668a6ce83ead45afcaff97ebf69a55f1280ee34e2383427"
       },
       "failure_alerted": false,
-      "failure_started_run": "manual-eu27-20261206-WE-1796574963000",
-      "last_checked_on": "2026-12-06",
+      "failure_started_run": "eu27-20261208-xsz54vqom8-WE",
+      "last_checked_on": "2026-12-08",
       "last_observation": {
         "source_id": "eu27-netherlands-b5a9e853852b",
-        "status": "reachable",
-        "method": "local browser",
-        "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
-        "evidence_summary": "Media accessibility consumer complaint: Chrome redirects to an intake offering optional authenticated access, manual contact details and an anonymous route. Anonymous first page opened without entering data or proceeding; login is not mandatory for reaching that page. Submission was not tested.",
-        "final_url": "https://eloket.cvdm.nl/f/5007/login",
-        "facts": {
-          "reviewed_section": "Media accessibility consumer complaint",
-          "bounded_observation": "Chrome redirects to an intake offering optional authenticated access, manual contact details and an anonymous route. Anonymous first page opened without entering data or proceeding; login is not mandatory for reaching that page. Submission was not tested."
-        }
+        "status": "unknown",
+        "method": "web reader",
+        "evidence_summary": "URL https://toegankelijkheid.cvdm.nl/ is not accessible via this tool.",
+        "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
       },
       "followup_review": {
         "run_id": "local-wednesday-closeout-20261206T195815Z",
@@ -17407,7 +17598,7 @@
     "owner": "eu27-20261208-xsz54vqom8",
     "expires_at": "2026-12-08T08:45:01.000Z"
   },
-  "updated_at": "2026-12-08 08:05:44 UTC",
+  "updated_at": "2026-12-08 08:06:47 UTC",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -18551,6 +18742,353 @@
           "monitoring-eba3a48733597bd9e6e12b25"
         ],
         "discovery-tu-ce5326b488e844d6": []
+      }
+    },
+    "Latvia": {
+      "record_path": ".github/agents/research/countries/latvia.json",
+      "record_ref": "main",
+      "record_blob_sha": "179e90f1e771779f9d5bdc501000ac73c57d2815",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: Dedicated-page inference avoided; retain Yes with public website-information evidence and explicit WAD distinction.",
+        "Before PR: Unverified sector reporting destinations omitted; Unknown shown instead. No specific manual accuracy blocker remains for narrowed additions.",
+        "Follow-up: Verify public/company/exemption channels, accepted languages, authentication and deadlines for SPRK, NEPLP, CAA, ATD, VDA and municipalities; do not use general contacts as reporting routes without confirmation.",
+        "Research task: Identify responsible112 office and named municipal offices; PTAC suggested the regional-development ministry functional mailbox for municipal-contact enquiries, not reporting.",
+        "Follow-up: Confirm company-email signature requirements and reconcile any current operational timing guidance with immediate statutory notification; July answer only rules out a specified numeric window.",
+        "Follow-up: Verify whether official English translations now exist; May correspondence is historical.",
+        "Follow-up: Monitoring methods and JACOP2027 are dated correspondence, not independently updated September findings.",
+        "Follow-up: Shared ten-minute research/verification budget reached; remaining channel, translation and complete112 checks not completed. Preparation proceeds with narrowed claims.",
+        "2026-10-06 source comparison: Add a dated banking-authority transition note; retain PTAC as current authority and do not invent future reporting channels.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-latvia. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-latvia): Completed remaining document checks: NEPLP Annex 2 pages 2–3 read; guidance establishes 1 June deadline but no expressly verified exemption delivery channel. General violation-report instructions are not repurposed. PTAC chart confirms 40 accessibility-related checks, not infringements or fines. Earlier unread-page/chart tasks are superseded by this delivery; filing-channel uncertainty remains a knowledge limitation.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-latvia): Research-only PR #112 reviewed: all three NEPLP template pages and PTAC chart are covered by saved observations. Forty accessibility-related checks are not forty infringements or fines. NEPLP exemption delivery remains unknown; generic violation-report channels are not repurposed as exemption intake. No new public text is necessary for this queued discovery update. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-latvia-33f21a76740f": [],
+        "eu27-latvia-92897d1a2f7f": [
+          "monitoring-2bfdfb3e2306d2a07e189f6f"
+        ],
+        "eu27-latvia-33088a73d5b1": [
+          "monitoring-3d699b2ec1a48563b2b84824",
+          "monitoring-7b987b7173ccc98db267116c",
+          "monitoring-9b87b0d5eea9e86cffcc8d83",
+          "monitoring-3bd1dfbd5d852153a12de793",
+          "monitoring-25265eefe733e89fa0c4c3d7",
+          "monitoring-6a34b0236e3d95c790399be9",
+          "monitoring-c33dce0e6becaaa56eed2e7e",
+          "monitoring-3761bc4a63be86109043f8f5",
+          "monitoring-3bbc99957cd8c15802231b3a",
+          "monitoring-bb3d629809117811ac74bcc8",
+          "monitoring-7cb6ae8286f9f4b17499df2e",
+          "monitoring-439b34e8b0f7c434fc022dba"
+        ],
+        "eu27-latvia-17968ca41e45": [
+          "monitoring-3bd1dfbd5d852153a12de793",
+          "monitoring-c33dce0e6becaaa56eed2e7e",
+          "monitoring-b3351bf178010b5cabd0852f",
+          "monitoring-2c01da3a49ba53333a652b5f"
+        ],
+        "eu27-latvia-3618307ac2e5": [
+          "monitoring-25265eefe733e89fa0c4c3d7"
+        ],
+        "eu27-latvia-7d0bfcd68071": [
+          "monitoring-6a34b0236e3d95c790399be9"
+        ],
+        "eu27-latvia-e6f20c6053c6": [
+          "monitoring-3761bc4a63be86109043f8f5"
+        ],
+        "eu27-latvia-c4ab6e21fb17": [
+          "monitoring-3bbc99957cd8c15802231b3a"
+        ],
+        "eu27-latvia-06809a05c363": [
+          "monitoring-bb3d629809117811ac74bcc8"
+        ],
+        "eu27-latvia-de3dde2e97fe": [
+          "monitoring-194a0ae837d541362d6e9436"
+        ],
+        "eu27-latvia-c348d872df4c": [
+          "monitoring-439b34e8b0f7c434fc022dba"
+        ],
+        "eu27-latvia-68d5ba0937e5": [
+          "monitoring-41d723f6d295b33b4356f776"
+        ],
+        "discovery-we-004505b2fecd8e30": [],
+        "discovery-we-380b3ff0daa21e2e": [],
+        "discovery-we-f21357057ac0f1b4": [],
+        "discovery-we-2a98609462e4ebcd": [
+          "monitoring-8e090bff32644819b7f8b14e"
+        ],
+        "discovery-we-b506053730545ecb": [],
+        "discovery-we-7182ad254cda4ee5": [],
+        "discovery-we-87d9c521792a2d2c": [],
+        "discovery-we-b878d053566e6d23": [
+          "monitoring-8e090bff32644819b7f8b14e"
+        ],
+        "discovery-we-4d4cb633daba8e40": []
+      }
+    },
+    "Lithuania": {
+      "record_path": ".github/agents/research/countries/lithuania.json",
+      "record_ref": "main",
+      "record_blob_sha": "2c80092cce937c3ce74c6f22cab7d4ebd5381367",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: Rerun narrowed RRT public reporting to unsigned consultations; LRTK provider-first wording is encouragement, not a mandatory prerequisite. Language corrections applied. Existing No and correspondence facts preserved.",
+        "Follow-up: Await VVTAT’s reply to the statement/monitoring questions reminded 24 September 2026; published guidance does not answer the pending correspondence.",
+        "Follow-up: Ask LTSA to confirm EAA public, company and exemption filing routes; konsultavimas@ltsa.lt is an official consultation contact, not an established EAA filing route.",
+        "Follow-up: Confirm RRT and LRTK company non-compliance and exemption destinations; do not infer them from public-consultation/complaint routes. Confirm accepted languages, signature/login requirements and filing deadlines for each route.",
+        "Follow-up: Ask VVTAT whether its known official email tarnyba@vvtat.lt accepts exemption notifications and which requirements apply.",
+        "Research task: Identify current 112 oversight and reporting from enacted law/designation, not the emergency operator or amendment proposals.",
+        "Follow-up: Retrieve the current consolidated Act XIV-1633 (official index lists 2026-06-30–2027-06-27); check amendments, transitions, exemption conditions and authority-on-request duties outside RRT. Direct text access failed on retry.",
+        "Follow-up: Run full rendered HTML validation when tidy is available; package download attempt could not locate tidy/libtidy5deb1. Full JSON Schema validation passed on this rerun.",
+        "Rerun 24 September 2026: targeted checks completed within the new ten-minute research budget; remaining unknowns are scoped above. No authority contacted and no form submitted.",
+        "2026-12-01 reply received (source-0fa78ea744ddf67ed9110ebc): previous unanswered follow-up is now partly answered. Reported activities, complaints and sector boundaries are retained in enforcement research; existing legal remit/contacts unchanged. “Not yet” for terminals/audiovisual-access equipment needs clarification before an operational-sector edit.",
+        "2026-12-01: no company-identifying information or exact formal-warning count supplied; treat those as unknown. Request/disclosure limits are attributed correspondence, not a verified blanket legal rule.",
+        "2026-12-01: VVTAT’s stated dark-mode and WCAG 2.2 testing approach is retained in enforcement knowledge notes; it does not change public reporting routes.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-lithuania. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-lithuania): Current consolidation recovered from e-TAR: 2026-06-30–2027-06-27 edition, authority allocations and notification deadlines checked. E-Seimas access failure is preserved, with the working official alternative registered. Targeted company-route checks completed; purpose-specific destinations not established by reviewed RRT/LRTK/VVTAT material remain unknown. Existing operational-readiness correspondence and 112 research question remain unchanged; no new 112 route inferred.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-lithuania): Replace the blocked implementing-law link with the working official e-TAR consolidated text, keeping its title. Authority allocations already match the page. RRT deadlines and current-law corroboration remain research evidence; no unverified filing mailbox or change to VVTAT correspondence. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-lithuania-ae7d02bd06e9": [],
+        "eu27-url-26385eabebaf83d86464": [
+          "monitoring-49ff862f470991e70707f5ce"
+        ],
+        "eu27-url-f7e23982172aa8530688": [
+          "monitoring-49ff862f470991e70707f5ce"
+        ],
+        "eu27-url-023faa7fa3768e334b3f": [
+          "monitoring-944dcc81edffe343786a586e",
+          "monitoring-52721e19ef8eccb9c3bf1a60"
+        ],
+        "eu27-url-07bc81b9fa2e64f67e32": [
+          "monitoring-52721e19ef8eccb9c3bf1a60"
+        ],
+        "eu27-lithuania-c175706f5da5": [
+          "monitoring-9df1b4ba261e05950f079802",
+          "monitoring-523909149d6cffee6ed305a2"
+        ],
+        "eu27-lithuania-32ef9752047f": [
+          "monitoring-a3c58081822583d0093a8d38",
+          "monitoring-944dcc81edffe343786a586e",
+          "monitoring-345a7b1f4b1a8bcac3833247"
+        ],
+        "eu27-lithuania-fc19756555bc": [
+          "monitoring-7669c9654c3cbe613e1efad6",
+          "monitoring-f0b19d18655ce0637c4800d1",
+          "monitoring-9dc4e7a707d9feb92055dbf7",
+          "monitoring-5c4a3395c3aa75466ab979f9"
+        ],
+        "eu27-lithuania-a795d7c294cf": [
+          "monitoring-7669c9654c3cbe613e1efad6",
+          "monitoring-6790ae1cd8c29ef25729d454"
+        ],
+        "eu27-lithuania-d1306a84af01": [
+          "monitoring-6790ae1cd8c29ef25729d454"
+        ],
+        "eu27-lithuania-83741e9f59d7": [
+          "monitoring-f0b19d18655ce0637c4800d1"
+        ],
+        "eu27-lithuania-52948bc61bf3": [
+          "monitoring-9dc4e7a707d9feb92055dbf7"
+        ],
+        "eu27-lithuania-275dc524af23": [
+          "monitoring-5c4a3395c3aa75466ab979f9"
+        ],
+        "eu27-lithuania-d3c6c2afa739": [
+          "monitoring-d041bad1240c38e173d1fcec",
+          "monitoring-4891952ca576122eb101446c"
+        ],
+        "eu27-lithuania-f7d468268841": [
+          "monitoring-d62923c9992bf1528b7a8bcf"
+        ],
+        "eu27-lithuania-9eed2dea3fce": [
+          "monitoring-5dd4066a9b3c0230d4cbb191"
+        ],
+        "eu27-lithuania-e4bcefe721fd": [
+          "monitoring-5dd4066a9b3c0230d4cbb191"
+        ],
+        "discovery-we-2e1c4cef1f413f0b": [],
+        "discovery-we-fae81d6aa919c3ca": [
+          "monitoring-baf36476b5318c5486466eb1"
+        ]
+      }
+    },
+    "Luxembourg": {
+      "record_path": ".github/agents/research/countries/luxembourg.json",
+      "record_ref": "main",
+      "record_blob_sha": "1f96979f988efe1dad91fe89434e5de201b78646",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Before PR: Existing No is supported by explicit OSAPS guidance and official correspondence; the separate public information-sheet duty is recorded without relabelling it as a WAD statement.",
+        "Before PR: Public, company and Exemptions routes are separated and link their intended MyGuichet procedures; email is not promoted as a company filing route.",
+        "Resolved intake 30 September 2026: OSAPS reply of 25 September 2026 is recorded. Follow-up remains: establish whether any decisions have actually been published; reply does not explicitly answer that question.",
+        "Follow-up: Confirm whether OSAPS provides a general public-on-request route for oral or alternative-format service information; Article 15(2) establishes public written/oral availability but not the mechanics.",
+        "Follow-up: Identify the authority responsible for monitoring accessibility of reception of 112 and other national emergency communications; MyGuichet reporting to OSAPS is verified, but the legal authority clauses checked refer to Article 1(1)–(2), not the separate Article 1(3) scope.",
+        "Research completed 24 September 2026 within the ten-minute budget. No form submitted and no email sent.",
+        "Research intake 30 September 2026: In its reply of 25 September 2026, OSAPS said it was still in the testing phase, had been able to resolve all issues, and had not needed to issue warnings or raise issues as yet. Canonical official-correspondence evidence: source-3cc093ad7e6114680d1233c1. Claim stored under enforcement because the monitoring source schema supports only public URLs. No authority, route or statement change established.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-luxembourg. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-luxembourg): Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-luxembourg): Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-luxembourg-7c9d387460e5": [],
+        "eu27-url-69f2c00e8634418b33ac": [
+          "monitoring-8c83b0c381449f32fe8d88e4",
+          "monitoring-9cdbedf2b41cdab431be04c8"
+        ],
+        "eu27-luxembourg-697cf0035d3d": [
+          "monitoring-9cdbedf2b41cdab431be04c8",
+          "monitoring-5e4da4688da221f814ec564f",
+          "monitoring-34dd6a78ea6ed9c648c44024",
+          "monitoring-2323c20e0e8fe52c4eea0698",
+          "monitoring-315a6498a06407ca5cf51ce0",
+          "monitoring-83a88bc7b214ffc451ca2652",
+          "monitoring-bbdb0e901f66fa0c3a33442f",
+          "monitoring-b3f9a24ea22a4e2a2035ae75"
+        ],
+        "eu27-luxembourg-89e4e99dcb8f": [
+          "monitoring-315a6498a06407ca5cf51ce0"
+        ],
+        "eu27-luxembourg-593752e15857": [
+          "monitoring-12a9157dba4a1074e6543f62"
+        ],
+        "eu27-luxembourg-b120a27149c4": [
+          "monitoring-5f19b918f52bbe3e0fbb3c9d"
+        ],
+        "eu27-luxembourg-a25cb3c04496": [
+          "monitoring-bbdb0e901f66fa0c3a33442f"
+        ],
+        "eu27-luxembourg-501530d192cd": [
+          "monitoring-b3f9a24ea22a4e2a2035ae75"
+        ],
+        "discovery-we-8ec010aaa74d19d3": [],
+        "discovery-we-c71f6830f55d16a4": [],
+        "discovery-we-7a2c8f33871c5753": []
+      }
+    },
+    "Malta": {
+      "record_path": ".github/agents/research/countries/malta.json",
+      "record_ref": "main",
+      "record_blob_sha": "8404b83527ea50bab7e55b7c22980e086dc7f398",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Follow-up: Malta / Public complaints — ask CRPD or find explicit current CRPD guidance identifying the EAA complaint/report form, email or postal route, including whether the general investigations page accepts EAA product and service matters; owner: research agent or contributor; resolved when official instructions name a usable route and audience.",
+        "Follow-up: Malta / Company non-compliance and exemptions — identify separate or shared CRPD destinations, accepted languages, authentication/signature requirements and any deadlines; owner: research agent or contributor; resolved when official guidance or correspondence confirms each purpose.",
+        "Follow-up: Malta / Demands statement — seek CRPD or government guidance stating whether the Annex V information must be a dedicated public page comparable to a WAD statement, or whether general terms and conditions/equivalent documents suffice; owner: research agent or contributor; resolved by an explicit official statement.",
+        "Follow-up: Malta / 112 reporting — recheck CRPD guidance before regulation 4(8) takes effect on 28 June 2027 and identify a complaint/company route for answering emergency communications to 112; owner: research agent; resolved by official instructions.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-malta. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-malta): Legal Notice 258 of 2026 comparison completed: regulation 59(b) replaces payment-account marginal references in the consumer-banking definition of regulation 2 with S.L. 371.25 and 376.12. No new EAA reporting route, sanction or supervision power follows from that clause. Targeted intake check completed; ministry guidance remains forthcoming and purpose-specific company/exemption destination remains unknown.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-malta): Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-malta-30494a1f5002": [
+          "monitoring-3ff0af76cefdc268faf5544f"
+        ],
+        "eu27-malta-b645cc12aad0": [
+          "monitoring-a249ca886c50e0041c2d5e49",
+          "monitoring-264422f5d3d46bd50ebdb52c",
+          "monitoring-9059ded61695133ac5650251",
+          "monitoring-69dcad28c11f5b7bcc73d0cd",
+          "monitoring-29eaf4f1622f2db5b06bbed1",
+          "monitoring-8213591c586293cf6162e35c",
+          "monitoring-c534a1f64ea4776e98d56069",
+          "monitoring-3ff0af76cefdc268faf5544f",
+          "monitoring-5310374a5258360b3b04210d",
+          "monitoring-8c6af6bb179d8b0afb945001"
+        ],
+        "discovery-we-168b486878c4dbbe": [],
+        "discovery-we-aecf0275c7d4f0e2": []
+      }
+    },
+    "Netherlands": {
+      "record_path": ".github/agents/research/countries/netherlands.json",
+      "record_ref": "main",
+      "record_blob_sha": "c4237cf2263025aec2e3d53ad4a5ce2b44dd7f38",
+      "refreshed_on": "2026-12-08",
+      "open_questions": [
+        "Follow-up: Netherlands / Transport ILT public reports — open the ILT digital-accessibility guidance's reporting form in an ordinary browser; the linked e-loket returned a missing-session error on two attempts. Owner: researcher or contributor; resolved when a usable official route and any login requirement are confirmed.",
+        "Follow-up: Netherlands / RDI, ILT, CvdM and 112 company non-compliance/exemptions — find current authority instructions and purpose-specific form/email/postal route; owner: researcher; resolved when official source identifies destination and audience.",
+        "Follow-up: Netherlands / statement and service information modes — confirm national sector-specific terms/equivalent publication and authority-on-request provisions where not established by ACM/AFM guidance; owner: researcher; resolved with explicit law or regulator text.",
+        "Follow-up: Netherlands / language and authentication — confirm whether non-Dutch reports are accepted at routes other than ACM (ACM confirmed English company reports on 3 December 2025); AFM requires an organisation portal account and ACM forms require JavaScript; owner: contributor or agency; resolved by official guidance or correspondence.",
+        "Follow-up: Netherlands / ACM official correspondence — statement-publication, full monitoring scope, monitoring status, warnings, information access, WCAG 2.2 and dark-mode questions sent on 11 December 2025 and reminded on 24 September 2026 remain unanswered. Owner: contributor; resolved on explicit ACM reply. Public ACM website currently independently supports a statement-page claim for its own supervised services.",
+        "Follow-up: Emerce 17 November 2026 attributes favourable treatment of self-reporting to ACM. Official guidance corroborates reporting and remediation-plan requirements, but does not establish immunity from sanctions. Confirm the original webinar passage before adding the reported supervisory preference; preserve existing reporting routes. See netherlands-emerce-2026-11-19 intake.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-netherlands. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-netherlands): Company-form purpose and substantive steps inspected: CvdM supports non-compliance, disproportionate burden and fundamental alteration. Non-compliance and burden fields read without entering personal/substantive data or submitting. ILT missing-session deep link recovered through its supplied restart entry; contact/report form loaded. ILT/RDI company/exemption acceptance remains unestablished after targeted checks; their public forms are not repurposed.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-netherlands): Add ILT public digital-accessibility reporting instructions and CvdM company non-compliance/exemption form. Retain all other routes and correspondence; no company purpose is inferred for RDI/ILT public forms. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+      ],
+      "source_to_claim_ids": {
+        "eu27-netherlands-e4a4e0fbbf8d": [],
+        "eu27-netherlands-ec5f046ee382": [
+          "monitoring-483e97993a15cbca6f59ef42"
+        ],
+        "eu27-netherlands-a7b5f5a2d42c": [
+          "monitoring-483e97993a15cbca6f59ef42",
+          "monitoring-047fa8b602e1bad84791fc1e",
+          "monitoring-245d7deba1611803240488b9",
+          "monitoring-7ce4319b76789314e0a2b3fe",
+          "monitoring-b53b8b27fe38863702c844ec",
+          "monitoring-5608b616633ea2e206e1ec5c",
+          "monitoring-4e450924e2276afb23145c4b"
+        ],
+        "eu27-netherlands-b39f4985b2c0": [
+          "monitoring-b523cbcc703002bac0f1c30c",
+          "monitoring-245d7deba1611803240488b9",
+          "monitoring-03c27ef7c0e7079b075b07a9"
+        ],
+        "eu27-netherlands-b79d29227b92": [
+          "monitoring-b6eac8f6bb09b41da66a0f9c",
+          "monitoring-877a4a30686d7ad7f1013c33",
+          "monitoring-bf43ade8aa9cb6b0a23e774e",
+          "monitoring-7ce4319b76789314e0a2b3fe"
+        ],
+        "eu27-netherlands-0c99b1e49361": [
+          "monitoring-047fa8b602e1bad84791fc1e",
+          "monitoring-c02a2452fce3dffbf2f21159"
+        ],
+        "eu27-netherlands-0e79ebaa63f4": [
+          "monitoring-b53b8b27fe38863702c844ec",
+          "monitoring-0c814e3145354fda91b5602a",
+          "monitoring-b96aa0988acbd3c80e1162cc",
+          "monitoring-2eed1808c07d10d86f3ca33d"
+        ],
+        "eu27-netherlands-07ac752c4f1b": [
+          "monitoring-5608b616633ea2e206e1ec5c"
+        ],
+        "eu27-netherlands-0163a4f2f2ca": [
+          "monitoring-4e450924e2276afb23145c4b",
+          "monitoring-f034d5e53980ac7234c718e5",
+          "monitoring-4e599c5831897e108f4e7284"
+        ],
+        "eu27-netherlands-93b67d89aa67": [
+          "monitoring-79f51b1a62b8ff7a2b18ae10"
+        ],
+        "eu27-netherlands-ba3645deeeaa": [
+          "monitoring-e897060defa50b4bff86eed0"
+        ],
+        "eu27-netherlands-010fadc1cc1a": [
+          "monitoring-1c140ef67b675e756af86ba1"
+        ],
+        "eu27-netherlands-0ad8fbd11ae7": [
+          "monitoring-b5896533e38a7420d1d9594e"
+        ],
+        "eu27-netherlands-dcef282528c4": [
+          "monitoring-0347176f424555e5f1892e57",
+          "monitoring-03c27ef7c0e7079b075b07a9"
+        ],
+        "eu27-netherlands-53a9d8c35692": [
+          "monitoring-374ebab08d54d599b17d539c",
+          "monitoring-774e78d743e6512aa7ab3add"
+        ],
+        "eu27-netherlands-b5a9e853852b": [
+          "monitoring-374ebab08d54d599b17d539c"
+        ],
+        "discovery-we-f6e7a63578d90da4": [],
+        "discovery-we-c95b80016e9a8bcc": [
+          "monitoring-1c0582f38d7e65edcef66975"
+        ],
+        "discovery-we-c2e01c8b79047ae2": [],
+        "discovery-we-3a58e81a9ae281eb": []
       }
     }
   },
@@ -34148,6 +34686,312 @@
           "country": "Hungary",
           "url": "https://nmhh.hu/",
           "final_url": "https://nmhh.hu/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        }
+      ],
+      "monthly_discovery": "Prior December cycle retained; no new completion.",
+      "unselected_rotation": "Not checked in this batch"
+    },
+    "eu27-20261208-xsz54vqom8-WE": {
+      "run_id": "eu27-20261208-xsz54vqom8",
+      "batch": "WE",
+      "checked_on": "2026-12-08",
+      "checkpointed_at": "2026-12-08 08:06:47 UTC",
+      "countries": [
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands"
+      ],
+      "review": [
+        {
+          "source_id": "eu27-latvia-92897d1a2f7f",
+          "country": "Latvia",
+          "url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem",
+          "final_url": "https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem",
+          "reader_status": "reader_failed",
+          "reader_error": "URL https://www.ptac.gov.lv/lv/pieklustamibas-prasibas-pakalpojumiem is not accessible via this tool.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check unless accepted ASAE exception; preserve last-good facts.",
+          "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-latvia-3618307ac2e5",
+          "country": "Latvia",
+          "url": "https://www.sprk.gov.lv/en/contacts",
+          "final_url": "https://www.sprk.gov.lv/en/contacts",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-latvia-7d0bfcd68071",
+          "country": "Latvia",
+          "url": "https://www.neplp.lv/en/contacts",
+          "final_url": "https://www.neplp.lv/en/contacts",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-latvia-e6f20c6053c6",
+          "country": "Latvia",
+          "url": "https://www.caa.gov.lv/en/contacts-authority",
+          "final_url": "https://www.caa.gov.lv/en/contacts-authority",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-latvia-c4ab6e21fb17",
+          "country": "Latvia",
+          "url": "https://www.atd.lv/en/road-transport-administration",
+          "final_url": "https://www.atd.lv/en/road-transport-administration",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-latvia-06809a05c363",
+          "country": "Latvia",
+          "url": "https://www.vda.gov.lv/en/contacts-authority",
+          "final_url": "https://www.vda.gov.lv/en/contacts-authority",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-latvia-17968ca41e45",
+          "country": "Latvia",
+          "url": "https://www.ptac.gov.lv/en/contacts",
+          "final_url": "https://www.ptac.gov.lv/en/contacts",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-latvia-de3dde2e97fe",
+          "country": "Latvia",
+          "url": "https://www.ptac.gov.lv/lv/sazinai-ar-ptac",
+          "final_url": "https://www.ptac.gov.lv/lv/sazinai-ar-ptac",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-lithuania-c175706f5da5",
+          "country": "Lithuania",
+          "url": "https://socmin.lrv.lt/public/canonical/1749467923/4905/SADM%20Prieinamumo%20istatymo%20gaires.pdf",
+          "final_url": "https://socmin.lrv.lt/public/canonical/1749467923/4905/SADM%20Prieinamumo%20istatymo%20gaires.pdf",
+          "reader_status": "text_returned",
+          "claim_comparison": "deferred_not_reverified",
+          "next_step": "Compare relevant official passage to canonical claims and prior structured observation on next Tuesday.",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-lithuania-32ef9752047f",
+          "country": "Lithuania",
+          "url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
+          "final_url": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/paslaugu-teikejai/paslaugu-prieinamumas",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-lithuania-fc19756555bc",
+          "country": "Lithuania",
+          "url": "https://vvtat.lrv.lt/lt/prieinamumo-reikalavimai/duk/",
+          "final_url": "https://vvtat.lrv.lt/lt/prieinamumo-reikalavimai/duk/",
+          "reader_status": "text_returned",
+          "claim_comparison": "deferred_not_reverified",
+          "next_step": "Compare relevant official passage to canonical claims and prior structured observation on next Tuesday.",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-lithuania-83741e9f59d7",
+          "country": "Lithuania",
+          "url": "https://ltsa.lrv.lt/lt/",
+          "final_url": "https://ltsa.lrv.lt/lt/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-lithuania-275dc524af23",
+          "country": "Lithuania",
+          "url": "https://www.rtk.lt/en/",
+          "final_url": "https://www.rtk.lt/en/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-url-f7e23982172aa8530688",
+          "country": "Lithuania",
+          "url": "https://rrt.lt/veiklos-sritys/vartotoju-teisiu-apsauga/informacija-del-ginco-nagrinejimo/konsultacijos",
+          "final_url": "https://rrt.lt/veiklos-sritys/vartotoju-teisiu-apsauga/informacija-del-ginco-nagrinejimo/konsultacijos",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-url-07bc81b9fa2e64f67e32",
+          "country": "Lithuania",
+          "url": "https://www.rtk.lt/lt/paslaugos/informacijos-teikimas-asmenu-prasymu-skundu-ir-pranesimu-priemimas",
+          "final_url": "https://www.rtk.lt/lt/paslaugos/informacijos-teikimas-asmenu-prasymu-skundu-ir-pranesimu-priemimas",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-luxembourg-89e4e99dcb8f",
+          "country": "Luxembourg",
+          "url": "https://accessibilite-produits-services.public.lu/en/osaps.html",
+          "final_url": "https://accessibilite-produits-services.public.lu/en/osaps.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-luxembourg-593752e15857",
+          "country": "Luxembourg",
+          "url": "https://guichet.public.lu/en/citoyens/citoyennete/accessibilite/accessibilite-produits-services/declaration-non-conformite-accessibilite-pp.html",
+          "final_url": "https://guichet.public.lu/en/citoyens/citoyennete/accessibilite/accessibilite-produits-services/declaration-non-conformite-accessibilite-pp.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-luxembourg-697cf0035d3d",
+          "country": "Luxembourg",
+          "url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/en-loi-du-8-mars-2023.pdf",
+          "final_url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/en-loi-du-8-mars-2023.pdf",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "last week; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-luxembourg-a25cb3c04496",
+          "country": "Luxembourg",
+          "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/derogation-exigences-accessibilite.html",
+          "final_url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/derogation-exigences-accessibilite.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-malta-30494a1f5002",
+          "country": "Malta",
+          "url": "https://www.crpd.org.mt/investigations/",
+          "final_url": "https://www.crpd.org.mt/investigations/",
+          "reader_status": "reader_failed",
+          "reader_error": "URL https://www.crpd.org.mt/investigations/ is not accessible via this tool.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check unless accepted ASAE exception; preserve last-good facts.",
+          "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-malta-b645cc12aad0",
+          "country": "Malta",
+          "url": "https://legislation.mt/eli/sl/627.3/eng",
+          "final_url": "https://legislation.mt/eli/sl/627.3/eng/portalpdf",
+          "reader_status": "reader_failed",
+          "reader_error": "Portal returned title/metadata and a PDF iframe link, not the regulation text for comparing amendments.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check unless accepted ASAE exception; preserve last-good facts.",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-a7b5f5a2d42c",
+          "country": "Netherlands",
+          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn",
+          "final_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/toegankelijkheid-producten-en-diensten-voor-mensen-met-een-beperking-flink-verbeterd-door-eu-toegankelijkheidsrichtlijn",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-b39f4985b2c0",
+          "country": "Netherlands",
+          "url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten",
+          "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-b79d29227b92",
+          "country": "Netherlands",
+          "url": "https://www.afm.nl/nl-nl/sector/themas/dienstverlening-aan-consumenten/toegankelijkheid",
+          "final_url": "https://www.afm.nl/nl-nl/sector/themas/dienstverlening-aan-consumenten/toegankelijkheid",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-0c99b1e49361",
+          "country": "Netherlands",
+          "url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn",
+          "final_url": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/europese-toegankelijkheidsrichtlijn",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-0e79ebaa63f4",
+          "country": "Netherlands",
+          "url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
+          "final_url": "https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-07ac752c4f1b",
+          "country": "Netherlands",
+          "url": "https://www.cvdm.nl/",
+          "final_url": "https://www.cvdm.nl/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-ba3645deeeaa",
+          "country": "Netherlands",
+          "url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer",
+          "final_url": "https://consument.acm.nl/doe-uw-melding-bij-acm-consuwijzer",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-b5a9e853852b",
+          "country": "Netherlands",
+          "url": "https://toegankelijkheid.cvdm.nl/",
+          "final_url": "https://toegankelijkheid.cvdm.nl/",
+          "reader_status": "reader_failed",
+          "reader_error": "URL https://toegankelijkheid.cvdm.nl/ is not accessible via this tool.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check unless accepted ASAE exception; preserve last-good facts.",
+          "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-0163a4f2f2ca",
+          "country": "Netherlands",
+          "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/alarmnummer-112/waar-kan-ik-terecht-met-een-klacht-over-alarmnummer-112",
+          "final_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/alarmnummer-112/waar-kan-ik-terecht-met-een-klacht-over-alarmnummer-112",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "last month; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-netherlands-010fadc1cc1a",
+          "country": "Netherlands",
+          "url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten/meldplicht-bij-niet-voldoen-aan-toegankelijkheid",
+          "final_url": "https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten/meldplicht-bij-niet-voldoen-aan-toegankelijkheid",
           "reader_status": "text_returned",
           "claim_comparison": "bounded_facts_compared",
           "origin_freshness": "today; reader cache, no origin freshness guarantee."
