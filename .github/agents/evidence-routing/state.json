@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "run_id": "evidence-routing-pr124-ready-666f47c6-20261209081456399",
+    "owner": "codex-evidence-routing",
+    "acquired_at": "2026-12-09T08:14:56.399Z",
+    "expires_at": "2026-12-09T08:44:56.399Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -9243,5 +9248,5 @@
       "note": "The synchronized head adds pr:124 references to all new per-page dispositions and preserves every current-main routing event. It does not change public Markdown or resolve the previously recorded Austria, Denmark and Finland enforcement corrections. Open PR123 remains infrastructure-only. No new suggestion or blocker; no repository content, PR, comment or message changed by this safety pass."
     }
   ],
-  "updated_at": "2026-12-08T09:21:15.153Z"
+  "updated_at": "2026-12-09T08:14:56.399Z"
 }
