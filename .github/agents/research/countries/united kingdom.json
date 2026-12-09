@@ -598,7 +598,7 @@
       ],
       "last_monthly_review": null,
       "last_full_review": null,
-      "public_row_sha256": "855ddb528201547b9e81cb8603be3babca53bca95d21f4257288567aec441057",
+      "public_row_sha256": "1ec2e3dae2e05ca1ffe6277b798a4f9c08b9d1b8cd439afac5e8c39eb14ffb49",
       "public_claim_ids": [
         "adoption-united-kingdom-round2-cell-1",
         "adoption-united-kingdom-round2-cell-2",
@@ -825,7 +825,7 @@
           "disposition": "proposed",
           "reason": "Only direct EN 301 549 references and revision work proposed publicly; broader accessibility laws and standards retained in research only following user scope correction.",
           "next_action": "Maintainer review; resolve national V4.1.1 questions when primary announcements appear.",
-          "pr": 82
+          "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/82"
         },
         {
           "page": "EAA authorities and reporting by country.md",
