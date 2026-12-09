@@ -12,9 +12,22 @@
     "Sites using accessibility overlays.md",
     "Understanding EN 301 549/5.2 Activation of Accessibility Features.md",
     "Understanding EN 301 549/5.3 Biometrics.md",
-    "Understanding EN 301 549/Outline for new documents.md"
+    "Understanding EN 301 549/Outline for new documents.md",
+    "monitoring-agencies-information.md"
   ],
   "resources": [
+    {
+      "url": "https://segnalazioni.agid.gov.it/auth/login",
+      "language": "it",
+      "reason": "Official Italian notice or public reporting login inspected in ordinary browser. No authenticated submission.",
+      "checked_on": "2026-10-08"
+    },
+    {
+      "url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
+      "language": "it",
+      "reason": "Official Italian notice or public reporting login inspected in ordinary browser. No authenticated submission.",
+      "checked_on": "2026-10-08"
+    },
     {
       "url": "#fixes",
       "language": "en",
@@ -6269,6 +6282,12 @@
       "title": "Wallmans Stockholm - Dinnershow & Fest"
     },
     {
+      "url": "EAA%20and%20WAD%20standards.md",
+      "language": "en",
+      "reason": "Local standards page inspected; prose and table are English. Transfer of merged testing page.",
+      "checked_on": "2026-10-08"
+    },
+    {
       "url": "https://www.iso.org/standard/86525.html",
       "language": "en",
       "reason": "Official English ISO catalogue and lifecycle read on 2026-10-16.",
@@ -6321,6 +6340,12 @@
       "language": "en",
       "checked_on": "2026-10-16",
       "reason": "BSI English catalogue scope and current publication status retrieved and read."
+    },
+    {
+      "url": "https://www.pts.se/contentassets/1537cfeb7c0940b2aebe438ef16f81b7/ptsfs-2026-6.pdf",
+      "language": "sv",
+      "reason": "Swedish PTS regulation; source language retained from the merged Sweden research record.",
+      "checked_on": "2026-10-16"
     },
     {
       "url": "EAA%20authorities%20and%20reporting%20by%20country.md",
@@ -6395,6 +6420,60 @@
       "reason": "English resource content inspected during the e-book research round; language verification only. See .github/agents/research/intakes/ebook-metadata-2026-10-20.json for content scope and access limits."
     },
     {
+      "url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd",
+      "language": "sv",
+      "checked_on": "2026-11-02",
+      "reason": "Swedish page content observed during live transfer: MTM in ordinary browser, Mediemyndigheten company introduction in web reader. No submission or accepted-language claim. Rechecked in testing PR #95 on 2026-11-02: Company introduction and first reporting step observed in Swedish in an ordinary browser; this records interface language only, not accepted submission languages."
+    },
+    {
+      "url": "https://mtmportal.ondemand.formpipe.com/anmalan-av-klagomal",
+      "language": "sv",
+      "checked_on": "2026-10-30",
+      "reason": "Swedish page content observed during live transfer: MTM in ordinary browser, Mediemyndigheten company introduction in web reader. No submission or accepted-language claim."
+    },
+    {
+      "url": "https://mtmportal.ondemand.formpipe.com/rapportering-av-brister",
+      "language": "sv",
+      "checked_on": "2026-10-30",
+      "reason": "Swedish page content observed during live transfer: MTM in ordinary browser, Mediemyndigheten company introduction in web reader. No submission or accepted-language claim."
+    },
+    {
+      "url": "https://mtmportal.ondemand.formpipe.com/aberopande-av-undantag",
+      "language": "sv",
+      "checked_on": "2026-10-30",
+      "reason": "Swedish page content observed during live transfer: MTM in ordinary browser, Mediemyndigheten company introduction in web reader. No submission or accepted-language claim."
+    },
+    {
+      "url": "https://mediemyndigheten.se/digital-inkludering---tillganglighet/Har-anmaler-du-brister-i-tillganglighet-for-audiovisuella-medietjanster/",
+      "language": "sv",
+      "checked_on": "2026-11-02",
+      "reason": "Current directory and replacement consumer form inspected in ordinary browser. Swedish introduction and fields visible; no submission. Rechecked in testing PR #95 on 2026-11-02: Official public form observed in Swedish in reader and ordinary browser; this records interface language only."
+    },
+    {
+      "url": "https://www.w3.org/community/reports/publishingcg/CG-FINAL-epub-techniques-20251222/",
+      "language": "en",
+      "reason": "English final Community Group report retrieved 30 October 2026; abstract and display-processing scope inspected.",
+      "checked_on": "2026-10-30"
+    },
+    {
+      "url": "https://www.editeur.org/files/ONIX%203/APPNOTE%20Accessibility%20metadata%20in%20ONIX.pdf",
+      "language": null,
+      "reason": "EDItEUR application note linked by W3C Display Guide section 1.2 and contributor. Web reader returned no readable text; browser PDF surface blank. Destination language not independently verified.",
+      "checked_on": "2026-10-30"
+    },
+    {
+      "url": "https://kansallisarkisto.fi/en/accessibility-library-celia/books-and-collections",
+      "language": null,
+      "reason": "Replacement supplied by MiiaKirsi. Web reader HTTP 403 and ordinary browser automated security check prevented reading; destination language remains unverified.",
+      "checked_on": "2026-10-30"
+    },
+    {
+      "url": "https://store.ellibs.com/",
+      "language": "en",
+      "reason": "English storefront retrieved; added as service example only, not an accessibility assessment.",
+      "checked_on": "2026-10-30"
+    },
+    {
       "url": ".github/agents/research/countries/belgium.json",
       "language": "en",
       "reason": "Local English research record inspected; no raw private correspondence published.",
@@ -6413,16 +6492,10 @@
       "checked_on": "2026-10-30"
     },
     {
-      "url": "https://mediemyndigheten.se/digital-inkludering---tillganglighet/Har-anmaler-du-brister-i-tillganglighet-for-audiovisuella-medietjanster/",
-      "language": "sv",
-      "reason": "Official public form observed in Swedish in reader and ordinary browser; this records interface language only.",
-      "checked_on": "2026-11-02"
-    },
-    {
-      "url": "https://e-tjanst.mediemyndigheten.se/EServiceStart.aspx?id=c50a92c8-eb64-4c43-9d84-6a843282dbbd",
-      "language": "sv",
-      "reason": "Company introduction and first reporting step observed in Swedish in an ordinary browser; this records interface language only, not accepted submission languages.",
-      "checked_on": "2026-11-02"
+      "url": "https://www.lirumlarumleg.dk/pages/webtilgaengelighed",
+      "language": "da",
+      "reason": "The linked accessibility statement is in Danish and declares html lang=\"da\".",
+      "checked_on": "2026-11-05"
     },
     {
       "url": "https://www.lsb-bremen.de/information-zu-einem-sicherheitsvorfall-im-eye-able-dashboard/",
@@ -6467,38 +6540,10 @@
       "title": "Snart blir vi Digitaliseringsmyndigheten – så kontaktar du oss efter årsskiftet"
     },
     {
-      "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
-      "language": "nl",
-      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
-      "checked_on": "2026-12-06"
-    },
-    {
-      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24",
-      "language": "lv",
-      "checked_on": "2026-12-06",
-      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
-      "outcome": "content_retrieved",
-      "final_url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24"
-    },
-    {
-      "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
-      "language": "lv",
-      "checked_on": "2026-12-06",
-      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
-      "outcome": "content_retrieved",
-      "final_url": "https://www.neplp.lv/lv/ka-zinot-neplp"
-    },
-    {
-      "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones",
-      "language": "es",
-      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
-      "checked_on": "2026-12-06"
-    },
-    {
-      "url": "https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf",
-      "language": "es",
-      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
-      "checked_on": "2026-12-06"
+      "url": "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester",
+      "language": "da",
+      "reason": "Danish official guidance; language supported by the isolated Danish-to-English review recorded in Denmark’s monitoring claim in testing PR #105. Carried over without a new access check.",
+      "checked_on": "2026-12-04"
     },
     {
       "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
@@ -6539,6 +6584,40 @@
     {
       "url": "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2023-206846995",
       "language": "pt",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24",
+      "language": "lv",
+      "checked_on": "2026-12-06",
+      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
+      "outcome": "content_retrieved",
+      "final_url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24"
+    },
+    {
+      "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+      "language": "lv",
+      "checked_on": "2026-12-06",
+      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
+      "outcome": "content_retrieved",
+      "final_url": "https://www.neplp.lv/lv/ka-zinot-neplp"
+    },
+    {
+      "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones",
+      "language": "es",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf",
+      "language": "es",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
+      "language": "nl",
       "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
       "checked_on": "2026-12-06"
     }

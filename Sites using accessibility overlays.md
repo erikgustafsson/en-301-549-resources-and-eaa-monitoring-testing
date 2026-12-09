@@ -85,6 +85,7 @@ For white-label versions of known plugins, the underlying plugin is noted in par
 | <a href="http://hia.dk/" hreflang="en-US">hia.dk</a> | UserWay | 2026-10-07 |
 | <a href="https://hydroscand.dk/" hreflang="da">hydroscand.dk</a> | Selma (accessiBe) | 2026-10-07 |
 | <a href="https://www.kinnarps.dk/" hreflang="da">kinnarps.dk</a> | Selma (accessiBe) | 2026-10-07 |
+| <a href="https://www.lirumlarumleg.dk/pages/webtilgaengelighed" hreflang="da">Lirum Larum Leg</a> | Accessibly | 2026-11-05 |
 | <a href="https://www.mazda.dk/" hreflang="da-DK">mazda.dk</a> | accessiBe | 2026-10-07 |
 | <a href="https://www.vfo.dk/" hreflang="da">vfo.dk</a> | Selma (accessiBe) | 2026-10-07 |
 
@@ -102,7 +103,11 @@ For white-label versions of known plugins, the underlying plugin is noted in par
 
 | Sitename / company name | Reported overlay | Date added |
 | --- | --- | --- |
+| <a href="https://www.hamburg.de/" hreflang="de">hamburg.de</a> | Eye-Able | 2026-11-13 |
 | <a href="https://www.lsb-bremen.de/information-zu-einem-sicherheitsvorfall-im-eye-able-dashboard/" hreflang="de">Landessportbund Bremen</a> | Eye-Able | 2026-11-18 |
+| <a href="https://www.lenovo.com/de/" hreflang="de">lenovo.com/de/</a> | Equalweb | 2026-11-13 |
+| <a href="https://www.lotto-bayern.de" hreflang="de">lotto-bayern.de</a> | Eye-Able | 2026-11-13 |
+| <a href="https://www.motorola.com/de/" hreflang="de">motorola.com/de/</a> | Equalweb | 2026-11-13 |
 | <a href="https://www.wuerzburg.de" hreflang="de">wuerzburg.de</a> | Regiogate (Eye-able) | 2026-05-08 |
 | <a href="https://www.wvv.de" hreflang="de">wvv.de</a> | Eye-Able | 2026-05-09 |
 

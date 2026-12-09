@@ -568,7 +568,7 @@
       ],
       "last_monthly_review": null,
       "last_full_review": null,
-      "public_row_sha256": "fe33703a2fa30e970a774e61a6c21b634102502496fbf1efb2835a676f6444e7",
+      "public_row_sha256": "4c3f5e95dc017d5bff20a27f228c81264e7181d1fa74b4f5ea4c3df187c184d8",
       "public_claim_ids": [
         "adoption-canada-canada-adoption",
         "adoption-canada-inherited-3",
@@ -764,7 +764,7 @@
           "disposition": "proposed",
           "reason": "Only direct EN 301 549 references and revision work proposed publicly; broader accessibility laws and standards retained in research only following user scope correction.",
           "next_action": "Maintainer review; resolve national V4.1.1 questions when primary announcements appear.",
-          "pr": 82
+          "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/82"
         },
         {
           "page": "EAA authorities and reporting by country.md",
