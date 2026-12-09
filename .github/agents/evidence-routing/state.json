@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lease": {
-    "run_id": "evidence-routing-pr125-opened-6ea22686-20261209124631586",
+    "run_id": "evidence-routing-pr125-merged-e3dd2d1c-20261209134740014",
     "owner": "codex-evidence-routing",
-    "acquired_at": "2026-12-09T12:46:31.586Z",
-    "expires_at": "2026-12-09T13:16:31.586Z"
+    "acquired_at": "2026-12-09T13:47:40.014Z",
+    "expires_at": "2026-12-09T14:17:40.014Z"
   },
   "processed_events": [
     {
@@ -9374,5 +9374,5 @@
       "checked_on": "2026-12-09T08:17:26.547Z"
     }
   ],
-  "updated_at": "2026-12-09T12:46:31.586Z"
+  "updated_at": "2026-12-09T13:47:40.014Z"
 }
