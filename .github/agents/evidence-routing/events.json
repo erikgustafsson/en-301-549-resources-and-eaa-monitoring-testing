@@ -222,7 +222,7 @@
           "disposition": "proposed",
           "reason": "Only direct EN 301 549 references and revision work proposed publicly; broader accessibility laws and standards retained in research only following user scope correction.",
           "next_action": "Maintainer review; resolve national V4.1.1 questions when primary announcements appear.",
-          "pr": 82
+          "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/82"
         },
         {
           "page": "EAA authorities and reporting by country.md",
@@ -1328,7 +1328,7 @@
           "disposition": "proposed",
           "reason": "Only direct EN 301 549 references and revision work proposed publicly; broader accessibility laws and standards retained in research only following user scope correction.",
           "next_action": "Maintainer review; resolve national V4.1.1 questions when primary announcements appear.",
-          "pr": 82
+          "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/82"
         },
         {
           "page": "EAA authorities and reporting by country.md",
@@ -2039,10 +2039,9 @@
           "page": "EAA authorities and reporting by country.md",
           "domain": "monitoring",
           "record": ".github/agents/research/countries/denmark.json",
-          "disposition": "already_present",
+          "disposition": "proposed",
           "reason": "Add optional bulk exemption route for more than 20 products or services.",
-          "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review.",
-          "pr": 105
+          "next_action": "Review narrow reporting-cell addition."
         },
         {
           "page": "EAA enforcement tracking.md",
@@ -2067,6 +2066,15 @@
           "disposition": "research_only",
           "reason": "Section 2.3 names V4.1.1; no current EAA OJ or national adoption finding.",
           "next_action": "Retain dated guidance context; independently check primary citation before public use."
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "already_present",
+          "reason": "Add optional bulk exemption route for more than 20 products or services.",
+          "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review.",
+          "pr": 105
         }
       ],
       "status": "already_present",
@@ -4313,6 +4321,54 @@
       ]
     },
     {
+      "id": "ccpc-accessibility-enquiry-contact-20261118",
+      "country": "Ireland",
+      "recorded_on": "2026-11-18",
+      "status": "proposed",
+      "source_refs": [
+        "source-e292b8f2b7baa874337b795b",
+        "source-aac490b70e8c625845c47c0b",
+        "source-6de8cbc8b0a79af83407247e"
+      ],
+      "reason": "User requested restoration of the CCPC email entry with accessibility@ccpc.ie and no public condition text; original correspondence supports an enquiry contact.",
+      "next_action": "Review the combined live-transfer PR, preserving inactive-mailbox history and existing forms.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/ireland.json",
+          "domain": "monitoring",
+          "disposition": "proposed",
+          "reason": "Restore the requested accessibility@ccpc.ie contact with the supported Company enquiries label; retain both forms.",
+          "next_action": "Review the combined live-transfer PR.",
+          "pr": 91
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/ireland.json",
+          "domain": "enforcement",
+          "disposition": "not_applicable",
+          "reason": "Contact correspondence establishes no new enforcement action, sanction or standards-adoption change.",
+          "next_action": "No public edit required."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/ireland.json",
+          "domain": "sanctions",
+          "disposition": "not_applicable",
+          "reason": "Contact correspondence establishes no new enforcement action, sanction or standards-adoption change.",
+          "next_action": "No public edit required."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/ireland.json",
+          "domain": "adoption",
+          "disposition": "not_applicable",
+          "reason": "Contact correspondence establishes no new enforcement action, sanction or standards-adoption change.",
+          "next_action": "No public edit required."
+        }
+      ]
+    },
+    {
       "id": "ireland-si636-2023-official-readable-pdf",
       "country": "Ireland",
       "recorded_on": "2026-12-06",
@@ -4497,15 +4553,15 @@
       "recorded_on": "2026-09-25",
       "status": "proposed",
       "reason": "AgID's live EAA publication and reporting login now verify a public route for AgID-supervised private digital services; company intake remains future/planned.",
-      "next_action": "Maintainer review of the focused Italy draft; independently confirm the Italian-to-English scope wording before merge.",
+      "next_action": "Maintainer review of live PR81; independent source-fidelity review completed 2026-10-08, with historical authentication wording explicitly superseded.",
       "destinations": [
         {
           "page": "EAA authorities and reporting by country.md",
           "record": ".github/agents/research/countries/italy.json",
           "disposition": "proposed",
           "reason": "The current page still labels all Italy EAA public-reporting routes Unknown and points to a legacy portal.",
-          "next_action": "Review the focused draft adding the verified AgID public route while preserving product, terminal, company and 112 unknowns.",
-          "pr": 81,
+          "next_action": "Review live PR81, transferred from testing PR81, while preserving product, terminal, company and 112 unknowns.",
+          "pr": "https://github.com/Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring/pull/81",
           "domain": "monitoring"
         },
         {
@@ -4534,6 +4590,15 @@
           "next_action": "None for this evidence.",
           "pr": null,
           "domain": "adoption"
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "proposed",
+          "reason": "The current page still labels all Italy EAA public-reporting routes Unknown and points to a legacy portal.",
+          "next_action": "Review the focused draft adding the verified AgID public route while preserving product, terminal, company and 112 unknowns.",
+          "pr": 81,
+          "domain": "monitoring"
         }
       ]
     },
@@ -8470,16 +8535,16 @@
       "country": "Sweden",
       "recorded_on": "2026-10-30",
       "status": "already_present",
-      "reason": "The previously proposed consumer/company introductions reached main in PR #91. A later consumer availability conflict is tracked separately; merge does not resolve it.",
-      "next_action": "No duplicate of PR #91. Preserve the company route; follow the separate consumer-unavailability delivery.",
+      "reason": "Testing PR #91 and live PR #86 merged the reporting routes, including the replacement public URL on live. Testing PR #95 supplies a more precise Public reports label and later observations; earlier source and transfer history is retained.",
+      "next_action": "Preserve existing company/MTM routes and review the separate public-label update from testing PR #95.",
       "destinations": [
         {
           "page": "EAA authorities and reporting by country.md",
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "already_present",
-          "reason": "The earlier route text was merged in PR #91; later consumer unavailability is a separate follow-up.",
-          "next_action": "No duplicate of PR #91. Preserve the company route; follow the separate consumer-unavailability delivery.",
-          "pr": 91,
+          "reason": "Testing PR #91 and live PR #86 merged the reporting routes, including the replacement public URL on live. Testing PR #95 supplies a more precise Public reports label and later observations; earlier source and transfer history is retained.",
+          "next_action": "Preserve existing company/MTM routes and review the separate public-label update from testing PR #95.",
+          "pr": 86,
           "domain": "monitoring"
         },
         {
@@ -8508,6 +8573,15 @@
           "next_action": "No public adoption change.",
           "pr": null,
           "domain": "adoption"
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "already_present",
+          "reason": "The earlier route text was merged in PR #91; later consumer unavailability is a separate follow-up.",
+          "next_action": "No duplicate of PR #91. Preserve the company route; follow the separate consumer-unavailability delivery.",
+          "pr": 91,
+          "domain": "monitoring"
         }
       ]
     },
@@ -8521,7 +8595,7 @@
         "source-04a04ada14f7ce711ef53334"
       ],
       "reason": "Historical old-URL unavailability observations preserved. Later on 2026-11-02 the user supplied a verified different public reporting form; it supersedes the proposed unavailable public wording without disproving the earlier observations.",
-      "next_action": "Retain historical evidence; review replacement delivery sweden-mediemyndigheten-new-public-form-20261102 in PR #95.",
+      "next_action": "Retain historical old-URL observations from testing PR #95; replacement public form is already on live and its label update is tracked separately.",
       "destinations": [
         {
           "page": "EAA authorities and reporting by country.md",
@@ -8529,8 +8603,8 @@
           "domain": "monitoring",
           "disposition": "research_only",
           "reason": "Historical old-URL unavailability observations preserved. Later on 2026-11-02 the user supplied a verified different public reporting form; it supersedes the proposed unavailable public wording without disproving the earlier observations.",
-          "next_action": "Retain historical evidence; review replacement delivery sweden-mediemyndigheten-new-public-form-20261102 in PR #95.",
-          "pr": 95
+          "next_action": "Retain historical old-URL observations from testing PR #95; replacement public form is already on live and its label update is tracked separately.",
+          "pr": null
         },
         {
           "page": "EAA enforcement tracking.md",
@@ -8558,6 +8632,15 @@
           "reason": "No standards adoption change.",
           "next_action": "No public adoption edit.",
           "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "monitoring",
+          "disposition": "research_only",
+          "reason": "Historical old-URL unavailability observations preserved. Later on 2026-11-02 the user supplied a verified different public reporting form; it supersedes the proposed unavailable public wording without disproving the earlier observations.",
+          "next_action": "Retain historical evidence; review replacement delivery sweden-mediemyndigheten-new-public-form-20261102 in PR #95.",
+          "pr": 95
         }
       ]
     },
@@ -8570,17 +8653,17 @@
         "source-98124269cb7277bfce98d1f5",
         "source-8ecd6d13688288c079e80101"
       ],
-      "reason": "User supplied a current public reporting destination and the already-present company route. Both checked on 2 November 2026; old public unavailability wording is superseded.",
-      "next_action": "Review the replacement public link in PR #95. Company link already present; no duplicate.",
+      "reason": "Merged testing PR #95 verifies the current public form and rechecks the separate company route. Live already has both URLs; transfer only the reviewed Public reports label and supporting research.",
+      "next_action": "Review live promotion of testing PR #95; preserve the company item and audiovisual-access scope.",
       "destinations": [
         {
           "page": "EAA authorities and reporting by country.md",
           "record": ".github/agents/research/countries/sweden.json",
           "domain": "monitoring",
           "disposition": "proposed",
-          "reason": "Replace the old unavailable public URL with the verified public reporting form; the existing company route is already present and rechecked.",
-          "next_action": "Review the new Public reports link in existing PR #95; preserve company link and scope.",
-          "pr": 95
+          "reason": "Merged testing PR #95 verifies the current public form and rechecks the separate company route. Live already has both URLs; transfer only the reviewed Public reports label and supporting research.",
+          "next_action": "Review live promotion of testing PR #95; preserve the company item and audiovisual-access scope.",
+          "pr": null
         },
         {
           "page": "EAA enforcement tracking.md",
@@ -8608,6 +8691,15 @@
           "reason": "Reporting-route evidence does not establish an enforcement action, penalty or standards-adoption change.",
           "next_action": "No public change for this destination.",
           "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "monitoring",
+          "disposition": "proposed",
+          "reason": "Replace the old unavailable public URL with the verified public reporting form; the existing company route is already present and rechecked.",
+          "next_action": "Review the new Public reports link in existing PR #95; preserve company link and scope.",
+          "pr": 95
         }
       ]
     },
@@ -8706,7 +8798,7 @@
         "source-e4209eb88650f887cc08d003"
       ],
       "reason": "Maintainer sample review requests future general website/email, with January 2027 lead-in.",
-      "next_action": "Testing PR #106 verified merged on 6 December 2026; live PR remains subject to second review.",
+      "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
       "destinations": [
         {
           "page": "EAA authorities and reporting by country.md",
@@ -8714,7 +8806,7 @@
           "domain": "monitoring",
           "disposition": "already_present",
           "reason": "Future general contact note; current EAA channels preserved.",
-          "next_action": "Testing PR #106 verified merged on 6 December 2026; live PR remains subject to second review.",
+          "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
           "pr": 106
         },
         {
@@ -8743,6 +8835,15 @@
           "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
           "next_action": "No public change.",
           "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "monitoring",
+          "disposition": "already_present",
+          "reason": "Future general contact note; current EAA channels preserved.",
+          "next_action": "Testing PR #106 verified merged on 6 December 2026; live PR remains subject to second review.",
+          "pr": 106
         }
       ]
     },
@@ -9475,7 +9576,7 @@
           "disposition": "proposed",
           "reason": "Only direct EN 301 549 references and revision work proposed publicly; broader accessibility laws and standards retained in research only following user scope correction.",
           "next_action": "Maintainer review; resolve national V4.1.1 questions when primary announcements appear.",
-          "pr": 82
+          "pr": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/82"
         },
         {
           "page": "EAA authorities and reporting by country.md",

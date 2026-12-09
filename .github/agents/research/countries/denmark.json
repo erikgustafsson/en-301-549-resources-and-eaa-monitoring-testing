@@ -790,7 +790,6 @@
           "id": "monitoring-949bac3773546fc8fe1f7d8e"
         },
         {
-          "id": "monitoring-dk-erst-bulk-exemptions-20261204",
           "field": "company_reporting",
           "directive_context": "EAA",
           "assertion": "For exemptions reported to Erhvervsstyrelsen, businesses reporting more than 20 products or services may email the authority’s completed Excel sheet and supporting documentation to mo@erst.dk instead of filing individual Virk forms. Registration is not approval.",
@@ -805,7 +804,8 @@
             "channel": "email",
             "destination": "mo@erst.dk",
             "eaa_specific": true
-          }
+          },
+          "id": "monitoring-0a2ea47da8f84fc990c50200"
         },
         {
           "id": "monitoring-ac34df34437ba20dc6d5809c",
@@ -1260,10 +1260,9 @@
           "page": "EAA authorities and reporting by country.md",
           "domain": "monitoring",
           "record": ".github/agents/research/countries/denmark.json",
-          "disposition": "already_present",
+          "disposition": "proposed",
           "reason": "Add optional bulk exemption route for more than 20 products or services.",
-          "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review.",
-          "pr": 105
+          "next_action": "Review narrow reporting-cell addition."
         },
         {
           "page": "EAA enforcement tracking.md",
@@ -1288,6 +1287,15 @@
           "disposition": "research_only",
           "reason": "Section 2.3 names V4.1.1; no current EAA OJ or national adoption finding.",
           "next_action": "Retain dated guidance context; independently check primary citation before public use."
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "already_present",
+          "reason": "Add optional bulk exemption route for more than 20 products or services.",
+          "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review.",
+          "pr": 105
         }
       ],
       "status": "already_present",
