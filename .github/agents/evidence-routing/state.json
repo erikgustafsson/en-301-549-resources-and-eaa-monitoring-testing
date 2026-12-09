@@ -1,11 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "evidence-routing-pr125-merged-e3dd2d1c-20261209134740014",
-    "owner": "codex-evidence-routing",
-    "acquired_at": "2026-12-09T13:47:40.014Z",
-    "expires_at": "2026-12-09T14:17:40.014Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4173,6 +4168,56 @@
       "evidence_fingerprints": [],
       "note": "PR123 had already merged when this ready-for-review delivery was assessed. Its only changed files were .github/agents/watcher/README.md and schedule.json; it added no country evidence, correspondence, public claim or routing event. The merged outcome is already recorded under delivery 95fbc3ac-f3a8-11f1-889e-7a61e6bb9e45. No open PR covers or requires an evidence handoff.",
       "checked_on": "2026-12-09T08:17:26.547Z"
+    },
+    {
+      "delivery_id": "6ea22686-f3ce-11f1-8b02-204dea936d17",
+      "event": "pull_request.opened",
+      "pull_request": 125,
+      "head_sha": "e23ccbf0a641252294fee48435b3993f65fa72df",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_research_and_public_handoffs_present_routing_dispositions_need_reconciliation",
+      "suggestion_ids": [
+        "live-sync-pr125|Denmark|.github/agents/research/countries/denmark.json|consolidate-duplicate-monitoring-disposition",
+        "live-sync-pr125|Ireland|.github/agents/research/countries/ireland.json|mark-ccpc-enquiry-handoff-already-present",
+        "live-sync-pr125|Italy|.github/agents/research/countries/italy.json|consolidate-agid-monitoring-disposition",
+        "live-sync-pr125|Sweden|.github/agents/research/countries/sweden.json|consolidate-duplicate-monitoring-dispositions"
+      ],
+      "evidence_fingerprints": [
+        "dk-erst-bulk-exemptions-20261123|Denmark|EAA authorities and reporting by country.md|duplicate-proposed-already-present",
+        "ccpc-accessibility-enquiry-contact-20261118|Ireland|EAA authorities and reporting by country.md|merged-company-enquiries-only",
+        "seed-discovery-3-2026-09-25|Italy|EAA authorities and reporting by country.md|duplicate-proposed-now-present",
+        "sweden-mediemyndigheten-reporting-routes-2026-10-30|Sweden|monitoring|duplicate-already-present",
+        "sweden-mediemyndigheten-consumer-unavailable-2026-10-30|Sweden|monitoring|duplicate-research-only-history",
+        "sweden-mediemyndigheten-new-public-form-20261102|Sweden|monitoring|duplicate-proposed-now-present",
+        "sweden-pts-dmy-contacts-20261202|Sweden|monitoring|duplicate-already-present"
+      ],
+      "note": "PR125 merged while the opened-event review was in progress. Its final tree preserved all 227 prior routing events and added the Ireland CCPC enquiry event, but canonical deliveries now expose six duplicate monitoring destinations and the newly merged Ireland contact remains marked proposed. No public claim is missing; the actionable follow-up is limited to canonical disposition reconciliation and regeneration.",
+      "checked_on": "2026-12-09T13:48:38.299Z"
+    },
+    {
+      "delivery_id": "e3dd2d1c-f3d6-11f1-9fd4-beef32d076e5",
+      "event": "pull_request.merged",
+      "pull_request": 125,
+      "head_sha": "e23ccbf0a641252294fee48435b3993f65fa72df",
+      "actual_state": "merged",
+      "outcome": "merged_public_and_research_handoffs_present_new_routing_disposition_cleanup_needed",
+      "suggestion_ids": [
+        "live-sync-pr125|Denmark|.github/agents/research/countries/denmark.json|consolidate-duplicate-monitoring-disposition",
+        "live-sync-pr125|Ireland|.github/agents/research/countries/ireland.json|mark-ccpc-enquiry-handoff-already-present",
+        "live-sync-pr125|Italy|.github/agents/research/countries/italy.json|consolidate-agid-monitoring-disposition",
+        "live-sync-pr125|Sweden|.github/agents/research/countries/sweden.json|consolidate-duplicate-monitoring-dispositions"
+      ],
+      "evidence_fingerprints": [
+        "dk-erst-bulk-exemptions-20261123|Denmark|EAA authorities and reporting by country.md|duplicate-proposed-already-present",
+        "ccpc-accessibility-enquiry-contact-20261118|Ireland|EAA authorities and reporting by country.md|merged-company-enquiries-only",
+        "seed-discovery-3-2026-09-25|Italy|EAA authorities and reporting by country.md|duplicate-proposed-now-present",
+        "sweden-mediemyndigheten-reporting-routes-2026-10-30|Sweden|monitoring|duplicate-already-present",
+        "sweden-mediemyndigheten-consumer-unavailable-2026-10-30|Sweden|monitoring|duplicate-research-only-history",
+        "sweden-mediemyndigheten-new-public-form-20261102|Sweden|monitoring|duplicate-proposed-now-present",
+        "sweden-pts-dmy-contacts-20261202|Sweden|monitoring|duplicate-already-present"
+      ],
+      "note": "Confirmed main contains PR125's public Ireland enquiry label, Italy sign-in wording, country evidence and 228-event generated ledger. Enforcement and sanctions pages were unchanged and the Ireland event explicitly routes those domains as not applicable. A focused no-research follow-up is needed to consolidate duplicate monitoring destinations for Denmark, Italy and four Sweden events and to mark Ireland's merged contact already_present. No open PR covers this cleanup.",
+      "checked_on": "2026-12-09T13:48:38.299Z"
     }
   ],
   "suggestions": [
@@ -5815,6 +5860,73 @@
       "limitations": "The reply date is verified; no distinct statistics cutoff is established. Counts are not infringements, fines, unique companies or national totals and must not be combined with the separate over-200 deficiency/24 exemption notifications.",
       "updated_on": "2026-12-09T08:16:36.328Z",
       "progress": "PR124 merged as ebb645338bfbb9cf9c042b14145a683584afe7fa. Main now contains the canonical correspondence and research-only routing entries, but public enforcement wording and inherited structured claims remain unchanged. No open PR covers this existing follow-up."
+    },
+    {
+      "id": "live-sync-pr125|Denmark|.github/agents/research/countries/denmark.json|consolidate-duplicate-monitoring-disposition",
+      "country": "Denmark",
+      "target": ".github/agents/research/countries/denmark.json delivery dk-erst-bulk-exemptions-20261123; generated .github/agents/evidence-routing/events.json",
+      "status": "actionable_on_main_after_pr125_merge",
+      "source_pr": 125,
+      "covering_pr": null,
+      "created_on": "2026-12-09T13:48:38.299Z",
+      "updated_on": "2026-12-09T13:48:38.299Z",
+      "evidence_fingerprints": [
+        "dk-erst-bulk-exemptions-20261123|Denmark|EAA authorities and reporting by country.md|duplicate-proposed-already-present"
+      ],
+      "proposed_change": "Prepare a focused routing-record cleanup: consolidate the two monitoring destinations for dk-erst-bulk-exemptions-20261123 into one already_present disposition, retaining the merged testing/live provenance and the public row's narrow optional bulk-exemption wording. Regenerate events.json from the country record.",
+      "missing_record_handoff": "After PR125, the canonical delivery and generated event contain both proposed and already_present entries for the same monitoring page, leaving two current dispositions for one evidence fingerprint/country/target.",
+      "limitations": "No public-page edit or fresh route verification is needed. Do not infer approval, accepted delivery, or broader reporting scope from the optional bulk route."
+    },
+    {
+      "id": "live-sync-pr125|Ireland|.github/agents/research/countries/ireland.json|mark-ccpc-enquiry-handoff-already-present",
+      "country": "Ireland",
+      "target": ".github/agents/research/countries/ireland.json delivery ccpc-accessibility-enquiry-contact-20261118; generated .github/agents/evidence-routing/events.json",
+      "status": "actionable_on_main_after_pr125_merge",
+      "source_pr": 125,
+      "covering_pr": null,
+      "created_on": "2026-12-09T13:48:38.299Z",
+      "updated_on": "2026-12-09T13:48:38.299Z",
+      "evidence_fingerprints": [
+        "ccpc-accessibility-enquiry-contact-20261118|Ireland|EAA authorities and reporting by country.md|merged-company-enquiries-only"
+      ],
+      "proposed_change": "Update the delivery/event and monitoring destination from proposed to already_present now that main contains the CCPC 'Company enquiries' item for accessibility@ccpc.ie; set the next action to no further public edit and regenerate events.json.",
+      "missing_record_handoff": "PR125 merged the supported public enquiry label and its research evidence, but the canonical delivery and generated event still describe that same monitoring change as proposed.",
+      "limitations": "The mailbox is an enquiry contact only. The correspondence and public page do not establish an unconditional statutory filing channel, current delivery, accepted reporting languages, or successful submission. Preserve both CCPC forms and inactive-mailbox history."
+    },
+    {
+      "id": "live-sync-pr125|Italy|.github/agents/research/countries/italy.json|consolidate-agid-monitoring-disposition",
+      "country": "Italy",
+      "target": ".github/agents/research/countries/italy.json delivery seed-discovery-3-2026-09-25; generated .github/agents/evidence-routing/events.json",
+      "status": "actionable_on_main_after_pr125_merge",
+      "source_pr": 125,
+      "covering_pr": null,
+      "created_on": "2026-12-09T13:48:38.299Z",
+      "updated_on": "2026-12-09T13:48:38.299Z",
+      "evidence_fingerprints": [
+        "seed-discovery-3-2026-09-25|Italy|EAA authorities and reporting by country.md|duplicate-proposed-now-present"
+      ],
+      "proposed_change": "Consolidate the two monitoring destinations for seed-discovery-3-2026-09-25 and mark the final disposition already_present because main now contains the reviewed AgID public-reporting platform wording. Preserve the live/testing PR provenance in one record and regenerate events.json.",
+      "missing_record_handoff": "The merged country delivery and generated event retain two proposed entries for the same monitoring page even though PR125 placed the reviewed wording on main.",
+      "limitations": "Keep the wording limited to observed public sign-in options. Do not claim authenticated intake usability, successful submission, a company notification route, accepted reporting languages, or an imposed sanction."
+    },
+    {
+      "id": "live-sync-pr125|Sweden|.github/agents/research/countries/sweden.json|consolidate-duplicate-monitoring-dispositions",
+      "country": "Sweden",
+      "target": ".github/agents/research/countries/sweden.json deliveries sweden-mediemyndigheten-reporting-routes-2026-10-30, sweden-mediemyndigheten-consumer-unavailable-2026-10-30, sweden-mediemyndigheten-new-public-form-20261102 and sweden-pts-dmy-contacts-20261202; generated .github/agents/evidence-routing/events.json",
+      "status": "actionable_on_main_after_pr125_merge",
+      "source_pr": 125,
+      "covering_pr": null,
+      "created_on": "2026-12-09T13:48:38.299Z",
+      "updated_on": "2026-12-09T13:48:38.299Z",
+      "evidence_fingerprints": [
+        "sweden-mediemyndigheten-reporting-routes-2026-10-30|Sweden|monitoring|duplicate-already-present",
+        "sweden-mediemyndigheten-consumer-unavailable-2026-10-30|Sweden|monitoring|duplicate-research-only-history",
+        "sweden-mediemyndigheten-new-public-form-20261102|Sweden|monitoring|duplicate-proposed-now-present",
+        "sweden-pts-dmy-contacts-20261202|Sweden|monitoring|duplicate-already-present"
+      ],
+      "proposed_change": "Consolidate each of the four duplicate monitoring destinations into one current disposition: already_present for the merged reporting routes, replacement public form and PTS contact note; research_only for the superseded old-URL availability history. Preserve prior PR provenance in notes, then regenerate events.json.",
+      "missing_record_handoff": "PR125 preserved both live and testing histories by appending a second monitoring destination to each delivery, so the canonical records and generated ledger now expose duplicate current dispositions for the same country/page/change.",
+      "limitations": "Do not erase historical access observations or imply end-to-end submission, accepted languages, a completed authority transition, enforcement action, sanction, or standards-adoption change."
     }
   ],
   "processed_deliveries": [
@@ -9372,7 +9484,57 @@
       "evidence_fingerprints": [],
       "note": "PR123 had already merged when this ready-for-review delivery was assessed. Its only changed files were .github/agents/watcher/README.md and schedule.json; it added no country evidence, correspondence, public claim or routing event. The merged outcome is already recorded under delivery 95fbc3ac-f3a8-11f1-889e-7a61e6bb9e45. No open PR covers or requires an evidence handoff.",
       "checked_on": "2026-12-09T08:17:26.547Z"
+    },
+    {
+      "delivery_id": "6ea22686-f3ce-11f1-8b02-204dea936d17",
+      "event": "pull_request.opened",
+      "pull_request": 125,
+      "head_sha": "e23ccbf0a641252294fee48435b3993f65fa72df",
+      "actual_state": "merged",
+      "outcome": "superseded_by_merge_research_and_public_handoffs_present_routing_dispositions_need_reconciliation",
+      "suggestion_ids": [
+        "live-sync-pr125|Denmark|.github/agents/research/countries/denmark.json|consolidate-duplicate-monitoring-disposition",
+        "live-sync-pr125|Ireland|.github/agents/research/countries/ireland.json|mark-ccpc-enquiry-handoff-already-present",
+        "live-sync-pr125|Italy|.github/agents/research/countries/italy.json|consolidate-agid-monitoring-disposition",
+        "live-sync-pr125|Sweden|.github/agents/research/countries/sweden.json|consolidate-duplicate-monitoring-dispositions"
+      ],
+      "evidence_fingerprints": [
+        "dk-erst-bulk-exemptions-20261123|Denmark|EAA authorities and reporting by country.md|duplicate-proposed-already-present",
+        "ccpc-accessibility-enquiry-contact-20261118|Ireland|EAA authorities and reporting by country.md|merged-company-enquiries-only",
+        "seed-discovery-3-2026-09-25|Italy|EAA authorities and reporting by country.md|duplicate-proposed-now-present",
+        "sweden-mediemyndigheten-reporting-routes-2026-10-30|Sweden|monitoring|duplicate-already-present",
+        "sweden-mediemyndigheten-consumer-unavailable-2026-10-30|Sweden|monitoring|duplicate-research-only-history",
+        "sweden-mediemyndigheten-new-public-form-20261102|Sweden|monitoring|duplicate-proposed-now-present",
+        "sweden-pts-dmy-contacts-20261202|Sweden|monitoring|duplicate-already-present"
+      ],
+      "note": "PR125 merged while the opened-event review was in progress. Its final tree preserved all 227 prior routing events and added the Ireland CCPC enquiry event, but canonical deliveries now expose six duplicate monitoring destinations and the newly merged Ireland contact remains marked proposed. No public claim is missing; the actionable follow-up is limited to canonical disposition reconciliation and regeneration.",
+      "checked_on": "2026-12-09T13:48:38.299Z"
+    },
+    {
+      "delivery_id": "e3dd2d1c-f3d6-11f1-9fd4-beef32d076e5",
+      "event": "pull_request.merged",
+      "pull_request": 125,
+      "head_sha": "e23ccbf0a641252294fee48435b3993f65fa72df",
+      "actual_state": "merged",
+      "outcome": "merged_public_and_research_handoffs_present_new_routing_disposition_cleanup_needed",
+      "suggestion_ids": [
+        "live-sync-pr125|Denmark|.github/agents/research/countries/denmark.json|consolidate-duplicate-monitoring-disposition",
+        "live-sync-pr125|Ireland|.github/agents/research/countries/ireland.json|mark-ccpc-enquiry-handoff-already-present",
+        "live-sync-pr125|Italy|.github/agents/research/countries/italy.json|consolidate-agid-monitoring-disposition",
+        "live-sync-pr125|Sweden|.github/agents/research/countries/sweden.json|consolidate-duplicate-monitoring-dispositions"
+      ],
+      "evidence_fingerprints": [
+        "dk-erst-bulk-exemptions-20261123|Denmark|EAA authorities and reporting by country.md|duplicate-proposed-already-present",
+        "ccpc-accessibility-enquiry-contact-20261118|Ireland|EAA authorities and reporting by country.md|merged-company-enquiries-only",
+        "seed-discovery-3-2026-09-25|Italy|EAA authorities and reporting by country.md|duplicate-proposed-now-present",
+        "sweden-mediemyndigheten-reporting-routes-2026-10-30|Sweden|monitoring|duplicate-already-present",
+        "sweden-mediemyndigheten-consumer-unavailable-2026-10-30|Sweden|monitoring|duplicate-research-only-history",
+        "sweden-mediemyndigheten-new-public-form-20261102|Sweden|monitoring|duplicate-proposed-now-present",
+        "sweden-pts-dmy-contacts-20261202|Sweden|monitoring|duplicate-already-present"
+      ],
+      "note": "Confirmed main contains PR125's public Ireland enquiry label, Italy sign-in wording, country evidence and 228-event generated ledger. Enforcement and sanctions pages were unchanged and the Ireland event explicitly routes those domains as not applicable. A focused no-research follow-up is needed to consolidate duplicate monitoring destinations for Denmark, Italy and four Sweden events and to mark Ireland's merged contact already_present. No open PR covers this cleanup.",
+      "checked_on": "2026-12-09T13:48:38.299Z"
     }
   ],
-  "updated_at": "2026-12-09T13:47:40.014Z"
+  "updated_at": "2026-12-09T13:48:38.299Z"
 }
