@@ -1,11 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing-126-dc96550a-f3e1-11f1-9afe-9976ec3d6037-1796828792663",
-    "owner": "codex-evidence-routing",
-    "acquired_at": "2026-12-09T15:06:32.663Z",
-    "expires_at": "2026-12-09T15:36:32.663Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4223,6 +4218,18 @@
       ],
       "note": "Confirmed main contains PR125's public Ireland enquiry label, Italy sign-in wording, country evidence and 228-event generated ledger. Enforcement and sanctions pages were unchanged and the Ireland event explicitly routes those domains as not applicable. A focused no-research follow-up is needed to consolidate duplicate monitoring destinations for Denmark, Italy and four Sweden events and to mark Ireland's merged contact already_present. No open PR covers this cleanup.",
       "checked_on": "2026-12-09T13:48:38.299Z"
+    },
+    {
+      "delivery_id": "dc96550a-f3e1-11f1-9afe-9976ec3d6037",
+      "event": "pull_request.opened",
+      "pull_request": 126,
+      "head_sha": "596164c9411ce46f4d04ae6d6e242e5c0b7f32d1",
+      "actual_state": "open_draft",
+      "outcome": "documentation_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-09T15:07:08.160Z",
+      "note": "Only workflow and routing instructions changed. No country or public evidence handoff. Live #103 is an ancestor of testing main via #125. No new draft or notification."
     }
   ],
   "suggestions": [
@@ -9539,7 +9546,42 @@
       ],
       "note": "Confirmed main contains PR125's public Ireland enquiry label, Italy sign-in wording, country evidence and 228-event generated ledger. Enforcement and sanctions pages were unchanged and the Ireland event explicitly routes those domains as not applicable. A focused no-research follow-up is needed to consolidate duplicate monitoring destinations for Denmark, Italy and four Sweden events and to mark Ireland's merged contact already_present. No open PR covers this cleanup.",
       "checked_on": "2026-12-09T13:48:38.299Z"
+    },
+    {
+      "delivery_id": "dc96550a-f3e1-11f1-9afe-9976ec3d6037",
+      "event": "pull_request.opened",
+      "pull_request": 126,
+      "head_sha": "596164c9411ce46f4d04ae6d6e242e5c0b7f32d1",
+      "actual_state": "open_draft",
+      "outcome": "documentation_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-09T15:07:08.160Z",
+      "note": "Only workflow and routing instructions changed. No country or public evidence handoff. Live #103 is an ancestor of testing main via #125. No new draft or notification."
     }
   ],
-  "updated_at": "2026-12-09T15:06:32.663Z"
+  "updated_at": "2026-12-09T15:07:08.160Z",
+  "sync_back": {
+    "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
+      "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_merge_sha": "41ee6327be9fb745b0b022ae116ce6e6cea2b81c",
+        "live_pr": 103,
+        "testing_main": "2606ad5befa644ea555ecb4b8be17b27f7566e9e",
+        "status": "incorporated",
+        "verified_at": "2026-12-09T15:07:08.160Z",
+        "testing_pr": 125,
+        "branch": "codex/sync-live-main-2026-12-09",
+        "head_sha": "e23ccbf0a641252294fee48435b3993f65fa72df",
+        "checks": {
+          "merge_base": "41ee6327be9fb745b0b022ae116ce6e6cea2b81c",
+          "testing_behind_by": 0,
+          "changed_files": 0
+        },
+        "approval_pending": false,
+        "conflicts": [],
+        "verification": "Testing main is the merged result of #125 and contains live main by ancestry. No transfer needed."
+      }
+    }
+  }
 }
