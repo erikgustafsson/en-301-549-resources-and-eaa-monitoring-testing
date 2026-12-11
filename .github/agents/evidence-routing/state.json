@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing-127-19b58638-f570-11f1-9826-dee770f4473c-1796999872327",
-    "acquired_at": "2026-12-11T14:37:52.327Z",
-    "expires_at": "2026-12-11T15:07:52.327Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4234,6 +4230,31 @@
       "evidence_fingerprints": [],
       "checked_on": "2026-12-09T15:07:08.160Z",
       "note": "Only workflow and routing instructions changed. No country or public evidence handoff. Live #103 is an ancestor of testing main via #125. No new draft or notification."
+    },
+    {
+      "delivery_id": "19b58638-f570-11f1-9826-dee770f4473c",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 127,
+      "head_sha": "a897fb450f7a28b14e32613fb3af42154035c79e",
+      "actual_state": "open_ready_for_review",
+      "outcome": "documentation_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-11T14:38:19.823Z",
+      "note": "Only shared workflow and evidence routing instructions changed. No research or publication change. All live main commits already reachable from testing main. No draft or notice required.",
+      "preflight": {
+        "testing_main": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "live_main": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "af6d33b39051560065deeebf0bbb677a7cfea2fc",
+        "lease_commit": "68a512677869cd0be8031d7fe66a814b13321438",
+        "controller": "5be026161e0ef213853979b731ead2227a2253a3",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
   "suggestions": [
@@ -9562,9 +9583,34 @@
       "evidence_fingerprints": [],
       "checked_on": "2026-12-09T15:07:08.160Z",
       "note": "Only workflow and routing instructions changed. No country or public evidence handoff. Live #103 is an ancestor of testing main via #125. No new draft or notification."
+    },
+    {
+      "delivery_id": "19b58638-f570-11f1-9826-dee770f4473c",
+      "event": "pull_request.ready_for_review",
+      "pull_request": 127,
+      "head_sha": "a897fb450f7a28b14e32613fb3af42154035c79e",
+      "actual_state": "open_ready_for_review",
+      "outcome": "documentation_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-11T14:38:19.823Z",
+      "note": "Only shared workflow and evidence routing instructions changed. No research or publication change. All live main commits already reachable from testing main. No draft or notice required.",
+      "preflight": {
+        "testing_main": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "live_main": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "af6d33b39051560065deeebf0bbb677a7cfea2fc",
+        "lease_commit": "68a512677869cd0be8031d7fe66a814b13321438",
+        "controller": "5be026161e0ef213853979b731ead2227a2253a3",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-09T15:07:08.160Z",
+  "updated_at": "2026-12-11T14:38:19.823Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -9585,6 +9631,21 @@
         "approval_pending": false,
         "conflicts": [],
         "verification": "Testing main is the merged result of #125 and contains live main by ancestry. No transfer needed."
+      },
+      "672c987c514222a2dafef9729a70262ab8fdcd08": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_merge_sha": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "live_pr": 103,
+        "testing_main": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "status": "incorporated",
+        "verified_at": "2026-12-11T14:38:19.823Z",
+        "checks": {
+          "merge_base": "672c987c514222a2dafef9729a70262ab8fdcd08",
+          "testing_behind_by": 0
+        },
+        "approval_pending": false,
+        "conflicts": [],
+        "verification": "All 802 commits in the cleaned live main history, including its tip, are reachable from testing main. No new transfer or notice."
       }
     }
   }
