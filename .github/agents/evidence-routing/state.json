@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing-127-merge-cb9dd990-f570-11f1-806d-1318e9be7567-1797000117081",
-    "acquired_at": "2026-12-11T14:41:57.081Z",
-    "expires_at": "2026-12-11T15:11:57.081Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4252,6 +4248,33 @@
         "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
         "evidence_routing_state": "af6d33b39051560065deeebf0bbb677a7cfea2fc",
         "lease_commit": "68a512677869cd0be8031d7fe66a814b13321438",
+        "controller": "5be026161e0ef213853979b731ead2227a2253a3",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "cb9dd990-f570-11f1-806d-1318e9be7567",
+      "event": "pull_request.closed",
+      "merged": true,
+      "pull_request": 127,
+      "head_sha": "a897fb450f7a28b14e32613fb3af42154035c79e",
+      "merge_sha": "75e7e07425ee823010625e6d0913f31098b7096d",
+      "actual_state": "merged",
+      "outcome": "documentation_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-11T14:42:18.500Z",
+      "note": "Merged workflow and routing instructions only. No evidence, public content or blocked destination affected. All 802 live commits reachable from testing main. No sync-back or notification needed.",
+      "preflight": {
+        "testing_main": "75e7e07425ee823010625e6d0913f31098b7096d",
+        "live_main": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "cf8f062e25c9da83a283e0a16db44b7d40c6ca11",
+        "lease_commit": "327c32e69b027bfc85b08911be46660c3cd85e61",
         "controller": "5be026161e0ef213853979b731ead2227a2253a3",
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
         "retired_fingerprints": 1668,
@@ -9612,9 +9635,36 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "cb9dd990-f570-11f1-806d-1318e9be7567",
+      "event": "pull_request.closed",
+      "merged": true,
+      "pull_request": 127,
+      "head_sha": "a897fb450f7a28b14e32613fb3af42154035c79e",
+      "merge_sha": "75e7e07425ee823010625e6d0913f31098b7096d",
+      "actual_state": "merged",
+      "outcome": "documentation_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-11T14:42:18.500Z",
+      "note": "Merged workflow and routing instructions only. No evidence, public content or blocked destination affected. All 802 live commits reachable from testing main. No sync-back or notification needed.",
+      "preflight": {
+        "testing_main": "75e7e07425ee823010625e6d0913f31098b7096d",
+        "live_main": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "cf8f062e25c9da83a283e0a16db44b7d40c6ca11",
+        "lease_commit": "327c32e69b027bfc85b08911be46660c3cd85e61",
+        "controller": "5be026161e0ef213853979b731ead2227a2253a3",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-11T14:38:19.823Z",
+  "updated_at": "2026-12-11T14:42:18.500Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
