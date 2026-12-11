@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing-128-open-990ed784-f572-11f1-85d8-70623b232c3e-1797000890263",
-    "acquired_at": "2026-12-11T14:54:50.263Z",
-    "expires_at": "2026-12-11T15:24:50.263Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4279,6 +4275,31 @@
         "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
         "evidence_routing_state": "cf8f062e25c9da83a283e0a16db44b7d40c6ca11",
         "lease_commit": "327c32e69b027bfc85b08911be46660c3cd85e61",
+        "controller": "5be026161e0ef213853979b731ead2227a2253a3",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "990ed784-f572-11f1-85d8-70623b232c3e",
+      "event": "pull_request.opened",
+      "pull_request": 128,
+      "head_sha": "895a32a35e344b14c504cb8b218ae48946286223",
+      "actual_state": "open_draft",
+      "outcome": "infrastructure_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-11T14:55:12.294Z",
+      "note": "Privacy dispatch infrastructure only. Research, deliveries and public pages unchanged. All 802 live main commits reachable from testing. No transfer or notice.",
+      "preflight": {
+        "testing_main": "75e7e07425ee823010625e6d0913f31098b7096d",
+        "live_main": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "de61f69f442d6518381ede116a3ea42ad57de6ba",
+        "lease_commit": "ca1a7a882b0acad8751c0486f3b156ba39eddf5f",
         "controller": "5be026161e0ef213853979b731ead2227a2253a3",
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
         "retired_fingerprints": 1668,
@@ -9666,9 +9687,34 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "990ed784-f572-11f1-85d8-70623b232c3e",
+      "event": "pull_request.opened",
+      "pull_request": 128,
+      "head_sha": "895a32a35e344b14c504cb8b218ae48946286223",
+      "actual_state": "open_draft",
+      "outcome": "infrastructure_only_live_main_already_incorporated",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-11T14:55:12.294Z",
+      "note": "Privacy dispatch infrastructure only. Research, deliveries and public pages unchanged. All 802 live main commits reachable from testing. No transfer or notice.",
+      "preflight": {
+        "testing_main": "75e7e07425ee823010625e6d0913f31098b7096d",
+        "live_main": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "de61f69f442d6518381ede116a3ea42ad57de6ba",
+        "lease_commit": "ca1a7a882b0acad8751c0486f3b156ba39eddf5f",
+        "controller": "5be026161e0ef213853979b731ead2227a2253a3",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-11T14:42:18.500Z",
+  "updated_at": "2026-12-11T14:55:12.294Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
