@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "sync-back-live106-c564e374-f65c-11f1-8520-8f89bb7346de-1797101497185",
-    "acquired_at": "2026-12-12T18:51:37.185Z",
-    "expires_at": "2026-12-12T19:21:37.185Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4431,6 +4427,33 @@
         "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
         "evidence_routing_state": "70b55c8107302f81a887560958e199af1fa42147",
         "lease_commit": "64997403cc334beb6b1023f5da4cfc9ddc828f5b",
+        "controller": "7a4256ca3830fb1ade6a13d67524e20183d659f9",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "c564e374-f65c-11f1-8520-8f89bb7346de",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 106,
+      "head_sha": "b487ddd21d0b497bb7beb42d1e9265053ce5e8a2",
+      "merge_sha": "8554a2bf40dbe54f2653d21f96a56765609ef22a",
+      "actual_state": "merged",
+      "outcome": "awaiting_maintainer_no_change_decision",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-12T18:51:59.232Z",
+      "notification_id": "live-106-content-present-ancestry-pending-8554a2bf40dbe54f2653d21f96a56765609ef22a",
+      "preflight": {
+        "testing_main": "6ea84afd4ce09ee06807b64d41cf767e079aa264",
+        "live_main": "8554a2bf40dbe54f2653d21f96a56765609ef22a",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "3fa6e29f2c0bc21c5cc708aa163a5f103f8e6200",
+        "lease_commit": "0592f4c5df8dd171ded720b031addc7fb3f4f8d7",
         "controller": "7a4256ca3830fb1ade6a13d67524e20183d659f9",
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
         "retired_fingerprints": 1668,
@@ -9970,9 +9993,36 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "c564e374-f65c-11f1-8520-8f89bb7346de",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 106,
+      "head_sha": "b487ddd21d0b497bb7beb42d1e9265053ce5e8a2",
+      "merge_sha": "8554a2bf40dbe54f2653d21f96a56765609ef22a",
+      "actual_state": "merged",
+      "outcome": "awaiting_maintainer_no_change_decision",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [],
+      "checked_on": "2026-12-12T18:51:59.232Z",
+      "notification_id": "live-106-content-present-ancestry-pending-8554a2bf40dbe54f2653d21f96a56765609ef22a",
+      "preflight": {
+        "testing_main": "6ea84afd4ce09ee06807b64d41cf767e079aa264",
+        "live_main": "8554a2bf40dbe54f2653d21f96a56765609ef22a",
+        "watcher_pilot_state": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "evidence_routing_state": "3fa6e29f2c0bc21c5cc708aa163a5f103f8e6200",
+        "lease_commit": "0592f4c5df8dd171ded720b031addc7fb3f4f8d7",
+        "controller": "7a4256ca3830fb1ade6a13d67524e20183d659f9",
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4",
+        "retired_fingerprints": 1668,
+        "retired_matches": 0,
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-11T15:21:37.157Z",
+  "updated_at": "2026-12-12T18:51:59.232Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -10008,6 +10058,35 @@
         "approval_pending": false,
         "conflicts": [],
         "verification": "All 802 commits in the cleaned live main history, including its tip, are reachable from testing main. No new transfer or notice."
+      },
+      "8554a2bf40dbe54f2653d21f96a56765609ef22a": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_merge_sha": "8554a2bf40dbe54f2653d21f96a56765609ef22a",
+        "live_pr": 106,
+        "testing_main": "6ea84afd4ce09ee06807b64d41cf767e079aa264",
+        "status": "awaiting_maintainer_no_change_decision",
+        "verified_at": "2026-12-12T18:51:59.232Z",
+        "testing_pr": null,
+        "approval_pending": true,
+        "conflicts": [],
+        "checks": {
+          "merge_base": "672c987c514222a2dafef9729a70262ab8fdcd08",
+          "live_merge_is_ancestor": false,
+          "live_changed_files": [
+            ".github/agents/evidence-routing/README.md",
+            ".github/agents/workflow.md"
+          ],
+          "remaining_content_changes": 0,
+          "testing_only_paths": [
+            ".github/agents/privacy-gate-events.md",
+            ".github/scripts/test-privacy-workflow.py",
+            ".github/workflows/eaa-privacy-check.yml",
+            ".github/workflows/eaa-privacy-signal.yml"
+          ],
+          "public_wording_changed": false
+        },
+        "verification": "Both files changed by live #106 already have identical blobs and modes on testing. No content transfer, no draft. The live merge is not ancestral to testing; delivery is incomplete pending a reviewed no-change disposition or an explicit decision to preserve ancestry.",
+        "notification_id": "live-106-content-present-ancestry-pending-8554a2bf40dbe54f2653d21f96a56765609ef22a"
       }
     }
   }
