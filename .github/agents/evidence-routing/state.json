@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "ffea7796-f8cf-11f1-834d-7b93ae94c859-1797370835334",
-    "acquired_at": "2026-12-15T21:40:35.334Z",
-    "expires_at": "2026-12-15T22:10:35.334Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4826,6 +4822,36 @@
         "evidence_routing_state": "18b7a57af618c72e9ecc78a96931a7a291194a58",
         "pr_head": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
         "lease_commit": "2ca3ebb43f2f389d3fbc071586f54d0df7f2c138",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "ffea7796-f8cf-11f1-834d-7b93ae94c859",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 135,
+      "head_sha": "977f0f1f067907bf42ba4f7e48bdc1596f5e0443",
+      "checked_on": "2026-12-15T21:41:35.214Z",
+      "outcome": "Adoption public updates already proposed in #135, not merged. No additional public-page handoff identified.",
+      "evidence_deliveries": [
+        "adoption-first-pass-2026-12-15-australia-public",
+        "adoption-first-pass-2026-12-15-germany",
+        "adoption-first-pass-2026-12-15-iceland-public",
+        "adoption-first-pass-2026-12-15-india",
+        "adoption-first-pass-2026-12-15-norway",
+        "adoption-first-pass-2026-12-15-switzerland-public"
+      ],
+      "note": "Australian commencement is limited to specified fare systems; Icelandic and Swiss national catalogue dates are not proof of ETSI version or legal incorporation. German proposed withdrawal and Indian amendment metadata are research only; Norwegian catalogue lead unverified. No new reporting route, enforcement action, sanction or European OJ citation. Live #111 content matches, ancestry absent; prior decision pending.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "26cdabeb963c8939eac4a69fe104fdba767d0203",
+        "pr_head": "977f0f1f067907bf42ba4f7e48bdc1596f5e0443",
+        "lease_commit": "4bdf0432dc75528289dbb2f758f85b49a81cf7b0",
         "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
         "complete_ancestry": true,
         "all_anchors_verified": true
@@ -10771,9 +10797,39 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "ffea7796-f8cf-11f1-834d-7b93ae94c859",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 135,
+      "head_sha": "977f0f1f067907bf42ba4f7e48bdc1596f5e0443",
+      "checked_on": "2026-12-15T21:41:35.214Z",
+      "outcome": "Adoption public updates already proposed in #135, not merged. No additional public-page handoff identified.",
+      "evidence_deliveries": [
+        "adoption-first-pass-2026-12-15-australia-public",
+        "adoption-first-pass-2026-12-15-germany",
+        "adoption-first-pass-2026-12-15-iceland-public",
+        "adoption-first-pass-2026-12-15-india",
+        "adoption-first-pass-2026-12-15-norway",
+        "adoption-first-pass-2026-12-15-switzerland-public"
+      ],
+      "note": "Australian commencement is limited to specified fare systems; Icelandic and Swiss national catalogue dates are not proof of ETSI version or legal incorporation. German proposed withdrawal and Indian amendment metadata are research only; Norwegian catalogue lead unverified. No new reporting route, enforcement action, sanction or European OJ citation. Live #111 content matches, ancestry absent; prior decision pending.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "26cdabeb963c8939eac4a69fe104fdba767d0203",
+        "pr_head": "977f0f1f067907bf42ba4f7e48bdc1596f5e0443",
+        "lease_commit": "4bdf0432dc75528289dbb2f758f85b49a81cf7b0",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-15T21:39:37.577Z",
+  "updated_at": "2026-12-15T21:41:35.214Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
