@@ -1,6 +1,10 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "run_id": "routing-133-merged-1797363738380-0cc7688d23a98",
+    "acquired_at": "2026-12-15T19:42:18.380Z",
+    "expires_at": "2026-12-15T20:12:18.380Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
