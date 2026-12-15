@@ -1,6 +1,10 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "run_id": "91905766-f8cf-11f1-9db7-baca84800cc7-1797370759247",
+    "acquired_at": "2026-12-15T21:39:19.247Z",
+    "expires_at": "2026-12-15T22:09:19.247Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
