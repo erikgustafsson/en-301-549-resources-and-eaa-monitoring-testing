@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "835aaae0-f8cd-11f1-8682-7374d5c6a3bd-1797369764660",
-    "acquired_at": "2026-12-15T21:22:44.660Z",
-    "expires_at": "2026-12-15T21:52:44.660Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4761,6 +4757,27 @@
         "evidence_routing_state": "fa94991bdcbe737ecc4cfb3c3f9204fff2016e6b",
         "pr_head": "2bcba7ef1bf2ff7b6009aee98bfae1738fbc4e93",
         "lease_commit": "5c8c0786477871b9559c408417193676b73a5a6d",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
+    },
+    {
+      "delivery_id": "835aaae0-f8cd-11f1-8682-7374d5c6a3bd",
+      "event": "pull_request.synchronize",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 136,
+      "head_sha": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+      "actual_state": "open",
+      "outcome": "unrelated_to_evidence; live_111_identical_tree_decision_unchanged",
+      "checked_on": "2026-12-15T21:23:03.294Z",
+      "preflight": {
+        "testing_main": "20991ba1b5a08499aa5f196e9a5ee8ec12a7b3ae",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "ae3e97c3bc696783fe66e9bd3ff67ab2dd923247",
+        "pr_head": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+        "lease_commit": "2dfdcd82640d74e8f2dd4b226461ec1cfc80136e",
         "all_anchors_verified": true,
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
@@ -10641,9 +10658,30 @@
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
       }
+    },
+    {
+      "delivery_id": "835aaae0-f8cd-11f1-8682-7374d5c6a3bd",
+      "event": "pull_request.synchronize",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 136,
+      "head_sha": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+      "actual_state": "open",
+      "outcome": "unrelated_to_evidence; live_111_identical_tree_decision_unchanged",
+      "checked_on": "2026-12-15T21:23:03.294Z",
+      "preflight": {
+        "testing_main": "20991ba1b5a08499aa5f196e9a5ee8ec12a7b3ae",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "ae3e97c3bc696783fe66e9bd3ff67ab2dd923247",
+        "pr_head": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+        "lease_commit": "2dfdcd82640d74e8f2dd4b226461ec1cfc80136e",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
     }
   ],
-  "updated_at": "2026-12-15T21:01:47.148Z",
+  "updated_at": "2026-12-15T21:23:03.294Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
