@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "8e3bffd4-f8cf-11f1-97bb-a680c0c6abcc-1797370643125",
-    "acquired_at": "2026-12-15T21:37:23.125Z",
-    "expires_at": "2026-12-15T22:07:23.125Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4785,6 +4781,28 @@
         "all_anchors_verified": true,
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
+    },
+    {
+      "delivery_id": "8e3bffd4-f8cf-11f1-97bb-a680c0c6abcc",
+      "event": "pull_request.ready_for_review",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 136,
+      "head_sha": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+      "merge_commit_sha": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+      "checked_on": "2026-12-15T21:37:43.425Z",
+      "outcome": "No evidence handoff; testing-only workflow changes; live #111 decision pending.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "382d01ed36372ec6fd8c694675fa48dde46a5648",
+        "pr_head": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+        "lease_commit": "de2ef267ac3bc78b4e3ac5d9702387ae197181e9",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
       }
     }
   ],
@@ -10683,9 +10701,31 @@
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
       }
+    },
+    {
+      "delivery_id": "8e3bffd4-f8cf-11f1-97bb-a680c0c6abcc",
+      "event": "pull_request.ready_for_review",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 136,
+      "head_sha": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+      "merge_commit_sha": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+      "checked_on": "2026-12-15T21:37:43.425Z",
+      "outcome": "No evidence handoff; testing-only workflow changes; live #111 decision pending.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "382d01ed36372ec6fd8c694675fa48dde46a5648",
+        "pr_head": "c9dcaeb0afa127ff900a53a944a2a311f2a942ef",
+        "lease_commit": "de2ef267ac3bc78b4e3ac5d9702387ae197181e9",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-15T21:23:03.294Z",
+  "updated_at": "2026-12-15T21:37:43.425Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -10900,7 +10940,21 @@
           "live_tree": "d3b4ea119eac876b0eb46f8e14a4dbf2fc673d98"
         },
         "verified_at": "2026-12-15T21:01:47.148Z",
-        "notification_id": "identical-tree-live-111-65049029b4b4191893e50c3a802842fd3839ad99"
+        "notification_id": "identical-tree-live-111-65049029b4b4191893e50c3a802842fd3839ad99",
+        "last_reconciliation": {
+          "verified_at": "2026-12-15T21:37:43.425Z",
+          "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+          "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+          "testing_tree": "282cc634bedb05ed6e721692f0517726119c4b0e",
+          "live_tree": "d3b4ea119eac876b0eb46f8e14a4dbf2fc673d98",
+          "live_merge_is_ancestor": false,
+          "all_live_pr_files_match": true,
+          "testing_only_differences": [
+            ".github/scripts/test-privacy-workflow.py",
+            ".github/workflows/eaa-privacy-check.yml"
+          ],
+          "outcome": "No live content to transfer; original no-change decision pending; preserve testing-only #136."
+        }
       }
     }
   }
