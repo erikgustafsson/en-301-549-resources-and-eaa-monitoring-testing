@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "45b44d96-f8d1-11f1-93ab-25c4d8d5877f-1797371491846",
-    "acquired_at": "2026-12-15T21:51:31.846Z",
-    "expires_at": "2026-12-15T22:21:31.846Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4887,6 +4883,32 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "45b44d96-f8d1-11f1-93ab-25c4d8d5877f",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 131,
+      "head_sha": "1751e6355f642b86f0d306feefe447bbe6345433",
+      "checked_on": "2026-12-15T21:52:26.455Z",
+      "evidence_fingerprints": [
+        "source-4a5bba7fa646d5a2b130c38f|art36a-procurement-proceedings|Croatia|EAA sanctions.md",
+        "source-4a5bba7fa646d5a2b130c38f|art25-10-authority-information|Croatia|EAA authorities and reporting by country.md"
+      ],
+      "outcome": "Missing Art 36a sanction exception and Art 25(10) authority-information handoff. No actual enforcement case.",
+      "sync_back_outcome": "Live #111 content matches; no ancestry; decision pending.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "cf516229bd0591286a3bd14da364d43dfaeaee3c",
+        "pr_head": "1751e6355f642b86f0d306feefe447bbe6345433",
+        "lease_commit": "9a0b836fe4c2b9171418533db9989138e978ef6c",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
   "suggestions": [
@@ -6613,6 +6635,40 @@
       "missing_record_handoff": "Append the 2026-12-14 ETSI observation to .github/agents/adoption/european-standard.json, link the current mapping, preserve earlier dated observations, record destination dispositions and regenerate events.json. PR #130 documents but does not implement this follow-up.",
       "source": "ETSI M/587 Work Programme, REN/HF-00301561, work item 64282",
       "limitations": "Forecast only. No actual OJ citation, change of legal effect, national adoption, monitoring, enforcement or sanctions is established. EN 303 919 has its own schedule."
+    },
+    {
+      "id": "source-4a5bba7fa646d5a2b130c38f|art36a-procurement-proceedings|Croatia|EAA sanctions.md",
+      "country": "Croatia",
+      "target": "EAA sanctions.md",
+      "source_pr": 131,
+      "covering_pr": null,
+      "status": "suggested",
+      "created_on": "2026-12-15T21:52:26.455Z",
+      "updated_on": "2026-12-15T21:52:26.455Z",
+      "evidence_fingerprints": [
+        "source-4a5bba7fa646d5a2b130c38f|art36a-procurement-proceedings"
+      ],
+      "proposed_change": "In Croatia’s conditions cell cite NN 114/2026 Art 11, new Art 36a: Articles 32–36 offence provisions do not apply to procurement procedures governed by public procurement law.",
+      "missing_record_handoff": "Add article-specific scope and delivery disposition in canonical Croatia country research, regenerate routing index.",
+      "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html",
+      "limitations": "Not a general accessibility exemption, change of maximum, or imposed fine."
+    },
+    {
+      "id": "source-4a5bba7fa646d5a2b130c38f|art25-10-authority-information|Croatia|EAA authorities and reporting by country.md",
+      "country": "Croatia",
+      "target": "EAA authorities and reporting by country.md",
+      "source_pr": 131,
+      "covering_pr": null,
+      "status": "suggested",
+      "created_on": "2026-12-15T21:52:26.455Z",
+      "updated_on": "2026-12-15T21:52:26.455Z",
+      "evidence_fingerprints": [
+        "source-4a5bba7fa646d5a2b130c38f|art25-10-authority-information"
+      ],
+      "proposed_change": "Add to Croatia notes, separate from provider duties: service market-surveillance bodies under Art 25(1)–(9) make information on their organisation, identity, responsibilities and procedures under the Act available, in accessible form on request.",
+      "missing_record_handoff": "Add article-specific scope and delivery disposition in canonical Croatia country research, regenerate routing index.",
+      "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html",
+      "limitations": "Not a dedicated accessibility statement, reporting route or reporting language. Coordinate with open #131."
     }
   ],
   "processed_deliveries": [
@@ -10885,9 +10941,35 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "45b44d96-f8d1-11f1-93ab-25c4d8d5877f",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 131,
+      "head_sha": "1751e6355f642b86f0d306feefe447bbe6345433",
+      "checked_on": "2026-12-15T21:52:26.455Z",
+      "evidence_fingerprints": [
+        "source-4a5bba7fa646d5a2b130c38f|art36a-procurement-proceedings|Croatia|EAA sanctions.md",
+        "source-4a5bba7fa646d5a2b130c38f|art25-10-authority-information|Croatia|EAA authorities and reporting by country.md"
+      ],
+      "outcome": "Missing Art 36a sanction exception and Art 25(10) authority-information handoff. No actual enforcement case.",
+      "sync_back_outcome": "Live #111 content matches; no ancestry; decision pending.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "cf516229bd0591286a3bd14da364d43dfaeaee3c",
+        "pr_head": "1751e6355f642b86f0d306feefe447bbe6345433",
+        "lease_commit": "9a0b836fe4c2b9171418533db9989138e978ef6c",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-15T21:50:00.831Z",
+  "updated_at": "2026-12-15T21:52:26.455Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
