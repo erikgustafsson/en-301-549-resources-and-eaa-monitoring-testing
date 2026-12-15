@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "448bbddc-f8d1-11f1-95fb-f718e1b56557-1797371374206",
-    "acquired_at": "2026-12-15T21:49:34.206Z",
-    "expires_at": "2026-12-15T22:19:34.206Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4856,6 +4852,33 @@
         "evidence_routing_state": "26cdabeb963c8939eac4a69fe104fdba767d0203",
         "pr_head": "977f0f1f067907bf42ba4f7e48bdc1596f5e0443",
         "lease_commit": "4bdf0432dc75528289dbb2f758f85b49a81cf7b0",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "448bbddc-f8d1-11f1-95fb-f718e1b56557",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 134,
+      "head_sha": "64cb0868088154e9476d7b1ba395c17abdb7dba2",
+      "checked_on": "2026-12-15T21:50:00.831Z",
+      "evidence_fingerprints": [
+        "standards-first-watch-2026-12-15|EAA and WAD standards.md|EN 17161|Add BSI national publication-start milestone 2027-08-09; retain draft status and future-plan qualification.",
+        "standards-first-watch-2026-12-15|EAA and WAD standards.md|EN 17210|Show BSI national publication-start milestone 2027-05-21 alongside CEN-CENELEC forecast for final European publication in autumn 2027; preserve their distinct scope, without treating them as the same event.",
+        "standards-first-watch-2026-12-15|EAA and WAD standards.md|Supporting procurement guidance|Replace deferred TR lead with published V2.1.1 February 2026 report combining and superseding both 2014 reports."
+      ],
+      "outcome": "The two national planning milestones and published procurement report are covered by open draft #134. No missing cross-page handoff. The existing adoption record keeps the OJ target distinct from citation. No new national adoption, authority, sanction or enforcement finding. ISO 21801-1 catalogue remains unverified.",
+      "sync_back_outcome": "All #111 files match, not ancestral, prior maintainer decision pending; preserve testing-only workflow and test.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "a1b34150e2d3f711c17cc6c3cedfded79200405f",
+        "pr_head": "64cb0868088154e9476d7b1ba395c17abdb7dba2",
+        "lease_commit": "57609ebc6b62735ac5d9397b12ba295e80f4011d",
         "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
         "complete_ancestry": true,
         "all_anchors_verified": true
@@ -10831,9 +10854,36 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "448bbddc-f8d1-11f1-95fb-f718e1b56557",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 134,
+      "head_sha": "64cb0868088154e9476d7b1ba395c17abdb7dba2",
+      "checked_on": "2026-12-15T21:50:00.831Z",
+      "evidence_fingerprints": [
+        "standards-first-watch-2026-12-15|EAA and WAD standards.md|EN 17161|Add BSI national publication-start milestone 2027-08-09; retain draft status and future-plan qualification.",
+        "standards-first-watch-2026-12-15|EAA and WAD standards.md|EN 17210|Show BSI national publication-start milestone 2027-05-21 alongside CEN-CENELEC forecast for final European publication in autumn 2027; preserve their distinct scope, without treating them as the same event.",
+        "standards-first-watch-2026-12-15|EAA and WAD standards.md|Supporting procurement guidance|Replace deferred TR lead with published V2.1.1 February 2026 report combining and superseding both 2014 reports."
+      ],
+      "outcome": "The two national planning milestones and published procurement report are covered by open draft #134. No missing cross-page handoff. The existing adoption record keeps the OJ target distinct from citation. No new national adoption, authority, sanction or enforcement finding. ISO 21801-1 catalogue remains unverified.",
+      "sync_back_outcome": "All #111 files match, not ancestral, prior maintainer decision pending; preserve testing-only workflow and test.",
+      "preflight": {
+        "testing_main": "2965c7e61265981f1dc247364c5458e6ac570cb6",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "a1b34150e2d3f711c17cc6c3cedfded79200405f",
+        "pr_head": "64cb0868088154e9476d7b1ba395c17abdb7dba2",
+        "lease_commit": "57609ebc6b62735ac5d9397b12ba295e80f4011d",
+        "policy_blob": "03b7349713f9cb053b77910f4d07bfc53d6d67c3",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-15T21:41:35.214Z",
+  "updated_at": "2026-12-15T21:50:00.831Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
