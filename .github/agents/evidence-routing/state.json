@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "8178dff6-f8ca-11f1-984b-f68a1700d1e0-1797368475913",
-    "acquired_at": "2026-12-15T21:01:15.913Z",
-    "expires_at": "2026-12-15T21:31:15.913Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4740,6 +4736,27 @@
         "evidence_routing_state": "8e6e3b430e76158167d3bab10cb3a36548bee361",
         "pr_head": "162e74b0bbf86036d1d74a0824c5e56bf289196b",
         "lease_commit": "191558ae2c2bb3e14265b401224cad33f66d6f12",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
+    },
+    {
+      "delivery_id": "8178dff6-f8ca-11f1-984b-f68a1700d1e0",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 136,
+      "head_sha": "2bcba7ef1bf2ff7b6009aee98bfae1738fbc4e93",
+      "actual_state": "open",
+      "outcome": "unrelated_to_evidence; live_111_identical_tree_decision_pending",
+      "checked_on": "2026-12-15T21:01:47.148Z",
+      "preflight": {
+        "testing_main": "20991ba1b5a08499aa5f196e9a5ee8ec12a7b3ae",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "fa94991bdcbe737ecc4cfb3c3f9204fff2016e6b",
+        "pr_head": "2bcba7ef1bf2ff7b6009aee98bfae1738fbc4e93",
+        "lease_commit": "5c8c0786477871b9559c408417193676b73a5a6d",
         "all_anchors_verified": true,
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
@@ -10599,9 +10616,30 @@
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
       }
+    },
+    {
+      "delivery_id": "8178dff6-f8ca-11f1-984b-f68a1700d1e0",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 136,
+      "head_sha": "2bcba7ef1bf2ff7b6009aee98bfae1738fbc4e93",
+      "actual_state": "open",
+      "outcome": "unrelated_to_evidence; live_111_identical_tree_decision_pending",
+      "checked_on": "2026-12-15T21:01:47.148Z",
+      "preflight": {
+        "testing_main": "20991ba1b5a08499aa5f196e9a5ee8ec12a7b3ae",
+        "live_main": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "fa94991bdcbe737ecc4cfb3c3f9204fff2016e6b",
+        "pr_head": "2bcba7ef1bf2ff7b6009aee98bfae1738fbc4e93",
+        "lease_commit": "5c8c0786477871b9559c408417193676b73a5a6d",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
     }
   ],
-  "updated_at": "2026-12-15T19:42:46.403Z",
+  "updated_at": "2026-12-15T21:01:47.148Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -10799,6 +10837,24 @@
           "tree": "29064cfa153ef9e38b00058027e570b250fe389b",
           "verified_head": "2843883d73096eb0f3ed1fdc62ab77547baae35e"
         }
+      },
+      "65049029b4b4191893e50c3a802842fd3839ad99": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_merge_sha": "65049029b4b4191893e50c3a802842fd3839ad99",
+        "live_pr": 111,
+        "status": "awaiting_maintainer_no_change_decision",
+        "approval_pending": true,
+        "testing_main": "20991ba1b5a08499aa5f196e9a5ee8ec12a7b3ae",
+        "covered_live_shas": [
+          "65049029b4b4191893e50c3a802842fd3839ad99"
+        ],
+        "checks": {
+          "live_merge_is_ancestor": false,
+          "testing_tree": "d3b4ea119eac876b0eb46f8e14a4dbf2fc673d98",
+          "live_tree": "d3b4ea119eac876b0eb46f8e14a4dbf2fc673d98"
+        },
+        "verified_at": "2026-12-15T21:01:47.148Z",
+        "notification_id": "identical-tree-live-111-65049029b4b4191893e50c3a802842fd3839ad99"
       }
     }
   }
