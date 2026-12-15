@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "sync-109-1797360369569-825d8a79caf918",
-    "acquired_at": "2026-12-15T18:46:10.456Z",
-    "expires_at": "2026-12-15T19:16:10.456Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4548,6 +4544,25 @@
         "complete_ancestry": true,
         "all_anchors_verified": true,
         "live_testing_trees_identical": true
+      }
+    },
+    {
+      "delivery_id": "9b5294ac-f8b7-11f1-97d0-a50a1f71d0b0",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 109,
+      "actual_state": "merged",
+      "outcome": "awaiting_maintainer_no_change_decision",
+      "checked_on": "2026-12-15T18:46:27.550Z",
+      "preflight": {
+        "testing_main": "c6db3083b861d6ac9276649b54466b39407a8af2",
+        "live_main": "a2fe292bf20896c55b87b9ef2f201570ccc1bb57",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "46c91d7372beb530183b7e1dcc719d03dee21074",
+        "lease_commit": "900232a3bce7c4c869f2bfbe6c409221c996ff51",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "privacy_policy_commit": "7def305fde7262697b85c4ae7fa4c21bccad7914"
       }
     }
   ],
@@ -10209,9 +10224,28 @@
         "all_anchors_verified": true,
         "live_testing_trees_identical": true
       }
+    },
+    {
+      "delivery_id": "9b5294ac-f8b7-11f1-97d0-a50a1f71d0b0",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 109,
+      "actual_state": "merged",
+      "outcome": "awaiting_maintainer_no_change_decision",
+      "checked_on": "2026-12-15T18:46:27.550Z",
+      "preflight": {
+        "testing_main": "c6db3083b861d6ac9276649b54466b39407a8af2",
+        "live_main": "a2fe292bf20896c55b87b9ef2f201570ccc1bb57",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "46c91d7372beb530183b7e1dcc719d03dee21074",
+        "lease_commit": "900232a3bce7c4c869f2bfbe6c409221c996ff51",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "privacy_policy_commit": "7def305fde7262697b85c4ae7fa4c21bccad7914"
+      }
     }
   ],
-  "updated_at": "2026-12-15T08:19:51.521Z",
+  "updated_at": "2026-12-15T18:46:27.550Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -10302,6 +10336,29 @@
         },
         "verification": "The complete main trees are identical. Live #107 and its first parent (live #106) are not ancestral to testing. No content transfer or draft; no reviewed no-change disposition yet.",
         "notification_id": "live-107-identical-trees-ancestry-pending-ab2698b4b2faa42d4d9217fb51829e9fc3f07eb2"
+      },
+      "a2fe292bf20896c55b87b9ef2f201570ccc1bb57": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_merge_sha": "a2fe292bf20896c55b87b9ef2f201570ccc1bb57",
+        "live_pr": 109,
+        "testing_main": "c6db3083b861d6ac9276649b54466b39407a8af2",
+        "status": "awaiting_maintainer_no_change_decision",
+        "verified_at": "2026-12-15T18:46:27.550Z",
+        "testing_pr": null,
+        "approval_pending": true,
+        "conflicts": [],
+        "checks": {
+          "identical_full_tree": "b99bab231c26e20384831bc9198c8fda66ec5269",
+          "live_merge_is_ancestor": false,
+          "live_changed_files": [
+            "EAA and WAD standards.md"
+          ],
+          "remaining_content_changes": 0,
+          "open_testing_prs": [
+            131
+          ]
+        },
+        "notification_id": "live-109-identical-trees-ancestry-pending-a2fe292bf20896c55b87b9ef2f201570ccc1bb57"
       }
     }
   }
