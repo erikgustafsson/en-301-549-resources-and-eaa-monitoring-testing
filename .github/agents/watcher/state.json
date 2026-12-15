@@ -18066,7 +18066,10 @@
     "attempted_this_run": 138,
     "verified_structured_comparisons_this_run": 98
   },
-  "lease": null,
+  "lease": {
+    "owner": "eu27-20261215-vogi6gzpme",
+    "expires_at": "2026-12-15T08:47:53.904Z"
+  },
   "updated_at": "2026-12-08 08:12:13 UTC",
   "source_mapping": {
     "Denmark": {
