@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing-133-1797363406463-395d0bab4c4bb8",
-    "acquired_at": "2026-12-15T19:36:46.463Z",
-    "expires_at": "2026-12-15T20:06:46.463Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4660,6 +4656,32 @@
         "evidence_routing_state": "af619352ac59afe73c55c0478449e016b321e88d",
         "pr_head": "ccf4a066f72e197f56a3fb80ec24656f8175cbdc",
         "lease_commit": "2a820bc86fb70b71c093ddf16db0aecf8272b1ab",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
+    },
+    {
+      "delivery_id": "b1e7dcb6-f8be-11f1-8ce3-b99fe8515218",
+      "event": "pull_request.synchronize",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 133,
+      "head_sha": "8fd772cc5e2c6bed2a2e4142ce4e9d69b62f4662",
+      "actual_state": "open_draft",
+      "outcome": "existing_handoff_unchanged",
+      "checked_on": "2026-12-15T19:37:16.732Z",
+      "evidence_fingerprints": [
+        "source-caee1b292ef4f262a7fa2373|European Union|EN 301 549 adoption.md|update V4.1.1 OJ target to 2027-01-22"
+      ],
+      "global_delivery": "eu-etsi-64282-oj-target-20261214",
+      "note": "Source observation and global dispositions retained; public date remains a target. Standards already carries it, no national handoff. Live main ancestral to testing main.",
+      "preflight": {
+        "testing_main": "0c283b0fb60e20b3dff4bcb9372e93d63ecc31d8",
+        "live_main": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "100371ebd8af66a7f3c463823377d660ee701257",
+        "pr_head": "8fd772cc5e2c6bed2a2e4142ce4e9d69b62f4662",
+        "lease_commit": "c119e9f4fb9e1e08628a8eae54f3ef286b60cda8",
         "all_anchors_verified": true,
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
@@ -10439,9 +10461,35 @@
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
       }
+    },
+    {
+      "delivery_id": "b1e7dcb6-f8be-11f1-8ce3-b99fe8515218",
+      "event": "pull_request.synchronize",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 133,
+      "head_sha": "8fd772cc5e2c6bed2a2e4142ce4e9d69b62f4662",
+      "actual_state": "open_draft",
+      "outcome": "existing_handoff_unchanged",
+      "checked_on": "2026-12-15T19:37:16.732Z",
+      "evidence_fingerprints": [
+        "source-caee1b292ef4f262a7fa2373|European Union|EN 301 549 adoption.md|update V4.1.1 OJ target to 2027-01-22"
+      ],
+      "global_delivery": "eu-etsi-64282-oj-target-20261214",
+      "note": "Source observation and global dispositions retained; public date remains a target. Standards already carries it, no national handoff. Live main ancestral to testing main.",
+      "preflight": {
+        "testing_main": "0c283b0fb60e20b3dff4bcb9372e93d63ecc31d8",
+        "live_main": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "100371ebd8af66a7f3c463823377d660ee701257",
+        "pr_head": "8fd772cc5e2c6bed2a2e4142ce4e9d69b62f4662",
+        "lease_commit": "c119e9f4fb9e1e08628a8eae54f3ef286b60cda8",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
     }
   ],
-  "updated_at": "2026-12-15T19:30:54.132Z",
+  "updated_at": "2026-12-15T19:37:16.732Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
