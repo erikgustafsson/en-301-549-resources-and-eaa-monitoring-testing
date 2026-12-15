@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "evidence-pr131-t6b9p6sgxl",
-    "acquired_at": "2026-12-15T08:19:16.439Z",
-    "expires_at": "2026-12-15T08:49:16.439Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4520,6 +4516,34 @@
         "complete_ancestry": true,
         "all_anchors_verified": true,
         "retired_matches": 0
+      }
+    },
+    {
+      "delivery_id": "db1cedc4-f85f-11f1-81f1-002f6a9ed3b6",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 131,
+      "head_sha": "78b51131ca7753fb8ea575cec0d9c70d3777548a",
+      "actual_state": "open_draft",
+      "outcome": "cross_page_handoffs_complete_no_new_suggestion",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [
+        "source-4a5bba7fa646d5a2b130c38f|Croatia|EAA authorities and reporting by country.md|replace-audiovisual-authority-name-and-link-amendment"
+      ],
+      "checked_on": "2026-12-15T08:19:51.521Z",
+      "note": "PR #131 contains the canonical Croatia evidence record, explicit monitoring/enforcement/sanctions/adoption dispositions, regenerated routing index and the bounded monitoring-row correction. Enforcement powers and statutory offences remain research-only; no action or imposed fine is claimed. PR #130 is unrelated. Live/testing main trees remain identical; the existing live #106/#107 ancestry decision is unchanged, so no duplicate sync-back draft or notice.",
+      "preflight": {
+        "testing_main": "6ea84afd4ce09ee06807b64d41cf767e079aa264",
+        "live_main": "ab2698b4b2faa42d4d9217fb51829e9fc3f07eb2",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "64de7c5b3696cf1e7d26c5c90d4c698b3cbc006d",
+        "lease_commit": "f83ccd5792eb2c61b8384dbfbc6d984fa33fcd91",
+        "pr_head": "78b51131ca7753fb8ea575cec0d9c70d3777548a",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "retired_root_absent": true,
+        "complete_ancestry": true,
+        "all_anchors_verified": true,
+        "live_testing_trees_identical": true
       }
     }
   ],
@@ -10153,9 +10177,37 @@
         "all_anchors_verified": true,
         "retired_matches": 0
       }
+    },
+    {
+      "delivery_id": "db1cedc4-f85f-11f1-81f1-002f6a9ed3b6",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 131,
+      "head_sha": "78b51131ca7753fb8ea575cec0d9c70d3777548a",
+      "actual_state": "open_draft",
+      "outcome": "cross_page_handoffs_complete_no_new_suggestion",
+      "suggestion_ids": [],
+      "evidence_fingerprints": [
+        "source-4a5bba7fa646d5a2b130c38f|Croatia|EAA authorities and reporting by country.md|replace-audiovisual-authority-name-and-link-amendment"
+      ],
+      "checked_on": "2026-12-15T08:19:51.521Z",
+      "note": "PR #131 contains the canonical Croatia evidence record, explicit monitoring/enforcement/sanctions/adoption dispositions, regenerated routing index and the bounded monitoring-row correction. Enforcement powers and statutory offences remain research-only; no action or imposed fine is claimed. PR #130 is unrelated. Live/testing main trees remain identical; the existing live #106/#107 ancestry decision is unchanged, so no duplicate sync-back draft or notice.",
+      "preflight": {
+        "testing_main": "6ea84afd4ce09ee06807b64d41cf767e079aa264",
+        "live_main": "ab2698b4b2faa42d4d9217fb51829e9fc3f07eb2",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "64de7c5b3696cf1e7d26c5c90d4c698b3cbc006d",
+        "lease_commit": "f83ccd5792eb2c61b8384dbfbc6d984fa33fcd91",
+        "pr_head": "78b51131ca7753fb8ea575cec0d9c70d3777548a",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "retired_root_absent": true,
+        "complete_ancestry": true,
+        "all_anchors_verified": true,
+        "live_testing_trees_identical": true
+      }
     }
   ],
-  "updated_at": "2026-12-15T08:19:16.439Z",
+  "updated_at": "2026-12-15T08:19:51.521Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
