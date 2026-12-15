@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "routing-133-1797363028519-5ed033092dd578",
-    "acquired_at": "2026-12-15T19:30:28.519Z",
-    "expires_at": "2026-12-15T20:00:28.519Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4634,6 +4630,32 @@
         "evidence_routing_state": "02dd51d7702e54eb6ceb599e9f036828ff6057bb",
         "pr_head": "2843883d73096eb0f3ed1fdc62ab77547baae35e",
         "lease_commit": "1d7342e2f84e6697de4a1f21063dd3ef9f875b45",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
+    },
+    {
+      "delivery_id": "ce7e7b42-f8bd-11f1-8a93-49c60dcb494e",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 133,
+      "head_sha": "ccf4a066f72e197f56a3fb80ec24656f8175cbdc",
+      "actual_state": "open_draft",
+      "outcome": "handoff_covered_by_existing_draft_no_new_suggestion",
+      "checked_on": "2026-12-15T19:30:54.132Z",
+      "evidence_fingerprints": [
+        "source-caee1b292ef4f262a7fa2373|European Union|EN 301 549 adoption.md|update V4.1.1 OJ target to 2027-01-22"
+      ],
+      "global_delivery": "eu-etsi-64282-oj-target-20261214",
+      "note": "Standards in both mains already records the same forecast; #133 proposes the outstanding EU adoption row and canonical global record. No national monitoring, enforcement or sanctions claim. #131 is unrelated. Live main is an ancestor of testing main; no sync-back needed.",
+      "preflight": {
+        "testing_main": "0c283b0fb60e20b3dff4bcb9372e93d63ecc31d8",
+        "live_main": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "af619352ac59afe73c55c0478449e016b321e88d",
+        "pr_head": "ccf4a066f72e197f56a3fb80ec24656f8175cbdc",
+        "lease_commit": "2a820bc86fb70b71c093ddf16db0aecf8272b1ab",
         "all_anchors_verified": true,
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
@@ -10387,9 +10409,35 @@
         "complete_ancestry": true,
         "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
       }
+    },
+    {
+      "delivery_id": "ce7e7b42-f8bd-11f1-8a93-49c60dcb494e",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 133,
+      "head_sha": "ccf4a066f72e197f56a3fb80ec24656f8175cbdc",
+      "actual_state": "open_draft",
+      "outcome": "handoff_covered_by_existing_draft_no_new_suggestion",
+      "checked_on": "2026-12-15T19:30:54.132Z",
+      "evidence_fingerprints": [
+        "source-caee1b292ef4f262a7fa2373|European Union|EN 301 549 adoption.md|update V4.1.1 OJ target to 2027-01-22"
+      ],
+      "global_delivery": "eu-etsi-64282-oj-target-20261214",
+      "note": "Standards in both mains already records the same forecast; #133 proposes the outstanding EU adoption row and canonical global record. No national monitoring, enforcement or sanctions claim. #131 is unrelated. Live main is an ancestor of testing main; no sync-back needed.",
+      "preflight": {
+        "testing_main": "0c283b0fb60e20b3dff4bcb9372e93d63ecc31d8",
+        "live_main": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "af619352ac59afe73c55c0478449e016b321e88d",
+        "pr_head": "ccf4a066f72e197f56a3fb80ec24656f8175cbdc",
+        "lease_commit": "2a820bc86fb70b71c093ddf16db0aecf8272b1ab",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
     }
   ],
-  "updated_at": "2026-12-15T19:24:14.085Z",
+  "updated_at": "2026-12-15T19:30:54.132Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
