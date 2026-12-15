@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "sync-132-1797362266595-9fa9c496f82d",
-    "acquired_at": "2026-12-15T19:17:46.595Z",
-    "expires_at": "2026-12-15T19:47:46.595Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4587,6 +4583,28 @@
         "all_anchors_verified": true,
         "complete_ancestry": true,
         "policy_commit": "7def305fde7262697b85c4ae7fa4c21bccad7914"
+      }
+    },
+    {
+      "delivery_id": "070ff78a-f8bc-11f1-88b6-82781c1668d8",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 132,
+      "head_sha": "2843883d73096eb0f3ed1fdc62ab77547baae35e",
+      "actual_state": "open_draft",
+      "outcome": "documentation_only_existing_sync_back_pending",
+      "checked_on": "2026-12-15T19:17:49.975Z",
+      "note": "Four contributor-documentation paths only. Live main is the second parent of the pending draft, not ancestral to testing main. Previously notified draft unchanged; no new evidence.",
+      "preflight": {
+        "testing_main": "c6db3083b861d6ac9276649b54466b39407a8af2",
+        "live_main": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "8b6efc3f71de38b1298fa6f8bea467871ce57df4",
+        "pr_head": "2843883d73096eb0f3ed1fdc62ab77547baae35e",
+        "lease_commit": "654b46e0dd5a3eaaa3a3c2561a3a1ba0a82f1daa",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
       }
     }
   ],
@@ -10287,9 +10305,31 @@
         "complete_ancestry": true,
         "policy_commit": "7def305fde7262697b85c4ae7fa4c21bccad7914"
       }
+    },
+    {
+      "delivery_id": "070ff78a-f8bc-11f1-88b6-82781c1668d8",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 132,
+      "head_sha": "2843883d73096eb0f3ed1fdc62ab77547baae35e",
+      "actual_state": "open_draft",
+      "outcome": "documentation_only_existing_sync_back_pending",
+      "checked_on": "2026-12-15T19:17:49.975Z",
+      "note": "Four contributor-documentation paths only. Live main is the second parent of the pending draft, not ancestral to testing main. Previously notified draft unchanged; no new evidence.",
+      "preflight": {
+        "testing_main": "c6db3083b861d6ac9276649b54466b39407a8af2",
+        "live_main": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "8b6efc3f71de38b1298fa6f8bea467871ce57df4",
+        "pr_head": "2843883d73096eb0f3ed1fdc62ab77547baae35e",
+        "lease_commit": "654b46e0dd5a3eaaa3a3c2561a3a1ba0a82f1daa",
+        "all_anchors_verified": true,
+        "complete_ancestry": true,
+        "policy_blob": "2ef030765e34233d7c8a846e149e422e6ba151b4"
+      }
     }
   ],
-  "updated_at": "2026-12-15T19:16:44.180Z",
+  "updated_at": "2026-12-15T19:17:49.975Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
