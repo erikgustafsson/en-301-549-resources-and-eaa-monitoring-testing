@@ -30,7 +30,8 @@
     "eu27-20261208-xsz54vqom8-WE",
     "eu27-20261208-xsz54vqom8-TH",
     "eu27-20261208-xsz54vqom8-FR",
-    "eu27-20261208-xsz54vqom8"
+    "eu27-20261208-xsz54vqom8",
+    "eu27-20261215-vogi6gzpme"
   ],
   "sources": {
     "denmark-01": {
@@ -18903,7 +18904,7 @@
       }
     }
   },
-  "last_run_on": "2026-12-08",
+  "last_run_on": "2026-12-15",
   "coverage": {
     "registered": 396,
     "readable_baselines": 302,
@@ -18911,11 +18912,8 @@
     "attempted_this_run": 138,
     "verified_structured_comparisons_this_run": 108
   },
-  "lease": {
-    "owner": "eu27-20261215-vogi6gzpme",
-    "expires_at": "2026-12-15T08:47:53.904Z"
-  },
-  "updated_at": "2026-12-15T08:09:48.744Z",
+  "lease": null,
+  "updated_at": "2026-12-15T08:17:33.179Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -25992,6 +25990,231 @@
         }
       ],
       "coverage_limit": "Reader cache, six substantive comparisons deferred; no claim that all registered sources or gated intake were verified."
+    },
+    {
+      "run_id": "eu27-20261215-vogi6gzpme",
+      "mode": "scheduled_tuesday_eu27_weekly",
+      "started_at": "2026-12-15T08:02:53Z",
+      "finished_at": "2026-12-15T08:17:33.179Z",
+      "status": "completed_with_material_update_and_access_limitations",
+      "weekly_check": true,
+      "monthly_discovery": false,
+      "discovery_status_preserved": "complete_with_access_exceptions",
+      "countries": 27,
+      "source_observations": 108,
+      "attempted_registered": 137,
+      "additional_unregistered_access_retries": 1,
+      "checkpoints": [
+        {
+          "batch": "MO",
+          "commit": "53f46bfc04aec07351904e60fc5a161ce239e2ee"
+        },
+        {
+          "batch": "TU",
+          "commit": "444f8ef8aa33f028f5f9ae033a1637812ba2f49e"
+        },
+        {
+          "batch": "WE",
+          "commit": "dca33ab7b4c8f9ea8068158488f333d7fc1e8d9a"
+        },
+        {
+          "batch": "TH",
+          "commit": "cb5f8880105606a8e7254a7f343d97f2b3ba60e1"
+        },
+        {
+          "batch": "FR",
+          "commit": "93d3317d5d0f415729d7f277e1dc566788338fec"
+        }
+      ],
+      "preflight": {
+        "testing_main": "6ea84afd4ce09ee06807b64d41cf767e079aa264",
+        "testing_anchor": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "watcher_initial": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "watcher_anchor": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "retired_root_absent": true,
+        "pr130_head": "f57a15031e1235bcf80888db160d4aff4b9e5679"
+      },
+      "new_verified_material_developments": 1,
+      "finding": {
+        "country": "Croatia",
+        "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html",
+        "summary": "NN 114/2026 replaced the Article 25(2) audiovisual-access authority name with Agencija za medije; powers and offences retained as research-only distinctions."
+      },
+      "draft_pr": {
+        "repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+        "number": 131,
+        "title": "Audit Croatia EAA authorities and reporting routes",
+        "url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/131",
+        "status": "draft",
+        "head": "78b51131ca7753fb8ea575cec0d9c70d3777548a",
+        "base": "6ea84afd4ce09ee06807b64d41cf767e079aa264"
+      },
+      "notification_ids": [
+        "eu27-20261215-vogi6gzpme:start",
+        "eu27-20261215-vogi6gzpme:pr-created",
+        "eu27-20261215-vogi6gzpme:outcome",
+        "eu27-20261215-vogi6gzpme:reader-failures"
+      ],
+      "notification_destination": "Originating automation chat; no central delivery claimed.",
+      "accepted_access": [
+        {
+          "url": "https://www.asae.gov.pt/",
+          "method": "web reader",
+          "error": "Reader: not accessible via this tool.",
+          "content": "unknown",
+          "request_manual_check": false
+        }
+      ],
+      "reader_check_requests": [
+        {
+          "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over",
+          "error": "Reader displayed JavaScript/human-verification or search-shell text only.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
+          "error": "Reader: no readable lines.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+          "error": "Reader: no readable lines.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/toegankelijkheid/toegankelijkheid-guidelines-0",
+          "error": "Reader displayed JavaScript/human-verification or search-shell text only.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://economie.fgov.be/fr/themes/entreprises/guidance/cadre-legal-concernant",
+          "error": "Reader displayed JavaScript/human-verification or search-shell text only.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
+          "error": "Reader displayed JavaScript/human-verification or search-shell text only.",
+          "country": "Bulgaria"
+        },
+        {
+          "url": "https://crc.bg/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Bulgaria"
+        },
+        {
+          "url": "https://www.caa.bg/bg",
+          "error": "Reader displayed JavaScript/human-verification or search-shell text only.",
+          "country": "Bulgaria"
+        },
+        {
+          "url": "https://kzp.bg/upload/52521/ZAKON_za_iziskvaniqta_za_dostypnost_na_produkti_i_uslugi.pdf",
+          "error": "Reader: Reader returned no readable source lines..",
+          "country": "Bulgaria"
+        },
+        {
+          "url": "https://aem.hr/prituzbe-gradana/",
+          "error": "Reader displayed JavaScript/human-verification or search-shell text only.",
+          "country": "Croatia"
+        },
+        {
+          "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Cyprus"
+        },
+        {
+          "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Cyprus"
+        },
+        {
+          "url": "https://rrtv.gov.cz/files/formulare/AVMSVYJ.pdf",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Czechia"
+        },
+        {
+          "url": "https://api.et.gr/apiLAW/1/2022/4994/pdf",
+          "error": "Reader: Reader returned no readable source lines..",
+          "country": "Greece"
+        },
+        {
+          "url": "https://www.atd.lv/en/road-transport-administration",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Latvia"
+        },
+        {
+          "url": "https://socmin.lrv.lt/public/canonical/1749467923/4905/SADM%20Prieinamumo%20istatymo%20gaires.pdf",
+          "error": "Reader: Reader returned no readable source lines..",
+          "country": "Lithuania"
+        },
+        {
+          "url": "https://accessibilite-produits-services.public.lu/fr/actualites/articles/distributeurs.html",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Luxembourg"
+        },
+        {
+          "url": "https://www.crpd.org.mt/investigations/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Malta"
+        },
+        {
+          "url": "https://toegankelijkheid.cvdm.nl/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Netherlands"
+        },
+        {
+          "url": "https://anpc.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://economie.gov.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.ancom.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.mt.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.consiliulconcurentei.ro/en/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.ancom.ro/monitorizare-si-control/legea-prevenirii/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2023-01-0238",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Slovenia"
+        },
+        {
+          "url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/orienteringspligt-giv-besked-hvis-din-tjeneste-eller-dit-produkt-ikke-tilgaengelig",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Denmark"
+        },
+        {
+          "url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Italy"
+        },
+        {
+          "url": "https://segnalazioni.agid.gov.it/auth/login",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Italy"
+        }
+      ],
+      "sample_status": "preserved_existing_prepared_not_reviewed",
+      "monthly_sample": "Existing December rotating sample preserved; no duplicate sample created."
     }
   ],
   "manual_eu27": {
