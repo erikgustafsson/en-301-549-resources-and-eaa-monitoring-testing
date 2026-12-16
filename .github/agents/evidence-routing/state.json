@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "c42aeefe-f927-11f1-9f2f-951fb27ec9ba-1797408645224",
-    "acquired_at": "2026-12-16T08:10:45.224Z",
-    "expires_at": "2026-12-16T08:40:45.224Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4952,6 +4948,48 @@
         "evidence_routing_state": "f013280ddc627b6d7ca6d202c9d3dd43eb8d9aca",
         "pr_head": "c046212ddfc5643837df1e16947232f8aec28127",
         "lease_commit": "152acbef72ef92dd636c72052945c78bef0405b4",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "c42aeefe-f927-11f1-9f2f-951fb27ec9ba",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 138,
+      "head_sha": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+      "checked_on": "2026-12-16T08:11:05.551Z",
+      "outcome": "Contributor training presentation only; no research handoff. Live #113 remains non-ancestral, content already represented in testing before later testing-only edits. Existing no-change decision pending.",
+      "preflight": {
+        "testing_main": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+        "live_main": "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "643541262cc49b7a9454034e57b229a4cf953e4a",
+        "pr_head": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+        "lease_commit": "9634ac5928cf979dc3715523ef6ac3f01a73455f",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "c702eb54-f927-11f1-8490-626bed217842",
+      "event": "pull_request.ready_for_review",
+      "actual_state": "open_ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 138,
+      "head_sha": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+      "checked_on": "2026-12-16T08:11:05.551Z",
+      "outcome": "Contributor training presentation only; no research handoff. Live #113 remains non-ancestral, content already represented in testing before later testing-only edits. Existing no-change decision pending.",
+      "preflight": {
+        "testing_main": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+        "live_main": "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "643541262cc49b7a9454034e57b229a4cf953e4a",
+        "pr_head": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+        "lease_commit": "9634ac5928cf979dc3715523ef6ac3f01a73455f",
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "complete_ancestry": true,
         "all_anchors_verified": true
@@ -11057,9 +11095,51 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "c42aeefe-f927-11f1-9f2f-951fb27ec9ba",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 138,
+      "head_sha": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+      "checked_on": "2026-12-16T08:11:05.551Z",
+      "outcome": "Contributor training presentation only; no research handoff. Live #113 remains non-ancestral, content already represented in testing before later testing-only edits. Existing no-change decision pending.",
+      "preflight": {
+        "testing_main": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+        "live_main": "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "643541262cc49b7a9454034e57b229a4cf953e4a",
+        "pr_head": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+        "lease_commit": "9634ac5928cf979dc3715523ef6ac3f01a73455f",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "c702eb54-f927-11f1-8490-626bed217842",
+      "event": "pull_request.ready_for_review",
+      "actual_state": "open_ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 138,
+      "head_sha": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+      "checked_on": "2026-12-16T08:11:05.551Z",
+      "outcome": "Contributor training presentation only; no research handoff. Live #113 remains non-ancestral, content already represented in testing before later testing-only edits. Existing no-change decision pending.",
+      "preflight": {
+        "testing_main": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+        "live_main": "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "643541262cc49b7a9454034e57b229a4cf953e4a",
+        "pr_head": "9b64cc16c0eb7df31901cf8266e98626bf07b3ad",
+        "lease_commit": "9634ac5928cf979dc3715523ef6ac3f01a73455f",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-16T08:09:18.545Z",
+  "updated_at": "2026-12-16T08:11:05.551Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
