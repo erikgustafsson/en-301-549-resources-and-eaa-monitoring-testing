@@ -4179,7 +4179,7 @@
         {
           "id": "se-mtm-services-20261123",
           "kind": "statistics",
-          "text": "The Swedish Agency for Accessible Media (MTM) began supervising e-book services in May 2026. On 23 November 2026, MTM reported three investigations covering the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. All three cases were still open, with no deadlines for fixes.",
+          "text": "As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into e-book services. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes.",
           "authority_or_court": "Swedish Agency for Accessible Media (MTM)",
           "case_identifier": null,
           "sectors": [
@@ -4189,7 +4189,7 @@
           "legal_basis": "Section 6 of Act (2023:254), Annex 2 to Ordinance (2023:676) and KRFS 2025:1 for e-book software.",
           "action_type": "Initial selection of e-book services",
           "procedural_stage": "ongoing_monitoring",
-          "stage_detail": "Three open investigations. The date records the authority reply. Only the month when supervision began is known.",
+          "stage_detail": "MTM began supervising e-book services in May 2026. Individual opening dates are unknown. All three investigations were open on the date of the reply.",
           "event_on": "2026-11-23",
           "published_on": null,
           "verified_on": "2026-12-16",
@@ -4210,7 +4210,7 @@
         {
           "id": "se-mtm-complaints-20261123",
           "kind": "statistics",
-          "text": "By then, MTM had received seven accessibility complaints in 2026. None had led to an investigation on its own.",
+          "text": "MTM had received seven accessibility complaints that year. None had led to an investigation on its own.",
           "authority_or_court": "Swedish Agency for Accessible Media (MTM)",
           "case_identifier": null,
           "sectors": [

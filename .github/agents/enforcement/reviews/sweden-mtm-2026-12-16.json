@@ -9,8 +9,8 @@
   "sections": [
     {
       "page": "EAA enforcement tracking.md",
-      "wording": "The Swedish Agency for Accessible Media (MTM) began supervising e-book services in May 2026. On 23 November 2026, MTM reported three investigations covering the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. All three cases were still open, with no deadlines for fixes. By then, MTM had received seven accessibility complaints in 2026. None had led to an investigation on its own.",
-      "row_sha256": "ad2cc687657334d85423bce4bf0dff76efa55864028dbf611f8d6c7f1f33860d",
+      "wording": "As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into e-book services. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.",
+      "row_sha256": "08ff56602c2910ae0468cd3c77f751480a17488e449da249a056d6a1b97c1937",
       "claims": [
         "se-mtm-services-20261123",
         "se-mtm-complaints-20261123"
@@ -40,8 +40,8 @@
     {
       "page": "EAA authorities and reporting by country.md",
       "wording": [
-        "On 23 November 2026, MTM said all its checks of e-book apps and websites were manual. WCAG 2.2 levels A and AA were its only technical guidance. MTM assessed compliance against Swedish accessibility law and regulations.",
-        "In 2027, MTM plans to check how users sign in, navigate and read in apps and on websites. It also plans to check fiction e-book files published in 2027 and offered on the Swedish market. Both priorities cover providers established in Sweden. MTM can check constitutionally protected files only once the necessary legal changes take effect. See the 2027 plan on MTM’s e-book supervision page."
+        "MTM currently performs all checks of e-book apps and websites manually. It uses WCAG 2.2 levels A and AA as its only technical guidance and assesses compliance against Swedish accessibility law and regulations.",
+        "In 2027, MTM plans to check how users sign in, navigate and read in apps and on websites. It also plans to check fiction e-book files published that year and offered on the Swedish market. Both priorities cover providers established in Sweden. MTM can check constitutionally protected files only once the necessary legal changes take effect. See the plan on MTM’s e-book supervision page."
       ],
       "claims": [
         "monitoring-44da8fe53eebdefd1752a82a",
