@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "3dbf35f8-f95b-11f1-82a9-135ca886ec9a-1797430634947",
-    "acquired_at": "2026-12-16T14:17:14.947Z",
-    "expires_at": "2026-12-16T14:47:14.947Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5196,6 +5192,46 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "90be59e596a443f7ed2eccfa9efac635bbe01544"
       }
+    },
+    {
+      "delivery_id": "3dbf35f8-f95b-11f1-82a9-135ca886ec9a",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "head_sha": "a8d2cbd8dc3f4aa8a20eefe8fdb39cbf36e98fe8",
+      "merge_commit_sha": "87216ffd40e2de658d179708ff2b5be1746b452a",
+      "checked_on": "2026-12-16T14:17:48.076Z",
+      "outcome": "Two existing wording handoffs remain after merge; combine with delivery status correction. No new evidence or publication PR.",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/enforcement/reviews/sweden-mtm-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA authorities and reporting by country.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "0db98ed6849c0e908a63b0e93f81079a2f4cd468",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "9eddb9c496f01d01c099c1d320a594a782745b1e"
+      }
     }
   ],
   "suggestions": [
@@ -6962,28 +6998,46 @@
       "country": "Sweden",
       "target": "Accessibility Statement Template.md, Sweden, E-book services",
       "source_pr": 142,
-      "covering_pr": 142,
-      "status": "suggested_amendment_to_open_pr",
+      "covering_pr": null,
+      "status": "followup_required_after_merge",
       "created_on": "2026-12-16T14:10:53.661Z",
       "evidence_fingerprints": [
         "source-4340332ab399aaf428ed83b7"
       ],
       "proposed_change": "Attribute the TTS interpretation to MTM’s reply of 23 November 2026, answer 5; restore the as-of-date limitation that no solution had yet been assessed in a case. Align the wording comparison in #142.",
-      "limitations": "E-book services, individually assessed. No certification, general screen-reader sufficiency or new reporting route. Existing country research retains the evidence; no separate publication PR."
+      "limitations": "E-book services, individually assessed. No certification, general screen-reader sufficiency or new reporting route. Existing country research retains the evidence; no separate publication PR.",
+      "updated_on": "2026-12-16T14:17:48.076Z",
+      "progress": "Verified on merged testing main: source limits not restored. Combine both existing wording suggestions in one follow-up; align review record. No current covering testing PR.",
+      "merged_source_sha": "87216ffd40e2de658d179708ff2b5be1746b452a"
     },
     {
       "id": "source-4340332ab399aaf428ed83b7|Sweden|EAA authorities and reporting by country.md|date-MTM-manual-method",
       "country": "Sweden",
       "target": "EAA authorities and reporting by country.md: Sweden, MTM manual e-book checks",
-      "covering_pr": 142,
+      "covering_pr": null,
       "source_pr": 142,
-      "status": "suggested_amendment_to_open_pr",
+      "status": "followup_required_after_merge",
       "created_on": "2026-12-16T14:13:56.487Z",
       "evidence_fingerprints": [
         "source-4340332ab399aaf428ed83b7"
       ],
       "proposed_change": "Replace evergreen ‘currently’ with dated attribution to MTM’s 23 November 2026 reply, answer 3; align review wording. Preserve manual app/website scope, WCAG as technical guidance only, Swedish law and regulations as assessment basis.",
-      "limitations": "No later confirmation of unchanged method in the evidence cited. Not a new legal standard or a completed 2027 activity."
+      "limitations": "No later confirmation of unchanged method in the evidence cited. Not a new legal standard or a completed 2027 activity.",
+      "updated_on": "2026-12-16T14:17:48.076Z",
+      "progress": "Verified on merged testing main: source limits not restored. Combine both existing wording suggestions in one follow-up; align review record. No current covering testing PR.",
+      "merged_source_sha": "87216ffd40e2de658d179708ff2b5be1746b452a"
+    },
+    {
+      "id": "sweden-mtm-ebooks-20261216|Sweden|canonical-delivery|post-142-dispositions",
+      "country": "Sweden",
+      "source_pr": 142,
+      "status": "followup_required_after_merge",
+      "created_on": "2026-12-16T14:17:48.076Z",
+      "target": "Sweden canonical delivery and generated evidence-routing/events.json",
+      "proposed_change": "Record delivered enforcement wording as already_present, retain PR 142 provenance; distinguish delivered monitoring content from outstanding dated attribution and TTS source limitation. Update next actions and regenerate index. Keep sanctions and adoption research_only.",
+      "evidence_fingerprints": [
+        "sweden-mtm-ebooks-20261216"
+      ]
     }
   ],
   "processed_deliveries": [
@@ -11565,9 +11619,49 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "90be59e596a443f7ed2eccfa9efac635bbe01544"
       }
+    },
+    {
+      "delivery_id": "3dbf35f8-f95b-11f1-82a9-135ca886ec9a",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "head_sha": "a8d2cbd8dc3f4aa8a20eefe8fdb39cbf36e98fe8",
+      "merge_commit_sha": "87216ffd40e2de658d179708ff2b5be1746b452a",
+      "checked_on": "2026-12-16T14:17:48.076Z",
+      "outcome": "Two existing wording handoffs remain after merge; combine with delivery status correction. No new evidence or publication PR.",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/enforcement/reviews/sweden-mtm-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA authorities and reporting by country.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "0db98ed6849c0e908a63b0e93f81079a2f4cd468",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "9eddb9c496f01d01c099c1d320a594a782745b1e"
+      }
     }
   ],
-  "updated_at": "2026-12-16T14:13:56.487Z",
+  "updated_at": "2026-12-16T14:17:48.076Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
