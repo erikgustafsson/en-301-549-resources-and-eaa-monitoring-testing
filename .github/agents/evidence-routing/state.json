@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "44fed2f4-f958-11f1-94cc-a11220b3e4bf-1797429368867",
-    "acquired_at": "2026-12-16T13:56:08.867Z",
-    "expires_at": "2026-12-16T14:26:08.867Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5041,6 +5037,49 @@
         "lease_commit": "aab4b40dbb22ef76d1498f76fa3d3c9bcda455a5",
         "complete_parent_histories_verified": true,
         "all_four_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "44fed2f4-f958-11f1-94cc-a11220b3e4bf",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "head_sha": "e30d22e9841afd7f893169ad6100c47b0a51b111",
+      "checked_on": "2026-12-16T13:57:11.741Z",
+      "actual_state": "open",
+      "outcome": "Draft #142 covers Sweden MTM e-book monitoring, enforcement and template; no missing sanctions or adoption handoff. Rechecked monitoring paragraphs at updated head. No new suggestion.",
+      "evidence_id": "sweden-mtm-ebooks-20261216",
+      "sync_back": {
+        "live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "incorporated": false,
+        "decision": "awaiting_maintainer_conflict_decision",
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ]
+      },
+      "preflight": {
+        "testing_main": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "b51d4065cff06b947bd950d5eaf816c2f09c80c4",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "all_anchors_and_write_parent_history_verified": true,
+        "lease_commit": "a4b3bc2826403407b491584b2ef7d0b4ce1a1f56",
+        "expired_prior_lease": {
+          "run_id": "2a1a7a5c-f952-11f1-933d-af3aec4c5b7c-1797426768464",
+          "acquired_at": "2026-12-16T13:12:48.464Z",
+          "expires_at": "2026-12-16T13:42:48.464Z"
+        }
       }
     }
   ],
@@ -11229,9 +11268,52 @@
         "complete_parent_histories_verified": true,
         "all_four_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "44fed2f4-f958-11f1-94cc-a11220b3e4bf",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "head_sha": "e30d22e9841afd7f893169ad6100c47b0a51b111",
+      "checked_on": "2026-12-16T13:57:11.741Z",
+      "actual_state": "open",
+      "outcome": "Draft #142 covers Sweden MTM e-book monitoring, enforcement and template; no missing sanctions or adoption handoff. Rechecked monitoring paragraphs at updated head. No new suggestion.",
+      "evidence_id": "sweden-mtm-ebooks-20261216",
+      "sync_back": {
+        "live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "incorporated": false,
+        "decision": "awaiting_maintainer_conflict_decision",
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ]
+      },
+      "preflight": {
+        "testing_main": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "b51d4065cff06b947bd950d5eaf816c2f09c80c4",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "all_anchors_and_write_parent_history_verified": true,
+        "lease_commit": "a4b3bc2826403407b491584b2ef7d0b4ce1a1f56",
+        "expired_prior_lease": {
+          "run_id": "2a1a7a5c-f952-11f1-933d-af3aec4c5b7c-1797426768464",
+          "acquired_at": "2026-12-16T13:12:48.464Z",
+          "expires_at": "2026-12-16T13:42:48.464Z"
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-16T08:20:15.585Z",
+  "updated_at": "2026-12-16T13:57:11.741Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
