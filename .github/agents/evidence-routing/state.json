@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "37dd0620-f95a-11f1-8d3c-e9f3fcd1961c-1797430212552",
-    "acquired_at": "2026-12-16T14:10:12.552Z",
-    "expires_at": "2026-12-16T14:40:12.552Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5122,6 +5118,43 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "85ce7a07cf4fa70819a7fe98c461d804e810e00f"
       }
+    },
+    {
+      "delivery_id": "37dd0620-f95a-11f1-8d3c-e9f3fcd1961c",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.synchronize",
+      "actual_state": "open",
+      "head_sha": "56579d845454a442afd6ad1d895abaa12b04664a",
+      "checked_on": "2026-12-16T14:10:53.661Z",
+      "outcome": "Template removed correspondence attribution and dated absence of assessed cases. Suggest concise restoration in #142; other destinations unchanged.",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "9bc040d46c4788360765afbc46d470732aa73dd8",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "c60bb3584f5776263965cd9bf8e5eff1c0a398b5"
+      }
     }
   ],
   "suggestions": [
@@ -6882,6 +6915,20 @@
       "missing_record_handoff": "Add article-specific scope and delivery disposition in canonical Croatia country research, regenerate routing index.",
       "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html",
       "limitations": "Not a dedicated accessibility statement, reporting route or reporting language. Coordinate with open #131."
+    },
+    {
+      "id": "source-4340332ab399aaf428ed83b7|Sweden|Accessibility Statement Template.md|retain-dated-MTM-attribution-and-case-limit",
+      "country": "Sweden",
+      "target": "Accessibility Statement Template.md, Sweden, E-book services",
+      "source_pr": 142,
+      "covering_pr": 142,
+      "status": "suggested_amendment_to_open_pr",
+      "created_on": "2026-12-16T14:10:53.661Z",
+      "evidence_fingerprints": [
+        "source-4340332ab399aaf428ed83b7"
+      ],
+      "proposed_change": "Attribute the TTS interpretation to MTM’s reply of 23 November 2026, answer 5; restore the as-of-date limitation that no solution had yet been assessed in a case. Align the wording comparison in #142.",
+      "limitations": "E-book services, individually assessed. No certification, general screen-reader sufficiency or new reporting route. Existing country research retains the evidence; no separate publication PR."
     }
   ],
   "processed_deliveries": [
@@ -11389,9 +11436,46 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "85ce7a07cf4fa70819a7fe98c461d804e810e00f"
       }
+    },
+    {
+      "delivery_id": "37dd0620-f95a-11f1-8d3c-e9f3fcd1961c",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.synchronize",
+      "actual_state": "open",
+      "head_sha": "56579d845454a442afd6ad1d895abaa12b04664a",
+      "checked_on": "2026-12-16T14:10:53.661Z",
+      "outcome": "Template removed correspondence attribution and dated absence of assessed cases. Suggest concise restoration in #142; other destinations unchanged.",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "9bc040d46c4788360765afbc46d470732aa73dd8",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "c60bb3584f5776263965cd9bf8e5eff1c0a398b5"
+      }
     }
   ],
-  "updated_at": "2026-12-16T13:59:30.305Z",
+  "updated_at": "2026-12-16T14:10:53.661Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
