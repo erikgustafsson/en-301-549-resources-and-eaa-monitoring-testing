@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "adf2dbd2-f95a-11f1-9417-c8fd1d2781f7-1797430401971",
-    "acquired_at": "2026-12-16T14:13:21.971Z",
-    "expires_at": "2026-12-16T14:43:21.971Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5159,6 +5155,43 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "c60bb3584f5776263965cd9bf8e5eff1c0a398b5"
       }
+    },
+    {
+      "delivery_id": "adf2dbd2-f95a-11f1-9417-c8fd1d2781f7",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.synchronize",
+      "actual_state": "open",
+      "head_sha": "a8d2cbd8dc3f4aa8a20eefe8fdb39cbf36e98fe8",
+      "checked_on": "2026-12-16T14:13:56.487Z",
+      "outcome": "New dated-method handoff; prior template suggestion unchanged. Enforcement still distinguishes open cases and complaints; no additional sanctions/adoption handoff.",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "8c6aadd4e50320b52074937cbaf5843e84e78c3c",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "90be59e596a443f7ed2eccfa9efac635bbe01544"
+      }
     }
   ],
   "suggestions": [
@@ -6933,6 +6966,20 @@
       ],
       "proposed_change": "Attribute the TTS interpretation to MTM’s reply of 23 November 2026, answer 5; restore the as-of-date limitation that no solution had yet been assessed in a case. Align the wording comparison in #142.",
       "limitations": "E-book services, individually assessed. No certification, general screen-reader sufficiency or new reporting route. Existing country research retains the evidence; no separate publication PR."
+    },
+    {
+      "id": "source-4340332ab399aaf428ed83b7|Sweden|EAA authorities and reporting by country.md|date-MTM-manual-method",
+      "country": "Sweden",
+      "target": "EAA authorities and reporting by country.md: Sweden, MTM manual e-book checks",
+      "covering_pr": 142,
+      "source_pr": 142,
+      "status": "suggested_amendment_to_open_pr",
+      "created_on": "2026-12-16T14:13:56.487Z",
+      "evidence_fingerprints": [
+        "source-4340332ab399aaf428ed83b7"
+      ],
+      "proposed_change": "Replace evergreen ‘currently’ with dated attribution to MTM’s 23 November 2026 reply, answer 3; align review wording. Preserve manual app/website scope, WCAG as technical guidance only, Swedish law and regulations as assessment basis.",
+      "limitations": "No later confirmation of unchanged method in the evidence cited. Not a new legal standard or a completed 2027 activity."
     }
   ],
   "processed_deliveries": [
@@ -11477,9 +11524,46 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "c60bb3584f5776263965cd9bf8e5eff1c0a398b5"
       }
+    },
+    {
+      "delivery_id": "adf2dbd2-f95a-11f1-9417-c8fd1d2781f7",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.synchronize",
+      "actual_state": "open",
+      "head_sha": "a8d2cbd8dc3f4aa8a20eefe8fdb39cbf36e98fe8",
+      "checked_on": "2026-12-16T14:13:56.487Z",
+      "outcome": "New dated-method handoff; prior template suggestion unchanged. Enforcement still distinguishes open cases and complaints; no additional sanctions/adoption handoff.",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "8c6aadd4e50320b52074937cbaf5843e84e78c3c",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "90be59e596a443f7ed2eccfa9efac635bbe01544"
+      }
     }
   ],
-  "updated_at": "2026-12-16T14:10:53.661Z",
+  "updated_at": "2026-12-16T14:13:56.487Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
