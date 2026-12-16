@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "3a434464-f95b-11f1-8682-728ea6eedb71-1797430750469",
-    "acquired_at": "2026-12-16T14:19:10.469Z",
-    "expires_at": "2026-12-16T14:49:10.469Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5235,6 +5231,47 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "9eddb9c496f01d01c099c1d320a594a782745b1e"
+      }
+    },
+    {
+      "delivery_id": "3a434464-f95b-11f1-8682-728ea6eedb71",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.ready_for_review",
+      "actual_state": "merged",
+      "head_sha": "a8d2cbd8dc3f4aa8a20eefe8fdb39cbf36e98fe8",
+      "merge_commit_sha": "87216ffd40e2de658d179708ff2b5be1746b452a",
+      "checked_on": "2026-12-16T14:19:33.114Z",
+      "outcome": "Late review event superseded by verified processed merge at identical head. No new handoff; existing follow-up and conflict decision remain pending.",
+      "superseded_by_delivery": "3dbf35f8-f95b-11f1-82a9-135ca886ec9a",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/enforcement/reviews/sweden-mtm-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA authorities and reporting by country.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "5bab9336dc0b08d397d52c49741130c8209d01fb",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "024d169f46894b26410214ca3290571e7c25bcf2"
       }
     }
   ],
@@ -11663,9 +11700,50 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "9eddb9c496f01d01c099c1d320a594a782745b1e"
       }
+    },
+    {
+      "delivery_id": "3a434464-f95b-11f1-8682-728ea6eedb71",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 142,
+      "event": "pull_request.ready_for_review",
+      "actual_state": "merged",
+      "head_sha": "a8d2cbd8dc3f4aa8a20eefe8fdb39cbf36e98fe8",
+      "merge_commit_sha": "87216ffd40e2de658d179708ff2b5be1746b452a",
+      "checked_on": "2026-12-16T14:19:33.114Z",
+      "outcome": "Late review event superseded by verified processed merge at identical head. No new handoff; existing follow-up and conflict decision remain pending.",
+      "superseded_by_delivery": "3dbf35f8-f95b-11f1-82a9-135ca886ec9a",
+      "sync_back": {
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+          ".github/agents/enforcement/reviews/sweden-mtm-2026-12-16.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/link-language-audit.json",
+          ".github/agents/research/countries/denmark.json",
+          ".github/agents/research/countries/sweden.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA authorities and reporting by country.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_conflict_decision"
+      },
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "5bab9336dc0b08d397d52c49741130c8209d01fb",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "024d169f46894b26410214ca3290571e7c25bcf2"
+      }
     }
   ],
-  "updated_at": "2026-12-16T14:17:48.076Z",
+  "updated_at": "2026-12-16T14:19:33.114Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
