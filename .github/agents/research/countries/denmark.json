@@ -1924,7 +1924,8 @@
           "record": ".github/agents/research/countries/denmark.json",
           "disposition": "proposed",
           "reason": "Correct September counts and distinguish the Pixel guidance, Apollo follow-up and dated e-commerce reply.",
-          "next_action": "Review the proposed wording and its evidence before merge."
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
         },
         {
           "domain": "adoption",

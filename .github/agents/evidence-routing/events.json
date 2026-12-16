@@ -2343,7 +2343,8 @@
           "record": ".github/agents/research/countries/denmark.json",
           "disposition": "proposed",
           "reason": "Correct September counts and distinguish the Pixel guidance, Apollo follow-up and dated e-commerce reply.",
-          "next_action": "Review the proposed wording and its evidence before merge."
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
         },
         {
           "domain": "adoption",
@@ -9287,7 +9288,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "proposed",
           "reason": "Specify the repeated text-spacing issue in the Google apps dialog and retain the remedy and reporting deadline.",
-          "next_action": "Review the proposed wording and its evidence before merge."
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
         },
         {
           "domain": "adoption",

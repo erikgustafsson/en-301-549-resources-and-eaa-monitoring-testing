@@ -4937,7 +4937,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "proposed",
           "reason": "Specify the repeated text-spacing issue in the Google apps dialog and retain the remedy and reporting deadline.",
-          "next_action": "Review the proposed wording and its evidence before merge."
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
         },
         {
           "domain": "adoption",

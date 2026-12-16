@@ -88,5 +88,10 @@
   "validation": {
     "targets": "Check both country schemas, stable sources, routing projection, matching public row fingerprints and claim texts. Compare against unchanged main.",
     "baseline": "The base has stale public row mappings, a Croatian monitoring schema error, unresolved link audit entries, a sanctions header mismatch and a duplicate adoption row. These are separate from the proposed wording. No other rows or validators changed."
+  },
+  "draft_review": {
+    "pr": 140,
+    "scope": "Same-context comparison of the draft diff. All eight GitHub blob identifiers matched the local candidate at 1ba5bf9a791cf8a24b44a14af805152acea21c23. The subsequent routing change associates this draft with the two deliveries. No change to public wording.",
+    "checks": "Both country schemas, source fingerprints, claim-to-row text, both map hashes, case IDs, delivery projection, git diff --check and 28 enforcement unit tests passed. Compared with the base, unmatched enforcement mappings decreased from 14 to 13. Other pre-existing check failures are unchanged. The local 2006 HTML Tidy issued the same table summary warning on both sets of rows."
   }
 }
