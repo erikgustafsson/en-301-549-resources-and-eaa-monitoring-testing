@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "1817f77c-f929-11f1-95f2-b48c4e91a46f-1797409181557",
-    "acquired_at": "2026-12-16T08:19:41.557Z",
-    "expires_at": "2026-12-16T08:49:41.557Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5019,6 +5015,28 @@
         "external_policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "all_four_anchors_verified": true,
         "complete_parent_histories_checked": true
+      }
+    },
+    {
+      "delivery_id": "1817f77c-f929-11f1-95f2-b48c4e91a46f",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "pull_request": 115,
+      "head_sha": "6a98d9be2b05b49a5bb83ac07815993575c04f3d",
+      "merge_commit_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+      "checked_on": "2026-12-16T08:20:15.585Z",
+      "outcome": "Decision required on reverted testing deck and dependent guide link. No draft or incorporation.",
+      "preflight": {
+        "testing_main": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "85798b164594d4fc709e53057df89c06c161b9af",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy_ref": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "lease_commit": "aab4b40dbb22ef76d1498f76fa3d3c9bcda455a5",
+        "complete_parent_histories_verified": true,
+        "all_four_anchors_verified": true
       }
     }
   ],
@@ -11185,9 +11203,31 @@
         "all_four_anchors_verified": true,
         "complete_parent_histories_checked": true
       }
+    },
+    {
+      "delivery_id": "1817f77c-f929-11f1-95f2-b48c4e91a46f",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "pull_request": 115,
+      "head_sha": "6a98d9be2b05b49a5bb83ac07815993575c04f3d",
+      "merge_commit_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+      "checked_on": "2026-12-16T08:20:15.585Z",
+      "outcome": "Decision required on reverted testing deck and dependent guide link. No draft or incorporation.",
+      "preflight": {
+        "testing_main": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "85798b164594d4fc709e53057df89c06c161b9af",
+        "live_main": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "policy_ref": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "lease_commit": "aab4b40dbb22ef76d1498f76fa3d3c9bcda455a5",
+        "complete_parent_histories_verified": true,
+        "all_four_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-16T08:15:53.937Z",
+  "updated_at": "2026-12-16T08:20:15.585Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -11544,6 +11584,95 @@
         },
         "verified_at": "2026-12-16T08:15:53.937Z",
         "notification_id": "no-content-sync-back-114-7ad7a9bac8a877b36a6a81913210b129b7ed2c77"
+      },
+      "74db5ff0310c03aa1c4f0ec4419648825dda6870": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 115,
+        "live_merge_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "covered_live_shas": [
+          "74db5ff0310c03aa1c4f0ec4419648825dda6870"
+        ],
+        "testing_main": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "draft_pr": null,
+        "branch": null,
+        "head": null,
+        "base": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "status": "awaiting_maintainer_conflict_decision",
+        "approval_pending": true,
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "testing_tree": "6408ed816bf419b472ecdb36870ae8bb544307dc",
+          "live_tree": "cae815842a42426c293421fc60d78a5deb90caac",
+          "live_merge_is_ancestor": false,
+          "full_diff": [
+            [
+              "CONTRIBUTING.md",
+              "100644:e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
+              "100644:36cdd7741183e1f32e4ef9aef1f50f640cbde3ad"
+            ],
+            [
+              "assets/contributing/making-changes-in-github.pptx",
+              null,
+              "100644:22522b735de30d28e5be9ffbfaf96d5ef127ada4"
+            ]
+          ],
+          "testing_138_added_blob": "22522b735de30d28e5be9ffbfaf96d5ef127ada4",
+          "testing_139_removed_blob": "22522b735de30d28e5be9ffbfaf96d5ef127ada4",
+          "public_wording": "For a walkthrough with screenshots and speaker notes, <a href=\"assets/contributing/making-changes-in-github.pptx?raw=true\" hreflang=\"en\">download Making changes in GitHub (PowerPoint)</a>.",
+          "source_head_check_runs": [
+            [
+              "signal",
+              "success"
+            ],
+            [
+              "EAA Privacy Gate",
+              "success"
+            ],
+            [
+              "Content",
+              "success"
+            ],
+            [
+              "signal",
+              "success"
+            ]
+          ],
+          "combined_transfer_review": "Pending maintainer decision; no combined head or draft CI.",
+          "existing_testing_prs": [],
+          "pending_sync_branches": [
+            [
+              "codex/sync-live-main-2026-12-09",
+              "0068bfe226b85bb781e9fd33552463eddfbddae9"
+            ],
+            [
+              "codex/sync-live-main-2026-12-15",
+              "2843883d73096eb0f3ed1fdc62ab77547baae35e"
+            ]
+          ]
+        },
+        "verified_at": "2026-12-16T08:20:15.585Z",
+        "notification_id": "pptx-restore-conflict-115-74db5ff0310c03aa1c4f0ec4419648825dda6870"
+      },
+      "46559df9c72f4fe7024b6443742527183fc7b80f": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 116,
+        "live_merge_sha": "46559df9c72f4fe7024b6443742527183fc7b80f",
+        "testing_main": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "status": "awaiting_maintainer_no_change_decision",
+        "approval_pending": true,
+        "checks": {
+          "identical_tree": "6408ed816bf419b472ecdb36870ae8bb544307dc",
+          "live_merge_is_ancestor": false
+        },
+        "verified_at": "2026-12-16T08:20:15.585Z"
       }
     }
   }
