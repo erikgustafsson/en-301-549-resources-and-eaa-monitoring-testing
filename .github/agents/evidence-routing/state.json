@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "da47ff08-f95c-11f1-8321-41df7e57f9d8-1797431349585",
-    "acquired_at": "2026-12-16T14:29:09.585Z",
-    "expires_at": "2026-12-16T14:59:09.585Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5276,6 +5272,27 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "024d169f46894b26410214ca3290571e7c25bcf2"
+      }
+    },
+    {
+      "delivery_id": "da47ff08-f95c-11f1-8321-41df7e57f9d8",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 117,
+      "head_sha": "a7ecbe8496aa2a416481496b975932c918f93128",
+      "merge_commit_sha": "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+      "checked_on": "2026-12-16T14:29:59.730Z",
+      "outcome": "Two live-only H&M research wording corrections identified. Full sync-back blocked by prior deck/link decision. No draft or incorporation.",
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "712a950a19c1acbd855077676352ba6420dc9d85",
+        "live_main": "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "5b17b21ea808863e2e6c8e10ce1322a06ab2c69b"
       }
     }
   ],
@@ -11745,9 +11762,30 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "024d169f46894b26410214ca3290571e7c25bcf2"
       }
+    },
+    {
+      "delivery_id": "da47ff08-f95c-11f1-8321-41df7e57f9d8",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 117,
+      "head_sha": "a7ecbe8496aa2a416481496b975932c918f93128",
+      "merge_commit_sha": "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+      "checked_on": "2026-12-16T14:29:59.730Z",
+      "outcome": "Two live-only H&M research wording corrections identified. Full sync-back blocked by prior deck/link decision. No draft or incorporation.",
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "712a950a19c1acbd855077676352ba6420dc9d85",
+        "live_main": "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "5b17b21ea808863e2e6c8e10ce1322a06ab2c69b"
+      }
     }
   ],
-  "updated_at": "2026-12-16T14:19:33.114Z",
+  "updated_at": "2026-12-16T14:29:59.730Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -12193,6 +12231,77 @@
           "live_merge_is_ancestor": false
         },
         "verified_at": "2026-12-16T08:20:15.585Z"
+      },
+      "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 117,
+        "live_merge_sha": "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+        "covered_live_shas": [
+          "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67"
+        ],
+        "status": "blocked_by_pending_maintainer_conflict_decision",
+        "approval_pending": true,
+        "base": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "blocking_live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "checks": {
+          "live_merge_is_ancestor": false,
+          "earlier_testing_main": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+          "earlier_mismatches": [
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/sweden.json"
+          ],
+          "subsequently_changed": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/link-language-audit.json",
+            ".github/agents/research/countries/sweden.json",
+            "Accessibility Statement Template.md",
+            "EAA enforcement tracking.md"
+          ],
+          "current_main_differences": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/sweden-mtm-2026-12-16.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/link-language-audit.json",
+            ".github/agents/research/countries/sweden.json",
+            "Accessibility Statement Template.md",
+            "CONTRIBUTING.md",
+            "EAA authorities and reporting by country.md",
+            "EAA enforcement tracking.md",
+            "assets/contributing/making-changes-in-github.pptx"
+          ],
+          "source_files": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/denmark-sweden-pixel-2026-12-16.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/link-language-audit.json",
+            ".github/agents/research/countries/denmark.json",
+            ".github/agents/research/countries/sweden.json",
+            "Accessibility Statement Template.md",
+            "EAA enforcement tracking.md"
+          ],
+          "transfer_needed": [
+            "Preserve live H&M research wording: records do not name individual additional markets or establish whether a fix was deployed.",
+            "In the Swedish H&M sanctions disposition, the disclosure decision does not address penalties or enforcement powers. Regenerate the compatibility index from the country record."
+          ],
+          "preservation": "Keep subsequent MTM work in testing #142; retain dated evidence, case limits and public edits. No new country evidence or public H&M outcome.",
+          "combined_review": "No candidate published or tested: restoring a reverted presentation and its link would choose an unresolved substantive outcome."
+        },
+        "verified_at": "2026-12-16T14:29:59.730Z",
+        "notification_id": "live117-hm-wording-blocked-fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67"
       }
     }
   }
