@@ -55,7 +55,7 @@ Sweden requires information about a service’s accessibility to describe the se
 
 ##### E-book services
 
-In a reply on 23 November 2026, the Swedish Agency for Accessible Media (MTM) explained that providers do not have to pre-record the spoken information. Built-in text-to-speech may meet the requirement if both the information and the read-aloud function are accessible. Each solution needs an individual assessment of how it works in practice. At the time, MTM had never assessed such a solution in an investigation.
+You do not need to pre-record the spoken information. Built-in text-to-speech may meet the requirement if both the information and the read-aloud function are accessible. Each solution needs an individual assessment of how it works in practice.
 
 See <a href="https://www.mtm.se/tillganglighetslagen-och-tillsyn/vagledning/for-leverantorer-som-tillhandahaller-e-bocker/" hreflang="sv">MTM’s guidance for e-book providers</a> for the information you need to provide.
 
