@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "9a56ab94-f928-11f1-9f98-d62ddc45f5fb-1797408922274",
-    "acquired_at": "2026-12-16T08:15:22.274Z",
-    "expires_at": "2026-12-16T08:45:22.274Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4997,6 +4993,28 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "complete_ancestry": true,
         "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "9a56ab94-f928-11f1-9f98-d62ddc45f5fb",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 139,
+      "head_sha": "5aef26b9806a63d06d64b1c9bba17bd0a7e6c6e6",
+      "merge_commit_sha": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+      "checked_on": "2026-12-16T08:15:53.937Z",
+      "outcome": "Training presentation revert only; no evidence handoff. Live #114 has identical PR paths, lacks testing ancestry and awaits a reviewed no-change decision; no draft.",
+      "preflight": {
+        "testing_main": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "live_main": "7ad7a9bac8a877b36a6a81913210b129b7ed2c77",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "6e17818007fc0bad23594df55c65bf871f0ae1fa",
+        "lease_commit": "3ad8c148dc23344879903f484985e47d3f92915f",
+        "external_policy_ref": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "external_policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "all_four_anchors_verified": true,
+        "complete_parent_histories_checked": true
       }
     }
   ],
@@ -11141,9 +11159,31 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "9a56ab94-f928-11f1-9f98-d62ddc45f5fb",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 139,
+      "head_sha": "5aef26b9806a63d06d64b1c9bba17bd0a7e6c6e6",
+      "merge_commit_sha": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+      "checked_on": "2026-12-16T08:15:53.937Z",
+      "outcome": "Training presentation revert only; no evidence handoff. Live #114 has identical PR paths, lacks testing ancestry and awaits a reviewed no-change decision; no draft.",
+      "preflight": {
+        "testing_main": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "live_main": "7ad7a9bac8a877b36a6a81913210b129b7ed2c77",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "6e17818007fc0bad23594df55c65bf871f0ae1fa",
+        "lease_commit": "3ad8c148dc23344879903f484985e47d3f92915f",
+        "external_policy_ref": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "external_policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "all_four_anchors_verified": true,
+        "complete_parent_histories_checked": true
+      }
     }
   ],
-  "updated_at": "2026-12-16T08:11:05.551Z",
+  "updated_at": "2026-12-16T08:15:53.937Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -11446,6 +11486,60 @@
           ],
           "outcome": "No live-only content to transfer. Retain later testing workflow revision. Prior maintainer decision pending."
         }
+      },
+      "7ad7a9bac8a877b36a6a81913210b129b7ed2c77": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 114,
+        "live_merge_sha": "7ad7a9bac8a877b36a6a81913210b129b7ed2c77",
+        "status": "awaiting_maintainer_no_change_decision",
+        "approval_pending": true,
+        "testing_main": "9e7b6e640fdc13ea066cd27806bc00a628837e02",
+        "covered_live_shas": [
+          "7ad7a9bac8a877b36a6a81913210b129b7ed2c77"
+        ],
+        "draft_pr": null,
+        "checks": {
+          "live_merge_is_ancestor": false,
+          "testing_tree": "6408ed816bf419b472ecdb36870ae8bb544307dc",
+          "live_tree": "11f041d6dd2ca07c32394c7565a1563d27e0f56b",
+          "testing_history_with_identical_tree": [
+            "1a554272993408dd8f8299cc0b1875bb7fd7dc52",
+            "ef143e08aaee3530497178711b97dcf4f011e39c"
+          ],
+          "current_live_pr_files_identical": [
+            ".github/agents/adoption/european-standard.json",
+            ".github/agents/adoption/reviews/first-pass-validation-2026-12-15.json",
+            ".github/agents/adoption/reviews/national-updates-2026-12-15.json",
+            ".github/agents/adoption/row-updates.json",
+            ".github/agents/adoption/run-first-pass-2026-12-15.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/australia.json",
+            ".github/agents/research/countries/brazil.json",
+            ".github/agents/research/countries/canada.json",
+            ".github/agents/research/countries/croatia.json",
+            ".github/agents/research/countries/germany.json",
+            ".github/agents/research/countries/iceland.json",
+            ".github/agents/research/countries/india.json",
+            ".github/agents/research/countries/japan.json",
+            ".github/agents/research/countries/kenya.json",
+            ".github/agents/research/countries/mexico.json",
+            ".github/agents/research/countries/new zealand.json",
+            ".github/agents/research/countries/norway.json",
+            ".github/agents/research/countries/switzerland.json",
+            ".github/agents/research/countries/turkey.json",
+            ".github/agents/research/countries/united kingdom.json",
+            ".github/agents/research/intakes/standards-first-watch-2026-12-15-review.json",
+            ".github/agents/research/intakes/standards-first-watch-2026-12-15.json",
+            "EAA and WAD standards.md",
+            "EAA authorities and reporting by country.md",
+            "EN 301 549 adoption.md"
+          ],
+          "subsequent_testing_only_changes": [
+            ".github/workflows/eaa-privacy-check.yml"
+          ]
+        },
+        "verified_at": "2026-12-16T08:15:53.937Z",
+        "notification_id": "no-content-sync-back-114-7ad7a9bac8a877b36a6a81913210b129b7ed2c77"
       }
     }
   }
