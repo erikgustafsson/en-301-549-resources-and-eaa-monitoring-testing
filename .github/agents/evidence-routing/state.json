@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "b2cf8732-f927-11f1-8544-32d331c252d5-1797408536458",
-    "acquired_at": "2026-12-16T08:08:56.458Z",
-    "expires_at": "2026-12-16T08:38:56.458Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -4930,6 +4926,28 @@
         "evidence_routing_state": "66275a456125ce8f85aad5b76901edf120fe9cd7",
         "pr_head": "c13acd6a277130d7216f6a5471bd77b7de116fa4",
         "lease_commit": "e2b4aa6d2efab48a39521a257f8ac88c97c7e10f",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
+    },
+    {
+      "delivery_id": "b2cf8732-f927-11f1-8544-32d331c252d5",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 137,
+      "head_sha": "c046212ddfc5643837df1e16947232f8aec28127",
+      "merge_commit_sha": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+      "checked_on": "2026-12-16T08:09:18.545Z",
+      "outcome": "Workflow only; no evidence handoff. #113 remains awaiting reviewed no-change disposition.",
+      "preflight": {
+        "testing_main": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+        "live_main": "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "f013280ddc627b6d7ca6d202c9d3dd43eb8d9aca",
+        "pr_head": "c046212ddfc5643837df1e16947232f8aec28127",
+        "lease_commit": "152acbef72ef92dd636c72052945c78bef0405b4",
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "complete_ancestry": true,
         "all_anchors_verified": true
@@ -11013,9 +11031,31 @@
         "complete_ancestry": true,
         "all_anchors_verified": true
       }
+    },
+    {
+      "delivery_id": "b2cf8732-f927-11f1-8544-32d331c252d5",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 137,
+      "head_sha": "c046212ddfc5643837df1e16947232f8aec28127",
+      "merge_commit_sha": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+      "checked_on": "2026-12-16T08:09:18.545Z",
+      "outcome": "Workflow only; no evidence handoff. #113 remains awaiting reviewed no-change disposition.",
+      "preflight": {
+        "testing_main": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+        "live_main": "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+        "watcher_pilot_state": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "evidence_routing_state": "f013280ddc627b6d7ca6d202c9d3dd43eb8d9aca",
+        "pr_head": "c046212ddfc5643837df1e16947232f8aec28127",
+        "lease_commit": "152acbef72ef92dd636c72052945c78bef0405b4",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "complete_ancestry": true,
+        "all_anchors_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-16T00:09:52.728Z",
+  "updated_at": "2026-12-16T08:09:18.545Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -11298,7 +11338,26 @@
           ]
         },
         "verified_at": "2026-12-16T00:09:52.728Z",
-        "notification_id": "no-content-sync-back-113-544373c4f35fec54d326790a1311b3bc1c9e5a00"
+        "notification_id": "no-content-sync-back-113-544373c4f35fec54d326790a1311b3bc1c9e5a00",
+        "last_reconciliation": {
+          "verified_at": "2026-12-16T08:09:18.545Z",
+          "testing_main": "bc3c1addb3c76cbd7fdb9e0f374a296a85bc1138",
+          "live_main": "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+          "testing_tree": "6408ed816bf419b472ecdb36870ae8bb544307dc",
+          "live_tree": "282cc634bedb05ed6e721692f0517726119c4b0e",
+          "live_merge_is_ancestor": false,
+          "matching_earlier_testing_commits": [
+            "2965c7e61265981f1dc247364c5458e6ac570cb6",
+            "c9dcaeb0afa127ff900a53a944a2a311f2a942ef"
+          ],
+          "still_matching_live_pr_paths": [
+            ".github/scripts/test-privacy-workflow.py"
+          ],
+          "subsequently_changed_by_testing_137": [
+            ".github/workflows/eaa-privacy-check.yml"
+          ],
+          "outcome": "No live-only content to transfer. Retain later testing workflow revision. Prior maintainer decision pending."
+        }
       }
     }
   }
