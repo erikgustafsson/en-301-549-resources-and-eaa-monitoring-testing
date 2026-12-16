@@ -9334,7 +9334,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "H&M describes a wider language-tagging issue in a Swedish case. The material establishes no additional proceeding or verified outcome in another market.",
-          "next_action": "Check follow-up evidence before describing any wider effects."
+          "next_action": "Check follow-up evidence before describing any wider effects.",
+          "pr": 141
         },
         {
           "domain": "adoption",
