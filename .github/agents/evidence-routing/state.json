@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "e5edf15e-fa25-11f1-8b9a-26306129a5fc-1797517697195",
-    "acquired_at": "2026-12-17T14:28:17.195Z",
-    "expires_at": "2026-12-17T14:58:17.195Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5380,6 +5376,26 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "8487e2dfda1442c83f14753820a97cc425d2dc47"
+      }
+    },
+    {
+      "delivery_id": "e5edf15e-fa25-11f1-8b9a-26306129a5fc",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 119,
+      "merge_sha": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+      "checked_on": "2026-12-17T14:29:02.335Z",
+      "outcome": "Finland content already present; live merge not ancestral. Await explicit reviewed no-change decision.",
+      "preflight": {
+        "testing_main": "3e9764871a04adbefc54208e6de12449e3bddc2a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "f40af0a1b19ca73c9a139f751d1c15111fc2e0af",
+        "live_main": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "80f7b61b141b03c26db53873a4bc83d51e81cf2d"
       }
     }
   ],
@@ -11967,9 +11983,29 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "8487e2dfda1442c83f14753820a97cc425d2dc47"
       }
+    },
+    {
+      "delivery_id": "e5edf15e-fa25-11f1-8b9a-26306129a5fc",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 119,
+      "merge_sha": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+      "checked_on": "2026-12-17T14:29:02.335Z",
+      "outcome": "Finland content already present; live merge not ancestral. Await explicit reviewed no-change decision.",
+      "preflight": {
+        "testing_main": "3e9764871a04adbefc54208e6de12449e3bddc2a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "f40af0a1b19ca73c9a139f751d1c15111fc2e0af",
+        "live_main": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "80f7b61b141b03c26db53873a4bc83d51e81cf2d"
+      }
     }
   ],
-  "updated_at": "2026-12-17T13:03:11.266Z",
+  "updated_at": "2026-12-17T14:29:02.335Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -12533,6 +12569,50 @@
           "combined_transfer": "Prior presentation/link decision and H&M transfer remain open. Do not manufacture an ancestry-only PR."
         },
         "verified_at": "2026-12-16T19:03:26.111Z"
+      },
+      "1a5a7888c4022659c78d1099f8577e5a5fdaff74": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 119,
+        "live_merge_sha": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+        "covered_live_shas": [
+          "1a5a7888c4022659c78d1099f8577e5a5fdaff74"
+        ],
+        "status": "awaiting_maintainer_no_change_decision",
+        "approval_pending": true,
+        "base": "3e9764871a04adbefc54208e6de12449e3bddc2a",
+        "testing_main": "3e9764871a04adbefc54208e6de12449e3bddc2a",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "blocking_live_sha": "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "live_merge_is_ancestor": false,
+          "verified_pr_paths": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/finland-traficom-2026-12-17.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/finland.json",
+            "EAA enforcement tracking.md"
+          ],
+          "current_main_differences": [
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/sweden.json",
+            "CONTRIBUTING.md",
+            "assets/contributing/making-changes-in-github.pptx"
+          ],
+          "finland_content": "Four identical file blobs; routing JSON differs only in the earlier Sweden H&M disposition. No #119 content transfer needed. No candidate or candidate CI.",
+          "combined_transfer": "Older H&M research and contributing guide/PowerPoint decisions remain pending; no new sync-back draft."
+        },
+        "verified_at": "2026-12-17T14:29:02.335Z"
       }
     }
   }
