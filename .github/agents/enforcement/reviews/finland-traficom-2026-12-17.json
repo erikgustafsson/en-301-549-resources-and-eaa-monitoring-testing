@@ -6,29 +6,34 @@
   "source_language": "English",
   "publication_language": "English",
   "page": "EAA enforcement tracking.md",
-  "row_sha256": "9c8ecb94bdfd51d0ce8cf94772e37cbf4b6fc1761bf0f2a829df77f451b82022",
+  "row_sha256": "cda66b88de6fbee1ba772b6ae7d713a767711adb3296bbabb15e2f56ff64aec8",
   "evidence": "source-717986dd289289e1cb9025f0",
   "scope": "Statistics and router checks in the Finland row only. The two e-commerce decisions and June newsletter are unchanged and were not reassessed. Earlier evidence and the frozen baseline remain intact.",
   "comparisons": [
     {
-      "source": "Reply date and answer 1",
-      "wording": "In its reply of 17 December 2026, Traficom reported the following EAA figures. It did not specify the cut-off date.",
-      "assessment": "The date belongs to the reply. The answer does not date the underlying counts."
+      "source": "Answer 1, service monitoring",
+      "wording": "26 resolved, 0 pending (2026-12-17).",
+      "assessment": "Traficom reported 26 resolved and none pending."
     },
     {
-      "source": "Answer 1, product rows and answer 2",
-      "wording": "Monitoring covered 14 Wi-Fi routers. Traficom closed 13 cases and had 1 pending. It reported no resolved or pending product complaints.",
-      "assessment": "13 closed and 1 pending across 14 Wi-Fi routers. Both product complaint counts are zero."
+      "source": "Answer 1, service complaints and footnote",
+      "wording": "8 resolved, 2 or 3 pending (2026-12-17). Traficom was still assessing whether the EAA applied to one of the services.",
+      "assessment": "The range includes one service whose EAA coverage was still under assessment."
     },
     {
-      "source": "Answer 1, service rows and footnote",
-      "wording": "Traficom resolved 26 monitoring cases and had none pending. It resolved 8 service complaints and reported 2 or 3 pending. Traficom was still assessing whether the EAA applied to one of the services.",
-      "assessment": "Monitoring 26 / 0 and complaints 8 / 2–3. One service still awaits an EAA scope assessment."
+      "source": "Answers 1 and 2, product monitoring",
+      "wording": "13 resolved, 1 pending (2026-12-17).",
+      "assessment": "Traficom confirmed that 13 of the 14 router cases were closed."
     },
     {
-      "source": "Answers 3 and 4",
-      "wording": "Traficom checked only the documentation supplied with the routers. It did not test the routers themselves. Traficom gave retailers and importers guidance on the documentation. It issued no formal inspection reports, rulings, decisions or orders and set no deadlines.",
-      "assessment": "Only accompanying documentation was checked. Guidance concerned that documentation. Closure does not establish product compliance or corrective action."
+      "source": "Answer 1, product complaints",
+      "wording": "0 resolved, 0 pending (2026-12-17).",
+      "assessment": "Both product complaint counts were zero."
+    },
+    {
+      "source": "Answers 2–4",
+      "wording": "Traficom checked only the documentation supplied with the 14 Wi-Fi routers. It did not test the routers themselves. Traficom gave retailers and importers guidance on the documentation. It issued no formal inspection reports, rulings, decisions or orders and set no deadlines.",
+      "assessment": "Traficom checked accompanying documentation for 14 Wi-Fi routers and gave guidance. Closure does not establish product compliance or corrective action."
     }
   ],
   "review_status": {
@@ -37,5 +42,6 @@
     "independent_readability": "Pending",
     "independent_pr_review": "Pending",
     "maintainer_review": "Pending"
-  }
+  },
+  "date_note": "The dates in parentheses identify the date of Traficom’s reply. No separate statistical cut-off was given."
 }

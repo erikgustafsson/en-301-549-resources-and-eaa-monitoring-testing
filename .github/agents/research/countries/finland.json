@@ -1063,7 +1063,7 @@
         {
           "id": "fi-traficom-router-monitoring-20261217",
           "kind": "statistics",
-          "text": "Monitoring covered 14 Wi-Fi routers. Traficom closed 13 cases and had 1 pending.",
+          "text": "13 resolved, 1 pending (2026-12-17).",
           "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
           "case_identifier": null,
           "sectors": [
@@ -1094,7 +1094,7 @@
         {
           "id": "fi-traficom-product-complaints-20261217",
           "kind": "statistics",
-          "text": "It reported no resolved or pending product complaints.",
+          "text": "0 resolved, 0 pending (2026-12-17).",
           "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
           "case_identifier": null,
           "sectors": [
@@ -1125,7 +1125,7 @@
         {
           "id": "fi-traficom-service-monitoring-20261217",
           "kind": "statistics",
-          "text": "Traficom resolved 26 monitoring cases and had none pending.",
+          "text": "26 resolved, 0 pending (2026-12-17).",
           "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
           "case_identifier": null,
           "sectors": [],
@@ -1154,7 +1154,7 @@
         {
           "id": "fi-traficom-service-complaints-20261217",
           "kind": "statistics",
-          "text": "It resolved 8 service complaints and reported 2 or 3 pending. Traficom was still assessing whether the EAA applied to one of the services.",
+          "text": "8 resolved, 2 or 3 pending (2026-12-17). Traficom was still assessing whether the EAA applied to one of the services.",
           "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
           "case_identifier": null,
           "sectors": [],
@@ -1183,7 +1183,7 @@
         {
           "id": "fi-traficom-router-method-20261217",
           "kind": "monitoring_activity",
-          "text": "Traficom checked only the documentation supplied with the routers. It did not test the routers themselves.",
+          "text": "Traficom checked only the documentation supplied with the 14 Wi-Fi routers. It did not test the routers themselves.",
           "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
           "case_identifier": null,
           "sectors": [
