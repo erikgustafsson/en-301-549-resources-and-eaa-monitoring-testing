@@ -1,1 +1,2 @@
 Unrelated address for this test only: privacy-check@example.invalid
+This file also tests an unverified commit credit.
