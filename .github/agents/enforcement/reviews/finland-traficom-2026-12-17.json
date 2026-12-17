@@ -1,0 +1,41 @@
+{
+  "country": "Finland",
+  "base_commit": "87216ffd40e2de658d179708ff2b5be1746b452a",
+  "reviewed_on": "2026-12-17",
+  "reviewer": "Codex, drafting context",
+  "source_language": "English",
+  "publication_language": "English",
+  "page": "EAA enforcement tracking.md",
+  "row_sha256": "9c8ecb94bdfd51d0ce8cf94772e37cbf4b6fc1761bf0f2a829df77f451b82022",
+  "evidence": "source-717986dd289289e1cb9025f0",
+  "scope": "Statistics and router checks in the Finland row only. The two e-commerce decisions and June newsletter are unchanged and were not reassessed. Earlier evidence and the frozen baseline remain intact.",
+  "comparisons": [
+    {
+      "source": "Reply date and answer 1",
+      "wording": "In its reply of 17 December 2026, Traficom reported the following EAA figures. It did not specify the cut-off date.",
+      "assessment": "The date belongs to the reply. The answer does not date the underlying counts."
+    },
+    {
+      "source": "Answer 1, product rows and answer 2",
+      "wording": "Monitoring covered 14 Wi-Fi routers. Traficom closed 13 cases and had 1 pending. It reported no resolved or pending product complaints.",
+      "assessment": "13 closed and 1 pending across 14 Wi-Fi routers. Both product complaint counts are zero."
+    },
+    {
+      "source": "Answer 1, service rows and footnote",
+      "wording": "Traficom resolved 26 monitoring cases and had none pending. It resolved 8 service complaints and reported 2 or 3 pending. Traficom was still assessing whether the EAA applied to one of the services.",
+      "assessment": "Monitoring 26 / 0 and complaints 8 / 2–3. One service still awaits an EAA scope assessment."
+    },
+    {
+      "source": "Answers 3 and 4",
+      "wording": "Traficom checked only the documentation supplied with the routers. It did not test the routers themselves. Traficom gave retailers and importers guidance on the documentation. It issued no formal inspection reports, rulings, decisions or orders and set no deadlines.",
+      "assessment": "Only accompanying documentation was checked. Guidance concerned that documentation. Closure does not establish product compliance or corrective action."
+    }
+  ],
+  "review_status": {
+    "source_comparison": "Compared with the original English reply by the drafting author.",
+    "independent_source_fidelity": "Pending",
+    "independent_readability": "Pending",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  }
+}

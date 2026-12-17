@@ -95,31 +95,21 @@ Type can be:
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
+      <p>In its reply of 17 December 2026, Traficom reported the following EAA figures. It did not specify the cut-off date.</p>
+      <ul>
+        <li><strong>Products.</strong> Monitoring covered 14 Wi-Fi routers. Traficom closed 13 cases and had 1 pending. It reported no resolved or pending product complaints.</li>
+        <li><strong>Services.</strong> Traficom resolved 26 monitoring cases and had none pending. It resolved 8 service complaints and reported 2 or 3 pending. Traficom was still assessing whether the EAA applied to one of the services.</li>
+      </ul>
+      <p>Traficom checked only the documentation supplied with the routers. It did not test the routers themselves. Traficom gave retailers and importers guidance on the documentation. It issued no formal inspection reports, rulings, decisions or orders and set no deadlines.</p>
       <p><strong>E-commerce:</strong> In a decision on a complaint dated 11 September 2026, Traficom found accessibility problems in an online shop, its accessibility statement and its handling of feedback. The site's accessibility add-on could not fix the problems. Traficom said the service provider was still responsible even when someone else supplied the service. Traficom pointed out the legal requirements, including handling accessibility feedback within two weeks.</p>
       <p><strong>Official authority publication:</strong> <a href="https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/verkkokaupan-saavutettavuudessa-puutteita-1192026" hreflang="fi">Traficom decision summary, 11 September 2026</a>.</p>
       <p><strong>E-commerce:</strong> In a decision on a complaint dated 28 May 2026, Traficom treated an online marketplace's additional services as e-commerce because they created consumer contracts between the provider and users. It distinguished these services from sales between users, where the provider was not a party to the contract. Traficom found no grounds to give the provider guidance about customer support in this case.</p>
       <p><strong>Official authority publication:</strong> <a href="https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/milloin-markkinapaikka-alusta-verkkokauppa" hreflang="fi">Traficom decision summary, 28 May 2026</a>.</p>
-      <ul>
-        <li>
-          Services:
-          <ul>
-            <li><strong>Monitoring:</strong> 23 resolved, 3 pending (2026-09-09).</li>
-            <li><strong>Complaints:</strong> 5 resolved, 5 pending (2026-09-09).</li>
-          </ul>
-        </li>
-        <li>
-          Products:
-          <ul>
-            <li><strong>Monitoring:</strong> 0 resolved, 14 pending (2026-09-09)</li>
-            <li><strong>Complaints:</strong> 0 resolved, 0 pending (2026-09-09)</li>
-          </ul>
-        </li>
-      </ul>
       <p>On 30 June 2026, Traficom reported that it had already received complaints and enquiries concerning consumer services newly covered by the Finnish Act on the Provision of Digital Services. The publication does not state how many complaints or enquiries it received or give any case outcomes.</p>
       <p><strong>Official authority publication:</strong> <a href="https://uutiskirje.traficom.fi/viestinta/saavutettavuus-sujuvoittaa-arjen-asiointia.html" hreflang="fi">Traficom newsletter, 30 June 2026</a>.</p>
     </td>
     <td align="left" valign="top">2025-10-03</td>
-    <td align="left" valign="top">2026-12-01</td>
+    <td align="left" valign="top">2026-12-17</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">France</th>
