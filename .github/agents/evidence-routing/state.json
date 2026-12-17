@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "7f6ba298-fa19-11f1-9040-0d0745ed66eb-1797512396426",
-    "acquired_at": "2026-12-17T12:59:56.426Z",
-    "expires_at": "2026-12-17T13:29:56.426Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5319,6 +5315,37 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "78e4fea273d78a27ae8abc4f259620bf97cfa815"
       }
+    },
+    {
+      "delivery_id": "7f6ba298-fa19-11f1-9040-0d0745ed66eb",
+      "event": "pull_request.opened",
+      "actual_state": "open",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 143,
+      "head_sha": "980224361cc7318464c89c5287da7cf10ddef198",
+      "checked_on": "2026-12-17T13:00:48.719Z",
+      "outcome": "Enforcement evidence covered by open PR; one delivery-to-source link missing. No new routes, sanctions or adoption evidence.",
+      "sync_back": {
+        "live_main": "77f93659212847b4fecc10c81b79f352f9e08611",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/research/countries/sweden.json",
+          "CONTRIBUTING.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_no_change_decision"
+      },
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "dd30a2a0f627ac009a4e5bb29d17dd4bcdaa494f",
+        "live_main": "77f93659212847b4fecc10c81b79f352f9e08611",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "7f72bb3dded276a44e83667d67bbb9940a357020"
+      }
     }
   ],
   "suggestions": [
@@ -6949,9 +6976,9 @@
       "id": "retired-sheet-pr124|Finland|EAA enforcement tracking.md|correct-snapshot-date-and-scope",
       "country": "Finland",
       "target": ".github/agents/research/countries/finland.json domains.enforcement; EAA enforcement tracking.md; canonical delivery and generated events.json",
-      "status": "actionable_on_main_after_pr124_merge",
+      "status": "pending_verification_after_pr143_merge",
       "source_pr": 124,
-      "covering_pr": null,
+      "covering_pr": 143,
       "created_on": "2026-12-08T09:17:22.499Z",
       "evidence_fingerprints": [
         "source-328ca42ea463d70cfda26115|Finland|enforcement|5-5-0-0-23-3-0-14-reply-2026-08-28"
@@ -6959,8 +6986,8 @@
       "proposed_change": "After PR124 merges, prepare a Finland enforcement correction. Attribute the existing four service/product complaint and monitoring counts to Traficom's reply dated 28 August 2026 instead of presenting them as a 9 September snapshot unless a separate primary source supports that later cutoff. Update the inherited structured claims' provenance/counting basis to source-328ca42ea463d70cfda26115 and state the two-unit remit and exclusions: outside-EAA complaints and inspections not specifically selected as EAA inspections were excluded. Clarify that resolved does not mean compliant. Keep later public complaint decisions separate. Regenerate events.json.",
       "missing_record_handoff": "PR124 adds the original reply and an enforcement knowledge note, but the public row and inherited statistics still state 2026-09-09 and keep unverified source/date wording.",
       "limitations": "The reply date is verified; no distinct statistics cutoff is established. Counts are not infringements, fines, unique companies or national totals and must not be combined with the separate over-200 deficiency/24 exemption notifications.",
-      "updated_on": "2026-12-09T08:16:36.328Z",
-      "progress": "PR124 merged as ebb645338bfbb9cf9c042b14145a683584afe7fa. Main now contains the canonical correspondence and research-only routing entries, but public enforcement wording and inherited structured claims remain unchanged. No open PR covers this existing follow-up."
+      "updated_on": "2026-12-17T13:00:48.719Z",
+      "progress": "PR143 replaces the current display with dated December correspondence, preserves the August evidence and identifies the unverified September label. Do not restore superseded counts; verify after merge."
     },
     {
       "id": "live-sync-pr125|Denmark|.github/agents/research/countries/denmark.json|consolidate-duplicate-monitoring-disposition",
@@ -7125,6 +7152,20 @@
       "evidence_fingerprints": [
         "sweden-mtm-ebooks-20261216"
       ]
+    },
+    {
+      "id": "source-717986dd289289e1cb9025f0|Finland|canonical-delivery|link-dated-reply",
+      "country": "Finland",
+      "target": ".github/agents/research/countries/finland.json deliveries; generated .github/agents/evidence-routing/events.json",
+      "source_pr": 143,
+      "covering_pr": 143,
+      "status": "suggested_amendment_to_open_pr",
+      "created_on": "2026-12-17T13:00:48.719Z",
+      "evidence_fingerprints": [
+        "source-717986dd289289e1cb9025f0"
+      ],
+      "proposed_change": "Add source_refs for the existing Traficom reply to finland-traficom-eaa-monitoring-20261217 and regenerate the routing index; preserve the four dispositions.",
+      "limitations": "Private correspondence, reply date not cutoff. Documentation checks only; closures do not establish product compliance, formal action or fines."
     }
   ],
   "processed_deliveries": [
@@ -11829,9 +11870,40 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "78e4fea273d78a27ae8abc4f259620bf97cfa815"
       }
+    },
+    {
+      "delivery_id": "7f6ba298-fa19-11f1-9040-0d0745ed66eb",
+      "event": "pull_request.opened",
+      "actual_state": "open",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 143,
+      "head_sha": "980224361cc7318464c89c5287da7cf10ddef198",
+      "checked_on": "2026-12-17T13:00:48.719Z",
+      "outcome": "Enforcement evidence covered by open PR; one delivery-to-source link missing. No new routes, sanctions or adoption evidence.",
+      "sync_back": {
+        "live_main": "77f93659212847b4fecc10c81b79f352f9e08611",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/research/countries/sweden.json",
+          "CONTRIBUTING.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_no_change_decision"
+      },
+      "preflight": {
+        "testing_main": "87216ffd40e2de658d179708ff2b5be1746b452a",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "dd30a2a0f627ac009a4e5bb29d17dd4bcdaa494f",
+        "live_main": "77f93659212847b4fecc10c81b79f352f9e08611",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "7f72bb3dded276a44e83667d67bbb9940a357020"
+      }
     }
   ],
-  "updated_at": "2026-12-16T19:03:26.111Z",
+  "updated_at": "2026-12-17T13:00:48.719Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
