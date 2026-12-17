@@ -1749,7 +1749,8 @@
           "record": ".github/agents/research/countries/finland.json",
           "disposition": "proposed",
           "reason": "The four case counts and the documentation-only router checks replace the earlier public statistics.",
-          "next_action": "Review the December figures, scope qualification and description of guidance in the testing draft."
+          "next_action": "Review the December figures, scope qualification and description of guidance in the testing draft.",
+          "pr": 143
         },
         {
           "page": "EAA sanctions.md",
