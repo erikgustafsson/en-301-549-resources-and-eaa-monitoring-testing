@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "38f39e94-fa26-11f1-8e8e-fb4df855bc99-1797517958363",
-    "acquired_at": "2026-12-17T14:32:38.363Z",
-    "expires_at": "2026-12-17T15:02:38.363Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5437,6 +5433,43 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "0de0ed462d47b0e1e3e713e9790fde11dad0afc8"
+      }
+    },
+    {
+      "delivery_id": "38f39e94-fa26-11f1-8e8e-fb4df855bc99",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 144,
+      "head_sha": "a85e48749d760240a2eb23da87d366eaaf130653",
+      "merge_sha": "41f3a145a87567502a5bbab99e4c61dcda08b1dd",
+      "checked_on": "2026-12-17T14:32:58.236Z",
+      "outcome": "Same merged snapshot as prior review; existing Sweden and Finland handoffs remain pending. Live #120 is open, not a live merge. No duplicate suggestion.",
+      "sync_back": {
+        "live_main": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/research/countries/sweden.json",
+          ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_no_change_decision"
+      },
+      "preflight": {
+        "testing_main": "41f3a145a87567502a5bbab99e4c61dcda08b1dd",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "e6da105fe4707c8f3dfca11ab92900b91c9666e2",
+        "live_main": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "f7a45e9a55abba0eb978e75ca308904f9bd3adad"
       }
     }
   ],
@@ -12108,9 +12141,46 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "0de0ed462d47b0e1e3e713e9790fde11dad0afc8"
       }
+    },
+    {
+      "delivery_id": "38f39e94-fa26-11f1-8e8e-fb4df855bc99",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 144,
+      "head_sha": "a85e48749d760240a2eb23da87d366eaaf130653",
+      "merge_sha": "41f3a145a87567502a5bbab99e4c61dcda08b1dd",
+      "checked_on": "2026-12-17T14:32:58.236Z",
+      "outcome": "Same merged snapshot as prior review; existing Sweden and Finland handoffs remain pending. Live #120 is open, not a live merge. No duplicate suggestion.",
+      "sync_back": {
+        "live_main": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/research/countries/sweden.json",
+          ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_no_change_decision"
+      },
+      "preflight": {
+        "testing_main": "41f3a145a87567502a5bbab99e4c61dcda08b1dd",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "e6da105fe4707c8f3dfca11ab92900b91c9666e2",
+        "live_main": "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+        "policy": "160374bcb206c5ee628cea6a105b6c4f25d0d8f0",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "f7a45e9a55abba0eb978e75ca308904f9bd3adad"
+      }
     }
   ],
-  "updated_at": "2026-12-17T14:31:07.221Z",
+  "updated_at": "2026-12-17T14:32:58.236Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
