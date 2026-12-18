@@ -9803,7 +9803,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "The existing Ellos case already covers the request for corrective action. The 15 IDs can be grouped, but their individual outcomes remain unknown.",
-          "next_action": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal."
+          "next_action": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal.",
+          "pr": 155
         },
         {
           "domain": "adoption",
