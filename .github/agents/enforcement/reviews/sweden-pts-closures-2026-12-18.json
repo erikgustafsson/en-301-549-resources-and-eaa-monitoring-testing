@@ -53,5 +53,11 @@
     ],
     "baseline": "Compared with the same tree as testing main at the recorded commit. Thirteen unrelated enforcement rows differ from their map. The country checks and tests, language audit, sanctions checks and tests, and adoption coverage also fail on that base. Their diagnostics match after normalising paths and test durations.",
     "limits": "Local rendering is not a GitHub preview. The pinned Markdown lint, offline links and full HTML workflow are left to CI. Separate language, readability, PR and maintainer reviews remain pending."
+  },
+  "testing_pr": 153,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "head": "500354808877d4500c7095e41c4d6ca7dc0f97a4",
+    "scope": "Compared the actual testing draft against the six locally checked files by Git object ID and content. The only reader-facing change is the two list items in Sweden. Confirmed the September dispatch dates, 15 October closure decisions and the conditional opening of new cases. All existing aggregate counts and deadlines remain unchanged. Separate review remains pending."
   }
 }

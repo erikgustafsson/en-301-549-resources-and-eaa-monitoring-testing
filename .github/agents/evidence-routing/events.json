@@ -9739,7 +9739,7 @@
           "disposition": "research_only",
           "reason": "The reply concerns access to case notes. It establishes no new reporting channel or change in remit.",
           "next_action": "Keep the authority listing unchanged.",
-          "pr": null
+          "pr": 153
         },
         {
           "domain": "sanctions",
@@ -9748,7 +9748,7 @@
           "disposition": "research_only",
           "reason": "Closing these files does not establish a penalty or a change in statutory powers.",
           "next_action": "Keep the sanctions page unchanged.",
-          "pr": null
+          "pr": 153
         },
         {
           "domain": "enforcement",
@@ -9757,7 +9757,7 @@
           "disposition": "proposed",
           "reason": "Separate the dates of dispatch and administrative closure for three existing PTS cases. Preserve the November figures.",
           "next_action": "Check any later reports under the new case numbers and keep Apotea separate.",
-          "pr": null
+          "pr": 153
         },
         {
           "domain": "adoption",
@@ -9766,7 +9766,7 @@
           "disposition": "not_applicable",
           "reason": "The case notes give no evidence of national standards adoption.",
           "next_action": "No change to the adoption page.",
-          "pr": null
+          "pr": 153
         }
       ]
     },
