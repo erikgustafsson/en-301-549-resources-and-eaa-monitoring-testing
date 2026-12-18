@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "f9bac6e6-facd-11f1-8f20-708f6fcc150b-1797589877977",
-    "acquired_at": "2026-12-18T10:31:17.977Z",
-    "expires_at": "2026-12-18T11:01:17.977Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5706,6 +5702,26 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "83c4eca96ff2d28c18d9f439864aca9e151f3843"
+      }
+    },
+    {
+      "delivery_id": "f9bac6e6-facd-11f1-8f20-708f6fcc150b",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 122,
+      "merge_sha": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+      "checked_on": "2026-12-18T10:31:48.971Z",
+      "outcome": "Workflow content already present; incorporation pending reviewed no-change decision.",
+      "preflight": {
+        "testing_main": "3e3df1a81437c68e815ab157c9aca305f122889e",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "9b881c3f16e9960f23a3afa26e688009dc2acfa9",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "c4d23011b77deaa512125f0e8490c6f1723810e8"
       }
     }
   ],
@@ -12646,9 +12662,29 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "83c4eca96ff2d28c18d9f439864aca9e151f3843"
       }
+    },
+    {
+      "delivery_id": "f9bac6e6-facd-11f1-8f20-708f6fcc150b",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 122,
+      "merge_sha": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+      "checked_on": "2026-12-18T10:31:48.971Z",
+      "outcome": "Workflow content already present; incorporation pending reviewed no-change decision.",
+      "preflight": {
+        "testing_main": "3e3df1a81437c68e815ab157c9aca305f122889e",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "9b881c3f16e9960f23a3afa26e688009dc2acfa9",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "c4d23011b77deaa512125f0e8490c6f1723810e8"
+      }
     }
   ],
-  "updated_at": "2026-12-18T09:02:56.158Z",
+  "updated_at": "2026-12-18T10:31:48.971Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -13303,6 +13339,52 @@
           "combined_transfer": "Existing conflict over guide and presentation unchanged; preserve testing-only files and prior H&M work."
         },
         "verified_at": "2026-12-18T08:55:55.538Z"
+      },
+      "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 122,
+        "live_merge_sha": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "covered_live_shas": [
+          "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9"
+        ],
+        "status": "awaiting_maintainer_no_change_decision",
+        "approval_pending": true,
+        "base": "3e3df1a81437c68e815ab157c9aca305f122889e",
+        "testing_main": "3e3df1a81437c68e815ab157c9aca305f122889e",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "blocking_live_sha": "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "live_merge_is_ancestor": false,
+          "verified_pr_paths": [
+            ".github/workflows/eaa-privacy-check.yml"
+          ],
+          "matched_blob": "bc938406c6d6f958eec2a29a70946fd7bc0c6f7e",
+          "current_main_differences": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/sweden.json",
+            ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+            "Accessibility Statement Template.md",
+            "CONTRIBUTING.md",
+            "EAA enforcement tracking.md",
+            "assets/contributing/making-changes-in-github.pptx"
+          ],
+          "workflow_content": "Only PR path has identical content and mode in both mains. No transfer required for #122 alone. No candidate or candidate CI.",
+          "combined_transfer": "Existing guide and presentation decision unresolved. Preserve earlier work."
+        },
+        "verified_at": "2026-12-18T10:31:48.971Z"
       }
     }
   }
