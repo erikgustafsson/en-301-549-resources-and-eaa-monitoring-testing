@@ -302,6 +302,7 @@ Type can be:
         </li>
         <li>In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended.</li>
     </ul>
+      <p>In its reply of 19 November 2026, the Swedish Consumer Agency (Konsumentverket) said it had handled no <strong>passenger transport</strong> cases based solely on the Swedish Accessibility Act. No company had reported accessibility defects to the agency under the Act by that date. Most of its work on disability rights fell under EU passenger rights rules. The agency said it did not use supervision plans. To choose cases, it considered factors such as company size, the number of complaints and companies’ own reports of defects. It gave none of these factors a fixed weight.</p>
       <p>As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into <strong>e-book services</strong>. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.</p>
     </td>
     <td align="left" valign="top">2025-10-15</td>
