@@ -5752,7 +5752,7 @@
           "disposition": "needs_evidence",
           "reason": "The company statements do not resolve the open question on incorporation by reference. No new reporting route or change to the authority’s remit is documented.",
           "next_action": "Retain the Sweden guidance and Accessibility Statement Template.md. Check for an assessment of the terms in 26-1472 or an answer in 26-1790.",
-          "pr": null
+          "pr": 149
         },
         {
           "domain": "sanctions",
@@ -5761,7 +5761,7 @@
           "disposition": "research_only",
           "reason": "The disclosure documents no change to sanctions or maximum amounts.",
           "next_action": "Retain the sanctions page.",
-          "pr": null
+          "pr": 149
         },
         {
           "domain": "enforcement",
@@ -5770,7 +5770,7 @@
           "disposition": "proposed",
           "reason": "The 2 December reply in 26-796 addresses navigation, a consumer-downloadable repair manual and screen readers. Operator reports and disclosure gaps remain research only.",
           "next_action": "Review se-pts-26-796-20261202 for Sweden, Products. Attribute the assessment to PTS and keep it separate from decisions, deadlines and totals.",
-          "pr": null
+          "pr": 149
         },
         {
           "domain": "adoption",
@@ -5779,7 +5779,7 @@
           "disposition": "research_only",
           "reason": "The inspection protocol and company statements do not establish national adoption of a standard.",
           "next_action": "Retain the adoption page.",
-          "pr": null
+          "pr": 149
         }
       ]
     }

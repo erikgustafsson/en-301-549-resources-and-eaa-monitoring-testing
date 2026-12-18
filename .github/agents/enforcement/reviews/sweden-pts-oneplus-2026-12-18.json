@@ -50,5 +50,11 @@
     ],
     "baseline": "Compared with the recorded testing base. The row map has the same 13 differences outside Sweden. Country validation, six country tests, language audit, sanctions and adoption diagnostics match the baseline.",
     "limits": "The local table preview used Marked 17.0.5. GitHub runs its own content checks. This report does not certify publication or replace separate reviews."
+  },
+  "testing_pr": 149,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "head": "e66770a7fc557c7d8d15fc30cfec68e13bac08c7",
+    "scope": "Compared the GitHub draft with the six local files. The Sweden paragraph and update date are the only public changes. The first head passed GitHub content checks. This comparison is separate from the pending independent review."
   }
 }
