@@ -6765,7 +6765,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "The existing case records cover both requests for corrective action. The responses and the protocol changes do not establish later outcomes.",
-          "next_action": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted."
+          "next_action": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted.",
+          "pr": 156
         },
         {
           "domain": "adoption",
