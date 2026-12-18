@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "96eb23aa-fac1-11f1-83d8-a46a5efaccc1-1797584546579",
-    "acquired_at": "2026-12-18T09:02:26.579Z",
-    "expires_at": "2026-12-18T09:32:26.579Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5664,6 +5660,48 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "76ce1db2d988151406c1348138c42a90c01cab43"
+      }
+    },
+    {
+      "delivery_id": "96eb23aa-fac1-11f1-83d8-a46a5efaccc1",
+      "event": "pull_request.synchronize",
+      "actual_state": "closed",
+      "merged": false,
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 147,
+      "head_sha": "892db008a167c2ad755976fabae0e198b9178ea3",
+      "base": "main",
+      "checked_on": "2026-12-18T09:02:56.158Z",
+      "changed_files": [
+        ".github/privacy-gate-test.txt"
+      ],
+      "outcome": "Privacy Gate test fixture only. No evidence handoff; live #121 decision remains pending, no new live merge.",
+      "sync_back": {
+        "live_main": "de0f291d1a920233c74b902ff8a95d7933e8ac3d",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/research/countries/sweden.json",
+          ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+          ".github/workflows/eaa-privacy-check.yml",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_no_change_decision"
+      },
+      "preflight": {
+        "testing_main": "3e3df1a81437c68e815ab157c9aca305f122889e",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "333c134b4ea46091ee2a531944e7af1edba58db3",
+        "live_main": "de0f291d1a920233c74b902ff8a95d7933e8ac3d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "83c4eca96ff2d28c18d9f439864aca9e151f3843"
       }
     }
   ],
@@ -12562,9 +12600,51 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "76ce1db2d988151406c1348138c42a90c01cab43"
       }
+    },
+    {
+      "delivery_id": "96eb23aa-fac1-11f1-83d8-a46a5efaccc1",
+      "event": "pull_request.synchronize",
+      "actual_state": "closed",
+      "merged": false,
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 147,
+      "head_sha": "892db008a167c2ad755976fabae0e198b9178ea3",
+      "base": "main",
+      "checked_on": "2026-12-18T09:02:56.158Z",
+      "changed_files": [
+        ".github/privacy-gate-test.txt"
+      ],
+      "outcome": "Privacy Gate test fixture only. No evidence handoff; live #121 decision remains pending, no new live merge.",
+      "sync_back": {
+        "live_main": "de0f291d1a920233c74b902ff8a95d7933e8ac3d",
+        "ancestor": false,
+        "tree_differences": [
+          ".github/agents/enforcement/public-map.json",
+          ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+          ".github/agents/evidence-routing/events.json",
+          ".github/agents/research/countries/sweden.json",
+          ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+          ".github/workflows/eaa-privacy-check.yml",
+          "Accessibility Statement Template.md",
+          "CONTRIBUTING.md",
+          "EAA enforcement tracking.md",
+          "assets/contributing/making-changes-in-github.pptx"
+        ],
+        "status": "awaiting_maintainer_no_change_decision"
+      },
+      "preflight": {
+        "testing_main": "3e3df1a81437c68e815ab157c9aca305f122889e",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "333c134b4ea46091ee2a531944e7af1edba58db3",
+        "live_main": "de0f291d1a920233c74b902ff8a95d7933e8ac3d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "83c4eca96ff2d28c18d9f439864aca9e151f3843"
+      }
     }
   ],
-  "updated_at": "2026-12-18T08:55:55.538Z",
+  "updated_at": "2026-12-18T09:02:56.158Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
