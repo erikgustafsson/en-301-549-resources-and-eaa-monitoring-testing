@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "119765a8-faec-11f1-8daa-3914ac94201f-1797602913000",
-    "acquired_at": "2026-12-18T14:08:33.000Z",
-    "expires_at": "2026-12-18T14:38:33.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5727,6 +5723,26 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "c4d23011b77deaa512125f0e8490c6f1723810e8"
       }
+    },
+    {
+      "delivery_id": "119765a8-faec-11f1-8daa-3914ac94201f",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 151,
+      "merge_sha": "7f5437b6165af091472b4af48039b7d19fa84e00",
+      "checked_on": "2026-12-18T14:09:38Z",
+      "outcome": "Public rows present; metadata follow-up suggested. Existing sync-back disposition unchanged.",
+      "preflight": {
+        "testing_main": "7f5437b6165af091472b4af48039b7d19fa84e00",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "f3e1f7f914071263fed577513579dabb1c07c2ac",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "37e8c5852da460732a877f3394813ab09a76fdd0"
+      }
     }
   ],
   "suggestions": [
@@ -7574,6 +7590,19 @@
       ],
       "created_on": "2026-12-17T14:31:07.221Z",
       "status": "followup_required_after_merge"
+    },
+    {
+      "id": "belgium-economic-inspection-ecommerce-20261110|belgium|enforcement-sanctions|postmerge-dispositions",
+      "country": "Belgium",
+      "source_pr": 151,
+      "target": "Belgium canonical delivery and generated routing index",
+      "proposed_change": "Change enforcement and sanctions from proposed to already_present on testing; preserve PR 151, original dates, source limits and open follow-ups, then regenerate the index. Do not mark the independent reviews complete.",
+      "evidence_fingerprints": [
+        "b2c4ea6a2b0d505873a0ccda75f5125347bc462880eed0696bc0bff7c37f9f5c"
+      ],
+      "limitations": "One ongoing e-commerce investigation as of 10 November; no case outcome or imposed fine. Live transfer PR 126 is separate.",
+      "created_on": "2026-12-18T14:09:38Z",
+      "status": "suggested"
     }
   ],
   "processed_deliveries": [
@@ -12686,9 +12715,29 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "c4d23011b77deaa512125f0e8490c6f1723810e8"
       }
+    },
+    {
+      "delivery_id": "119765a8-faec-11f1-8daa-3914ac94201f",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 151,
+      "merge_sha": "7f5437b6165af091472b4af48039b7d19fa84e00",
+      "checked_on": "2026-12-18T14:09:38Z",
+      "outcome": "Public rows present; metadata follow-up suggested. Existing sync-back disposition unchanged.",
+      "preflight": {
+        "testing_main": "7f5437b6165af091472b4af48039b7d19fa84e00",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "f3e1f7f914071263fed577513579dabb1c07c2ac",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "37e8c5852da460732a877f3394813ab09a76fdd0"
+      }
     }
   ],
-  "updated_at": "2026-12-18T10:31:48.971Z",
+  "updated_at": "2026-12-18T14:09:38Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -13388,7 +13437,34 @@
           "workflow_content": "Only PR path has identical content and mode in both mains. No transfer required for #122 alone. No candidate or candidate CI.",
           "combined_transfer": "Existing guide and presentation decision unresolved. Preserve earlier work."
         },
-        "verified_at": "2026-12-18T10:31:48.971Z"
+        "verified_at": "2026-12-18T10:31:48.971Z",
+        "last_reconciliation": {
+          "checked_at": "2026-12-18T14:09:38Z",
+          "testing_main": "7f5437b6165af091472b4af48039b7d19fa84e00",
+          "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+          "ancestor": false,
+          "differing_paths": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/belgium-ecommerce-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+            ".github/agents/enforcement/reviews/sweden-pts-oneplus-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-tablets-2026-12-18.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/belgium.json",
+            ".github/agents/research/countries/sweden.json",
+            ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+            ".github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json",
+            ".github/agents/research/sanctions/belgium-ecommerce-2026-12-18.json",
+            "Accessibility Statement Template.md",
+            "CONTRIBUTING.md",
+            "EAA enforcement tracking.md",
+            "EAA sanctions.md",
+            "assets/contributing/making-changes-in-github.pptx"
+          ],
+          "open_testing_prs": [],
+          "result": "Existing guide and presentation decision unresolved; no new draft."
+        }
       }
     }
   }
