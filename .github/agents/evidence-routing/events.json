@@ -9591,7 +9591,7 @@
           "disposition": "research_only",
           "reason": "These individual product cases do not change the PTS remit or reporting routes.",
           "next_action": "Keep the authority listing unchanged.",
-          "pr": null
+          "pr": 150
         },
         {
           "domain": "sanctions",
@@ -9600,7 +9600,7 @@
           "disposition": "research_only",
           "reason": "Neither decision imposes a penalty or changes statutory powers.",
           "next_action": "Keep the sanctions page unchanged.",
-          "pr": null
+          "pr": 150
         },
         {
           "domain": "enforcement",
@@ -9609,7 +9609,7 @@
           "disposition": "proposed",
           "reason": "Add the two dated tablet outcomes under Sweden, Products. Distinguish the reason for discontinuing 26-6367 from the limited declaration review in 26-8006.",
           "next_action": "Check any additional case records separately and retain the national statistics.",
-          "pr": null
+          "pr": 150
         },
         {
           "domain": "adoption",
@@ -9618,7 +9618,7 @@
           "disposition": "research_only",
           "reason": "The decisions do not establish adoption of a standard.",
           "next_action": "Keep the adoption page unchanged.",
-          "pr": null
+          "pr": 150
         }
       ]
     },

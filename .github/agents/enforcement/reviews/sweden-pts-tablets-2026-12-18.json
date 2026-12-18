@@ -44,5 +44,11 @@
     ],
     "baseline": "Compared with testing main at the recorded base. The same 13 other row differences block the enforcement map check. Country schema diagnostics, six country test errors, link-language audit, sanctions and adoption failures match the base.",
     "limits": "The local table preview used Marked 17.0.5. Technical checks do not replace separate source, readability or PR review."
+  },
+  "testing_pr": 150,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "head": "384a643324862c30b56062b6a3b4533b8f40f365",
+    "scope": "Compared the GitHub draft with the six local files. The two paragraphs are the only public changes. The national figures and the existing 18 December row date are unchanged. The six follow-up references match the case registers. Separate review remains pending."
   }
 }
