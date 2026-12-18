@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "6201afa2-fb1a-11f1-9aac-607506945dde-1797625442000",
-    "acquired_at": "2026-12-18T20:24:02Z",
-    "expires_at": "2026-12-18T20:54:02.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -5943,6 +5939,72 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "a5e87ed2eb5c83be8963059488c5484255ed4e59"
       }
+    },
+    {
+      "delivery_id": "6201afa2-fb1a-11f1-9aac-607506945dde",
+      "event": "pull_request.ready_for_review",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 156,
+      "head_sha": "392f66f11037f0852cd2343d6f30cc9e993bdd21",
+      "merge_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "checked_on": "2026-12-18T20:25:17Z",
+      "outcome": "Prior monitoring-only suggestion reassessed after actual merge; missing cross-reference remains actionable on main. No new evidence/public change/sanctions/adoption handoff. No new live merge or sync-back draft.",
+      "evidence": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "e14bd1f02ba94add4ac389d8b0973cd7bde2a6b4",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "7b123c1939c488d36c372bb2d30c13430ee9e8c0"
+      }
+    },
+    {
+      "delivery_id": "653b2220-fb1a-11f1-857b-65aacc182c05",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 156,
+      "head_sha": "392f66f11037f0852cd2343d6f30cc9e993bdd21",
+      "merge_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "checked_on": "2026-12-18T20:25:17Z",
+      "outcome": "Prior monitoring-only suggestion reassessed after actual merge; missing cross-reference remains actionable on main. No new evidence/public change/sanctions/adoption handoff. No new live merge or sync-back draft.",
+      "evidence": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "e14bd1f02ba94add4ac389d8b0973cd7bde2a6b4",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "7b123c1939c488d36c372bb2d30c13430ee9e8c0"
+      }
     }
   ],
   "suggestions": [
@@ -7808,9 +7870,9 @@
       "id": "sweden-pts-coop-netonnet-2026-12-18|Sweden|monitoring|case-specific-exemption-and-scope",
       "country": "Sweden",
       "target": ".github/agents/research/countries/sweden.json domains.monitoring (research-only; EAA authorities and reporting by country.md stays unchanged)",
-      "status": "suggested",
+      "status": "actionable_on_main_after_pr156_merge",
       "source_pr": 156,
-      "covering_pr": 156,
+      "covering_pr": null,
       "created_on": "2026-12-18T19:15:51Z",
       "evidence_fingerprints": [
         "source-dd3ccd8c885dd45217d2e57b|Sweden|monitoring|case-specific-exemption-and-scope",
@@ -7821,7 +7883,9 @@
       ],
       "proposed_change": "Add a short cross-reference in the Sweden monitoring research record to PTS's 25 June 2026 guidance in Coop case 25-20352, document 936721 pp. 1–2 (document/retain disproportionate-burden assessment and reasons, cost/benefit and net-cost criteria), and distinguish Coop's later scope argument and NetOnNet's older-PDF transition argument as unresolved company positions. Link to the existing intake and canonical evidence source IDs; keep public page unchanged.",
       "missing_record_handoff": "The canonical delivery already has monitoring research_only disposition, but the monitoring domain itself does not link the case-specific guidance or unresolved PDF scope/transition questions.",
-      "limitations": "Coop's 2025 leaflet exception and planned replacement are company statements, not authority acceptance or evidence of remediation. NetOnNet's position is a transitional argument, not a disproportionate-burden claim or a confirmed exclusion. PTS 11 Nov reply directs to protocols; removed IDs do not establish which basis applied. No new rule, reporting route, language, sanction or public wording supported."
+      "limitations": "Coop's 2025 leaflet exception and planned replacement are company statements, not authority acceptance or evidence of remediation. NetOnNet's position is a transitional argument, not a disproportionate-burden claim or a confirmed exclusion. PTS 11 Nov reply directs to protocols; removed IDs do not establish which basis applied. No new rule, reporting route, language, sanction or public wording supported.",
+      "updated_on": "2026-12-18T20:25:17Z",
+      "progress": "Testing PR #156 merged as 7db245a8b19d20d7820808806c09e8059e18d5e8; current testing main contains the canonical intake and dispositions but no monitoring-domain cross-reference. No open testing PR covers that addition. Live PR #130 has the same intake and research-only disposition, no monitoring note. Existing notification remains valid; do not repeat unchanged evidence."
     }
   ],
   "processed_deliveries": [
@@ -13150,9 +13214,75 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "a5e87ed2eb5c83be8963059488c5484255ed4e59"
       }
+    },
+    {
+      "delivery_id": "6201afa2-fb1a-11f1-9aac-607506945dde",
+      "event": "pull_request.ready_for_review",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 156,
+      "head_sha": "392f66f11037f0852cd2343d6f30cc9e993bdd21",
+      "merge_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "checked_on": "2026-12-18T20:25:17Z",
+      "outcome": "Prior monitoring-only suggestion reassessed after actual merge; missing cross-reference remains actionable on main. No new evidence/public change/sanctions/adoption handoff. No new live merge or sync-back draft.",
+      "evidence": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "e14bd1f02ba94add4ac389d8b0973cd7bde2a6b4",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "7b123c1939c488d36c372bb2d30c13430ee9e8c0"
+      }
+    },
+    {
+      "delivery_id": "653b2220-fb1a-11f1-857b-65aacc182c05",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 156,
+      "head_sha": "392f66f11037f0852cd2343d6f30cc9e993bdd21",
+      "merge_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "checked_on": "2026-12-18T20:25:17Z",
+      "outcome": "Prior monitoring-only suggestion reassessed after actual merge; missing cross-reference remains actionable on main. No new evidence/public change/sanctions/adoption handoff. No new live merge or sync-back draft.",
+      "evidence": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "routing": "e14bd1f02ba94add4ac389d8b0973cd7bde2a6b4",
+        "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "7b123c1939c488d36c372bb2d30c13430ee9e8c0"
+      }
     }
   ],
-  "updated_at": "2026-12-18T19:15:51Z",
+  "updated_at": "2026-12-18T20:25:17Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -13854,8 +13984,8 @@
         },
         "verified_at": "2026-12-18T10:31:48.971Z",
         "last_reconciliation": {
-          "checked_at": "2026-12-18T19:15:51Z",
-          "testing_main": "79a1b59b7a160d8aee34d1a0cf9b910f7f8f79a1",
+          "checked_at": "2026-12-18T20:25:17Z",
+          "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
           "live_main": "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
           "ancestor": false,
           "differing_paths": [
@@ -13873,6 +14003,7 @@
             ".github/agents/research/countries/poland.json",
             ".github/agents/research/countries/sweden.json",
             ".github/agents/research/intakes/sweden-pts-closures-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-coop-netonnet-2026-12-18.json",
             ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
             ".github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json",
             ".github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json",
@@ -13886,10 +14017,18 @@
             "EAA sanctions.md",
             "assets/contributing/making-changes-in-github.pptx"
           ],
-          "open_testing_prs": [
-            156
-          ],
-          "result": "Existing guide/presentation and reviewed no-change decisions remain pending. No new draft."
+          "open_testing_prs": [],
+          "result": "No new live merge. Existing guide/presentation choice and reviewed no-change decisions still pending; the live #122 workflow blob remains identical on both mains. Live ancestry not incorporated. No new draft; testing-only #156 intake preserved.",
+          "open_live_prs": [
+            130,
+            129,
+            128,
+            127,
+            126,
+            125,
+            123,
+            120
+          ]
         }
       }
     }
