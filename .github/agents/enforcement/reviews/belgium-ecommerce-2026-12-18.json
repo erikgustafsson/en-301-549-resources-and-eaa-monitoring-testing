@@ -36,5 +36,11 @@
       "Routing projection, Markdown lint, verification dates, 28 enforcement tests, nine watcher tests and three privacy tests"
     ],
     "baseline": "Compared with the recorded base. The same 13 other enforcement rows differ from their map. The country, link-language, sanctions and adoption diagnostics were unchanged. The local 2006 version of Tidy reported identical warnings about HTML5 metadata and table summaries. See the sanctions review for the separate 27-country check."
+  },
+  "testing_pr": 151,
+  "pr_diff_check": {
+    "head": "67d69c09abe54b4e19ae4b6a02b4fc4845fe02f9",
+    "reviewer": "Codex, drafting context",
+    "scope": "All seven GitHub patches matched the local diff. Only the Belgium entry changed on the enforcement page. The two dates refer to distinct replies. The check is confined to the individual complaint. The date added and older sources are preserved."
   }
 }
