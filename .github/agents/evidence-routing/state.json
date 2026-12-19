@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "86f8fae0-fbba-11f1-8418-66b6ce9c09b8-1797691509000",
-    "acquired_at": "2026-12-19T14:45:09Z",
-    "expires_at": "2026-12-19T15:15:09.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -6008,6 +6004,27 @@
         "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "7b123c1939c488d36c372bb2d30c13430ee9e8c0"
+      }
+    },
+    {
+      "delivery_id": "86f8fae0-fbba-11f1-8418-66b6ce9c09b8",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 120,
+      "head_sha": "7a40490627ef2eb3bcc7e6bff2326774e51937e3",
+      "merge_sha": "60ef6a166fe737ea95339e097a53b80401f6aca3",
+      "checked_on": "2026-12-19T14:47:09Z",
+      "outcome": "Verified live #120; live-only template review correction identified; no new evidence discovery. Sync-back remains blocked by earlier maintainer guide/PPTX decision. No draft or combined CI.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "routing": "e90516c3bd9c52eafb4734f52a4830f07270cff4",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "live_main": "60ef6a166fe737ea95339e097a53b80401f6aca3",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "9dd811b47c74544a7c7051b87bc6566f2f7d04db"
       }
     }
   ],
@@ -13284,9 +13301,30 @@
         "verified_all_anchors_and_write_parent_ancestry": true,
         "lease_commit": "7b123c1939c488d36c372bb2d30c13430ee9e8c0"
       }
+    },
+    {
+      "delivery_id": "86f8fae0-fbba-11f1-8418-66b6ce9c09b8",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 120,
+      "head_sha": "7a40490627ef2eb3bcc7e6bff2326774e51937e3",
+      "merge_sha": "60ef6a166fe737ea95339e097a53b80401f6aca3",
+      "checked_on": "2026-12-19T14:47:09Z",
+      "outcome": "Verified live #120; live-only template review correction identified; no new evidence discovery. Sync-back remains blocked by earlier maintainer guide/PPTX decision. No draft or combined CI.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "routing": "e90516c3bd9c52eafb4734f52a4830f07270cff4",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "live_main": "60ef6a166fe737ea95339e097a53b80401f6aca3",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "lease_commit": "9dd811b47c74544a7c7051b87bc6566f2f7d04db"
+      }
     }
   ],
-  "updated_at": "2026-12-18T20:25:17Z",
+  "updated_at": "2026-12-19T14:47:09Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -14033,6 +14071,250 @@
             123,
             120
           ]
+        }
+      },
+      "60ef6a166fe737ea95339e097a53b80401f6aca3": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 120,
+        "live_merge_sha": "60ef6a166fe737ea95339e097a53b80401f6aca3",
+        "covered_live_shas": [
+          "65049029b4b4191893e50c3a802842fd3839ad99",
+          "544373c4f35fec54d326790a1311b3bc1c9e5a00",
+          "7ad7a9bac8a877b36a6a81913210b129b7ed2c77",
+          "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+          "46559df9c72f4fe7024b6443742527183fc7b80f",
+          "fae0d6c13a4591e063cf02b7c9649dc8fdcf5a67",
+          "77f93659212847b4fecc10c81b79f352f9e08611",
+          "1a5a7888c4022659c78d1099f8577e5a5fdaff74",
+          "de0f291d1a920233c74b902ff8a95d7933e8ac3d",
+          "94a9bc9f7aa2b63c8764d910336bfd06fe7c2cc9",
+          "60ef6a166fe737ea95339e097a53b80401f6aca3"
+        ],
+        "status": "blocked_by_pending_maintainer_conflict_decision",
+        "approval_pending": true,
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "base": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "blocking_live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "live_merge_is_ancestor": false,
+          "verified_live_pr_paths": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/sweden.json",
+            ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+            "Accessibility Statement Template.md",
+            "EAA enforcement tracking.md"
+          ],
+          "matching_blobs": [
+            ".github/agents/enforcement/reviews/sweden-pts-decisions-2026-12-17.json",
+            ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json"
+          ],
+          "different_pr_paths": [
+            {
+              "file": ".github/agents/enforcement/public-map.json",
+              "testing": [
+                "d91755945e90784de790330527cd488681589075",
+                "100644"
+              ],
+              "live": [
+                "bb92e666539440b3b1f05c6442ffb549dc9a133b",
+                "100644"
+              ]
+            },
+            {
+              "file": ".github/agents/evidence-routing/events.json",
+              "testing": [
+                "bfaa83b39d4c821e633d945730af51b06d81e215",
+                "100644"
+              ],
+              "live": [
+                "9c58cb110dbd385c2916d319efad87076df255c1",
+                "100644"
+              ]
+            },
+            {
+              "file": ".github/agents/research/countries/sweden.json",
+              "testing": [
+                "5e6923a6852246af19e05f8c454b505b6b429d3c",
+                "100644"
+              ],
+              "live": [
+                "b8bb6b7c4fb4c1c60c4a72f2da01be58f8f1af89",
+                "100644"
+              ]
+            },
+            {
+              "file": "Accessibility Statement Template.md",
+              "testing": [
+                "93230df6f75adf5a90582614f4cd9a815bb2b9cb",
+                "100644"
+              ],
+              "live": [
+                "3fdae8191e179d802710e7da2d39b9cab9dd8a6e",
+                "100644"
+              ]
+            },
+            {
+              "file": "EAA enforcement tracking.md",
+              "testing": [
+                "cf96ecadfd2b6fdd99ad18baa8a9a5685f7236d2",
+                "100644"
+              ],
+              "live": [
+                "2fd76961219ce3e8b3301eb733ad4f7bcda3659c",
+                "100644"
+              ]
+            }
+          ],
+          "current_main_differences": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/belgium-ecommerce-2026-12-18.json",
+            ".github/agents/enforcement/reviews/poland-pfron-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-oneplus-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-tablets-2026-12-18.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/link-language-audit.json",
+            ".github/agents/research/countries/belgium.json",
+            ".github/agents/research/countries/poland.json",
+            ".github/agents/research/countries/sweden.json",
+            ".github/agents/research/intakes/sweden-pts-closures-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-coop-netonnet-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json",
+            ".github/agents/research/sanctions/belgium-ecommerce-2026-12-18.json",
+            ".github/agents/research/sanctions/poland-pfron-2026-12-18.json",
+            "Accessibility Statement Template.md",
+            "CONTRIBUTING.md",
+            "EAA authorities and reporting by country.md",
+            "EAA enforcement tracking.md",
+            "EAA sanctions.md",
+            "assets/contributing/making-changes-in-github.pptx"
+          ],
+          "source_head_check_runs": [
+            [
+              "signal",
+              "success",
+              "completed"
+            ],
+            [
+              "EAA Privacy Gate",
+              "success",
+              "completed"
+            ],
+            [
+              "signal",
+              "success",
+              "completed"
+            ],
+            [
+              "Content",
+              "success",
+              "completed"
+            ]
+          ],
+          "source_merge_check_runs": [
+            [
+              "check",
+              "success",
+              "completed"
+            ],
+            [
+              "check",
+              "success",
+              "completed"
+            ],
+            [
+              "Content",
+              "success",
+              "completed"
+            ]
+          ],
+          "testing_superset": "All 120 live Sweden evidence IDs exist unchanged in testing's 147; all live claim IDs are present, testing contains 49 rather than 39 enforcement claims; intake and review report identical. Canonical delivery sweden-pts-decisions-20261217 identical. Preserve later testing-only evidence, dates, Belgium and Poland rows, Swedish OnePlus/tablet/closure/Konsumentverket findings and corrected administrative closure wording, English company-defect reporting scope; do not revert to live older rows or regenerate map/index from live alone.",
+          "public_wording_transfer": "Accessibility Statement Template.md: live #120 retains the authors' opinion but adds Adlibris case 26-1756 (14 Dec 2026), the company argued explicit incorporation by reference; PTS maintained the finding; recommends including required information directly in terms or equivalent contractual documentation. Testing retains earlier opinion only. Transfer this qualified addition after combined review; source-2a4b0cc40b95ae3e99849214, pp.2–5; not a new general ruling or new evidence. Human confirmation of wording required.",
+          "combined_transfer_review": "Blocked before candidate by existing guide/PPTX choice. No combined candidate or independent transfer review or CI; live checks only.",
+          "existing_testing_prs": [],
+          "pending_sync_branches": [
+            [
+              "codex/sync-live-main-2026-12-09",
+              "0068bfe226b85bb781e9fd33552463eddfbddae9"
+            ],
+            [
+              "codex/sync-live-main-2026-12-15",
+              "2843883d73096eb0f3ed1fdc62ab77547baae35e"
+            ]
+          ]
+        },
+        "last_reconciliation": {
+          "checked_at": "2026-12-19T14:47:09Z",
+          "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+          "live_main": "60ef6a166fe737ea95339e097a53b80401f6aca3",
+          "ancestor": false,
+          "differing_paths": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/belgium-ecommerce-2026-12-18.json",
+            ".github/agents/enforcement/reviews/poland-pfron-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-oneplus-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-tablets-2026-12-18.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/link-language-audit.json",
+            ".github/agents/research/countries/belgium.json",
+            ".github/agents/research/countries/poland.json",
+            ".github/agents/research/countries/sweden.json",
+            ".github/agents/research/intakes/sweden-pts-closures-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-coop-netonnet-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json",
+            ".github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json",
+            ".github/agents/research/sanctions/belgium-ecommerce-2026-12-18.json",
+            ".github/agents/research/sanctions/poland-pfron-2026-12-18.json",
+            "Accessibility Statement Template.md",
+            "CONTRIBUTING.md",
+            "EAA authorities and reporting by country.md",
+            "EAA enforcement tracking.md",
+            "EAA sanctions.md",
+            "assets/contributing/making-changes-in-github.pptx"
+          ],
+          "open_testing_prs": [],
+          "open_live_prs": [
+            130,
+            129,
+            128,
+            127,
+            126,
+            125,
+            123
+          ],
+          "result": "New live merge verified; substantive public wording change pending incorporation, blocked by prior explicit guide/presentation decision. No draft created."
+        },
+        "verified_at": "2026-12-19T14:47:09Z",
+        "notification_id": "live120-template-adlibris-retention-60ef6a166fe737ea95339e097a53b80401f6aca3",
+        "preflight": {
+          "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+          "routing": "e90516c3bd9c52eafb4734f52a4830f07270cff4",
+          "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+          "live_main": "60ef6a166fe737ea95339e097a53b80401f6aca3",
+          "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+          "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+          "verified_all_anchors_and_write_parent_ancestry": true,
+          "lease_commit": "9dd811b47c74544a7c7051b87bc6566f2f7d04db"
         }
       }
     }
