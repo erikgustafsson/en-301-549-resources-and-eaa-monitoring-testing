@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "dace2a2a-fd1b-11f1-9ac6-4ee224fc13eb-1797843224000",
-    "acquired_at": "2026-12-21T08:53:44Z",
-    "expires_at": "2026-12-21T09:23:44.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -6152,6 +6148,60 @@
           859
         ],
         "lease_commit": "9db36cb4770829a200b1deb58325aead0fff59d0"
+      }
+    },
+    {
+      "delivery_id": "a8c512a0-fd1b-11f1-9e89-004ef8cc31f2",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 126,
+      "head_sha": "cc82a8e373c3acd9d4b6fa4fbebdae51fa6984d5",
+      "merge_sha": "0d2b112734ab461195760407e34ff088a535f0f2",
+      "checked_on": "2026-12-21T08:55:14Z",
+      "outcome": "Exact Belgian e-commerce research, two source records, review reports, delivery, map and enforcement/sanctions rows already present in merged testing #151; monitoring route already present and unchanged. The November 10 investigation is ongoing as of that reply; correction periods and one-off/repeat fines are possible measures, not imposed fines; no daily coercive penalty for the stated scope. The €200,000 lead remains unconfirmed and no later case outcome is established. No new evidence handoff. Existing postmerge disposition suggestion unchanged; ancestry remains pending.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "routing": "b53a55fa607d28a215d130b84d3610f959524d0b",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": [
+          1126,
+          1205,
+          681,
+          865
+        ],
+        "lease_commit": "104900a5271041ca0d1f2b090a347cda7ffe96ea"
+      }
+    },
+    {
+      "delivery_id": "dace2a2a-fd1b-11f1-9ac6-4ee224fc13eb",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 128,
+      "head_sha": "822cf757ddca9a8e5b7699ee6e498e8a4f1dcacd",
+      "merge_sha": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+      "checked_on": "2026-12-21T08:55:14Z",
+      "outcome": "Exact Polish PFRON research, six source records, review reports, delivery, link-language audit, map and monitoring/enforcement/sanctions rows already present in merged testing #154. The December 9 explanation of businesses' assessment tool is not proof of the agency's actual methods or later measures; written service information and multiple sensory channels are preserved, and the 120-day limit is for evidence after receipt of a formal corrective-action request, not a general deadline or fine. No new evidence handoff; ancestry remains pending.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "routing": "b53a55fa607d28a215d130b84d3610f959524d0b",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": [
+          1126,
+          1205,
+          681,
+          865
+        ],
+        "lease_commit": "104900a5271041ca0d1f2b090a347cda7ffe96ea"
       }
     }
   ],
@@ -13572,9 +13622,63 @@
         ],
         "lease_commit": "9db36cb4770829a200b1deb58325aead0fff59d0"
       }
+    },
+    {
+      "delivery_id": "a8c512a0-fd1b-11f1-9e89-004ef8cc31f2",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 126,
+      "head_sha": "cc82a8e373c3acd9d4b6fa4fbebdae51fa6984d5",
+      "merge_sha": "0d2b112734ab461195760407e34ff088a535f0f2",
+      "checked_on": "2026-12-21T08:55:14Z",
+      "outcome": "Exact Belgian e-commerce research, two source records, review reports, delivery, map and enforcement/sanctions rows already present in merged testing #151; monitoring route already present and unchanged. The November 10 investigation is ongoing as of that reply; correction periods and one-off/repeat fines are possible measures, not imposed fines; no daily coercive penalty for the stated scope. The €200,000 lead remains unconfirmed and no later case outcome is established. No new evidence handoff. Existing postmerge disposition suggestion unchanged; ancestry remains pending.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "routing": "b53a55fa607d28a215d130b84d3610f959524d0b",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": [
+          1126,
+          1205,
+          681,
+          865
+        ],
+        "lease_commit": "104900a5271041ca0d1f2b090a347cda7ffe96ea"
+      }
+    },
+    {
+      "delivery_id": "dace2a2a-fd1b-11f1-9ac6-4ee224fc13eb",
+      "event": "pull_request.closed",
+      "actual_state": "merged",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 128,
+      "head_sha": "822cf757ddca9a8e5b7699ee6e498e8a4f1dcacd",
+      "merge_sha": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+      "checked_on": "2026-12-21T08:55:14Z",
+      "outcome": "Exact Polish PFRON research, six source records, review reports, delivery, link-language audit, map and monitoring/enforcement/sanctions rows already present in merged testing #154. The December 9 explanation of businesses' assessment tool is not proof of the agency's actual methods or later measures; written service information and multiple sensory channels are preserved, and the 120-day limit is for evidence after receipt of a formal corrective-action request, not a general deadline or fine. No new evidence handoff; ancestry remains pending.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "routing": "b53a55fa607d28a215d130b84d3610f959524d0b",
+        "watcher": "3f44354c76fabb6c48fa6f2809ce6d0d27ff0378",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": [
+          1126,
+          1205,
+          681,
+          865
+        ],
+        "lease_commit": "104900a5271041ca0d1f2b090a347cda7ffe96ea"
+      }
     }
   ],
-  "updated_at": "2026-12-20T11:42:07Z",
+  "updated_at": "2026-12-21T08:55:14Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -15509,6 +15613,511 @@
           "outcome": "All ten Coop and NetOnNet submission source records, the exact intake, delivery, notes and dispositions are already in testing #156. Research only: the responses and protocol changes do not establish subsequent outcomes or general exemption. No new evidence handoff; ancestry remains pending."
         },
         "verified_at": "2026-12-20T11:42:07Z"
+      },
+      "0d2b112734ab461195760407e34ff088a535f0f2": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 126,
+        "live_merge_sha": "0d2b112734ab461195760407e34ff088a535f0f2",
+        "covered_live_shas": [
+          "0d2b112734ab461195760407e34ff088a535f0f2"
+        ],
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "base": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "status": "awaiting_maintainer_no_change_decision",
+        "approval_pending": true,
+        "blocking_live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "testing_tree": "6e254b379acd10b96e06a96c2d89def93d225b52",
+          "live_tree": "d33218e5e33254b0251b483d990968282c480e03",
+          "live_merge_is_ancestor": false,
+          "testing_pr": 151,
+          "testing_pr_merge": "7f5437b6165af091472b4af48039b7d19fa84e00",
+          "testing_pr_ancestor": true,
+          "changed_files": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/belgium-ecommerce-2026-12-18.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/belgium.json",
+            ".github/agents/research/sanctions/belgium-ecommerce-2026-12-18.json",
+            "EAA enforcement tracking.md",
+            "EAA sanctions.md"
+          ],
+          "semantic_comparison": {
+            "country": "Belgium",
+            "country_equal": true,
+            "review_equal": true,
+            "event_equal": true,
+            "delivery_equal": true,
+            "source_count": 2,
+            "sources_equal": true,
+            "map_equal": true,
+            "publicRows": [
+              {
+                "path": "EAA enforcement tracking.md",
+                "count": 1,
+                "equal": true
+              },
+              {
+                "path": "EAA sanctions.md",
+                "count": 1,
+                "equal": true
+              }
+            ],
+            "testing_pr": 151,
+            "reviewScope": "The investigation and the method relate to one complaint. The date in parentheses is the reply date. The date added is unchanged.",
+            "event": {
+              "id": "belgium-economic-inspection-ecommerce-20261110",
+              "country": "Belgium",
+              "recorded_on": "2026-12-18",
+              "source_refs": [
+                "source-1d8cc47d78245481093744dc",
+                "source-2dff36cc5be652f0ff7b96c2"
+              ],
+              "destinations": [
+                {
+                  "domain": "monitoring",
+                  "page": "EAA authorities and reporting by country.md",
+                  "record": ".github/agents/research/countries/belgium.json",
+                  "disposition": "already_present",
+                  "reason": "The public page already lists Economic Inspection and ConsumerConnect for e-commerce.",
+                  "next_action": "Keep the route. A further complaint does not establish an appeal process.",
+                  "pr": 151
+                },
+                {
+                  "domain": "sanctions",
+                  "page": "EAA sanctions.md",
+                  "record": ".github/agents/research/countries/belgium.json",
+                  "disposition": "proposed",
+                  "reason": "Describe the authority’s e-commerce procedure, the time for corrections, one-off fines, daily penalties and possible repeat offences.",
+                  "next_action": "Keep the amount separate and verify the statutory calculation before changing it.",
+                  "pr": 151
+                },
+                {
+                  "domain": "enforcement",
+                  "page": "EAA enforcement tracking.md",
+                  "record": ".github/agents/research/countries/belgium.json",
+                  "disposition": "proposed",
+                  "reason": "Record the investigation and the specialist’s non-automated check as of 10 November 2026.",
+                  "next_action": "Seek the missing letter and any later status before adding an outcome.",
+                  "pr": 151
+                },
+                {
+                  "domain": "adoption",
+                  "page": "EN 301 549 adoption.md",
+                  "record": ".github/agents/research/countries/belgium.json",
+                  "disposition": "not_applicable",
+                  "reason": "The authority referred to EAA requirements without naming a standard or edition.",
+                  "next_action": "Keep the adoption page unchanged.",
+                  "pr": 151
+                }
+              ]
+            }
+          },
+          "exact_changed_file_blobs": [
+            [
+              ".github/agents/enforcement/public-map.json",
+              "d91755945e90784de790330527cd488681589075",
+              "090ad43f25765f6203e5c899068f27c86b246754",
+              false
+            ],
+            [
+              ".github/agents/enforcement/reviews/belgium-ecommerce-2026-12-18.json",
+              "4824e9161e1186aecea493cab2cee023182cff16",
+              "4824e9161e1186aecea493cab2cee023182cff16",
+              true
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "bfaa83b39d4c821e633d945730af51b06d81e215",
+              "c3adf0fec44321c3ce8cd32fd1a69b809bede788",
+              false
+            ],
+            [
+              ".github/agents/research/countries/belgium.json",
+              "3e6835a2f6490819e13d67695818862ccc77e7e8",
+              "3e6835a2f6490819e13d67695818862ccc77e7e8",
+              true
+            ],
+            [
+              ".github/agents/research/sanctions/belgium-ecommerce-2026-12-18.json",
+              "64b003ac34f63fd6be317b9c9fb4cd4ae0465441",
+              "64b003ac34f63fd6be317b9c9fb4cd4ae0465441",
+              true
+            ],
+            [
+              "EAA enforcement tracking.md",
+              "cf96ecadfd2b6fdd99ad18baa8a9a5685f7236d2",
+              "50afc5165773de29f82a62e6586228f019833919",
+              false
+            ],
+            [
+              "EAA sanctions.md",
+              "0af32231246a6148ba7e43be4d195394322013d6",
+              "0af32231246a6148ba7e43be4d195394322013d6",
+              true
+            ]
+          ],
+          "source_head_check_runs": [
+            [
+              "signal",
+              "success"
+            ],
+            [
+              "EAA Privacy Gate",
+              "success"
+            ],
+            [
+              "signal",
+              "success"
+            ],
+            [
+              "Content",
+              "success"
+            ]
+          ],
+          "full_diff": [
+            [
+              ".github/agents/enforcement/public-map.json",
+              "100644:d91755945e90784de790330527cd488681589075",
+              "100644:090ad43f25765f6203e5c899068f27c86b246754"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+              "100644:1edfc499af7ef4dc6c9a8e7e56b42053e64ed290",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+              "100644:f90f3f67984ac900f7874169981232c59fb458a7",
+              "100644:b18fa817d7d46acb57a1235330697e48c7c35168"
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "100644:bfaa83b39d4c821e633d945730af51b06d81e215",
+              "100644:c3adf0fec44321c3ce8cd32fd1a69b809bede788"
+            ],
+            [
+              ".github/agents/research/countries/sweden.json",
+              "100644:5e6923a6852246af19e05f8c454b505b6b429d3c",
+              "100644:7445a963434b8d61bf358e593d0db3c21469e41a"
+            ],
+            [
+              "Accessibility Statement Template.md",
+              "100644:93230df6f75adf5a90582614f4cd9a815bb2b9cb",
+              "100644:3fdae8191e179d802710e7da2d39b9cab9dd8a6e"
+            ],
+            [
+              "CONTRIBUTING.md",
+              "100644:e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
+              "100644:36cdd7741183e1f32e4ef9aef1f50f640cbde3ad"
+            ],
+            [
+              "EAA authorities and reporting by country.md",
+              "100644:3cb860f3ef005903197fadda40b85c4dffb68622",
+              "100644:3a83b33601a1a335a38f31da9428d65114a2ff45"
+            ],
+            [
+              "EAA enforcement tracking.md",
+              "100644:cf96ecadfd2b6fdd99ad18baa8a9a5685f7236d2",
+              "100644:50afc5165773de29f82a62e6586228f019833919"
+            ],
+            [
+              "assets/contributing/making-changes-in-github.pptx",
+              null,
+              "100644:22522b735de30d28e5be9ffbfaf96d5ef127ada4"
+            ]
+          ],
+          "existing_testing_prs": [],
+          "pending_sync_branches": [
+            [
+              "codex/sync-live-main-2026-12-09",
+              "0068bfe226b85bb781e9fd33552463eddfbddae9"
+            ],
+            [
+              "codex/sync-live-main-2026-12-15",
+              "2843883d73096eb0f3ed1fdc62ab77547baae35e"
+            ]
+          ],
+          "combined_transfer_review": "Not performed; no combined head or draft CI. Existing maintainer decision required; preserve testing-only changes.",
+          "outcome": "Exact Belgian e-commerce research, two source records, review reports, delivery, map and enforcement/sanctions rows already present in merged testing #151; monitoring route already present and unchanged. The November 10 investigation is ongoing as of that reply; correction periods and one-off/repeat fines are possible measures, not imposed fines; no daily coercive penalty for the stated scope. The €200,000 lead remains unconfirmed and no later case outcome is established. No new evidence handoff. Existing postmerge disposition suggestion unchanged; ancestry remains pending."
+        },
+        "verified_at": "2026-12-21T08:55:14Z"
+      },
+      "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 128,
+        "live_merge_sha": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "covered_live_shas": [
+          "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc"
+        ],
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "base": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "status": "awaiting_maintainer_no_change_decision",
+        "approval_pending": true,
+        "blocking_live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "testing_tree": "6e254b379acd10b96e06a96c2d89def93d225b52",
+          "live_tree": "d33218e5e33254b0251b483d990968282c480e03",
+          "live_merge_is_ancestor": false,
+          "testing_pr": 154,
+          "testing_pr_merge": "6fddd7a94cb7c757f113d4f3b649c0170e8b2532",
+          "testing_pr_ancestor": true,
+          "changed_files": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/poland-pfron-2026-12-18.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/link-language-audit.json",
+            ".github/agents/research/countries/poland.json",
+            ".github/agents/research/sanctions/poland-pfron-2026-12-18.json",
+            "EAA authorities and reporting by country.md",
+            "EAA enforcement tracking.md",
+            "EAA sanctions.md"
+          ],
+          "semantic_comparison": {
+            "country": "Poland",
+            "country_equal": true,
+            "review_equal": true,
+            "event_equal": true,
+            "delivery_equal": true,
+            "source_count": 6,
+            "sources_equal": true,
+            "map_equal": true,
+            "publicRows": [
+              {
+                "path": "EAA authorities and reporting by country.md",
+                "count": 1,
+                "equal": true
+              },
+              {
+                "path": "EAA enforcement tracking.md",
+                "count": 1,
+                "equal": true
+              },
+              {
+                "path": "EAA sanctions.md",
+                "count": 1,
+                "equal": true
+              }
+            ],
+            "testing_pr": 154,
+            "reviewScope": "PFRON’s description of assessment and the information duty for services. No update to the last confirmed monitoring status.",
+            "event": {
+              "id": "poland-pfron-reply-20261209",
+              "country": "Poland",
+              "recorded_on": "2026-12-18",
+              "source_refs": [
+                "source-9c3b52f52ebe7eafd54af2a9",
+                "source-9b6ee88350e30dad85db813d",
+                "source-3b27af8a669eacf4a9fdf522",
+                "source-bdbc434f6d2590a9c7cb124c",
+                "source-064dcdb03133a46dc6157430",
+                "source-33eb05f41b59c73e39779ea9"
+              ],
+              "destinations": [
+                {
+                  "domain": "monitoring",
+                  "page": "EAA authorities and reporting by country.md",
+                  "record": ".github/agents/research/countries/poland.json",
+                  "disposition": "proposed",
+                  "reason": "Clarify the public written information duty and multiple sensory channels alongside the existing answer on separate statements.",
+                  "next_action": "Keep the reporting routes unchanged. Check any specific technology claim separately.",
+                  "pr": 154
+                },
+                {
+                  "domain": "sanctions",
+                  "page": "EAA sanctions.md",
+                  "record": ".github/agents/research/countries/poland.json",
+                  "disposition": "proposed",
+                  "reason": "Explain what the 120-day maximum covers and when the clock starts.",
+                  "next_action": "Keep statutory powers separate from actual actions and fines.",
+                  "pr": 154
+                },
+                {
+                  "domain": "enforcement",
+                  "page": "EAA enforcement tracking.md",
+                  "record": ".github/agents/research/countries/poland.json",
+                  "disposition": "proposed",
+                  "reason": "Add PFRON’s description of OZ-PAD for businesses. Preserve the October monitoring status.",
+                  "next_action": "Obtain dated statistics and the two sector files before describing actual methods or later outcomes.",
+                  "pr": 154
+                },
+                {
+                  "domain": "adoption",
+                  "page": "EN 301 549 adoption.md",
+                  "record": ".github/agents/research/countries/poland.json",
+                  "disposition": "research_only",
+                  "reason": "No standard edition or adoption update was supplied.",
+                  "next_action": "Leave the adoption page unchanged.",
+                  "pr": 154
+                }
+              ]
+            }
+          },
+          "exact_changed_file_blobs": [
+            [
+              ".github/agents/enforcement/public-map.json",
+              "d91755945e90784de790330527cd488681589075",
+              "090ad43f25765f6203e5c899068f27c86b246754",
+              false
+            ],
+            [
+              ".github/agents/enforcement/reviews/poland-pfron-2026-12-18.json",
+              "a541dee2631c57f305220cbedb9fda477f3736b0",
+              "a541dee2631c57f305220cbedb9fda477f3736b0",
+              true
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "bfaa83b39d4c821e633d945730af51b06d81e215",
+              "c3adf0fec44321c3ce8cd32fd1a69b809bede788",
+              false
+            ],
+            [
+              ".github/agents/link-language-audit.json",
+              "a202723778f3a638ee15d1fa7fc818f116fc64c6",
+              "a202723778f3a638ee15d1fa7fc818f116fc64c6",
+              true
+            ],
+            [
+              ".github/agents/research/countries/poland.json",
+              "dd1b245731121be43f3a2112a50f1488af67ae5e",
+              "dd1b245731121be43f3a2112a50f1488af67ae5e",
+              true
+            ],
+            [
+              ".github/agents/research/sanctions/poland-pfron-2026-12-18.json",
+              "79618d9e01102a94f216ddb62485a1774ee30ae4",
+              "79618d9e01102a94f216ddb62485a1774ee30ae4",
+              true
+            ],
+            [
+              "EAA authorities and reporting by country.md",
+              "3cb860f3ef005903197fadda40b85c4dffb68622",
+              "3a83b33601a1a335a38f31da9428d65114a2ff45",
+              false
+            ],
+            [
+              "EAA enforcement tracking.md",
+              "cf96ecadfd2b6fdd99ad18baa8a9a5685f7236d2",
+              "50afc5165773de29f82a62e6586228f019833919",
+              false
+            ],
+            [
+              "EAA sanctions.md",
+              "0af32231246a6148ba7e43be4d195394322013d6",
+              "0af32231246a6148ba7e43be4d195394322013d6",
+              true
+            ]
+          ],
+          "source_head_check_runs": [
+            [
+              "signal",
+              "success"
+            ],
+            [
+              "EAA Privacy Gate",
+              "success"
+            ],
+            [
+              "signal",
+              "success"
+            ],
+            [
+              "Content",
+              "success"
+            ]
+          ],
+          "full_diff": [
+            [
+              ".github/agents/enforcement/public-map.json",
+              "100644:d91755945e90784de790330527cd488681589075",
+              "100644:090ad43f25765f6203e5c899068f27c86b246754"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+              "100644:1edfc499af7ef4dc6c9a8e7e56b42053e64ed290",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+              "100644:f90f3f67984ac900f7874169981232c59fb458a7",
+              "100644:b18fa817d7d46acb57a1235330697e48c7c35168"
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "100644:bfaa83b39d4c821e633d945730af51b06d81e215",
+              "100644:c3adf0fec44321c3ce8cd32fd1a69b809bede788"
+            ],
+            [
+              ".github/agents/research/countries/sweden.json",
+              "100644:5e6923a6852246af19e05f8c454b505b6b429d3c",
+              "100644:7445a963434b8d61bf358e593d0db3c21469e41a"
+            ],
+            [
+              "Accessibility Statement Template.md",
+              "100644:93230df6f75adf5a90582614f4cd9a815bb2b9cb",
+              "100644:3fdae8191e179d802710e7da2d39b9cab9dd8a6e"
+            ],
+            [
+              "CONTRIBUTING.md",
+              "100644:e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
+              "100644:36cdd7741183e1f32e4ef9aef1f50f640cbde3ad"
+            ],
+            [
+              "EAA authorities and reporting by country.md",
+              "100644:3cb860f3ef005903197fadda40b85c4dffb68622",
+              "100644:3a83b33601a1a335a38f31da9428d65114a2ff45"
+            ],
+            [
+              "EAA enforcement tracking.md",
+              "100644:cf96ecadfd2b6fdd99ad18baa8a9a5685f7236d2",
+              "100644:50afc5165773de29f82a62e6586228f019833919"
+            ],
+            [
+              "assets/contributing/making-changes-in-github.pptx",
+              null,
+              "100644:22522b735de30d28e5be9ffbfaf96d5ef127ada4"
+            ]
+          ],
+          "existing_testing_prs": [],
+          "pending_sync_branches": [
+            [
+              "codex/sync-live-main-2026-12-09",
+              "0068bfe226b85bb781e9fd33552463eddfbddae9"
+            ],
+            [
+              "codex/sync-live-main-2026-12-15",
+              "2843883d73096eb0f3ed1fdc62ab77547baae35e"
+            ]
+          ],
+          "combined_transfer_review": "Not performed; no combined head or draft CI. Existing maintainer decision required; preserve testing-only changes.",
+          "outcome": "Exact Polish PFRON research, six source records, review reports, delivery, link-language audit, map and monitoring/enforcement/sanctions rows already present in merged testing #154. The December 9 explanation of businesses' assessment tool is not proof of the agency's actual methods or later measures; written service information and multiple sensory channels are preserved, and the 120-day limit is for evidence after receipt of a formal corrective-action request, not a general deadline or fine. No new evidence handoff; ancestry remains pending."
+        },
+        "verified_at": "2026-12-21T08:55:14Z"
       }
     }
   }
