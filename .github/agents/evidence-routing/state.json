@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "pr-event-157-1797927552215-abecd2a11b32d8",
+    "expires_at": "2026-12-22T08:49:12.215Z"
+  },
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -13678,7 +13681,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-21T08:55:14Z",
+  "updated_at": "2026-12-22T08:19:12.215Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
