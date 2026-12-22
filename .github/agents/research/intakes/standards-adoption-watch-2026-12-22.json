@@ -1,0 +1,223 @@
+{
+  "id": "standards-adoption-watch-2026-12-22",
+  "date": "2026-12-22",
+  "base_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "scope": "Bounded Tuesday Standards and Adoption passes performed before EU27 agency batches.",
+  "standards": {
+    "status": "material_status_wording_update_proposed",
+    "rows_attempted": 13,
+    "rows_with_outcome": 13,
+    "supporting_leads_attempted": 2,
+    "supporting_leads_with_outcome": 2,
+    "rows": [
+      {
+        "item": "EN 303 919",
+        "outcome": "target_date_passed_current_status_delivery_to_ec_no_achieved_oj_milestone"
+      },
+      {
+        "item": "prEN 18339",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "prEN 18340",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "EN 301 549",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "EN 17161",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "EN 17210",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "ISO/IEC 20071-31",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "ISO 21801-1",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "ISO 24495-1",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "ISO/IEC 23859",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "CSA/ASC B651.2",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "BS 8300-1",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "item": "BS 8300-2",
+        "outcome": "no_verified_material_change"
+      }
+    ],
+    "material_change": {
+      "item": "EN 303 919",
+      "previous": "OJ citation for V1.1.1 expected 2026-12-16.",
+      "proposed": "The 2026-12-16 OJ citation target has passed. ETSI still records Delivery to EC as the current status; no achieved OJ citation milestone is recorded.",
+      "limits": "An ETSI target is not an OJ legal act. No citation is asserted."
+    },
+    "reader_failures": [
+      {
+        "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng",
+        "error": "Reader required JavaScript/human verification; no legal-act content read."
+      },
+      {
+        "url": "https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=67004",
+        "error": "Reader returned only the application shell; official ETSI search/work-programme output was used for status."
+      },
+      {
+        "url": "https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=64282",
+        "error": "Reader returned only the application shell; official ETSI search/work-programme output was used for status."
+      },
+      {
+        "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00344",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00428",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://standardsdevelopment.bsigroup.com/projects/2025-03131",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://standardsdevelopment.bsigroup.com/projects/2025-01619",
+        "error": "Reader: not accessible via this tool."
+      }
+    ]
+  },
+  "adoption": {
+    "status": "complete_with_access_exceptions_no_material_change",
+    "rows_attempted": 14,
+    "rows_with_outcome": 14,
+    "rows": [
+      {
+        "jurisdiction": "Australia",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Canada",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Brazil",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "European Union",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Iceland",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "India",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Japan",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Kenya",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Mexico",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "New Zealand",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Norway",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Switzerland",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "Turkey",
+        "outcome": "no_verified_material_change"
+      },
+      {
+        "jurisdiction": "United Kingdom",
+        "outcome": "no_verified_material_change"
+      }
+    ],
+    "reader_failures": [
+      {
+        "url": "https://accessible.canada.ca/news/accessibility-standards-canada-adopts-globally-recognized-accessibility-standard-ict-products",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://accessible.canada.ca/standards-and-technical-guides/standards-and-technical-guides-database/can-asc-5212026-accessible-service-delivery/12-digital-service-delivery?wbdisable=true",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-1",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://inable.org/wp-content/uploads/2023/08/Kenya-Accessibility-Standard-ICT-Products-and-Services_KS-2952-1-2-2022_May_2023_.pdf",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://connect.snv.ch/de/sn-en-301549-2026",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://intweb.tse.org.tr/Standard/Standard/Standard.aspx?081118051115108051104119110104055048065082077055103076076056084105047051104051110076085057097102065111105120071070082088101056114104069120101121108122119122071052079098119049047051082103098108102079097083050067116086076072077108090104075078106083119048053080109048072100072080087053101108083054100057111108068054077102048088101056086052068084117049107111099043055087081086101067054115074102119089065054121068065066052075105050050081069068087097114081061061",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00429",
+        "error": "Reader: not accessible via this tool."
+      },
+      {
+        "url": "https://hf.etsi.org/eu-accessibility-standard-adoption-map/",
+        "error": "Reader returned no readable source lines."
+      }
+    ],
+    "discovery": {
+      "queries": 4,
+      "outcome": "No official source established a new jurisdictional adoption, V4 national transition, enacted instrument, commencement change or repeal."
+    }
+  },
+  "open_prs_checked": [],
+  "branch": "codex/standards-en303919-oj-status-20261222",
+  "head_after_page_change": "6ea21db304cf13e1db895f886030694dc7edb5ba",
+  "notifications": [
+    {
+      "type": "run_start",
+      "destination": "originating_chat",
+      "status": "visible_fallback"
+    }
+  ],
+  "review": {
+    "source_fidelity": "Coordinating-agent comparison completed against current pages and official sources.",
+    "independent_no_history": "Not available in this execution; draft remains pending maintainer confirmation.",
+    "public_wording_scope": "One EN 303 919 status sentence and its row verification date only."
+  },
+  "timing_limits": {
+    "standards_minutes_max": 30,
+    "adoption_minutes_max": 30
+  }
+}
