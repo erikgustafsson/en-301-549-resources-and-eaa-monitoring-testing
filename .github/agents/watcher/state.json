@@ -3338,18 +3338,14 @@
         "fingerprint": "6d1a7ea3d7a074524c645c1eb325558b3f0a88b86452015bba7afd96ebcdebc2"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-austria-21c51d3583eb",
         "status": "reachable",
-        "method": "local browser/source review; see evidence_summary",
-        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Meldung_der_Nichtkonformitaet/Meldung-der-Nichtkonformitaet.de.html",
-        "facts": {
-          "company_nonconformity": "Immediate notification with particulars and corrective measures",
-          "sanction_status": "Statutory power; not an imposed fine"
-        },
-        "evidence_summary": "Reread non-compliance mailbox and reporting requirements; already present in canonical research.",
-        "origin_freshness": "Checked6December2026; web-reader cached snapshots unless identified as local Chrome/PDF download. Cache date is not publication date."
+        "method": "web reader",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "3 days ago; reader cache, no origin freshness guarantee.",
+        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Meldung_der_Nichtkonformitaet/Meldung-der-Nichtkonformitaet.de.html"
       },
       "observation_history": [
         {
@@ -3385,21 +3381,14 @@
       },
       "failure_alerted": false,
       "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-belgium-e5ed855a44bb",
         "status": "reachable",
-        "method": "local browser/source review; see evidence_summary",
-        "final_url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf",
-        "facts": {
-          "authority": "FPS Economy",
-          "document_date": "2026-10-07",
-          "purpose": "Banking accessibility guidance",
-          "sections_reviewed": "4.1–4.2,5.4–5.5,7.3–7.4",
-          "registration_not_approval": true
-        },
-        "evidence_summary": "Local Chrome rendering and official PDF download; complete relevant pages extracted, page18 visually verified.",
-        "origin_freshness": "Checked6December2026; web-reader cached snapshots unless identified as local Chrome/PDF download. Cache date is not publication date."
+        "method": "web reader",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee.",
+        "final_url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf"
       },
       "observation_history": [
         {
@@ -3461,38 +3450,31 @@
         "fingerprint": "1bb15f6b13c055944a8ca021a279471e3ed26e1b779bbe7964be404eb1bd5ea7"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-08",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-croatia-5bac5470cab3",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Reviewed official text against the bounded structured facts; no broader channel or current-origin claim.",
-        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "HAKOM",
-          "limitation": "General guidance, not a new December enforcement case or dedicated EAA route",
-          "published_on": "2026-03-10",
-          "purpose": "Electronic-communications consumer-rights leaflet and brochure"
-        },
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
         "final_url": "https://www.hakom.hr/hr/upoznajte-svoja-prava-novi-digitalni-letak-i-tiskana-brosura-hakom-a/12488"
       }
     },
     "eu27-cyprus-cbe1551ec67e": {
       "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
       "country": "Cyprus",
-      "status": "unknown",
-      "failure_runs": 3,
+      "status": "blocked",
+      "failure_runs": 4,
       "last_good": null,
       "failure_alerted": true,
       "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-cyprus-cbe1551ec67e",
-        "status": "reader_failed",
+        "status": "blocked",
         "method": "web reader",
-        "evidence_summary": "Reader: not accessible via this tool. Last-good factual baseline preserved.",
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
         "origin_freshness": "unknown; reader cache, no origin freshness guarantee.",
-        "facts": {},
         "final_url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4"
       },
       "access_resolution": {
@@ -4697,18 +4679,36 @@
     "eu27-url-da9308c5e745efdc6dd9": {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0646",
       "country": "Bulgaria",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
       "last_good": null,
-      "failure_alerted": false
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-22",
+      "last_observation": {
+        "source_id": "eu27-url-da9308c5e745efdc6dd9",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0646"
+      }
     },
     "eu27-url-4e174b9cfb314923ce54": {
       "url": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-646%2F24&searchTerm=%22C-646%2F24%22",
       "country": "Bulgaria",
-      "status": "pending",
-      "failure_runs": 0,
+      "status": "blocked",
+      "failure_runs": 1,
       "last_good": null,
-      "failure_alerted": false
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-22",
+      "last_observation": {
+        "source_id": "eu27-url-4e174b9cfb314923ce54",
+        "status": "blocked",
+        "method": "web reader",
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
+        "origin_freshness": "3 months ago; reader cache, no origin freshness guarantee.",
+        "final_url": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-646%2F24&searchTerm=%22C-646%2F24%22"
+      }
     },
     "eu27-austria-ddddd320a733": {
       "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Informations--und-Dokumentationspflichten.de.html",
@@ -4725,17 +4725,13 @@
         "fingerprint": "63531f43f4346535e6560687aba31c4d9269d93d31e1bfb58c05a48ebb5dc789"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-austria-ddddd320a733",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
-        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "product_evidence_language": "German or English product declarations; not complaint languages",
-          "service_information": "Written and oral service information duty; dedicated webpage not inferred"
-        },
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee.",
         "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Informations--und-Dokumentationspflichten.de.html"
       }
     },
@@ -4831,20 +4827,14 @@
         "fingerprint": "782093d9a7cfa0139e740724d9475357436dd19317af03460bc6b0e9d1cf2652"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-06",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-austria-4b9200a87eaf",
         "status": "reachable",
-        "method": "local browser/source review; see evidence_summary",
-        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Verbraucherinnen/Kontakt-fuer-Hinweisgeberinnen-nach-Barrierefreiheitsgesetz/Kontakt-fuer-Hinweisgeber-innen-nach-Barrierefre.de.html",
-        "facts": {
-          "authority": "Sozialministeriumservice",
-          "purpose": "BaFG public reports",
-          "channels": "Form, email, post, telephone and in-person appointment",
-          "limitation": "No submission or authenticated form walkthrough"
-        },
-        "evidence_summary": "Read report instructions and required details.",
-        "origin_freshness": "Checked6December2026; web-reader cached snapshots unless identified as local Chrome/PDF download. Cache date is not publication date."
+        "method": "web reader",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "4 days ago; reader cache, no origin freshness guarantee.",
+        "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Verbraucherinnen/Kontakt-fuer-Hinweisgeberinnen-nach-Barrierefreiheitsgesetz/Kontakt-fuer-Hinweisgeber-innen-nach-Barrierefre.de.html"
       }
     },
     "eu27-austria-9a7147f3b4c2": {
@@ -4902,8 +4892,8 @@
     "eu27-belgium-81cef0d48255": {
       "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over",
       "country": "Belgium",
-      "status": "unknown",
-      "failure_runs": 2,
+      "status": "reachable",
+      "failure_runs": 0,
       "last_good": {
         "facts": {
           "authority": "FPS Economy",
@@ -4916,18 +4906,13 @@
       },
       "failure_alerted": false,
       "failure_started_run": "eu27-20261208-xsz54vqom8-MO",
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-belgium-81cef0d48255",
-        "status": "reader_failed",
+        "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Reader displayed JavaScript/human-verification or search-shell text only. Last-good factual baseline preserved.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "FPS Economy",
-          "page_updated_on": "2025-08-27",
-          "purpose": "EAA legal guidance and authority/reporting tables"
-        },
         "final_url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over"
       },
       "observation_history": [
@@ -4974,8 +4959,8 @@
     "eu27-belgium-138b44387a73": {
       "url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
       "country": "Belgium",
-      "status": "unknown",
-      "failure_runs": 2,
+      "status": "blocked",
+      "failure_runs": 3,
       "last_good": {
         "facts": {
           "intake": "End-to-end intake not verified",
@@ -4986,17 +4971,13 @@
         "fingerprint": "b9a56da11f884399f2fc1bd1ac9a62057a140f628a929fa19e88ff487a200d28"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-belgium-138b44387a73",
-        "status": "reader_failed",
+        "status": "blocked",
         "method": "web reader",
-        "evidence_summary": "Reader: no readable lines. Last-good factual baseline preserved.",
-        "origin_freshness": "6 days ago; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "intake": "End-to-end intake not verified",
-          "purpose": "Consumer accessibility information and ConsumerConnect reporting link"
-        },
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
+        "origin_freshness": "last week; reader cache, no origin freshness guarantee.",
         "final_url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid"
       },
       "failure_started_run": "eu27-20261208-xsz54vqom8-MO"
@@ -5004,25 +4985,26 @@
     "eu27-belgium-5e1a2fcc16d5": {
       "url": "https://consumerconnect.be/nl/meld-ons-iets",
       "country": "Belgium",
-      "status": "unknown",
-      "failure_runs": 1,
+      "status": "blocked",
+      "failure_runs": 2,
       "last_good": null,
       "failure_alerted": false,
       "failure_started_run": "eu27-20261208-xsz54vqom8-MO",
-      "last_checked_on": "2026-12-08",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-belgium-5e1a2fcc16d5",
-        "status": "unknown",
+        "status": "blocked",
         "method": "web reader",
-        "evidence_summary": "Reader: no readable lines.",
-        "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "final_url": "https://consumerconnect.be/nl/meld-ons-iets"
       }
     },
     "eu27-belgium-9855dbf854d6": {
       "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
       "country": "Belgium",
-      "status": "unknown",
-      "failure_runs": 1,
+      "status": "blocked",
+      "failure_runs": 2,
       "last_good": {
         "facts": {
           "authentication": "CSAM eID/Itsme and organisation role",
@@ -5036,19 +5018,13 @@
       },
       "failure_alerted": false,
       "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-belgium-9855dbf854d6",
-        "status": "reader_failed",
+        "status": "blocked",
         "method": "web reader",
-        "evidence_summary": "Reader: no readable lines. Last-good factual baseline preserved.",
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
         "origin_freshness": "last week; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authentication": "CSAM eID/Itsme and organisation role",
-          "authority": "FPS Economy",
-          "limitation": "Authenticated intake fields and submission not inspected",
-          "purpose": "Accessibility Exceptions company portal"
-        },
         "final_url": "https://accessibility-exceptions.economie.fgov.be/fr/index"
       },
       "observation_history": [
@@ -5147,17 +5123,13 @@
         "fingerprint": "6a660c75e105d8f872416c2537d6f4ff704edcd865fcabb990ca1c26fb77bdbc"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-ef4953caf885",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
-        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "complaints": "Online complaint form or counter",
-          "email": "Official correspondence with Bulgarian institutions only"
-        },
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "3 days ago; reader cache, no origin freshness guarantee.",
         "final_url": "https://kzp.bg/en/contacts"
       }
     },
@@ -5190,8 +5162,8 @@
     "eu27-bulgaria-4503b3462a40": {
       "url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
       "country": "Bulgaria",
-      "status": "unknown",
-      "failure_runs": 1,
+      "status": "reachable",
+      "failure_runs": 0,
       "last_good": {
         "facts": {
           "authority": "DAMTN Market Surveillance Directorate",
@@ -5204,27 +5176,21 @@
         "fingerprint": "43be1d9bf9a3ab092ed990fc69f7d9c4889ecfa8d8d95b689f05e3c9dd9a7d49"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-4503b3462a40",
-        "status": "reader_failed",
+        "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Reader displayed JavaScript/human-verification or search-shell text only. Last-good factual baseline preserved.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "DAMTN Market Surveillance Directorate",
-          "eaa_reference": "Accessibility products/services law listed",
-          "limitation": "No dedicated EAA notification channel established",
-          "purpose": "Directorate remit and regional structure"
-        },
         "final_url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/"
       }
     },
     "eu27-bulgaria-ab9da1861af0": {
       "url": "https://crc.bg/",
       "country": "Bulgaria",
-      "status": "unknown",
-      "failure_runs": 2,
+      "status": "blocked",
+      "failure_runs": 3,
       "last_good": {
         "facts": {
           "authority": "Communications Regulation Commission",
@@ -5238,19 +5204,13 @@
       },
       "failure_alerted": false,
       "failure_started_run": "eu27-20261208-xsz54vqom8-MO",
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-ab9da1861af0",
-        "status": "reader_failed",
+        "status": "blocked",
         "method": "web reader",
-        "evidence_summary": "Reader: not accessible via this tool. Last-good factual baseline preserved.",
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
         "origin_freshness": "unknown; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "Communications Regulation Commission",
-          "latest_news_observed": "2026-12-04",
-          "limitation": "No EAA-specific intake verified",
-          "purpose": "Official homepage/news"
-        },
         "final_url": "https://crc.bg/"
       },
       "observation_history": [
@@ -5281,26 +5241,21 @@
         "fingerprint": "9e03854ef52976915d3480f043e175b9c500770db98487d1323a6a85512bd4a4"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-b3c5bb4f2413",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "CEM",
-          "limitation": "General media announcements are not enforcement findings",
-          "purpose": "Official homepage/news; linked EAA coordination article"
-        },
         "final_url": "https://www.cem.bg/"
       }
     },
     "eu27-bulgaria-84ee27c44ef7": {
       "url": "https://www.caa.bg/bg",
       "country": "Bulgaria",
-      "status": "unknown",
-      "failure_runs": 2,
+      "status": "reachable",
+      "failure_runs": 0,
       "last_good": {
         "facts": {
           "authority": "Civil Aviation Administration",
@@ -5314,19 +5269,13 @@
       },
       "failure_alerted": false,
       "failure_started_run": "eu27-20261208-xsz54vqom8-MO",
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-84ee27c44ef7",
-        "status": "reader_failed",
+        "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Reader displayed JavaScript/human-verification or search-shell text only. Last-good factual baseline preserved.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "Civil Aviation Administration",
-          "latest_news_observed": "2026-12-01",
-          "limitation": "No EAA-specific intake verified",
-          "purpose": "Official homepage/news and contacts"
-        },
         "final_url": "https://www.caa.bg/bg"
       },
       "observation_history": [
@@ -5358,19 +5307,13 @@
         "fingerprint": "b5885c41cf92e5cb9cb919c6375e33112c97ff5184f5db43818cf96a7cb7c476"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-342e099fa725",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "Road Transport Administration",
-          "latest_news_observed": "2026-12-04",
-          "limitation": "No EAA-purpose route established from the reviewed content",
-          "purpose": "Official news and general contact information"
-        },
         "final_url": "https://rta.government.bg/"
       }
     },
@@ -5391,19 +5334,13 @@
         "fingerprint": "06914ac9a50ee60ddf0065e91254bd8d6c56d16eaa0fc6aa57619c5407ef6706"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-2cfb953197f8",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "Maritime Administration",
-          "latest_item_observed": "2026-11-27",
-          "limitation": "No EAA-specific content identified in the displayed news; not a national absence claim",
-          "purpose": "Official news landing page"
-        },
         "final_url": "https://www.marad.bg/bg"
       }
     },
@@ -5424,19 +5361,13 @@
         "fingerprint": "58ac1056e185846785b7b377229fcbb5054655429cfa7fa3f4a52ea89257faf8"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-c08dc77e38d1",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "Financial Supervision Commission",
-          "latest_decision_observed": "2026-12-03",
-          "limitation": "Generic complaint contacts not promoted to EAA company notifications",
-          "purpose": "Official decisions/news and general complaint contacts"
-        },
         "final_url": "https://www.fsc.bg/"
       }
     },
@@ -5457,19 +5388,13 @@
         "fingerprint": "046c561a1a01938ddd4c1c05e89e7de840aa3c90aea83434df5984da6ef7fe31"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-bulgaria-aff198e433b1",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority": "Bulgarian National Bank",
-          "latest_news_observed": "2026-12-07",
-          "limitation": "Reviewed content does not establish an EAA-purpose route",
-          "purpose": "Central bank identity and news"
-        },
         "final_url": "https://www.bnb.bg/"
       }
     },
@@ -5487,16 +5412,13 @@
         "fingerprint": "7050d24f51ae4f5554974f503bf35020475c7c3713f5014e78dbcb5ede9f9503"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-croatia-3d1b73e51190",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "scope": "Croatian Gazette NN 89/2025 publishes the products and services accessibility act, adopted 6 June 2025. No enforcement action inferred."
-        },
         "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html"
       }
     },
@@ -5515,25 +5437,21 @@
         "fingerprint": "1ec541a4effc6055726a586bbb12267c72739bc19691c0e293ef1c527ff024cf"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-croatia-20f6ada700ce",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
         "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "eaa_scope": "Not established",
-          "form": "General State Inspectorate report form with attachments and CAPTCHA"
-        },
         "final_url": "https://dirh.gov.hr/podnosenje-prijava/83"
       }
     },
     "eu27-croatia-8e0dbee0f32d": {
       "url": "https://aem.hr/prituzbe-gradana/",
       "country": "Croatia",
-      "status": "unknown",
-      "failure_runs": 1,
+      "status": "reachable",
+      "failure_runs": 0,
       "last_good": {
         "facts": {
           "authority_label": "Agencija za medije",
@@ -5544,36 +5462,31 @@
         "fingerprint": "933f976cf938858948176ec5de9fc3f89b132e305e7658b78fdeb3071f9f2b08"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-croatia-8e0dbee0f32d",
-        "status": "reader_failed",
+        "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Reader displayed JavaScript/human-verification or search-shell text only. Last-good factual baseline preserved.",
-        "origin_freshness": "5 days ago; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "authority_label": "Agencija za medije",
-          "form_purpose": "Radio, television, on-demand audiovisual and publication-content complaints; not verified EAA intake"
-        },
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "last week; reader cache, no origin freshness guarantee.",
         "final_url": "https://aem.hr/prituzbe-gradana/"
       }
     },
     "eu27-cyprus-e7e707263b0a": {
       "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
       "country": "Cyprus",
-      "status": "unknown",
-      "failure_runs": 3,
+      "status": "blocked",
+      "failure_runs": 4,
       "last_good": null,
       "failure_alerted": true,
       "failure_started_run": "manual-eu27-20261206-MO-1796574045014",
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-cyprus-e7e707263b0a",
-        "status": "reader_failed",
+        "status": "blocked",
         "method": "web reader",
-        "evidence_summary": "Reader: not accessible via this tool. Last-good factual baseline preserved.",
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
         "origin_freshness": "unknown; reader cache, no origin freshness guarantee.",
-        "facts": {},
         "final_url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html"
       },
       "access_resolution": {
@@ -5599,16 +5512,13 @@
         "fingerprint": "e6a5a39f5d8c9589f51f87a21157277d91db93bfcc8c2a02aaf87d2b7e25a981"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-czechia-92cc72658ff5",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
-        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "template": "Voluntary accessibility-statement template dated 9 February 2026; Section14 information duty remains distinct"
-        },
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "final_url": "https://mpo.gov.cz/cz/podnikani/pristupnost-vyrobku-a-sluzeb/vzor-prohlaseni-o-pristupnosti--291601/"
       }
     },
@@ -5626,16 +5536,13 @@
         "fingerprint": "2b1a77ddbfb7854760f98f9d494cfc2ca4dd6a8c893451dceb7637dfe8be302d"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-czechia-568d389f02ed",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
-        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "scope": "AV-access services under Act424/2023 effective28June2025; later operative sections not reviewed"
-        },
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "3 days ago; reader cache, no origin freshness guarantee.",
         "final_url": "https://rrtv.gov.cz/cz/static/prehledy/pozadavky-na-pristupnost-sluzeb/index.htm"
       }
     },
@@ -5653,16 +5560,13 @@
         "fingerprint": "de6418ee0bdd65ec7f41f15f4583f0d48c0dd6773efe10112a2a9556d530bde5"
       },
       "failure_alerted": false,
-      "last_checked_on": "2026-12-15",
+      "last_checked_on": "2026-12-22",
       "last_observation": {
         "source_id": "eu27-czechia-e19f67f1b051",
         "status": "reachable",
         "method": "web reader",
-        "evidence_summary": "Bounded official-source read compared with the retained structured facts; no newly verified material change in the returned text.",
-        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
-        "facts": {
-          "scope": "COI page addresses accessibility of consumer products and services; detailed reporting channel not verified"
-        },
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "yesterday; reader cache, no origin freshness guarantee.",
         "final_url": "https://coi.gov.cz/pro-spotrebitele/pristupnost-vyrobku-a-sluzeb-pro-spotrebitele/"
       }
     },
@@ -5728,10 +5632,19 @@
     "eu27-czechia-b275b60b23f6": {
       "url": "https://rrtv.gov.cz/files/formulare/AVMSNES.pdf",
       "country": "Czechia",
-      "status": "pending",
+      "status": "reachable",
       "failure_runs": 0,
       "last_good": null,
-      "failure_alerted": false
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-22",
+      "last_observation": {
+        "source_id": "eu27-czechia-b275b60b23f6",
+        "status": "reachable",
+        "method": "web reader",
+        "evidence_summary": "Selected source read; bounded comparison found no verified material change.",
+        "origin_freshness": "2 months ago; reader cache, no origin freshness guarantee.",
+        "final_url": "https://rrtv.gov.cz/files/formulare/AVMSNES.pdf"
+      }
     },
     "eu27-czechia-97d6f6371faa": {
       "url": "https://rrtv.gov.cz/files/formulare/AVMSVYJ.pdf",
@@ -5754,10 +5667,19 @@
     "eu27-czechia-b1bb0e3770e5": {
       "url": "https://e-sbirka.gov.cz/sb/2023/424",
       "country": "Czechia",
-      "status": "pending",
-      "failure_runs": 0,
+      "status": "blocked",
+      "failure_runs": 1,
       "last_good": null,
-      "failure_alerted": false
+      "failure_alerted": false,
+      "last_checked_on": "2026-12-22",
+      "last_observation": {
+        "source_id": "eu27-czechia-b1bb0e3770e5",
+        "status": "blocked",
+        "method": "web reader",
+        "evidence_summary": "Reader failed; last-good evidence preserved.",
+        "origin_freshness": "today; reader cache, no origin freshness guarantee.",
+        "final_url": "https://e-sbirka.gov.cz/sb/2023/424"
+      }
     },
     "eu27-estonia-1ece8f6d0e81": {
       "url": "https://www.ttja.ee/en/business-client/entrepreneurship/digital-accessibility/digital-accessibility-services",
@@ -18916,7 +18838,7 @@
     "owner": "weekly-2026-12-22-1797926976879-13461d7642355",
     "expires_at": "2026-12-22T08:54:36.879Z"
   },
-  "updated_at": "2026-12-22T08:09:36.879Z",
+  "updated_at": "2026-12-22T08:10:56.293Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -40133,6 +40055,350 @@
           "source_id": "portugal-04",
           "url": "https://www.asae.gov.pt/",
           "next_step": "Retry accepted access exception on the next scheduled Portugal check."
+        }
+      ]
+    },
+    "eu27-2026-12-22-1797926976879-13461d7642355-MO": {
+      "run_id": "eu27-2026-12-22-1797926976879-13461d7642355",
+      "batch": "MO",
+      "checked_on": "2026-12-22",
+      "checkpointed_at": "2026-12-22T08:10:56.292Z",
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia"
+      ],
+      "review": [
+        {
+          "source_id": "eu27-austria-ddddd320a733",
+          "country": "Austria",
+          "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Informations--und-Dokumentationspflichten.de.html",
+          "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Informations--und-Dokumentationspflichten.de.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-austria-21c51d3583eb",
+          "country": "Austria",
+          "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Meldung_der_Nichtkonformitaet/Meldung-der-Nichtkonformitaet.de.html",
+          "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Informations_und_Dokumentationspflichten/Meldung_der_Nichtkonformitaet/Meldung-der-Nichtkonformitaet.de.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "3 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-austria-4b9200a87eaf",
+          "country": "Austria",
+          "url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Verbraucherinnen/Kontakt-fuer-Hinweisgeberinnen-nach-Barrierefreiheitsgesetz/Kontakt-fuer-Hinweisgeber-innen-nach-Barrierefre.de.html",
+          "final_url": "https://www.sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Verbraucherinnen/Kontakt-fuer-Hinweisgeberinnen-nach-Barrierefreiheitsgesetz/Kontakt-fuer-Hinweisgeber-innen-nach-Barrierefre.de.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "4 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-belgium-81cef0d48255",
+          "country": "Belgium",
+          "url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over",
+          "final_url": "https://economie.fgov.be/nl/themas/ondernemingen/guidance/wettelijk-kader-over",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-belgium-138b44387a73",
+          "country": "Belgium",
+          "url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
+          "final_url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader returned no readable source lines.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "last week; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-belgium-9855dbf854d6",
+          "country": "Belgium",
+          "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+          "final_url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader returned no readable source lines.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "last week; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-belgium-e5ed855a44bb",
+          "country": "Belgium",
+          "url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf",
+          "final_url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "2 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-belgium-5e1a2fcc16d5",
+          "country": "Belgium",
+          "url": "https://consumerconnect.be/nl/meld-ons-iets",
+          "final_url": "https://consumerconnect.be/nl/meld-ons-iets",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader returned no readable source lines.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-ef4953caf885",
+          "country": "Bulgaria",
+          "url": "https://kzp.bg/en/contacts",
+          "final_url": "https://kzp.bg/en/contacts",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "3 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-4503b3462a40",
+          "country": "Bulgaria",
+          "url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
+          "final_url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-ab9da1861af0",
+          "country": "Bulgaria",
+          "url": "https://crc.bg/",
+          "final_url": "https://crc.bg/",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader: not accessible via this tool.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-b3c5bb4f2413",
+          "country": "Bulgaria",
+          "url": "https://www.cem.bg/",
+          "final_url": "https://www.cem.bg/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-84ee27c44ef7",
+          "country": "Bulgaria",
+          "url": "https://www.caa.bg/bg",
+          "final_url": "https://www.caa.bg/bg",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-342e099fa725",
+          "country": "Bulgaria",
+          "url": "https://rta.government.bg/",
+          "final_url": "https://rta.government.bg/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-2cfb953197f8",
+          "country": "Bulgaria",
+          "url": "https://www.marad.bg/bg",
+          "final_url": "https://www.marad.bg/bg",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-c08dc77e38d1",
+          "country": "Bulgaria",
+          "url": "https://www.fsc.bg/",
+          "final_url": "https://www.fsc.bg/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-bulgaria-aff198e433b1",
+          "country": "Bulgaria",
+          "url": "https://www.bnb.bg/",
+          "final_url": "https://www.bnb.bg/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-url-4e174b9cfb314923ce54",
+          "country": "Bulgaria",
+          "url": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-646%2F24&searchTerm=%22C-646%2F24%22",
+          "final_url": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-646%2F24&searchTerm=%22C-646%2F24%22",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader returned no readable source lines.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "3 months ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-url-da9308c5e745efdc6dd9",
+          "country": "Bulgaria",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0646",
+          "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0646",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-croatia-20f6ada700ce",
+          "country": "Croatia",
+          "url": "https://dirh.gov.hr/podnosenje-prijava/83",
+          "final_url": "https://dirh.gov.hr/podnosenje-prijava/83",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-croatia-8e0dbee0f32d",
+          "country": "Croatia",
+          "url": "https://aem.hr/prituzbe-gradana/",
+          "final_url": "https://aem.hr/prituzbe-gradana/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "last week; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-croatia-5bac5470cab3",
+          "country": "Croatia",
+          "url": "https://www.hakom.hr/hr/upoznajte-svoja-prava-novi-digitalni-letak-i-tiskana-brosura-hakom-a/12488",
+          "final_url": "https://www.hakom.hr/hr/upoznajte-svoja-prava-novi-digitalni-letak-i-tiskana-brosura-hakom-a/12488",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-croatia-3d1b73e51190",
+          "country": "Croatia",
+          "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html",
+          "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-cyprus-cbe1551ec67e",
+          "country": "Cyprus",
+          "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+          "final_url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader: not accessible via this tool.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-cyprus-e7e707263b0a",
+          "country": "Cyprus",
+          "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+          "final_url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader: not accessible via this tool.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "unknown; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-czechia-92cc72658ff5",
+          "country": "Czechia",
+          "url": "https://mpo.gov.cz/cz/podnikani/pristupnost-vyrobku-a-sluzeb/vzor-prohlaseni-o-pristupnosti--291601/",
+          "final_url": "https://mpo.gov.cz/cz/podnikani/pristupnost-vyrobku-a-sluzeb/vzor-prohlaseni-o-pristupnosti--291601/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-czechia-568d389f02ed",
+          "country": "Czechia",
+          "url": "https://rrtv.gov.cz/cz/static/prehledy/pozadavky-na-pristupnost-sluzeb/index.htm",
+          "final_url": "https://rrtv.gov.cz/cz/static/prehledy/pozadavky-na-pristupnost-sluzeb/index.htm",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "3 days ago; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-czechia-e19f67f1b051",
+          "country": "Czechia",
+          "url": "https://coi.gov.cz/pro-spotrebitele/pristupnost-vyrobku-a-sluzeb-pro-spotrebitele/",
+          "final_url": "https://coi.gov.cz/pro-spotrebitele/pristupnost-vyrobku-a-sluzeb-pro-spotrebitele/",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "yesterday; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-czechia-b1bb0e3770e5",
+          "country": "Czechia",
+          "url": "https://e-sbirka.gov.cz/sb/2023/424",
+          "final_url": "https://e-sbirka.gov.cz/sb/2023/424",
+          "reader_status": "reader_failed",
+          "reader_error": "Reader returned no readable source lines.",
+          "claim_comparison": "blocked_last_good_preserved",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts.",
+          "origin_freshness": "today; reader cache, no origin freshness guarantee."
+        },
+        {
+          "source_id": "eu27-czechia-b275b60b23f6",
+          "country": "Czechia",
+          "url": "https://rrtv.gov.cz/files/formulare/AVMSNES.pdf",
+          "final_url": "https://rrtv.gov.cz/files/formulare/AVMSNES.pdf",
+          "reader_status": "text_returned",
+          "claim_comparison": "bounded_facts_compared",
+          "origin_freshness": "2 months ago; reader cache, no origin freshness guarantee."
+        }
+      ],
+      "unfinished": [
+        {
+          "country": "Belgium",
+          "url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
+        },
+        {
+          "country": "Belgium",
+          "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
+        },
+        {
+          "country": "Belgium",
+          "url": "https://consumerconnect.be/nl/meld-ons-iets",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
+        },
+        {
+          "country": "Bulgaria",
+          "url": "https://crc.bg/",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
+        },
+        {
+          "country": "Bulgaria",
+          "url": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-646%2F24&searchTerm=%22C-646%2F24%22",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
+        },
+        {
+          "country": "Cyprus",
+          "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
+        },
+        {
+          "country": "Cyprus",
+          "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
+        },
+        {
+          "country": "Czechia",
+          "url": "https://e-sbirka.gov.cz/sb/2023/424",
+          "next_step": "Ordinary-browser access check requested; preserve last-good facts."
         }
       ]
     }
