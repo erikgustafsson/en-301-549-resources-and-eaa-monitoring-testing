@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "owner": "pr-event-157-1797927552215-abecd2a11b32d8",
-    "expires_at": "2026-12-22T08:49:12.215Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -6205,6 +6202,30 @@
           865
         ],
         "lease_commit": "104900a5271041ca0d1f2b090a347cda7ffe96ea"
+      }
+    },
+    {
+      "delivery_id": "0c8b47fe-fde0-11f1-9783-29c8f718761e",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 157,
+      "head_sha": "7262245ee13b5a3ec850255cfc6f8f0e04adb91c",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "checked_on": "2026-12-22T08:20:25.884Z",
+      "outcome": "PR #157 changes only EAA and WAD standards.md plus the dated Standards/Adoption run journal. It contains no country monitoring, enforcement, sanctions or registered-future-page evidence requiring a cross-page handoff. Current live main f34cbb9573b7a5a439c381422750c5bc6ad5e8cc remains non-ancestral to testing main and is already recorded with unchanged pending maintainer conflict/no-change decisions; no sync-back draft was created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "c2af3c074d473e5892fabb13d8f5482cbc165a94",
+        "routing_state_with_lease": "6bc9dbae2292bcf550791e402d07105008a1cf13",
+        "pr_head": "7262245ee13b5a3ec850255cfc6f8f0e04adb91c",
+        "testing_anchor": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "live_anchor": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "routing_anchor": "af6d33b39051560065deeebf0bbb677a7cfea2fc",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "retired_root_present": false,
+        "verified_all_anchors_and_write_parent_ancestry": true
       }
     }
   ],
@@ -13679,9 +13700,33 @@
         ],
         "lease_commit": "104900a5271041ca0d1f2b090a347cda7ffe96ea"
       }
+    },
+    {
+      "delivery_id": "0c8b47fe-fde0-11f1-9783-29c8f718761e",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 157,
+      "head_sha": "7262245ee13b5a3ec850255cfc6f8f0e04adb91c",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "checked_on": "2026-12-22T08:20:25.884Z",
+      "outcome": "PR #157 changes only EAA and WAD standards.md plus the dated Standards/Adoption run journal. It contains no country monitoring, enforcement, sanctions or registered-future-page evidence requiring a cross-page handoff. Current live main f34cbb9573b7a5a439c381422750c5bc6ad5e8cc remains non-ancestral to testing main and is already recorded with unchanged pending maintainer conflict/no-change decisions; no sync-back draft was created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "c2af3c074d473e5892fabb13d8f5482cbc165a94",
+        "routing_state_with_lease": "6bc9dbae2292bcf550791e402d07105008a1cf13",
+        "pr_head": "7262245ee13b5a3ec850255cfc6f8f0e04adb91c",
+        "testing_anchor": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "live_anchor": "672c987c514222a2dafef9729a70262ab8fdcd08",
+        "routing_anchor": "af6d33b39051560065deeebf0bbb677a7cfea2fc",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "retired_root_present": false,
+        "verified_all_anchors_and_write_parent_ancestry": true
+      }
     }
   ],
-  "updated_at": "2026-12-22T08:19:12.215Z",
+  "updated_at": "2026-12-22T08:20:25.885Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
