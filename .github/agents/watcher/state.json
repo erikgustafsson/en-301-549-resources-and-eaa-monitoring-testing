@@ -31,7 +31,8 @@
     "eu27-20261208-xsz54vqom8-TH",
     "eu27-20261208-xsz54vqom8-FR",
     "eu27-20261208-xsz54vqom8",
-    "eu27-20261215-vogi6gzpme"
+    "eu27-20261215-vogi6gzpme",
+    "eu27-2026-12-22-1797926976879-13461d7642355"
   ],
   "sources": {
     "denmark-01": {
@@ -18575,19 +18576,16 @@
       }
     }
   },
-  "last_run_on": "2026-12-15",
+  "last_run_on": "2026-12-22",
   "coverage": {
     "registered": 396,
     "readable_baselines": 302,
     "pending": 62,
     "attempted_this_run": 138,
-    "verified_structured_comparisons_this_run": 108
+    "verified_structured_comparisons_this_run": 111
   },
-  "lease": {
-    "owner": "weekly-2026-12-22-1797926976879-13461d7642355",
-    "expires_at": "2026-12-22T08:54:36.879Z"
-  },
-  "updated_at": "2026-12-22T08:13:33.706Z",
+  "lease": null,
+  "updated_at": "2026-12-22T08:17:58.538Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -25889,6 +25887,204 @@
       ],
       "sample_status": "preserved_existing_prepared_not_reviewed",
       "monthly_sample": "Existing December rotating sample preserved; no duplicate sample created."
+    },
+    {
+      "run_id": "eu27-2026-12-22-1797926976879-13461d7642355",
+      "mode": "scheduled_tuesday_eu27_weekly",
+      "started_at": "2026-12-22T08:09:36.879Z",
+      "finished_at": "2026-12-22T08:17:58.538Z",
+      "status": "completed_with_limitations",
+      "weekly_check": true,
+      "monthly_discovery": false,
+      "discovery_status_preserved": "partial",
+      "countries": 27,
+      "source_observations": 138,
+      "attempted_registered": 137,
+      "additional_unregistered_access_retries": 1,
+      "checkpoints": [
+        {
+          "batch": "MO",
+          "commit": "c57a0118a09d16bf9e5bbac39255ad5ec6ba38dd"
+        },
+        {
+          "batch": "TU",
+          "commit": "78729fd0c4def5cbcf75e8ad930ab9528307a6df"
+        },
+        {
+          "batch": "WE",
+          "commit": "c1227ef9e5d6adc4c10acae8143441670a7f4fb2"
+        },
+        {
+          "batch": "TH",
+          "commit": "065834afc80020537e0f59e8c3309afedc2256ce"
+        },
+        {
+          "batch": "FR",
+          "commit": "7652eb337b8312ea154f63f83b56b013340ce11a"
+        }
+      ],
+      "new_verified_material_developments": 0,
+      "draft_pr": null,
+      "notification_ids": [
+        "eu27-2026-12-22-1797926976879-13461d7642355:start",
+        "eu27-2026-12-22-1797926976879-13461d7642355:outcome",
+        "eu27-2026-12-22-1797926976879-13461d7642355:reader-failures",
+        "standards-adoption-20261222:pr-157"
+      ],
+      "notification_destination": "Originating automation chat; no central delivery claimed.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "watcher_pilot_state_before_release": "7652eb337b8312ea154f63f83b56b013340ce11a",
+        "testing_anchor": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "watcher_anchor": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "retired_root_present": false,
+        "verified": true
+      },
+      "accepted_access": [
+        {
+          "url": "https://www.asae.gov.pt/",
+          "method": "web reader",
+          "error": "Reader: not accessible via this tool.",
+          "content": "unknown",
+          "request_manual_check": false
+        }
+      ],
+      "reader_check_requests": [
+        {
+          "url": "https://consumerconnect.be/nl/themas/aankoop-product-of-dienst/wettelijk/wettelijk/toegankelijkheid",
+          "error": "Reader returned no readable source lines.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+          "error": "Reader returned no readable source lines.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://consumerconnect.be/nl/meld-ons-iets",
+          "error": "Reader returned no readable source lines.",
+          "country": "Belgium"
+        },
+        {
+          "url": "https://crc.bg/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Bulgaria"
+        },
+        {
+          "url": "https://infocuria.curia.europa.eu/tabs/affair?lang=EN&logicDocId=&publishedId=C-646%2F24&searchTerm=%22C-646%2F24%22",
+          "error": "Reader returned no readable source lines.",
+          "country": "Bulgaria"
+        },
+        {
+          "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροπο-4",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Cyprus"
+        },
+        {
+          "url": "https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Cyprus"
+        },
+        {
+          "url": "https://e-sbirka.gov.cz/sb/2023/424",
+          "error": "Reader returned no readable source lines.",
+          "country": "Czechia"
+        },
+        {
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048178413",
+          "error": "Reader: not accessible via this tool.",
+          "country": "France"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bfsg/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Germany"
+        },
+        {
+          "url": "https://www.atd.lv/en/road-transport-administration",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Latvia"
+        },
+        {
+          "url": "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Luxembourg"
+        },
+        {
+          "url": "https://www.crpd.org.mt/investigations/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Malta"
+        },
+        {
+          "url": "https://toegankelijkheid.cvdm.nl/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Netherlands"
+        },
+        {
+          "url": "https://anpc.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://economie.gov.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.ancom.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.mt.ro/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.consiliulconcurentei.ro/en/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://legislatie.just.ro/public/DetaliiDocument/257778",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.ancom.ro/monitorizare-si-control/legea-prevenirii/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Romania"
+        },
+        {
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2026-01-0563",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Slovenia"
+        },
+        {
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2023-01-0238",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Slovenia"
+        },
+        {
+          "url": "https://www.sik.dk/erhverv/tilgaengelighed-produkter-og-tjenester/vejledninger/orienteringspligt-giv-besked-hvis-din-tjeneste-eller-dit-produkt-ikke-tilgaengelig",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Denmark"
+        },
+        {
+          "url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Italy"
+        },
+        {
+          "url": "https://www.igac.gov.pt/",
+          "error": "Reader: not accessible via this tool.",
+          "country": "Portugal"
+        }
+      ],
+      "sample_status": "existing_December_sample_preserved_not_relabelled",
+      "monthly_discovery_note": "December EU27 cycle already complete_with_access_exceptions; not reopened or relabelled by this weekly run.",
+      "standards_adoption_note": "Separate versioned journal and Standards draft PR #157; not recorded as agency coverage."
     }
   ],
   "manual_eu27": {
