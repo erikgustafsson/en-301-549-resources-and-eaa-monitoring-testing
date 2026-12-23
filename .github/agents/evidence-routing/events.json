@@ -9963,6 +9963,56 @@
       ]
     },
     {
+      "id": "sweden-pts-commerce-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-f4829d4c91b63f111ecfcdb1",
+        "source-b4dfe64037e189b6b4323c22",
+        "source-c0e9530d6219c40e6648cf9b",
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-cedf29d016120a92fc7e9267",
+        "source-6346ac4f48663d51393c1005",
+        "source-cfb8c85bf86a066de5c5fe3f",
+        "source-fa7dbca80b54425a6a56c089"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These cases concern the content and location of service information. They introduce no new reporting channel.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add six PTS requests for corrective action in online shops, including the corrected Lyko deadline.",
+          "next_action": "Review the company responses and any reassessments separately.",
+          "pr": 158
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
