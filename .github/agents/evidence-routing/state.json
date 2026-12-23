@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "evidence-routing-20261223-6cf417c2-xx0z6sgrw1",
-    "acquired_at": "2026-12-23T12:38:44.000Z",
-    "expires_at": "2026-12-23T13:08:44.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -7398,6 +7394,132 @@
         "cumulative_tree": "3079261c9d2828ddb58a14191794cc99be983ebf",
         "policy_verified_current": true
       }
+    },
+    {
+      "delivery_id": "6cf417c2-fecd-11f1-8435-9bf862653562",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 165,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+      "head_sha": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+      "merge_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "checked_on": "2026-12-23T12:40:40.000Z",
+      "outcome": "Verified #165 actually merged into testing main as 666308e1a8db5990e7a6814b88cfc84d27686841; original #159–163 heads are ancestral; 14 changed blobs match merge tree. Sweden's row, map, record and all five intakes/reviews match cumulative feature branch; the Poland row, map, record and previous routing events were preserved. Individual #159–162 feature merge commits not ancestral, but their reviewed source heads and exact content are incorporated via #165. No new factual discovery. Unblocked four existing monitoring research suggestions plus the canonical enforcement dispositions normalization; Poland unchanged. No new source discovery or evidence-mode PR. Live main unchanged and non-ancestral; prior conflict decision pending.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "55088d5351d2112c7f50d6c702a423f7f0b99f34",
+        "routing_state_with_lease": "2c1571f99991f2664a2f48d13d9e44b215e3d155",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 865,
+          "state": 1216,
+          "watcher": 688,
+          "head": 1145
+        },
+        "additional_verified_merge_commits": [
+          "666308e1a8db5990e7a6814b88cfc84d27686841"
+        ],
+        "trees": [
+          "c18a23eac31c322a9b1769f41497cc2f9fb0b339",
+          "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc"
+        ],
+        "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+        "policy_checked_sha_count": 1900
+      }
+    },
+    {
+      "delivery_id": "9511e784-fecd-11f1-9a4b-6af096997689",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 165,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+      "head_sha": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+      "merge_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "checked_on": "2026-12-23T12:40:40.000Z",
+      "outcome": "Verified #165 actually merged into testing main as 666308e1a8db5990e7a6814b88cfc84d27686841; original #159–163 heads are ancestral; 14 changed blobs match merge tree. Sweden's row, map, record and all five intakes/reviews match cumulative feature branch; the Poland row, map, record and previous routing events were preserved. Individual #159–162 feature merge commits not ancestral, but their reviewed source heads and exact content are incorporated via #165. No new factual discovery. Unblocked four existing monitoring research suggestions plus the canonical enforcement dispositions normalization; Poland unchanged. No new source discovery or evidence-mode PR. Live main unchanged and non-ancestral; prior conflict decision pending.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "55088d5351d2112c7f50d6c702a423f7f0b99f34",
+        "routing_state_with_lease": "2c1571f99991f2664a2f48d13d9e44b215e3d155",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 865,
+          "state": 1216,
+          "watcher": 688,
+          "head": 1145
+        },
+        "additional_verified_merge_commits": [
+          "666308e1a8db5990e7a6814b88cfc84d27686841"
+        ],
+        "trees": [
+          "c18a23eac31c322a9b1769f41497cc2f9fb0b339",
+          "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc"
+        ],
+        "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+        "policy_checked_sha_count": 1900
+      }
+    },
+    {
+      "delivery_id": "9c67d91c-fecd-11f1-826f-3d5fa6c6a2ad",
+      "event": "pull_request.closed",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 165,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+      "head_sha": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+      "merge_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "checked_on": "2026-12-23T12:40:40.000Z",
+      "outcome": "Verified #165 actually merged into testing main as 666308e1a8db5990e7a6814b88cfc84d27686841; original #159–163 heads are ancestral; 14 changed blobs match merge tree. Sweden's row, map, record and all five intakes/reviews match cumulative feature branch; the Poland row, map, record and previous routing events were preserved. Individual #159–162 feature merge commits not ancestral, but their reviewed source heads and exact content are incorporated via #165. No new factual discovery. Unblocked four existing monitoring research suggestions plus the canonical enforcement dispositions normalization; Poland unchanged. No new source discovery or evidence-mode PR. Live main unchanged and non-ancestral; prior conflict decision pending.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "55088d5351d2112c7f50d6c702a423f7f0b99f34",
+        "routing_state_with_lease": "2c1571f99991f2664a2f48d13d9e44b215e3d155",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 865,
+          "state": 1216,
+          "watcher": 688,
+          "head": 1145
+        },
+        "additional_verified_merge_commits": [
+          "666308e1a8db5990e7a6814b88cfc84d27686841"
+        ],
+        "trees": [
+          "c18a23eac31c322a9b1769f41497cc2f9fb0b339",
+          "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc"
+        ],
+        "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+        "policy_checked_sha_count": 1900
+      }
     }
   ],
   "suggestions": [
@@ -9297,9 +9419,11 @@
       "missing_record_handoff": "Both source objects and research-only monitoring dispositions exist in draft country deliveries; none of the stacked drafts adds the source-linked monitoring claim/question note or clarifies the public row's guidance about placement.",
       "limitations": "Documentary authority decision and operator submission, not independent authentication. The decision assesses Lyko's particular implementation under PTSFS 2024:6 §5; it does not decide whether an expressly incorporated link always suffices or create a universal standalone-page requirement. Independent source and maintainer review are pending.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "pending_main_delivery",
-      "updated_on": "2026-12-23T12:26:50.000Z",
-      "progress": "All stacked PRs closed into feature branches; no covering PR to main. Pending cumulative delivery then previously recommended monitoring research/metadata follow-up. No repeat of unchanged evidence."
+      "status": "followup_required_after_merge",
+      "updated_on": "2026-12-23T12:40:40.000Z",
+      "progress": "Verified #165 on testing main. All referenced source IDs exist in canonical Sweden evidence; no proposed cross-reference yet in monitoring claims/questions, and none in current live PR #131–133 monitoring domains. No open covering testing PR (only #157 Standards). Prepare one focused Sweden monitoring research/wording follow-up; coordinate overlapping country record and events with pending live PRs, preserve original evidence limitations and no change to reporting languages, routes or statutory sanctions. Previously notified evidence; status now newly actionable.",
+      "merged_source_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "latest_notified_progress": "2026-12-23T12:40:40.000Z"
     },
     {
       "id": "source-39efe3d4ec0270d2f2e1226b|Sweden|monitoring|qualify-administrative-closure-and-follow-up",
@@ -9313,9 +9437,11 @@
       "missing_record_handoff": "The newer reply is in the enforcement draft and research_only monitoring delivery but the monitoring domain still contains the older wording about a new case after measures are reported.",
       "limitations": "Apotea's report receipt, reassessment and remediation remain unknown; absence of a new case on 22 December is not proof of a missed report. No automatic new case, test, sanction or compliance finding.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "pending_main_delivery",
-      "updated_on": "2026-12-23T12:26:50.000Z",
-      "progress": "All stacked PRs closed into feature branches; no covering PR to main. Pending cumulative delivery then previously recommended monitoring research/metadata follow-up. No repeat of unchanged evidence."
+      "status": "followup_required_after_merge",
+      "updated_on": "2026-12-23T12:40:40.000Z",
+      "progress": "Verified #165 on testing main. All referenced source IDs exist in canonical Sweden evidence; no proposed cross-reference yet in monitoring claims/questions, and none in current live PR #131–133 monitoring domains. No open covering testing PR (only #157 Standards). Prepare one focused Sweden monitoring research/wording follow-up; coordinate overlapping country record and events with pending live PRs, preserve original evidence limitations and no change to reporting languages, routes or statutory sanctions. Previously notified evidence; status now newly actionable.",
+      "merged_source_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "latest_notified_progress": "2026-12-23T12:40:40.000Z"
     },
     {
       "id": "source-f196c655d585268692b9da69|Sweden|monitoring|pts-case-specific-method-and-banking-plan",
@@ -9336,9 +9462,11 @@
       "missing_record_handoff": "The canonical deliveries correctly describe no new reporting channel, but the existing monitoring domain omits the case-specific inspection method and updated banking plan, relevant to future checks of the PTS agency.",
       "limitations": "The H&M inspection dates conflict; do not choose one or universalise test environments or method. No WCAG harmonisation/national adoption/legal citation established. No general alternative approved, no completed bank compliance, no confirmed 2027 website/app selection or outcomes.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "pending_main_delivery",
-      "updated_on": "2026-12-23T12:26:50.000Z",
-      "progress": "All stacked PRs closed into feature branches; no covering PR to main. Pending cumulative delivery then previously recommended monitoring research/metadata follow-up. No repeat of unchanged evidence."
+      "status": "followup_required_after_merge",
+      "updated_on": "2026-12-23T12:40:40.000Z",
+      "progress": "Verified #165 on testing main. All referenced source IDs exist in canonical Sweden evidence; no proposed cross-reference yet in monitoring claims/questions, and none in current live PR #131–133 monitoring domains. No open covering testing PR (only #157 Standards). Prepare one focused Sweden monitoring research/wording follow-up; coordinate overlapping country record and events with pending live PRs, preserve original evidence limitations and no change to reporting languages, routes or statutory sanctions. Previously notified evidence; status now newly actionable.",
+      "merged_source_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "latest_notified_progress": "2026-12-23T12:40:40.000Z"
     },
     {
       "id": "source-ec4102cd75719ba6728260e7|Sweden|monitoring|mq-exemption-case-specific-status",
@@ -9354,9 +9482,11 @@
       "missing_record_handoff": "The new evidence is in enforcement and the canonical delivery, but no monitoring-domain cross-reference distinguishes this exemption question from filing routes.",
       "limitations": "The September e-commerce decision is not an exemption decision about in-store ordering screens; no grant, rejection or new route established.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "pending_main_delivery",
-      "updated_on": "2026-12-23T12:26:50.000Z",
-      "progress": "All stacked PRs closed into feature branches; no covering PR to main. Pending cumulative delivery then previously recommended monitoring research/metadata follow-up. No repeat of unchanged evidence."
+      "status": "followup_required_after_merge",
+      "updated_on": "2026-12-23T12:40:40.000Z",
+      "progress": "Verified #165 on testing main. All referenced source IDs exist in canonical Sweden evidence; no proposed cross-reference yet in monitoring claims/questions, and none in current live PR #131–133 monitoring domains. No open covering testing PR (only #157 Standards). Prepare one focused Sweden monitoring research/wording follow-up; coordinate overlapping country record and events with pending live PRs, preserve original evidence limitations and no change to reporting languages, routes or statutory sanctions. Previously notified evidence; status now newly actionable.",
+      "merged_source_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "latest_notified_progress": "2026-12-23T12:40:40.000Z"
     },
     {
       "id": "sweden-pts-commerce-2026-12-23|Sweden|canonical-delivery|post-158-merge-disposition",
@@ -9371,14 +9501,53 @@
         "source-cedf29d016120a92fc7e9267",
         "source-6346ac4f48663d51393c1005",
         "source-cfb8c85bf86a066de5c5fe3f",
-        "source-fa7dbca80b54425a6a56c089"
+        "source-fa7dbca80b54425a6a56c089",
+        "source-39efe3d4ec0270d2f2e1226b",
+        "source-77d831f25a8d08dbbb004f56",
+        "source-e3bc9a1e6744655f4dee9a35",
+        "source-441866f9b556277927a7f63b",
+        "source-49aed663828d9ecbd1567da5",
+        "source-9627fc3fa4ae3d250c1c0b10",
+        "source-72d816d8ecf026beda887090",
+        "source-226ac47dade8c3300b5e58b5",
+        "source-9fe28fa89e1c9ab45cf17328",
+        "source-c9e9a7312ab7cc85616b6fd6",
+        "source-2091a3baf99bc4f6b6978092",
+        "source-fcd401cfeca5da90df4e6b5c",
+        "source-2563afc5407791995ca3827e",
+        "source-a2f8f417a8c9caccbd932503",
+        "source-8509186500a64cf9277fa740",
+        "source-4d28a9f9da7393e81e3a1e8a",
+        "source-9e9b56dd985af652519a7ab3",
+        "source-f1dc88bb60b99522ae2df26b",
+        "source-8dc14befb04ffce68759eeff",
+        "source-a9950668429e432b3ee62258",
+        "source-2ec7f5cf937878eddf14a81c",
+        "source-c3dfe71c6e076f48d275e1f9",
+        "source-7cf4d19605cd106524a682cb",
+        "source-2713edbb6a9f224bac168533",
+        "source-8344cb5588b3b80571269db3",
+        "source-4e267dab9566abfdf517a414",
+        "source-59571694d462fa04903d528c"
       ],
       "created_on": "2026-12-23T12:20:44.000Z",
-      "status": "pending_main_delivery",
+      "status": "followup_required_after_merge",
       "proposed_change": "After the remaining stacked Swedish changes have been reviewed and delivered to testing main, set the enforcement destination of sweden-pts-commerce-2026-12-23 from proposed to already_present, retain pr:158 and outstanding follow-up questions, preserve all original dates and regenerate the routing index. Incorporate into the previously suggested Swedish monitoring follow-up rather than opening a duplicate PR.",
       "limitations": "Metadata only. All six #158 files match current testing main. No further public claim, sanctions or new source result. Do not mark #159–163 delivered to main until verified.",
-      "updated_on": "2026-12-23T12:26:50.000Z",
-      "progress": "All stacked PRs closed into feature branches; no covering PR to main. Pending cumulative delivery then previously recommended monitoring research/metadata follow-up. No repeat of unchanged evidence."
+      "updated_on": "2026-12-23T12:40:40.000Z",
+      "progress": "Four enforcement deliveries (commerce, follow-up, banks, products) still proposed although their public content is present in merged testing main. In the same monitoring follow-up set these destinations to already_present, preserve each original pr and add #165 delivery provenance in reason/next_action without erasing unresolved checks, and regenerate events.json. Methods/submissions retain research_only; other dispositions remain accurate unless the actual cross-page research edit warrants an updated monitoring disposition.",
+      "covering_pr": 165,
+      "merged_source_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "source_prs": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        165
+      ],
+      "latest_notified_progress": "2026-12-23T12:40:40.000Z"
     },
     {
       "id": "sweden-pts-follow-up-2026-12-23|sweden-pts-banks-2026-12-23|Sweden|enforcement|stacked-feature-merge-not-main",
@@ -9397,15 +9566,17 @@
         "source-e3bc9a1e6744655f4dee9a35"
       ],
       "created_on": "2026-12-23T12:20:44.000Z",
-      "status": "pending_main_delivery",
+      "status": "resolved_merged",
       "proposed_change": "After the stacked PR reviews, verify a cumulative head includes #159 and #160 exact evidence, updated enforcement text and later approved changes. Use one maintainer-reviewed delivery PR targeting current testing main (or retarget an appropriate remaining open cumulative PR with the maintainer's decision); inspect full diff and preserve #158 and testing-only work. Do not treat feature-branch merges as testing main publication.",
       "limitations": "PR #159 merged into enforcement/sweden-pts-commerce-20261223; #160 merged into enforcement/sweden-pts-follow-up-20261223. Neither merge nor source head is ancestral to current testing main b69921f. Current stacked open PRs #161–163 target other features, not main. No new facts inferred. No PR created or changed by router.",
-      "updated_on": "2026-12-23T12:26:50.000Z",
-      "progress": "Confirmed #159–163 merged into their feature bases, not testing main; the final cumulative feature branch enforcement/sweden-pts-methods-20261223 at f0fa9bcaaab78952142a4ff20e44cf8c142c31bd contains all five intakes and reviews, the three shared files and updated Sweden record. No open covering PR. Testing main moved through #164 a186894919680b1d5b6f87b1fc11fee2c3b8877d, adding Poland evidence. A cumulative PR must preserve both sets of changes, notably the enforcement page, public map and generated events projection. No public delivery of the feature stack yet.",
+      "updated_on": "2026-12-23T12:40:40.000Z",
+      "progress": "Verified #165 actually merged into testing main as 666308e1a8db5990e7a6814b88cfc84d27686841; original #159–163 heads are ancestral; 14 changed blobs match merge tree. Sweden's row, map, record and all five intakes/reviews match cumulative feature branch; the Poland row, map, record and previous routing events were preserved. Individual #159–162 feature merge commits not ancestral, but their reviewed source heads and exact content are incorporated via #165. No new factual discovery.",
       "covering_branch": "enforcement/sweden-pts-methods-20261223",
       "covering_head": "f0fa9bcaaab78952142a4ff20e44cf8c142c31bd",
-      "next_action": "One maintainer-reviewed cumulative enforcement delivery PR to current testing main, preserving Sweden and Poland changes and regenerating routing projection from canonical records. Confirm wording and retained evidence before merge; do not copy whole files or overwrite testing main.",
-      "latest_notified_progress": "2026-12-23T12:26:50.000Z"
+      "next_action": "Proceed with previously suggested monitoring research follow-up and destination-status normalization; no duplicate enforcement delivery PR.",
+      "latest_notified_progress": "2026-12-23T12:40:40.000Z",
+      "covering_pr": 165,
+      "merged_source_sha": "666308e1a8db5990e7a6814b88cfc84d27686841"
     },
     {
       "id": "poland-uke-products-2026-12-23|Poland|canonical-delivery|post-164-merge-disposition",
@@ -16203,9 +16374,135 @@
         "cumulative_tree": "3079261c9d2828ddb58a14191794cc99be983ebf",
         "policy_verified_current": true
       }
+    },
+    {
+      "delivery_id": "6cf417c2-fecd-11f1-8435-9bf862653562",
+      "event": "pull_request.opened",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 165,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+      "head_sha": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+      "merge_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "checked_on": "2026-12-23T12:40:40.000Z",
+      "outcome": "Verified #165 actually merged into testing main as 666308e1a8db5990e7a6814b88cfc84d27686841; original #159–163 heads are ancestral; 14 changed blobs match merge tree. Sweden's row, map, record and all five intakes/reviews match cumulative feature branch; the Poland row, map, record and previous routing events were preserved. Individual #159–162 feature merge commits not ancestral, but their reviewed source heads and exact content are incorporated via #165. No new factual discovery. Unblocked four existing monitoring research suggestions plus the canonical enforcement dispositions normalization; Poland unchanged. No new source discovery or evidence-mode PR. Live main unchanged and non-ancestral; prior conflict decision pending.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "55088d5351d2112c7f50d6c702a423f7f0b99f34",
+        "routing_state_with_lease": "2c1571f99991f2664a2f48d13d9e44b215e3d155",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 865,
+          "state": 1216,
+          "watcher": 688,
+          "head": 1145
+        },
+        "additional_verified_merge_commits": [
+          "666308e1a8db5990e7a6814b88cfc84d27686841"
+        ],
+        "trees": [
+          "c18a23eac31c322a9b1769f41497cc2f9fb0b339",
+          "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc"
+        ],
+        "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+        "policy_checked_sha_count": 1900
+      }
+    },
+    {
+      "delivery_id": "9511e784-fecd-11f1-9a4b-6af096997689",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 165,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+      "head_sha": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+      "merge_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "checked_on": "2026-12-23T12:40:40.000Z",
+      "outcome": "Verified #165 actually merged into testing main as 666308e1a8db5990e7a6814b88cfc84d27686841; original #159–163 heads are ancestral; 14 changed blobs match merge tree. Sweden's row, map, record and all five intakes/reviews match cumulative feature branch; the Poland row, map, record and previous routing events were preserved. Individual #159–162 feature merge commits not ancestral, but their reviewed source heads and exact content are incorporated via #165. No new factual discovery. Unblocked four existing monitoring research suggestions plus the canonical enforcement dispositions normalization; Poland unchanged. No new source discovery or evidence-mode PR. Live main unchanged and non-ancestral; prior conflict decision pending.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "55088d5351d2112c7f50d6c702a423f7f0b99f34",
+        "routing_state_with_lease": "2c1571f99991f2664a2f48d13d9e44b215e3d155",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 865,
+          "state": 1216,
+          "watcher": 688,
+          "head": 1145
+        },
+        "additional_verified_merge_commits": [
+          "666308e1a8db5990e7a6814b88cfc84d27686841"
+        ],
+        "trees": [
+          "c18a23eac31c322a9b1769f41497cc2f9fb0b339",
+          "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc"
+        ],
+        "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+        "policy_checked_sha_count": 1900
+      }
+    },
+    {
+      "delivery_id": "9c67d91c-fecd-11f1-826f-3d5fa6c6a2ad",
+      "event": "pull_request.closed",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 165,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+      "head_sha": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+      "merge_sha": "666308e1a8db5990e7a6814b88cfc84d27686841",
+      "checked_on": "2026-12-23T12:40:40.000Z",
+      "outcome": "Verified #165 actually merged into testing main as 666308e1a8db5990e7a6814b88cfc84d27686841; original #159–163 heads are ancestral; 14 changed blobs match merge tree. Sweden's row, map, record and all five intakes/reviews match cumulative feature branch; the Poland row, map, record and previous routing events were preserved. Individual #159–162 feature merge commits not ancestral, but their reviewed source heads and exact content are incorporated via #165. No new factual discovery. Unblocked four existing monitoring research suggestions plus the canonical enforcement dispositions normalization; Poland unchanged. No new source discovery or evidence-mode PR. Live main unchanged and non-ancestral; prior conflict decision pending.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "55088d5351d2112c7f50d6c702a423f7f0b99f34",
+        "routing_state_with_lease": "2c1571f99991f2664a2f48d13d9e44b215e3d155",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 865,
+          "state": 1216,
+          "watcher": 688,
+          "head": 1145
+        },
+        "additional_verified_merge_commits": [
+          "666308e1a8db5990e7a6814b88cfc84d27686841"
+        ],
+        "trees": [
+          "c18a23eac31c322a9b1769f41497cc2f9fb0b339",
+          "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc"
+        ],
+        "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
+        "policy_checked_sha_count": 1900
+      }
     }
   ],
-  "updated_at": "2026-12-23T12:26:50.000Z",
+  "updated_at": "2026-12-23T12:40:40.000Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -18644,7 +18941,37 @@
           "combined_transfer_review": "Not performed; no combined head or draft CI. Existing maintainer decision required; preserve testing-only changes.",
           "outcome": "Exact Polish PFRON research, six source records, review reports, delivery, link-language audit, map and monitoring/enforcement/sanctions rows already present in merged testing #154. The December 9 explanation of businesses' assessment tool is not proof of the agency's actual methods or later measures; written service information and multiple sensory channels are preserved, and the 120-day limit is for evidence after receipt of a formal corrective-action request, not a general deadline or fine. No new evidence handoff; ancestry remains pending."
         },
-        "verified_at": "2026-12-21T08:55:14Z"
+        "verified_at": "2026-12-21T08:55:14Z",
+        "last_reconciliation": {
+          "checked_on": "2026-12-23T12:40:40.000Z",
+          "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+          "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+          "live_merge_is_ancestor": false,
+          "source_unchanged": true,
+          "blocking_files": [
+            [
+              "CONTRIBUTING.md",
+              "e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
+              "36cdd7741183e1f32e4ef9aef1f50f640cbde3ad"
+            ],
+            [
+              "assets/contributing/making-changes-in-github.pptx",
+              null,
+              "22522b735de30d28e5be9ffbfaf96d5ef127ada4"
+            ]
+          ],
+          "distinct_tree_files": 25,
+          "existing_testing_sync_draft": null,
+          "open_testing_prs": [
+            157
+          ],
+          "open_live_prs": [
+            133,
+            132,
+            131
+          ],
+          "outcome": "Prior conflict decision pending, no draft or new notification; no live merge incorporation recorded."
+        }
       }
     }
   }
