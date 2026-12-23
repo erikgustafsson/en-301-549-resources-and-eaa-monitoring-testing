@@ -223,12 +223,13 @@ Type can be:
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Ongoing monitoring reported, October 2026</td>
     <td align="left" valign="top">
+      <p>Poland’s Office of Electronic Communications (UKE) reported that it had conducted no product inspections under the Polish Accessibility Act from 28 June 2025 to 22 December 2026. This figure covers only UKE’s product inspections.</p>
       <p>PFRON said it assesses compliance against the Polish Accessibility Act (2026-12-09). Businesses can use OZ-PAD, <a href="https://www.pfron.gov.pl/aktualnosci/szczegoly-aktualnosci/news/serwis-moj-pfron-z-nowymi-funkcjonalnosciami/" hreflang="pl">an assessment tool in <span lang="pl">Mój PFRON</span></a>, to check whether their products and services meet the Act’s requirements.</p>
       <p>PFRON confirmed that it had begun monitoring accessibility compliance (2026-10-26). Depending on the findings, inspections and administrative decisions may follow. The reply did not confirm whether any measures had been taken or any outcomes reached.</p>
       <p>Optional dark mode can be assessed. Information about operators being monitored may be disclosed under the Access to Public Information Act. Each disclosure must be assessed individually and is subject to legal restrictions, including protection of business secrets.</p>
     </td>
     <td align="left" valign="top">2026-10-30</td>
-    <td align="left" valign="top">2026-12-18</td>
+    <td align="left" valign="top">2026-12-23</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">Slovenia</th>
