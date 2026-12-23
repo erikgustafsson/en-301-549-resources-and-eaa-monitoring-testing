@@ -3181,6 +3181,204 @@
         "reviewed_on": "2026-12-23",
         "scope_limit": "The authority describes its process. The Apotea reply addresses case registration, not receipt of a report or the outcome of an assessment."
       }
+    },
+    "source-e3bc9a1e6744655f4dee9a35": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS response on supervision of banks, 21 December 2026, opening paragraphs.",
+      "passage": "Under 2026 har PTS granskat 10 banker. […] Ärendena avslutades med att PTS uppmanade bankerna att åtgärda kvarstående brister. […] Under 2027 kommer PTS att påbörja ny tillsyn och då granska om banktjänsterna uppfyller kraven i enligt gällande regelverk. PTS kan komma granska både webbplatser och appar.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original reply, SHA-256 over the decoded plain-text message including line breaks. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-21",
+        "document_sha256": "b2605fe7c77fa47c684c38dbc311dd29b0518288476dc59d0954531652cf4e8a",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Ten banks in the first round and the sector plan for 2027. No assurance of compliance or selection of each bank for a new inspection."
+      }
+    },
+    "source-441866f9b556277927a7f63b": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to Nordea, 26-17379, 2026-12-15. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-15",
+        "document_sha256": "05630e5b4216162dde8324a4a848f08ae7765a1395fdf9dbd62a7fccdaed5888",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-49aed663828d9ecbd1567da5": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to SEB, 26-12955, 2026-12-02. Closing paragraphs.",
+      "passage": "PTS kommer att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-02",
+        "document_sha256": "85e6b81e45038889156f1c38418f4ac10c9198b70a3b96b2e98aee6345fe490e",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-9627fc3fa4ae3d250c1c0b10": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to Svenska Handelsbanken, 26-17334, 2026-12-18. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-18",
+        "document_sha256": "41087e8e7b4bc96d269edef490a4005e6f5c3623af15b53ee8837859e891e0bb",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-72d816d8ecf026beda887090": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to ICA Banken, 26-17375, 2026-12-18. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-18",
+        "document_sha256": "f43646c27f8c4a2552e10c870c77337c843d54e784c861844944e35f400de9f1",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-226ac47dade8c3300b5e58b5": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to Swedbank, 26-17377, 2026-12-18. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-18",
+        "document_sha256": "91c260068ebad893df7a70f5480462c49fdc3fba91ae5ed9c4f9323688a237eb",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-9fe28fa89e1c9ab45cf17328": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to Danske Bank, 26-17381, 2026-12-17. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-17",
+        "document_sha256": "dbdeb5e275e108343a124525d72cb5ac2d0636f2be4fc4ab74e22aaae478102d",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-c9e9a7312ab7cc85616b6fd6": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to SBAB, 26-17382, 2026-12-17. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-17",
+        "document_sha256": "794191c82769852e17313feeca593edad36d0d0754b5c27ce0d086e429b39734",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-2091a3baf99bc4f6b6978092": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to Länsförsäkringar Bank, 26-17384, 2026-12-17. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-17",
+        "document_sha256": "bf4dbb2a2da3900dee8ab18916a485a0f0e1e4cc0f8e995f33bd9e3c3880abd6",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-fcd401cfeca5da90df4e6b5c": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to Skandiabanken, 26-17386, 2026-12-17. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-17",
+        "document_sha256": "4ab11080e41c1c4d9e67bc50c06736f7b7e90680d1845976e430103cef99fc7c",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
+    },
+    "source-2563afc5407791995ca3827e": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS letter to Ikano Bank, 26-17388, 2026-12-17. Closing paragraphs.",
+      "passage": "PTS kan komma att följa upp ert arbete under 2027. […] PTS avslutar detta ärende.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-17",
+        "document_sha256": "2680111d6d3fe707c8295a76fde0c6301662e4c5d17cf0bedcb8e2e225aeeb37",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
+      }
     }
   },
   "domains": {
@@ -4035,7 +4233,8 @@
         "NetOnNet, 25-20478. The company invoked a transitional provision for older documents in November 2025. PTS recorded the position without expressly endorsing it. The October 2026 action plan has no visible rows to compare with the 14 IDs PTS removed. The decision reports NetOnNet’s target of 29 March 2027 and sets 6 May 2027 as the deadline to remedy and report.",
         "2026-12-23. Six decisions extend the project list from 16 to 22. Three October records were supplied on 21 December. The three decisions dated 21 December were supplied on 22 December. PTS had no new complete overview after 17 December. The Lyko correction and original are one decision.",
         "2026-12-23. The three new December decisions expressly reject reliance on a separate information sheet. They do not determine every possible contractual arrangement involving a link.",
-        "2026-12-23. The 22 December PTS reply complements the 27 November explanation of administrative closure. A reminder, receipt of a report, reassessment, a finding of correction and possible future supervision are separate events. Apotea had no new case on 22 December. Receipt of its report remains unknown."
+        "2026-12-23. The 22 December PTS reply complements the 27 November explanation of administrative closure. A reminder, receipt of a report, reassessment, a finding of correction and possible future supervision are separate events. Apotea had no new case on 22 December. Receipt of its report remains unknown.",
+        "2026-12-23. PTS followed up on reports from ten banks in 2026 and closed the initial cases. Its letter to SEB says “kommer att följa upp”. The other nine say “kan komma att följa upp”. The general 2027 plan covers the sector and leaves the selection of individual channels open."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -4178,6 +4377,13 @@
           "sources_checked": [],
           "limitations": "No automatic escalation, missed Apotea deadline or successful remediation inferred.",
           "next_check": "Request the Apotea filing, any new reference and the assessment."
+        },
+        {
+          "attempted_on": "2026-12-23",
+          "scope": "Record the ten initial bank cases and the announced 2027 supervision.",
+          "sources_checked": [],
+          "limitations": "One aggregate and ten supporting letters. No later inspection results or penalties established.",
+          "next_check": "Check new cases and distinguish website and app reviews from provider self-reports."
         }
       ],
       "claims": [
@@ -5656,6 +5862,74 @@
             "source-39efe3d4ec0270d2f2e1226b",
             "source-77d831f25a8d08dbbb004f56"
           ]
+        },
+        {
+          "id": "se-pts-banks-20261221",
+          "kind": "statistics",
+          "text": "In 2026, PTS reviewed reports from ten banks about accessibility problems in their services. It asked the banks what they had done, then closed the cases and asked them to fix the remaining problems.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": null,
+          "sectors": [
+            "Banking"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT).",
+          "action_type": "Supervision based on provider reports",
+          "procedural_stage": "closed",
+          "stage_detail": "The ten letters close the initial cases and leave remaining work with the providers.",
+          "event_on": "2026-12-21",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-12-21",
+            "period": "2026 through 21 December",
+            "units": "Banks reviewed",
+            "counting_basis": "PTS reported ten banks. Ten distinct case references support this figure.",
+            "overlap_note": "The letters document the same ten banks. Do not add them to the sector figure or combine them with earlier national case totals."
+          },
+          "uncertainty": "Closure does not confirm that all defects were fixed.",
+          "next_check": "Check any later assessments.",
+          "source_refs": [
+            "source-e3bc9a1e6744655f4dee9a35",
+            "source-441866f9b556277927a7f63b",
+            "source-49aed663828d9ecbd1567da5",
+            "source-9627fc3fa4ae3d250c1c0b10",
+            "source-72d816d8ecf026beda887090",
+            "source-226ac47dade8c3300b5e58b5",
+            "source-9fe28fa89e1c9ab45cf17328",
+            "source-c9e9a7312ab7cc85616b6fd6",
+            "source-2091a3baf99bc4f6b6978092",
+            "source-fcd401cfeca5da90df4e6b5c",
+            "source-2563afc5407791995ca3827e"
+          ]
+        },
+        {
+          "id": "se-pts-banks-2027-plan",
+          "kind": "monitoring_activity",
+          "text": "PTS plans to start new checks in 2027. These may cover websites and mobile apps.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": null,
+          "sectors": [
+            "Banking"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT).",
+          "action_type": "Planned supervision",
+          "procedural_stage": "announced_monitoring",
+          "stage_detail": "Sector plan for 2027. PTS said it will follow up with SEB and may follow up with the nine others.",
+          "event_on": "2026-12-21",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "No 2027 inspection or outcome established.",
+          "next_check": "Verify the operators and scope in later files.",
+          "source_refs": [
+            "source-e3bc9a1e6744655f4dee9a35",
+            "source-49aed663828d9ecbd1567da5",
+            "source-441866f9b556277927a7f63b"
+          ]
         }
       ],
       "questions": [
@@ -5808,6 +6082,12 @@
           "question": "Did PTS receive Apotea’s report under 25-18359 or another reference? Has it started or documented the reassessment?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "Obtain the receipt date, report and attachments or confirmation that no report has arrived. Obtain any subsequent reference, protocol and decision."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which banks, websites, apps and information documents does PTS actually check in 2027?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Match new case references and review documents to the initial round before reporting a follow-up outcome."
         }
       ]
     },
@@ -7222,6 +7502,59 @@
           "reason": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
           "next_action": "Request the Apotea filing, any new reference and the assessment.",
           "pr": 159
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-banks-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-e3bc9a1e6744655f4dee9a35",
+        "source-441866f9b556277927a7f63b",
+        "source-49aed663828d9ecbd1567da5",
+        "source-9627fc3fa4ae3d250c1c0b10",
+        "source-72d816d8ecf026beda887090",
+        "source-226ac47dade8c3300b5e58b5",
+        "source-9fe28fa89e1c9ab45cf17328",
+        "source-c9e9a7312ab7cc85616b6fd6",
+        "source-2091a3baf99bc4f6b6978092",
+        "source-fcd401cfeca5da90df4e6b5c",
+        "source-2563afc5407791995ca3827e"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The providers reported issues to PTS. The letters establish no new reporting address.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Record the ten initial bank cases and the announced 2027 supervision.",
+          "next_action": "Check new cases and distinguish website and app reviews from provider self-reports.",
+          "pr": 160
         },
         {
           "domain": "adoption",
