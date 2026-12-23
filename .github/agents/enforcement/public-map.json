@@ -152,7 +152,7 @@
         "Sweden"
       ],
       "section": "Table of legal enforcement status in the EU",
-      "row_sha256": "af70eabbba1892e100e21c03b554b7823003ba63862d0e273c489b2543852d4c",
+      "row_sha256": "d11334f0594a77657cb50c0c91c33bdea80adb796df126e36ad07d0f304a5b9b",
       "state": "reviewed",
       "claim_ids": [
         "se-pts-products-launch",
@@ -202,7 +202,9 @@
         "se-pts-25-20428-20261013",
         "se-pts-25-20479-20261013",
         "se-pts-26-1104-20261005",
-        "se-pts-follow-up-20261222"
+        "se-pts-follow-up-20261222",
+        "se-pts-banks-20261221",
+        "se-pts-banks-2027-plan"
       ],
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/a82f3d72a8e2aaf9b138e3714e65367d0388654e/EAA%20enforcement%20tracking.md#L175"
     },
