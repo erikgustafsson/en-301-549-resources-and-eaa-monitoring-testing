@@ -3553,6 +3553,42 @@
       "retrieved_on": "2026-12-23",
       "access_result": "reachable",
       "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Operator account only. Manufacturer declaration. A document number alone cannot resolve model identity. Document SHA-256 71ac1e81a906c5f916718d3c942836a8ffd7690ce07c1a0e3f699e40f4c8cb6c."
+    },
+    "source-f196c655d585268692b9da69": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "H&M, 25-20431, Appendix 1, sections 1 and 2.2–2.3. Supplied as an example by PTS on 22 December 2026. The transmission date is used because the inspection dates conflict.",
+      "passage": "Granskningen omfattade totalt nio granskningsdelar […] PTS har identifierat och säkerställt varje brist genom manuella kontroller. Utöver det har även automatiska tester använts. […] Granskningen har också omfattat kontroll av kod, exempelvis HTML och CSS, i webbläsaren. […] Använda skärmläsare har varit JAWS och NVDA.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-22",
+        "document_sha256": "a632905b851175ad22034768150a4e07b826e4a20ef4cf852db54f10ebf8c206",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Sample and method only. The information page and introduction disagree on the dates. No new test of previously reported fixes."
+      }
+    },
+    "source-6d358b9293426bd2fdf595d8": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Biltema, 25-18358-39, PTS response dated 8 July 2026, pp. 1–2. WCAG and replacement-site questions.",
+      "passage": "Däremot kan en aktör uppfylla kraven på andra sätt utan att följa WCAG 2.2, det är då upp till aktören att visa på vilket sätt man uppfyllt tillgänglighetskraven. […] De webbsidor och funktioner som är tillgängliga för konsumenter omfattas av tillgänglighetskraven, oavsett om en ny webbplats är under utveckling.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-07-08",
+        "document_sha256": "f65a5baa2c07e87eb31a78c13927db2a6a0eecac89232c2394fac9d339027642",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Guidance to one operator. This reply neither approves a particular alternative nor grants an extension."
+      }
     }
   },
   "domains": {
@@ -4410,7 +4446,8 @@
         "2026-12-23. The 22 December PTS reply complements the 27 November explanation of administrative closure. A reminder, receipt of a report, reassessment, a finding of correction and possible future supervision are separate events. Apotea had no new case on 22 December. Receipt of its report remains unknown.",
         "2026-12-23. PTS followed up on reports from ten banks in 2026 and closed the initial cases. Its letter to SEB says “kommer att följa upp”. The other nine say “kan komma att följa upp”. The general 2027 plan covers the sector and leaves the selection of individual channels open.",
         "2026-12-23. PTS discontinued the HP laptop case on availability grounds. In the Power router and Komplett phone cases PTS accepted the declarations it checked. These three historical closures do not increase the November aggregate by three.",
-        "2026-12-23. Samsung file 25-18817 covers information on the website and in the manual. Huawei’s file note corroborates the reason for closure. The CRELANDER note records a substitution. Treat model and declaration identifiers separately."
+        "2026-12-23. Samsung file 25-18817 covers information on the website and in the manual. Huawei’s file note corroborates the reason for closure. The CRELANDER note records a substitution. Treat model and declaration identifiers separately.",
+        "2026-12-23. The H&M summary describes manual confirmation of findings, supplemented by automated tests, code inspection and assistive technology. Its inspection dates conflict. The 8 July Biltema reply allows other approaches where the business shows how it meets the requirements. A replacement website does not remove current responsibilities."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -4567,6 +4604,13 @@
           "sources_checked": [],
           "limitations": "The records do not establish an assessment of all product functions. No aggregate has been recalculated.",
           "next_check": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed."
+        },
+        {
+          "attempted_on": "2026-12-23",
+          "scope": "Record the H&M sample and tools and PTS’s interpretation in the Biltema correspondence.",
+          "sources_checked": [],
+          "limitations": "Two case-specific examples. The H&M dates conflict. Neither document explains the method used for every follow-up.",
+          "next_check": "Retain the existing public case entries and verify the H&M period before quoting it."
         }
       ],
       "claims": [
@@ -6188,6 +6232,31 @@
           "source_refs": [
             "source-4d28a9f9da7393e81e3a1e8a"
           ]
+        },
+        {
+          "id": "se-pts-biltema-guidance-20260708",
+          "kind": "case",
+          "text": "PTS told Biltema that a business can show how it meets the requirements in other ways than following WCAG 2.2. The current website remains covered during development of a replacement.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-18358",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT).",
+          "action_type": "Reply on methods and scope",
+          "procedural_stage": "ongoing_monitoring",
+          "stage_detail": "Pre-decision guidance only. The later decision remains a separate event.",
+          "event_on": "2026-07-08",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "No exemption or particular technical solution was approved.",
+          "next_check": "Check any later PTS assessment of an alternative approach.",
+          "source_refs": [
+            "source-6d358b9293426bd2fdf595d8"
+          ]
         }
       ],
       "questions": [
@@ -6352,6 +6421,12 @@
           "question": "How does the W30 declaration map to the replacement CRELANDER product in 26-8006?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "A PTS record explicitly links the model, product identifier and declaration number."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which period is correct in the H&M summary for 25-20431?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A corrected summary or PTS confirmation reconciles the year and end date."
         }
       ]
     },
@@ -7882,6 +7957,52 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "not_applicable",
           "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-methods-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-f196c655d585268692b9da69",
+        "source-6d358b9293426bd2fdf595d8",
+        "source-ef71ce3859137ab4ee6124bb",
+        "source-328e6b3bbb655e684b54bc1e"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Guidance on demonstrating compliance adds no reporting channel.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Record the H&M sample and tools and PTS’s interpretation in the Biltema correspondence.",
+          "next_action": "Retain the existing public case entries and verify the H&M period before quoting it.",
+          "pr": 162
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "Using WCAG as guidance in a review does not establish a national standards adoption or harmonisation event.",
           "next_action": "Keep the adoption page unchanged."
         }
       ]
