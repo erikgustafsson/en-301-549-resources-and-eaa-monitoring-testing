@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "evidence-routing-20261223-d4b692c6-24c49bc8-gq7f1ogx61",
-    "acquired_at": "2026-12-23T11:03:16.000Z",
-    "expires_at": "2026-12-23T11:33:16.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -6231,6 +6227,468 @@
         "retired_root_present": false,
         "verified_all_anchors_and_write_parent_ancestry": true
       }
+    },
+    {
+      "delivery_id": "d4b692c6-febf-11f1-959a-faa9f71d0a05",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Six case-specific corrective requests; Lyko corrected deadline and contractual-document placement. Monitoring handoff queued with #163; public enforcement covered. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "d90a7e6e-febf-11f1-9ee6-51d2218d17ac",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Six case-specific corrective requests; Lyko corrected deadline and contractual-document placement. Monitoring handoff queued with #163; public enforcement covered. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "eb9d635c-febf-11f1-900a-d487c3b05d5c",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Follow-up clarifies reassessment and reports case-by-case; older monitoring question needs supplement; no inferred Apotea report receipt or penalty. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "f0a5c13c-febf-11f1-8542-b42190f575c0",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Follow-up clarifies reassessment and reports case-by-case; older monitoring question needs supplement; no inferred Apotea report receipt or penalty. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "f83afde0-febf-11f1-8c03-1b9a876c9dff",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 160,
+      "head_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_branch": "enforcement/sweden-pts-follow-up-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Ten initial bank cases and 2027 plan, not completed compliance; monitoring research follow-up queued with #162. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "fb0104e8-febf-11f1-856a-d63a0de8dc87",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 160,
+      "head_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_branch": "enforcement/sweden-pts-follow-up-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Ten initial bank cases and 2027 plan, not completed compliance; monitoring research follow-up queued with #162. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "01e4517a-fec0-11f1-8ac2-ec1390abcc92",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 161,
+      "head_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_branch": "enforcement/sweden-pts-banks-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Three product closures and supporting case details covered in enforcement; no new monitoring route, sanction, adoption or technical conformity claim. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "05e434de-fec0-11f1-85bd-617ef37a13d7",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 161,
+      "head_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_branch": "enforcement/sweden-pts-banks-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Three product closures and supporting case details covered in enforcement; no new monitoring route, sanction, adoption or technical conformity claim. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "0cc6d680-fec0-11f1-9910-ff4829fbb978",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 162,
+      "head_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_branch": "enforcement/sweden-pts-products-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Case-specific H&M method and Biltema guidance; no inspection period inferred and no national adoption. Monitoring handoff queued. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "129ba4d2-fec0-11f1-9d4b-f9847383db45",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 162,
+      "head_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_branch": "enforcement/sweden-pts-products-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Case-specific H&M method and Biltema guidance; no inspection period inferred and no national adoption. Monitoring handoff queued. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "1958f996-fec0-11f1-8b1b-d930fad4ef5a",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 163,
+      "head_sha": "9ad3451ac5d93998fb05e13b3f8a1014930e575a",
+      "base_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_branch": "enforcement/sweden-pts-methods-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Research-only new case protocol evidence; monitoring Lyko/ MQ handoffs queued. Copied decision sources not counted again. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "1e435e38-fec0-11f1-91b3-cc9b1a22e955",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 163,
+      "head_sha": "9ad3451ac5d93998fb05e13b3f8a1014930e575a",
+      "base_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_branch": "enforcement/sweden-pts-methods-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Research-only new case protocol evidence; monitoring Lyko/ MQ handoffs queued. Copied decision sources not counted again. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "24c49bc8-fec0-11f1-9f33-b5ac38dda87b",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 164,
+      "head_sha": "c313db71d9d1d43960606ec68ccd150095bc6b49",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "UKE 22 December reply: zero UKE product inspections under the Act 28 June 2025–22 December 2026, not services or national total; enforcement draft covers wording; no additional public or research handoff needed. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "28e83192-fec0-11f1-84d3-2dc2daa72bb8",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 164,
+      "head_sha": "c313db71d9d1d43960606ec68ccd150095bc6b49",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "UKE 22 December reply: zero UKE product inspections under the Act 28 June 2025–22 December 2026, not services or national total; enforcement draft covers wording; no additional public or research handoff needed. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
     }
   ],
   "suggestions": [
@@ -8112,6 +8570,76 @@
       "limitations": "Coop's 2025 leaflet exception and planned replacement are company statements, not authority acceptance or evidence of remediation. NetOnNet's position is a transitional argument, not a disproportionate-burden claim or a confirmed exclusion. PTS 11 Nov reply directs to protocols; removed IDs do not establish which basis applied. No new rule, reporting route, language, sanction or public wording supported.",
       "updated_on": "2026-12-18T20:25:17Z",
       "progress": "Testing PR #156 merged as 7db245a8b19d20d7820808806c09e8059e18d5e8; current testing main contains the canonical intake and dispositions but no monitoring-domain cross-reference. No open testing PR covers that addition. Live PR #130 has the same intake and research-only disposition, no monitoring note. Existing notification remains valid; do not repeat unchanged evidence."
+    },
+    {
+      "id": "source-1d9aa3272a3c4629e2c99ded|Sweden|monitoring|lyko-equivalent-contractual-documentation",
+      "country": "Sweden",
+      "target": "EAA authorities and reporting by country.md (Sweden) and canonical domains.monitoring; Accessibility Statement Template.md (existing wording corroborated)",
+      "source_pr": 163,
+      "source_prs": [
+        158,
+        163
+      ],
+      "evidence_fingerprints": [
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-c6b76b64535fe57d08fe02b0"
+      ],
+      "proposed_change": "After the Sweden enforcement stack merges, link the corrected Lyko decision 26-1755 of 21 December 2026 and Lyko's October submission to monitoring-2bfda5ad2368e2251b52ff95 and the open question about expressly incorporated linked statements. Consider adding beside PTS guidance in the Sweden row: 'In the Lyko e-commerce decision of 21 December 2026, PTS said a separate information sheet was insufficient; the information must appear in terms or other contractual documentation with equivalent function.' Retain the existing Yes and recommend an easy-to-find link; the template already explains the contractual-document approach, so no separate template PR is necessary. Record each destination explicitly and regenerate the routing projection if deliveries change.",
+      "missing_record_handoff": "Both source objects and research-only monitoring dispositions exist in draft country deliveries; none of the stacked drafts adds the source-linked monitoring claim/question note or clarifies the public row's guidance about placement.",
+      "limitations": "Documentary authority decision and operator submission, not independent authentication. The decision assesses Lyko's particular implementation under PTSFS 2024:6 §5; it does not decide whether an expressly incorporated link always suffices or create a universal standalone-page requirement. Independent source and maintainer review are pending.",
+      "created_on": "2026-12-23T11:07:04.000Z",
+      "status": "blocked_by_open_pr"
+    },
+    {
+      "id": "source-39efe3d4ec0270d2f2e1226b|Sweden|monitoring|qualify-administrative-closure-and-follow-up",
+      "country": "Sweden",
+      "target": ".github/agents/research/countries/sweden.json domains.monitoring (research only)",
+      "source_pr": 159,
+      "evidence_fingerprints": [
+        "source-39efe3d4ec0270d2f2e1226b"
+      ],
+      "proposed_change": "In the same follow-up PR, supplement the 1 December monitoring question/handoff about the 27 November PTS reply with the 22 December clarification: PTS monitors deadlines by reminders, individually considers further steps if a report is missing, reassesses the issues covered by the decision after expiry, and chooses whether written documentation or further testing is needed case by case. Preserve administrative closure history and distinguish a subsequent inspection from follow-up; no change to statutory initial defect-reporting timing or filing channels.",
+      "missing_record_handoff": "The newer reply is in the enforcement draft and research_only monitoring delivery but the monitoring domain still contains the older wording about a new case after measures are reported.",
+      "limitations": "Apotea's report receipt, reassessment and remediation remain unknown; absence of a new case on 22 December is not proof of a missed report. No automatic new case, test, sanction or compliance finding.",
+      "created_on": "2026-12-23T11:07:04.000Z",
+      "status": "blocked_by_open_pr"
+    },
+    {
+      "id": "source-f196c655d585268692b9da69|Sweden|monitoring|pts-case-specific-method-and-banking-plan",
+      "country": "Sweden",
+      "target": ".github/agents/research/countries/sweden.json domains.monitoring and EAA authorities and reporting by country.md (Sweden, additional information)",
+      "source_pr": 162,
+      "source_prs": [
+        160,
+        162
+      ],
+      "evidence_fingerprints": [
+        "source-f196c655d585268692b9da69",
+        "source-6d358b9293426bd2fdf595d8",
+        "source-e3bc9a1e6744655f4dee9a35",
+        "source-49aed663828d9ecbd1567da5"
+      ],
+      "proposed_change": "Link H&M case 25-20431 (summary supplied 22 December) and Biltema case 25-18358-39 (8 July) to monitoring research. Suggested narrow wording if useful for the agency-information row: 'In its H&M e-commerce inspection summary, PTS described manually confirming findings, supplemented by automated and code checks. In a July 2026 reply to Biltema, it explained that WCAG 2.2 was guidance and operators may demonstrate compliance through another approach.' Record the conflicting H&M dates and July reply's scope. Add a research-only cross-reference to 21 December banking supervision reply: ten first-round closures based on reported measures, new checks planned for 2027 potentially covering websites and apps, SEB's individual follow-up is definite only in its own letter.",
+      "missing_record_handoff": "The canonical deliveries correctly describe no new reporting channel, but the existing monitoring domain omits the case-specific inspection method and updated banking plan, relevant to future checks of the PTS agency.",
+      "limitations": "The H&M inspection dates conflict; do not choose one or universalise test environments or method. No WCAG harmonisation/national adoption/legal citation established. No general alternative approved, no completed bank compliance, no confirmed 2027 website/app selection or outcomes.",
+      "created_on": "2026-12-23T11:07:04.000Z",
+      "status": "blocked_by_open_pr"
+    },
+    {
+      "id": "source-ec4102cd75719ba6728260e7|Sweden|monitoring|mq-exemption-case-specific-status",
+      "country": "Sweden",
+      "target": ".github/agents/research/countries/sweden.json domains.monitoring (research only)",
+      "source_pr": 163,
+      "evidence_fingerprints": [
+        "source-41052fcd7043edee613ae530",
+        "source-fbf9ac96639a880e917df510",
+        "source-ec4102cd75719ba6728260e7"
+      ],
+      "proposed_change": "Add the MQ touchscreen correspondence to the same monitoring research follow-up: distinguish MQ's section 8 assertion from PTS's 28 May explanation of fundamental alteration and disproportionate burden and 26 August statement that no position had been taken and exemptions are under section 7. Keep the existing Coop/NetOnNet handoff separate for deduplication. Do not modify public exemption routes.",
+      "missing_record_handoff": "The new evidence is in enforcement and the canonical delivery, but no monitoring-domain cross-reference distinguishes this exemption question from filing routes.",
+      "limitations": "The September e-commerce decision is not an exemption decision about in-store ordering screens; no grant, rejection or new route established.",
+      "created_on": "2026-12-23T11:07:04.000Z",
+      "status": "blocked_by_open_pr"
     }
   ],
   "processed_deliveries": [
@@ -13728,9 +14256,471 @@
         "retired_root_present": false,
         "verified_all_anchors_and_write_parent_ancestry": true
       }
+    },
+    {
+      "delivery_id": "d4b692c6-febf-11f1-959a-faa9f71d0a05",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Six case-specific corrective requests; Lyko corrected deadline and contractual-document placement. Monitoring handoff queued with #163; public enforcement covered. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "d90a7e6e-febf-11f1-9ee6-51d2218d17ac",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Six case-specific corrective requests; Lyko corrected deadline and contractual-document placement. Monitoring handoff queued with #163; public enforcement covered. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "eb9d635c-febf-11f1-900a-d487c3b05d5c",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Follow-up clarifies reassessment and reports case-by-case; older monitoring question needs supplement; no inferred Apotea report receipt or penalty. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "f0a5c13c-febf-11f1-8542-b42190f575c0",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Follow-up clarifies reassessment and reports case-by-case; older monitoring question needs supplement; no inferred Apotea report receipt or penalty. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "f83afde0-febf-11f1-8c03-1b9a876c9dff",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 160,
+      "head_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_branch": "enforcement/sweden-pts-follow-up-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Ten initial bank cases and 2027 plan, not completed compliance; monitoring research follow-up queued with #162. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "fb0104e8-febf-11f1-856a-d63a0de8dc87",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 160,
+      "head_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "base_branch": "enforcement/sweden-pts-follow-up-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Ten initial bank cases and 2027 plan, not completed compliance; monitoring research follow-up queued with #162. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "01e4517a-fec0-11f1-8ac2-ec1390abcc92",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 161,
+      "head_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_branch": "enforcement/sweden-pts-banks-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Three product closures and supporting case details covered in enforcement; no new monitoring route, sanction, adoption or technical conformity claim. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "05e434de-fec0-11f1-85bd-617ef37a13d7",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 161,
+      "head_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "base_branch": "enforcement/sweden-pts-banks-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Three product closures and supporting case details covered in enforcement; no new monitoring route, sanction, adoption or technical conformity claim. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "0cc6d680-fec0-11f1-9910-ff4829fbb978",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 162,
+      "head_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_branch": "enforcement/sweden-pts-products-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Case-specific H&M method and Biltema guidance; no inspection period inferred and no national adoption. Monitoring handoff queued. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "129ba4d2-fec0-11f1-9d4b-f9847383db45",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 162,
+      "head_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_sha": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+      "base_branch": "enforcement/sweden-pts-products-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Case-specific H&M method and Biltema guidance; no inspection period inferred and no national adoption. Monitoring handoff queued. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "1958f996-fec0-11f1-8b1b-d930fad4ef5a",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 163,
+      "head_sha": "9ad3451ac5d93998fb05e13b3f8a1014930e575a",
+      "base_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_branch": "enforcement/sweden-pts-methods-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Research-only new case protocol evidence; monitoring Lyko/ MQ handoffs queued. Copied decision sources not counted again. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "1e435e38-fec0-11f1-91b3-cc9b1a22e955",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 163,
+      "head_sha": "9ad3451ac5d93998fb05e13b3f8a1014930e575a",
+      "base_sha": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+      "base_branch": "enforcement/sweden-pts-methods-20261223",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "Research-only new case protocol evidence; monitoring Lyko/ MQ handoffs queued. Copied decision sources not counted again. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "24c49bc8-fec0-11f1-9f33-b5ac38dda87b",
+      "event": "pull_request.opened",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 164,
+      "head_sha": "c313db71d9d1d43960606ec68ccd150095bc6b49",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "UKE 22 December reply: zero UKE product inspections under the Act 28 June 2025–22 December 2026, not services or national total; enforcement draft covers wording; no additional public or research handoff needed. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
+    },
+    {
+      "delivery_id": "28e83192-fec0-11f1-84d3-2dc2daa72bb8",
+      "event": "pull_request.synchronize",
+      "actual_state": "open_draft",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 164,
+      "head_sha": "c313db71d9d1d43960606ec68ccd150095bc6b49",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "base_branch": "main",
+      "checked_on": "2026-12-23T11:07:04.000Z",
+      "outcome": "UKE 22 December reply: zero UKE product inspections under the Act 28 June 2025–22 December 2026, not services or national total; enforcement draft covers wording; no additional public or research handoff needed. Live main unchanged, non-ancestral; existing pending maintainer decisions remain incomplete. No sync-back draft created or updated.",
+      "preflight": {
+        "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "8b1c37522d4a07eb3a7bcaa4baec3f38e6924f69",
+        "routing_state_with_lease": "4415d13135d56a25b58802fc4f07e66e33378eba",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "ancestry_counts": {
+          "testing": 1126,
+          "live": 865,
+          "state": 1209,
+          "watcher": 688,
+          "sweden": 1138,
+          "poland": 1128
+        },
+        "retired_policy_matches": 0,
+        "all_merge_parents_verified": true
+      }
     }
   ],
-  "updated_at": "2026-12-23T11:03:16.000Z",
+  "updated_at": "2026-12-23T11:07:04.000Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
