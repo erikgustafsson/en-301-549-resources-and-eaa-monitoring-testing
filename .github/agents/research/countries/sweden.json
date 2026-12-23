@@ -7553,7 +7553,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "proposed",
           "reason": "Record the ten initial bank cases and the announced 2027 supervision.",
-          "next_action": "Check new cases and distinguish website and app reviews from provider self-reports."
+          "next_action": "Check new cases and distinguish website and app reviews from provider self-reports.",
+          "pr": 160
         },
         {
           "domain": "adoption",
