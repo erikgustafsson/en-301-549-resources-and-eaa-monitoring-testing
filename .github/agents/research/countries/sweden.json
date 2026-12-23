@@ -8320,7 +8320,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "Compare responses with subsequent decisions, distinguishing operator arguments and findings removed by PTS.",
-          "next_action": "Seek file-specific answers on the additional deletions and the outstanding disclosures."
+          "next_action": "Seek file-specific answers on the additional deletions and the outstanding disclosures.",
+          "pr": 163
         },
         {
           "domain": "adoption",
