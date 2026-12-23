@@ -7994,7 +7994,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "Record the H&M sample and tools and PTS’s interpretation in the Biltema correspondence.",
-          "next_action": "Retain the existing public case entries and verify the H&M period before quoting it."
+          "next_action": "Retain the existing public case entries and verify the H&M period before quoting it.",
+          "pr": 162
         },
         {
           "domain": "adoption",
