@@ -7519,7 +7519,8 @@
           "record": ".github/agents/research/countries/poland.json",
           "disposition": "proposed",
           "reason": "Report UKE’s zero product inspections over its specified period.",
-          "next_action": "Track PFRON statistics and the e-commerce example separately."
+          "next_action": "Track PFRON statistics and the e-commerce example separately.",
+          "pr": 164
         },
         {
           "domain": "adoption",
