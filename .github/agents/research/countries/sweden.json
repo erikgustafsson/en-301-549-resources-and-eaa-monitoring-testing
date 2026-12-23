@@ -7120,7 +7120,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "proposed",
           "reason": "Add six PTS requests for corrective action in online shops, including the corrected Lyko deadline.",
-          "next_action": "Review the company responses and any reassessments separately."
+          "next_action": "Review the company responses and any reassessments separately.",
+          "pr": 158
         },
         {
           "domain": "adoption",
