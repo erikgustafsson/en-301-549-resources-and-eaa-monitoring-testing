@@ -7220,7 +7220,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "proposed",
           "reason": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
-          "next_action": "Request the Apotea filing, any new reference and the assessment."
+          "next_action": "Request the Apotea filing, any new reference and the assessment.",
+          "pr": 159
         },
         {
           "domain": "adoption",
