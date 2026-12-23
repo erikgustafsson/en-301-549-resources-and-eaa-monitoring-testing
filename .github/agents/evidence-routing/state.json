@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "evidence-routing-20261223-b4af0336-408lt4olvtn",
-    "acquired_at": "2026-12-23T12:18:20.000Z",
-    "expires_at": "2026-12-23T12:48:20.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -6693,6 +6689,211 @@
         "retired_policy_matches": 0,
         "all_merge_parents_verified": true
       }
+    },
+    {
+      "delivery_id": "b4af0336-feca-11f1-96ad-e38f3bc590bc",
+      "event": "pull_request.closed",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "merge_sha": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Merged to testing main; all six changed blobs match. Enforcement destination still proposed; queue postmerge normalization with pending monitoring follow-up. No new factual discovery. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "b130fb2e-feca-11f1-9306-4c00f977dedd",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "merge_sha": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Merged to testing main; all six changed blobs match. Enforcement destination still proposed; queue postmerge normalization with pending monitoring follow-up. No new factual discovery. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "e85661f2-feca-11f1-9334-5ba48c3a3d5c",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "actual_state": "merged",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "merge_sha": "dce2b7ef228c188396baffc32a4852e2de4158f8",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Verified merged to commerce feature branch only; six blobs match merge tree, no ancestry in testing main. Existing monitoring follow-up remains pending. Suggest reviewed cumulative delivery PR to testing main. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "eb6a9552-feca-11f1-82bc-2d3f8e64749f",
+      "event": "pull_request.closed",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "actual_state": "merged",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "merge_sha": "dce2b7ef228c188396baffc32a4852e2de4158f8",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Verified merged to commerce feature branch only; six blobs match merge tree, no ancestry in testing main. Existing monitoring follow-up remains pending. Suggest reviewed cumulative delivery PR to testing main. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "0dec8afe-fecb-11f1-864e-70c529830470",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 160,
+      "actual_state": "merged",
+      "base_branch": "enforcement/sweden-pts-follow-up-20261223",
+      "base_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "head_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "merge_sha": "099639b6c732675c12e6e1bea9d266ff30842fae",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Ready-for-review event; current actual PR merged to follow-up feature branch only; six blobs verified on merge tree, no ancestry in testing main. Existing banking handoff remains pending. Same cumulative delivery suggestion. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
     }
   ],
   "suggestions": [
@@ -8592,7 +8793,9 @@
       "missing_record_handoff": "Both source objects and research-only monitoring dispositions exist in draft country deliveries; none of the stacked drafts adds the source-linked monitoring claim/question note or clarifies the public row's guidance about placement.",
       "limitations": "Documentary authority decision and operator submission, not independent authentication. The decision assesses Lyko's particular implementation under PTSFS 2024:6 §5; it does not decide whether an expressly incorporated link always suffices or create a universal standalone-page requirement. Independent source and maintainer review are pending.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "blocked_by_open_pr"
+      "status": "blocked_by_open_pr",
+      "updated_on": "2026-12-23T12:20:44.000Z",
+      "progress": "Verified #158 on testing main; #159 and #160 merged to feature branches only, not testing main. #161–163 remain open on stacked feature bases. Monitoring still lacks the proposed cross-reference; keep pending until cumulative reviewed delivery to testing main. Previously notified unchanged suggestion."
     },
     {
       "id": "source-39efe3d4ec0270d2f2e1226b|Sweden|monitoring|qualify-administrative-closure-and-follow-up",
@@ -8606,7 +8809,9 @@
       "missing_record_handoff": "The newer reply is in the enforcement draft and research_only monitoring delivery but the monitoring domain still contains the older wording about a new case after measures are reported.",
       "limitations": "Apotea's report receipt, reassessment and remediation remain unknown; absence of a new case on 22 December is not proof of a missed report. No automatic new case, test, sanction or compliance finding.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "blocked_by_open_pr"
+      "status": "blocked_by_open_pr",
+      "updated_on": "2026-12-23T12:20:44.000Z",
+      "progress": "Verified #158 on testing main; #159 and #160 merged to feature branches only, not testing main. #161–163 remain open on stacked feature bases. Monitoring still lacks the proposed cross-reference; keep pending until cumulative reviewed delivery to testing main. Previously notified unchanged suggestion."
     },
     {
       "id": "source-f196c655d585268692b9da69|Sweden|monitoring|pts-case-specific-method-and-banking-plan",
@@ -8627,7 +8832,9 @@
       "missing_record_handoff": "The canonical deliveries correctly describe no new reporting channel, but the existing monitoring domain omits the case-specific inspection method and updated banking plan, relevant to future checks of the PTS agency.",
       "limitations": "The H&M inspection dates conflict; do not choose one or universalise test environments or method. No WCAG harmonisation/national adoption/legal citation established. No general alternative approved, no completed bank compliance, no confirmed 2027 website/app selection or outcomes.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "blocked_by_open_pr"
+      "status": "blocked_by_open_pr",
+      "updated_on": "2026-12-23T12:20:44.000Z",
+      "progress": "Verified #158 on testing main; #159 and #160 merged to feature branches only, not testing main. #161–163 remain open on stacked feature bases. Monitoring still lacks the proposed cross-reference; keep pending until cumulative reviewed delivery to testing main. Previously notified unchanged suggestion."
     },
     {
       "id": "source-ec4102cd75719ba6728260e7|Sweden|monitoring|mq-exemption-case-specific-status",
@@ -8643,7 +8850,47 @@
       "missing_record_handoff": "The new evidence is in enforcement and the canonical delivery, but no monitoring-domain cross-reference distinguishes this exemption question from filing routes.",
       "limitations": "The September e-commerce decision is not an exemption decision about in-store ordering screens; no grant, rejection or new route established.",
       "created_on": "2026-12-23T11:07:04.000Z",
-      "status": "blocked_by_open_pr"
+      "status": "blocked_by_open_pr",
+      "updated_on": "2026-12-23T12:20:44.000Z",
+      "progress": "Verified #158 on testing main; #159 and #160 merged to feature branches only, not testing main. #161–163 remain open on stacked feature bases. Monitoring still lacks the proposed cross-reference; keep pending until cumulative reviewed delivery to testing main. Previously notified unchanged suggestion."
+    },
+    {
+      "id": "sweden-pts-commerce-2026-12-23|Sweden|canonical-delivery|post-158-merge-disposition",
+      "country": "Sweden",
+      "target": ".github/agents/research/countries/sweden.json deliveries and generated .github/agents/evidence-routing/events.json",
+      "source_pr": 158,
+      "evidence_fingerprints": [
+        "source-f4829d4c91b63f111ecfcdb1",
+        "source-b4dfe64037e189b6b4323c22",
+        "source-c0e9530d6219c40e6648cf9b",
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-cedf29d016120a92fc7e9267",
+        "source-6346ac4f48663d51393c1005",
+        "source-cfb8c85bf86a066de5c5fe3f",
+        "source-fa7dbca80b54425a6a56c089"
+      ],
+      "created_on": "2026-12-23T12:20:44.000Z",
+      "status": "blocked_by_open_pr",
+      "proposed_change": "After the remaining stacked Swedish changes have been reviewed and delivered to testing main, set the enforcement destination of sweden-pts-commerce-2026-12-23 from proposed to already_present, retain pr:158 and outstanding follow-up questions, preserve all original dates and regenerate the routing index. Incorporate into the previously suggested Swedish monitoring follow-up rather than opening a duplicate PR.",
+      "limitations": "Metadata only. All six #158 files match current testing main. No further public claim, sanctions or new source result. Do not mark #159–163 delivered to main until verified."
+    },
+    {
+      "id": "sweden-pts-follow-up-2026-12-23|sweden-pts-banks-2026-12-23|Sweden|enforcement|stacked-feature-merge-not-main",
+      "country": "Sweden",
+      "target": "EAA enforcement tracking.md and canonical Sweden research, review, public-map and routing projection",
+      "source_pr": 159,
+      "source_prs": [
+        159,
+        160
+      ],
+      "evidence_fingerprints": [
+        "source-39efe3d4ec0270d2f2e1226b",
+        "source-e3bc9a1e6744655f4dee9a35"
+      ],
+      "created_on": "2026-12-23T12:20:44.000Z",
+      "status": "pending_main_delivery",
+      "proposed_change": "After the stacked PR reviews, verify a cumulative head includes #159 and #160 exact evidence, updated enforcement text and later approved changes. Use one maintainer-reviewed delivery PR targeting current testing main (or retarget an appropriate remaining open cumulative PR with the maintainer's decision); inspect full diff and preserve #158 and testing-only work. Do not treat feature-branch merges as testing main publication.",
+      "limitations": "PR #159 merged into enforcement/sweden-pts-commerce-20261223; #160 merged into enforcement/sweden-pts-follow-up-20261223. Neither merge nor source head is ancestral to current testing main b69921f. Current stacked open PRs #161–163 target other features, not main. No new facts inferred. No PR created or changed by router."
     }
   ],
   "processed_deliveries": [
@@ -14722,9 +14969,214 @@
         "retired_policy_matches": 0,
         "all_merge_parents_verified": true
       }
+    },
+    {
+      "delivery_id": "b4af0336-feca-11f1-96ad-e38f3bc590bc",
+      "event": "pull_request.closed",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "merge_sha": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Merged to testing main; all six changed blobs match. Enforcement destination still proposed; queue postmerge normalization with pending monitoring follow-up. No new factual discovery. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "b130fb2e-feca-11f1-9306-4c00f977dedd",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 158,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+      "head_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "merge_sha": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Merged to testing main; all six changed blobs match. Enforcement destination still proposed; queue postmerge normalization with pending monitoring follow-up. No new factual discovery. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "e85661f2-feca-11f1-9334-5ba48c3a3d5c",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "actual_state": "merged",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "merge_sha": "dce2b7ef228c188396baffc32a4852e2de4158f8",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Verified merged to commerce feature branch only; six blobs match merge tree, no ancestry in testing main. Existing monitoring follow-up remains pending. Suggest reviewed cumulative delivery PR to testing main. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "eb6a9552-feca-11f1-82bc-2d3f8e64749f",
+      "event": "pull_request.closed",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 159,
+      "actual_state": "merged",
+      "base_branch": "enforcement/sweden-pts-commerce-20261223",
+      "base_sha": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+      "head_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "merge_sha": "dce2b7ef228c188396baffc32a4852e2de4158f8",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Verified merged to commerce feature branch only; six blobs match merge tree, no ancestry in testing main. Existing monitoring follow-up remains pending. Suggest reviewed cumulative delivery PR to testing main. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
+    },
+    {
+      "delivery_id": "0dec8afe-fecb-11f1-864e-70c529830470",
+      "event": "pull_request.ready_for_review",
+      "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pull_request": 160,
+      "actual_state": "merged",
+      "base_branch": "enforcement/sweden-pts-follow-up-20261223",
+      "base_sha": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+      "head_sha": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+      "merge_sha": "099639b6c732675c12e6e1bea9d266ff30842fae",
+      "checked_on": "2026-12-23T12:20:44.000Z",
+      "outcome": "Ready-for-review event; current actual PR merged to follow-up feature branch only; six blobs verified on merge tree, no ancestry in testing main. Existing banking handoff remains pending. Same cumulative delivery suggestion. Live main unchanged and non-ancestral; existing maintainer conflict decisions remain unchanged; no sync-back draft created.",
+      "preflight": {
+        "testing_main": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+        "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+        "routing_state_parent": "20d616ccc4a035b7a769df1e707b7efe1d9cf9e8",
+        "routing_state_with_lease": "aeaa693add480fabe8bcc7e39569336eecb5364d",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1129,
+          "live": 865,
+          "state": 1211,
+          "watcher": 688,
+          "stack": 1138
+        },
+        "additional_verified_merge_commits": [
+          "dce2b7ef228c188396baffc32a4852e2de4158f8",
+          "099639b6c732675c12e6e1bea9d266ff30842fae"
+        ],
+        "trees": [
+          "0e8ca3c102d7a6c57653bf961329e49de18e3549",
+          "d33218e5e33254b0251b483d990968282c480e03"
+        ]
+      }
     }
   ],
-  "updated_at": "2026-12-23T12:18:20.000Z",
+  "updated_at": "2026-12-23T12:20:44.000Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
