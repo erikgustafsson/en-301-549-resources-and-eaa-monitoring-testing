@@ -3379,6 +3379,180 @@
         "reviewed_on": "2026-12-23",
         "scope_limit": "Letter closing the original case. The wording on 2027 applies to this bank only."
       }
+    },
+    "source-a2f8f417a8c9caccbd932503": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 26-13857, 22 October 2026, Power International. Product and scope on p. 1, assessment on p. 2.",
+      "passage": "EU-försäkran uppfyller tillämpliga lagkrav. Ärendet ska därför avslutas.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-10-22",
+        "document_sha256": "33e8731c0444598e72ee0f52825add3622f4d5a8738e21f25ceab8a060a5981b",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "The declaration met the requirements PTS checked. No technical finding about device accessibility."
+      }
+    },
+    "source-8509186500a64cf9277fa740": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 26-6140, 3 July 2026, Komplett. Product and scope on p. 1, assessment on p. 2.",
+      "passage": "EU-försäkran uppfyller tillämpliga lagkrav. Ärendet ska därför avslutas.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-07-03",
+        "document_sha256": "a8fee722eebdc95db981d629295db285a320b8b47ef14457f9c9fd074475c0ab",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "The declaration met the requirements PTS checked. No technical finding about device accessibility."
+      }
+    },
+    "source-4d28a9f9da7393e81e3a1e8a": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 25-18805, 23 April 2026, HP. Product and scope on p. 1, assessment on p. 2.",
+      "passage": "Av utredningen framgår att produkten inte längre är föremål för tillverkning […] Eftersom Produkten inte längre finns tillgänglig på den svenska onlinemarknaden bedömer PTS att syftet med marknadskontrollen har upphört.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-04-23",
+        "document_sha256": "fc089b964bac7b046a5d2dc1628947f1b36a06ad58fa8fb4b17d47657f8e270e",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "The reason for discontinuance was market availability. No finding on conformity."
+      }
+    },
+    "source-9e9b56dd985af652519a7ab3": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS, Samsung Galaxy A17 5G, 25-18817-29, invitation to comment, p. 1.",
+      "passage": "PTS granskning har avgränsats till ett urval av tillämpliga krav och utgör inte en fullständig kontroll.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-07-01",
+        "document_sha256": "062524954eaff518ddfb994952434f260797942937560ac617eec1dbf22ba144",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Opportunity to comment on the sample. This predates the November decision."
+      }
+    },
+    "source-f1dc88bb60b99522ae2df26b": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "25-18817, protocol enclosed with the 1 July invitation. Brister WEBB and Brister PDF, column A.",
+      "passage": "16 positive finding IDs on Brister WEBB and 6 on Brister PDF.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-07-01",
+        "document_sha256": "fac002f7387c29cf1fd39a142e98214046533b58d5b1168f73af965a93cdf4a1",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Counts are by worksheet. The review concerns information about the Galaxy A17 5G."
+      }
+    },
+    "source-a9950668429e432b3ee62258": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "26-6367-15, PTS file note, registration date 27 August 2026.",
+      "passage": "Aktören som marknadskontrollen riktas mot ändras från Huawei Technologies Deutschland GmbH till CS Megastore (CS-Online A/S)",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-08-27",
+        "document_sha256": "7f561d2d34c27a30453ccf94899e040d6813a92f765e25b5f989e568898338e7",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Change of operator under review. The date at the top is the export date."
+      }
+    },
+    "source-2ec7f5cf937878eddf14a81c": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "26-6367-19, distributor reply of 15 September 2026, p. 1, points 1 and 2.",
+      "passage": "CS-Online A/S har inte sålt någon enhet av produkten till en svensk kund.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Operator account only. The distributor describes one returned unit, not the whole market. Document SHA-256 0a16a8b5018d548eae6d7e2817f2af665241d9be1115e9ba46fabcdf2b1f6e71."
+    },
+    "source-c3dfe71c6e076f48d275e1f9": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "26-6367-23, PTS file note, registration date 17 November 2026.",
+      "passage": "Utredningen i ärendet visar att produkten inte längre saluförs online hos distributör. Ärendet avslutas därför.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-17",
+        "document_sha256": "8151c403c39f9515c213af3fad416dfd96a3af9ca45ff288c81c1ac7a2fc6751",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "The distributor no longer offered the product online. No technical finding on the tablet."
+      }
+    },
+    "source-2713edbb6a9f224bac168533": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "26-8006-3, PTS note of 3 September 2026 on product substitution.",
+      "passage": "produktidentifikation: W302025001 inte säljs på marknaden längre görs ett byte av produkten 2026-09-03.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-09-03",
+        "document_sha256": "a626175d5c00b00d21ce2e473bba7169a9cfe8daf545287205df1f44f687c5e7",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "Identifies a product substitution and change of contact. The export date is later."
+      }
+    },
+    "source-8344cb5588b3b80571269db3": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "26-8006-8, reply of the representative, 21 September 2026.",
+      "passage": "We are the EU Authorized Representative for this product.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Operator account only. The representative supplied a declaration. The message does not establish a test result. Document SHA-256 9a68ac5cd81262762cc96d43f1f4afbfb51b9f3123a360c31ca0c4deee901a7d."
+    },
+    "source-4e267dab9566abfdf517a414": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "26-8006-10, bilingual declaration, issue date 5 January 2026.",
+      "passage": "DoC number: W302025001 […] Product model (product, type, batch or serial number): W30 […] Directive (EU) 2019/882 on the accessibility requirements for products and services",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Operator account only. Manufacturer declaration. A document number alone cannot resolve model identity. Document SHA-256 71ac1e81a906c5f916718d3c942836a8ffd7690ce07c1a0e3f699e40f4c8cb6c."
     }
   },
   "domains": {
@@ -4234,7 +4408,9 @@
         "2026-12-23. Six decisions extend the project list from 16 to 22. Three October records were supplied on 21 December. The three decisions dated 21 December were supplied on 22 December. PTS had no new complete overview after 17 December. The Lyko correction and original are one decision.",
         "2026-12-23. The three new December decisions expressly reject reliance on a separate information sheet. They do not determine every possible contractual arrangement involving a link.",
         "2026-12-23. The 22 December PTS reply complements the 27 November explanation of administrative closure. A reminder, receipt of a report, reassessment, a finding of correction and possible future supervision are separate events. Apotea had no new case on 22 December. Receipt of its report remains unknown.",
-        "2026-12-23. PTS followed up on reports from ten banks in 2026 and closed the initial cases. Its letter to SEB says “kommer att följa upp”. The other nine say “kan komma att följa upp”. The general 2027 plan covers the sector and leaves the selection of individual channels open."
+        "2026-12-23. PTS followed up on reports from ten banks in 2026 and closed the initial cases. Its letter to SEB says “kommer att följa upp”. The other nine say “kan komma att följa upp”. The general 2027 plan covers the sector and leaves the selection of individual channels open.",
+        "2026-12-23. PTS discontinued the HP laptop case on availability grounds. In the Power router and Komplett phone cases PTS accepted the declarations it checked. These three historical closures do not increase the November aggregate by three.",
+        "2026-12-23. Samsung file 25-18817 covers information on the website and in the manual. Huawei’s file note corroborates the reason for closure. The CRELANDER note records a substitution. Treat model and declaration identifiers separately."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -4384,6 +4560,13 @@
           "sources_checked": [],
           "limitations": "One aggregate and ten supporting letters. No later inspection results or penalties established.",
           "next_check": "Check new cases and distinguish website and app reviews from provider self-reports."
+        },
+        {
+          "attempted_on": "2026-12-23",
+          "scope": "Distinguish product availability from checks of declarations and product information.",
+          "sources_checked": [],
+          "limitations": "The records do not establish an assessment of all product functions. No aggregate has been recalculated.",
+          "next_check": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed."
         }
       ],
       "claims": [
@@ -5930,6 +6113,81 @@
             "source-49aed663828d9ecbd1567da5",
             "source-441866f9b556277927a7f63b"
           ]
+        },
+        {
+          "id": "se-pts-26-13857-20261022",
+          "kind": "case",
+          "text": "On 22 October 2026, PTS closed its case concerning the Conecto CR1500 AX1500 Wi-Fi 6 router after finding that the EU declaration of conformity met the requirements it checked.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-13857",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT).",
+          "action_type": "Review of the EU declaration of conformity",
+          "procedural_stage": "closed",
+          "stage_detail": "The declaration met the requirements PTS checked. No technical finding about device accessibility.",
+          "event_on": "2026-10-22",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The declaration met the requirements PTS checked. No technical finding about device accessibility.",
+          "next_check": "Check later files separately before attributing any functional testing.",
+          "source_refs": [
+            "source-a2f8f417a8c9caccbd932503"
+          ]
+        },
+        {
+          "id": "se-pts-26-6140-20260703",
+          "kind": "case",
+          "text": "On 3 July 2026, PTS closed its case concerning the iPhone 16 after finding that the EU declaration of conformity met the requirements it checked.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-6140",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT).",
+          "action_type": "Review of the EU declaration of conformity",
+          "procedural_stage": "closed",
+          "stage_detail": "The declaration met the requirements PTS checked. No technical finding about device accessibility.",
+          "event_on": "2026-07-03",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The declaration met the requirements PTS checked. No technical finding about device accessibility.",
+          "next_check": "Check later files separately before attributing any functional testing.",
+          "source_refs": [
+            "source-8509186500a64cf9277fa740"
+          ]
+        },
+        {
+          "id": "se-pts-25-18805-20260423",
+          "kind": "case",
+          "text": "On 23 April 2026, PTS discontinued its review of the HP ProBook 440 G10 because the laptop was no longer available online in Sweden.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-18805",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT).",
+          "action_type": "Discontinuance",
+          "procedural_stage": "closed",
+          "stage_detail": "The reason for discontinuance was market availability. No finding on conformity.",
+          "event_on": "2026-04-23",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The reason for discontinuance was market availability. No finding on conformity.",
+          "next_check": "Check later files separately before attributing any functional testing.",
+          "source_refs": [
+            "source-4d28a9f9da7393e81e3a1e8a"
+          ]
         }
       ],
       "questions": [
@@ -6088,6 +6346,12 @@
           "question": "Which banks, websites, apps and information documents does PTS actually check in 2027?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "Match new case references and review documents to the initial round before reporting a follow-up outcome."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "How does the W30 declaration map to the replacement CRELANDER product in 26-8006?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A PTS record explicitly links the model, product identifier and declaration number."
         }
       ]
     },
@@ -7555,6 +7819,62 @@
           "reason": "Record the ten initial bank cases and the announced 2027 supervision.",
           "next_action": "Check new cases and distinguish website and app reviews from provider self-reports.",
           "pr": 160
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-products-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-a2f8f417a8c9caccbd932503",
+        "source-8509186500a64cf9277fa740",
+        "source-4d28a9f9da7393e81e3a1e8a",
+        "source-9e9b56dd985af652519a7ab3",
+        "source-f1dc88bb60b99522ae2df26b",
+        "source-8dc14befb04ffce68759eeff",
+        "source-a9950668429e432b3ee62258",
+        "source-2ec7f5cf937878eddf14a81c",
+        "source-c3dfe71c6e076f48d275e1f9",
+        "source-7cf4d19605cd106524a682cb",
+        "source-2713edbb6a9f224bac168533",
+        "source-8344cb5588b3b80571269db3",
+        "source-4e267dab9566abfdf517a414",
+        "source-59571694d462fa04903d528c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The documents illustrate the scope of checks and do not introduce new reporting channels.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Distinguish product availability from checks of declarations and product information.",
+          "next_action": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed.",
+          "pr": 161
         },
         {
           "domain": "adoption",

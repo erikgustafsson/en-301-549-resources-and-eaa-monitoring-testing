@@ -10067,6 +10067,62 @@
       ]
     },
     {
+      "id": "sweden-pts-products-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-a2f8f417a8c9caccbd932503",
+        "source-8509186500a64cf9277fa740",
+        "source-4d28a9f9da7393e81e3a1e8a",
+        "source-9e9b56dd985af652519a7ab3",
+        "source-f1dc88bb60b99522ae2df26b",
+        "source-8dc14befb04ffce68759eeff",
+        "source-a9950668429e432b3ee62258",
+        "source-2ec7f5cf937878eddf14a81c",
+        "source-c3dfe71c6e076f48d275e1f9",
+        "source-7cf4d19605cd106524a682cb",
+        "source-2713edbb6a9f224bac168533",
+        "source-8344cb5588b3b80571269db3",
+        "source-4e267dab9566abfdf517a414",
+        "source-59571694d462fa04903d528c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The documents illustrate the scope of checks and do not introduce new reporting channels.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Distinguish product availability from checks of declarations and product information.",
+          "next_action": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed.",
+          "pr": 161
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
