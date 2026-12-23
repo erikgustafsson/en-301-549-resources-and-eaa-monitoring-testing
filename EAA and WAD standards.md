@@ -25,14 +25,14 @@ Applicability includes the beneficial use of a standard to improve accessibility
     </tr>
   </thead>
   <tbody>
-    <!-- last_verified: 2026-10-01 -->
+    <!-- last_verified: 2026-12-22 -->
     <tr>
       <th scope="row" align="left" valign="top"><a href="https://www.etsi.org/deliver/etsi_en/303900_303999/303919/01.01.01_60/en_303919v010101p.pdf" hreflang="en">ETSI EN 303 919 V1.1.1 (2026-09): Emergency Communications (EMTEL); Accessibility and Interoperability of Emergency Communications</a> (PDF)<br><br>Requirements for accessible, interoperable emergency communications across terminals, communications services and public safety answering points.</th>
       <td align="left" valign="top">No</td>
-      <td align="left" valign="top">V1.1.1 published on 2026-09-02.<br><br><a href="https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=67004" hreflang="en">ETSI development schedule (67004)</a>: OJ citation for V1.1.1 expected 2026-12-16.</td>
+      <td align="left" valign="top">V1.1.1 published on 2026-09-02.<br><br><a href="https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=67004" hreflang="en">ETSI development schedule (67004)</a>: the 2026-12-16 OJ citation target has passed. ETSI still records Delivery to EC as the current status; no achieved OJ citation milestone is recorded.</td>
       <td align="left" valign="top">Supports EAA requirements for accessible emergency communications, including answering 112 calls.</td>
       <td align="left" valign="top">Not applicable</td>
-      <td align="left" valign="top">2026-10-01</td>
+      <td align="left" valign="top">2026-12-22</td>
     </tr>
     <!-- last_verified: 2026-10-01 -->
     <tr>
