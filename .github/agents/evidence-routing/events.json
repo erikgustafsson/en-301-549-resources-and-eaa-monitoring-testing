@@ -10109,7 +10109,8 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "proposed",
           "reason": "Distinguish product availability from checks of declarations and product information.",
-          "next_action": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed."
+          "next_action": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed.",
+          "pr": 161
         },
         {
           "domain": "adoption",
