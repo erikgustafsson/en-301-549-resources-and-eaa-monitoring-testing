@@ -3163,6 +3163,24 @@
         "reviewed_on": "2026-12-23",
         "scope_limit": "Request to correct the shop and information and report by the stated deadline. No later compliance finding."
       }
+    },
+    "source-39efe3d4ec0270d2f2e1226b": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS reply on follow-up after closure, 22 December 2026. Answers on deadlines, evidence, closure, reassessment and Apotea.",
+      "passage": "Tidsfrister bevakas genom påminnelser i vårt ärendehanteringssystem. […] Om en redovisning inte kommer in inom den angivna tidsfristen gör myndigheten en individuell bedömning av vilka ytterligare åtgärder som behövs, inklusive om ett nytt ärende ska inledas. […] Det går därför inte att generellt ange när en skriftlig redovisning är tillräcklig eller när myndigheten behöver genomföra en ny granskning. […] Bedömningen dokumenteras i ärendets beslut som är en offentlig handling. […] När tidsfristen har löpt ut genomför myndigheten en omgranskning av de brister som omfattas av beslutet. […] Även efter att ett ärende har avslutats kan myndigheten genomföra en ny kontroll av samma aktör. […] Inget nytt ärende har startats upp",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original reply, SHA-256 over the decoded plain-text message including line breaks. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-22",
+        "document_sha256": "2efb448bcd1eb63129354774b28250e1082e4f5055999f541c2132f991d47585",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "The authority describes its process. The Apotea reply addresses case registration, not receipt of a report or the outcome of an assessment."
+      }
     }
   },
   "domains": {
@@ -4016,7 +4034,8 @@
         "Coop, 25-20352. Of the eight IDs PTS removed on 5 November, Coop had listed six as work in progress and one as planned on 28 August. ID 2 has no visible match. The PTS official could see no contested points. Coop separately asked whether store-specific PDF leaflets fell outside the service. PTS’s June guidance on documenting disproportionate burden does not establish that it granted an exception for the weekly leaflet.",
         "NetOnNet, 25-20478. The company invoked a transitional provision for older documents in November 2025. PTS recorded the position without expressly endorsing it. The October 2026 action plan has no visible rows to compare with the 14 IDs PTS removed. The decision reports NetOnNet’s target of 29 March 2027 and sets 6 May 2027 as the deadline to remedy and report.",
         "2026-12-23. Six decisions extend the project list from 16 to 22. Three October records were supplied on 21 December. The three decisions dated 21 December were supplied on 22 December. PTS had no new complete overview after 17 December. The Lyko correction and original are one decision.",
-        "2026-12-23. The three new December decisions expressly reject reliance on a separate information sheet. They do not determine every possible contractual arrangement involving a link."
+        "2026-12-23. The three new December decisions expressly reject reliance on a separate information sheet. They do not determine every possible contractual arrangement involving a link.",
+        "2026-12-23. The 22 December PTS reply complements the 27 November explanation of administrative closure. A reminder, receipt of a report, reassessment, a finding of correction and possible future supervision are separate events. Apotea had no new case on 22 December. Receipt of its report remains unknown."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -4152,6 +4171,13 @@
           "sources_checked": [],
           "limitations": "Count the decisions listed here only. The existing November totals use a different date and unit.",
           "next_check": "Review the company responses and any reassessments separately."
+        },
+        {
+          "attempted_on": "2026-12-23",
+          "scope": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
+          "sources_checked": [],
+          "limitations": "No automatic escalation, missed Apotea deadline or successful remediation inferred.",
+          "next_check": "Request the Apotea filing, any new reference and the assessment."
         }
       ],
       "claims": [
@@ -5606,6 +5632,30 @@
           "source_refs": [
             "source-fa7dbca80b54425a6a56c089"
           ]
+        },
+        {
+          "id": "se-pts-follow-up-20261222",
+          "kind": "monitoring_activity",
+          "text": "PTS uses reminders to track deadlines. After each deadline, it reviews the problems listed in the decision. PTS decides in each case whether written evidence is enough or further checks are needed. If a company fails to report on time, PTS considers what action to take, including whether to open a new case.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": null,
+          "sectors": [],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT).",
+          "action_type": "Review of corrective action",
+          "procedural_stage": "ongoing_monitoring",
+          "stage_detail": "PTS assesses the evidence for the issues covered by the decision. A separate later inspection is possible.",
+          "event_on": "2026-12-22",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The reply does not specify a standard test suite, grace period or automatic sanction.",
+          "next_check": "Check the assessment in a specific follow-up file.",
+          "source_refs": [
+            "source-39efe3d4ec0270d2f2e1226b",
+            "source-77d831f25a8d08dbbb004f56"
+          ]
         }
       ],
       "questions": [
@@ -5752,6 +5802,12 @@
           "question": "Can further records in 25-20352 and 25-20478 clarify individual removals, the masked action plans or PTS’s assessment of the PDF arguments?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "A later disclosure or reasoned PTS assessment addresses a specific gap. Leave the other questions open."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Did PTS receive Apotea’s report under 25-18359 or another reference? Has it started or documented the reassessment?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Obtain the receipt date, report and attachments or confirmation that no report has arrived. Obtain any subsequent reference, protocol and decision."
         }
       ]
     },
@@ -7122,6 +7178,49 @@
           "reason": "Add six PTS requests for corrective action in online shops, including the corrected Lyko deadline.",
           "next_action": "Review the company responses and any reassessments separately.",
           "pr": 158
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-follow-up-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-39efe3d4ec0270d2f2e1226b",
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "No new filing route. The reply explains review of evidence and deadlines.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
+          "next_action": "Request the Apotea filing, any new reference and the assessment."
         },
         {
           "domain": "adoption",

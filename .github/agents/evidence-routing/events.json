@@ -9970,6 +9970,49 @@
       ]
     },
     {
+      "id": "sweden-pts-follow-up-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-39efe3d4ec0270d2f2e1226b",
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "No new filing route. The reply explains review of evidence and deadlines.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
+          "next_action": "Request the Apotea filing, any new reference and the assessment."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
