@@ -308,6 +308,7 @@ Type can be:
           </ul>
         </li>
         <li>On 27 November 2026, PTS explained that closing a case for administrative reasons does not end supervision. When a company reports what it has done, PTS opens a new case and can check whether the company fixed the problems.</li>
+        <li>PTS uses reminders to track deadlines. After each deadline, it reviews the problems listed in the decision. PTS decides in each case whether written evidence is enough or further checks are needed. If a company fails to report on time, PTS considers what action to take, including whether to open a new case (PTS reply, 2026-12-22).</li>
         <li>PTS records show that the agency sent its decisions to MQ on 9 September 2026 and to Biltema and Åhléns on 11 September. On 15 October 2026, PTS decided to close all three initial cases, before the companies’ reporting deadlines.</li>
     </ul>
       <p>In its reply of 19 November 2026, the Swedish Consumer Agency (Konsumentverket) said it had handled no <strong>passenger transport</strong> cases based solely on the Swedish Accessibility Act. No company had reported accessibility defects to the agency under the Act by that date. Most of its work on disability rights fell under EU passenger rights rules. The agency said it did not use supervision plans. To choose cases, it considered factors such as company size, the number of complaints and companies’ own reports of defects. It gave none of these factors a fixed weight.</p>
