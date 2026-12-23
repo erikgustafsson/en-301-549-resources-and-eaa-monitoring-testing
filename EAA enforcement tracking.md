@@ -264,6 +264,9 @@ Type can be:
       <p><strong>E-commerce</strong></p>
       <p>PTS asked each company below to fix problems in its online shop and in the information it provides about accessibility. Each deadline covers both the fixes and a written report to PTS. In each case, PTS found that the general terms or an equivalent document lacked required accessibility information.</p>
       <ul>
+        <li>Systembolaget (decision 21 December 2026, deadline 21 June 2027).</li>
+        <li>Stadium (decision 21 December 2026, deadline 21 June 2027).</li>
+        <li>Lyko (decision 21 December 2026, deadline 21 June 2027).</li>
         <li>Mathem (decision 14 December 2026, deadline 15 May 2027).</li>
         <li>Adlibris (decision 14 December 2026, deadline 31 May 2027).</li>
         <li>Apotek Hjärtat (decision 10 December 2026, deadline 10 June 2027).</li>
@@ -276,14 +279,17 @@ Type can be:
         <li>Coop (decision 5 November 2026, deadline 5 May 2027).</li>
         <li>XXL (decision 5 November 2026, deadline 5 May 2027).</li>
         <li>Kronans Apotek (decision 4 November 2026, deadline 4 May 2027).</li>
+        <li>Boozt (decision 13 October 2026, deadline 13 April 2027).</li>
+        <li>Clas Ohlson (decision 13 October 2026, deadline 13 April 2027).</li>
+        <li>Apoteket (decision 5 October 2026, deadline 26 March 2027).</li>
         <li>Biltema (decision 11 September 2026, deadline 31 March 2027).</li>
         <li>Åhléns (decision 11 September 2026, deadline 1 February 2027).</li>
         <li>MQ (decision 8 September 2026, deadline 31 January 2027).</li>
         <li>Apotea (decision 26 June 2026, deadline 18 December 2026).</li>
       </ul>
-      <p>In the five December e-commerce decisions, PTS said it used WCAG 2.2 levels A and AA as guidance when interpreting the accessibility requirements. Its sample included the homepage, a product page and the search function.</p>
-      <p>In the Ellos and Apotek Hjärtat cases, PTS found that referring to a separate accessibility statement in the terms was insufficient. Ellos had also included a summary. In the Hemköp and Adlibris cases, PTS explained that the information must appear in the terms or another document that serves the same contractual purpose.</p>
-      <p>PTS supplied these decisions on request. They date from 26 June to 14 December 2026. None imposed a financial penalty.</p>
+      <p>In the eight December e-commerce decisions, PTS said it used WCAG 2.2 levels A and AA as guidance when interpreting the accessibility requirements. Its sample included the homepage, a product page and the search function.</p>
+      <p>In the Ellos and Apotek Hjärtat cases, PTS found that referring to a separate accessibility statement in the terms was insufficient. Ellos had also included a summary. In the Hemköp and Adlibris cases, PTS explained that the information must appear in the terms or another document that serves the same contractual purpose. In the Stadium, Systembolaget and Lyko decisions, PTS said a separate information sheet was insufficient.</p>
+      <p>PTS supplied the 22 decisions listed here on request. They date from 26 June to 21 December 2026. None imposed a financial penalty.</p>
       <ul>
         <li><strong>Products:</strong> On 23 October 2025, Sweden’s Post and Telecom Authority (PTS) announced checks of laptops, smartphones and tablets, focusing on EU declarations of conformity and certain digital product information. <strong>Official authority publication:</strong> <a href="https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-marknadskontroll/">PTS product checks</a>.</li>
         <li><strong>E-commerce:</strong> On 15 October 2025, PTS announced that its first checks of e-commerce services had begun. This round covered the websites of larger operators established in Sweden that sell products online. The checks focused on the homepage, a product page and search; apps were excluded. <strong>Official authority publication:</strong> <a href="https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-en-tillsyn-av-e-handelstjanster/">PTS e-commerce supervision</a>.</li>
@@ -308,7 +314,7 @@ Type can be:
       <p>As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into <strong>e-book services</strong>. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.</p>
     </td>
     <td align="left" valign="top">2025-10-15</td>
-    <td align="left" valign="top">2026-12-18</td>
+    <td align="left" valign="top">2026-12-23</td>
   </tr>
 </table>
 
