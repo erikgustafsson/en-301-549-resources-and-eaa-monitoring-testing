@@ -1,10 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "evidence-routing-20261223-0c8cf5e4-ktysyarfa6",
-    "acquired_at": "2026-12-23T18:26:38.000Z",
-    "expires_at": "2026-12-23T18:56:38.000Z"
-  },
+  "lease": null,
   "processed_events": [
     {
       "delivery_id": "444fa3c0-b8d9-11f1-90b0-f181c60ade89",
@@ -7523,6 +7519,126 @@
         ],
         "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
         "policy_checked_sha_count": 1900
+      }
+    },
+    {
+      "delivery_id": "0c8cf5e4-fefe-11f1-9271-c009eec0e3a8",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 132,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+      "head_sha": "f1cea9256ecd07e09f477fe9830b43c0b68ce9ff",
+      "merge_sha": "968d9a47399114fb47f179b4eb24717db5931430",
+      "checked_on": "2026-12-23T18:29:49.000Z",
+      "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition. Both PRs share the same merged SHA; do not double-count.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "routing_state_parent": "d4464ad089fcad33474b54cec08a8e8a20c67245",
+        "routing_state_with_lease": "7a2f2ecad3489310f26739c930506aadfc3a9d1b",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 872,
+          "state": 1218,
+          "watcher": 688
+        },
+        "additional_verified_live_commits": [
+          "df6b7a88f2dc587374b7ea894093463ec981714f",
+          "98b0b6a63fefe5d168904183f48f37e332f1130e",
+          "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+        ],
+        "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "merge_base": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
+      }
+    },
+    {
+      "delivery_id": "0d95c718-fefe-11f1-8a35-8f8fdaec0801",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 131,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+      "head_sha": "6f2cbf7394b391ac7032ebab20820681d35393f6",
+      "merge_sha": "968d9a47399114fb47f179b4eb24717db5931430",
+      "checked_on": "2026-12-23T18:29:49.000Z",
+      "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition. Both PRs share the same merged SHA; do not double-count.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "routing_state_parent": "d4464ad089fcad33474b54cec08a8e8a20c67245",
+        "routing_state_with_lease": "7a2f2ecad3489310f26739c930506aadfc3a9d1b",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 872,
+          "state": 1218,
+          "watcher": 688
+        },
+        "additional_verified_live_commits": [
+          "df6b7a88f2dc587374b7ea894093463ec981714f",
+          "98b0b6a63fefe5d168904183f48f37e332f1130e",
+          "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+        ],
+        "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "merge_base": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
+      }
+    },
+    {
+      "delivery_id": "4ea157cc-fefe-11f1-93f0-ef400237521e",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 133,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "968d9a47399114fb47f179b4eb24717db5931430",
+      "head_sha": "98b0b6a63fefe5d168904183f48f37e332f1130e",
+      "merge_sha": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+      "checked_on": "2026-12-23T18:29:49.000Z",
+      "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "routing_state_parent": "d4464ad089fcad33474b54cec08a8e8a20c67245",
+        "routing_state_with_lease": "7a2f2ecad3489310f26739c930506aadfc3a9d1b",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 872,
+          "state": 1218,
+          "watcher": 688
+        },
+        "additional_verified_live_commits": [
+          "df6b7a88f2dc587374b7ea894093463ec981714f",
+          "98b0b6a63fefe5d168904183f48f37e332f1130e",
+          "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+        ],
+        "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "merge_base": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
       }
     }
   ],
@@ -16504,9 +16620,129 @@
         "source_head": "678ae36cc3a46004f3e19edbd6cc9312c1f8b3ad",
         "policy_checked_sha_count": 1900
       }
+    },
+    {
+      "delivery_id": "0c8cf5e4-fefe-11f1-9271-c009eec0e3a8",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 132,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+      "head_sha": "f1cea9256ecd07e09f477fe9830b43c0b68ce9ff",
+      "merge_sha": "968d9a47399114fb47f179b4eb24717db5931430",
+      "checked_on": "2026-12-23T18:29:49.000Z",
+      "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition. Both PRs share the same merged SHA; do not double-count.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "routing_state_parent": "d4464ad089fcad33474b54cec08a8e8a20c67245",
+        "routing_state_with_lease": "7a2f2ecad3489310f26739c930506aadfc3a9d1b",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 872,
+          "state": 1218,
+          "watcher": 688
+        },
+        "additional_verified_live_commits": [
+          "df6b7a88f2dc587374b7ea894093463ec981714f",
+          "98b0b6a63fefe5d168904183f48f37e332f1130e",
+          "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+        ],
+        "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "merge_base": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
+      }
+    },
+    {
+      "delivery_id": "0d95c718-fefe-11f1-8a35-8f8fdaec0801",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 131,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+      "head_sha": "6f2cbf7394b391ac7032ebab20820681d35393f6",
+      "merge_sha": "968d9a47399114fb47f179b4eb24717db5931430",
+      "checked_on": "2026-12-23T18:29:49.000Z",
+      "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition. Both PRs share the same merged SHA; do not double-count.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "routing_state_parent": "d4464ad089fcad33474b54cec08a8e8a20c67245",
+        "routing_state_with_lease": "7a2f2ecad3489310f26739c930506aadfc3a9d1b",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 872,
+          "state": 1218,
+          "watcher": 688
+        },
+        "additional_verified_live_commits": [
+          "df6b7a88f2dc587374b7ea894093463ec981714f",
+          "98b0b6a63fefe5d168904183f48f37e332f1130e",
+          "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+        ],
+        "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "merge_base": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
+      }
+    },
+    {
+      "delivery_id": "4ea157cc-fefe-11f1-93f0-ef400237521e",
+      "event": "pull_request.closed",
+      "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+      "pull_request": 133,
+      "actual_state": "merged",
+      "base_branch": "main",
+      "base_sha": "968d9a47399114fb47f179b4eb24717db5931430",
+      "head_sha": "98b0b6a63fefe5d168904183f48f37e332f1130e",
+      "merge_sha": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+      "checked_on": "2026-12-23T18:29:49.000Z",
+      "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition.",
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_main": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "routing_state_parent": "d4464ad089fcad33474b54cec08a8e8a20c67245",
+        "routing_state_with_lease": "7a2f2ecad3489310f26739c930506aadfc3a9d1b",
+        "watcher": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "policy": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "verified_all_anchors_and_write_parent_ancestry": true,
+        "all_merge_parents_verified": true,
+        "retired_policy_matches": 0,
+        "ancestry_counts": {
+          "testing": 1146,
+          "live": 872,
+          "state": 1218,
+          "watcher": 688
+        },
+        "additional_verified_live_commits": [
+          "df6b7a88f2dc587374b7ea894093463ec981714f",
+          "98b0b6a63fefe5d168904183f48f37e332f1130e",
+          "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+        ],
+        "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "merge_base": "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
+      }
     }
   ],
-  "updated_at": "2026-12-23T12:40:40.000Z",
+  "updated_at": "2026-12-23T18:29:49.000Z",
   "sync_back": {
     "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
       "41ee6327be9fb745b0b022ae116ce6e6cea2b81c": {
@@ -18947,12 +19183,146 @@
         },
         "verified_at": "2026-12-21T08:55:14Z",
         "last_reconciliation": {
-          "checked_on": "2026-12-23T12:40:40.000Z",
+          "checked_on": "2026-12-23T18:29:49.000Z",
           "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
-          "live_main": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+          "live_main": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
           "live_merge_is_ancestor": false,
-          "source_unchanged": true,
           "blocking_files": [
+            {
+              "files": [
+                "CONTRIBUTING.md",
+                "assets/contributing/making-changes-in-github.pptx"
+              ],
+              "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+            }
+          ],
+          "existing_testing_sync_draft": null,
+          "new_live_merge_shas": [
+            "968d9a47399114fb47f179b4eb24717db5931430",
+            "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+          ],
+          "outcome": "Prior maintainer decision still pending; latest source public pages and canonical evidence compared, eight distinct additive transfer reviews remain; no draft or incorporation."
+        }
+      },
+      "968d9a47399114fb47f179b4eb24717db5931430": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 132,
+        "live_prs": [
+          131,
+          132
+        ],
+        "live_merge_sha": "968d9a47399114fb47f179b4eb24717db5931430",
+        "covered_live_shas": [
+          "968d9a47399114fb47f179b4eb24717db5931430"
+        ],
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "base": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "status": "blocked_by_substantive_conflict",
+        "approval_pending": true,
+        "blocking_live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+          "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+          "live_merge_is_ancestor": false,
+          "merge_base": [
+            "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
+          ],
+          "changed_files_from_live_prs": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/poland.json",
+            ".github/agents/research/countries/sweden.json",
+            ".github/agents/research/intakes/poland-uke-products-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-banks-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-commerce-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-follow-up-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-products-2026-12-23.json",
+            "EAA authorities and reporting by country.md",
+            "EAA enforcement tracking.md",
+            ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-methods-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-submissions-2026-12-23.json"
+          ],
+          "full_diff": [
+            [
+              ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+              "c519b07020ec25fd3a894cea1c7167a5c8c6fa22",
+              "a43b08107bba613938159ba2decffe4daaa8e525"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+              "1edfc499af7ef4dc6c9a8e7e56b42053e64ed290",
+              "cb00bec9afde241ef06a19bdfed1398e9409cf9f"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+              "1bc7d331b0eb336e821dfda21b5587274fc9871b",
+              "72c1e05b7c97257d93a2e77594fc951c985770c1"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+              "f90f3f67984ac900f7874169981232c59fb458a7",
+              "b18fa817d7d46acb57a1235330697e48c7c35168"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+              "bc740fe9d4efc63f385e5350316a43cd841bd376",
+              "f87c50bfb4534dc01eac221cbbac079dd97ad9bd"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+              "96a9bdeecee3cf77bc0eaef35301f57c20c81ac0",
+              "017ad63763232d5ddbf4beb685d925f781c1d5c2"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+              "a200418de78fd9721ae10374e28411886bd14bb3",
+              "bf2cf80a343511bc45da25840bc6acd5ff81726e"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+              "461d06984d9487bea1a44082a38fffd7418b941c",
+              "f5a9c9df07794b5186dbb2ca2fb1f0e5c057cf18"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+              "908c0b1048a84d6ef215b2468c601832f807c542",
+              "6cc103fcc7f54602b44fec84b39ceef6c24e7851"
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "6ad015febe6b9949f17beb2a3dd690ddee950cee",
+              "d39a6d331d8ff22b42d8dc138de4016ed1e40e86"
+            ],
+            [
+              ".github/agents/research/countries/sweden.json",
+              "76947010bf94b58a190bdef806b8831f7c8d4620",
+              "31e87174ce68293cce5497dc9343185ade13609f"
+            ],
+            [
+              "Accessibility Statement Template.md",
+              "93230df6f75adf5a90582614f4cd9a815bb2b9cb",
+              "3fdae8191e179d802710e7da2d39b9cab9dd8a6e"
+            ],
             [
               "CONTRIBUTING.md",
               "e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
@@ -18964,18 +19334,857 @@
               "22522b735de30d28e5be9ffbfaf96d5ef127ada4"
             ]
           ],
-          "distinct_tree_files": 25,
-          "existing_testing_sync_draft": null,
-          "open_testing_prs": [
-            157
+          "common_base_comparison": [
+            [
+              ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+              "c519b07020ec25fd3a894cea1c7167a5c8c6fa22",
+              "a43b08107bba613938159ba2decffe4daaa8e525",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+              "1edfc499af7ef4dc6c9a8e7e56b42053e64ed290",
+              "cb00bec9afde241ef06a19bdfed1398e9409cf9f",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+              "1bc7d331b0eb336e821dfda21b5587274fc9871b",
+              "72c1e05b7c97257d93a2e77594fc951c985770c1",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+              "f90f3f67984ac900f7874169981232c59fb458a7",
+              "b18fa817d7d46acb57a1235330697e48c7c35168",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+              "bc740fe9d4efc63f385e5350316a43cd841bd376",
+              "f87c50bfb4534dc01eac221cbbac079dd97ad9bd",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+              "96a9bdeecee3cf77bc0eaef35301f57c20c81ac0",
+              "017ad63763232d5ddbf4beb685d925f781c1d5c2",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+              "a200418de78fd9721ae10374e28411886bd14bb3",
+              "bf2cf80a343511bc45da25840bc6acd5ff81726e",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+              "461d06984d9487bea1a44082a38fffd7418b941c",
+              "f5a9c9df07794b5186dbb2ca2fb1f0e5c057cf18",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+              "908c0b1048a84d6ef215b2468c601832f807c542",
+              "6cc103fcc7f54602b44fec84b39ceef6c24e7851",
+              null
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "6ad015febe6b9949f17beb2a3dd690ddee950cee",
+              "d39a6d331d8ff22b42d8dc138de4016ed1e40e86",
+              "52d7a4eb021d41723e7033f96cdd70e51a529f28"
+            ],
+            [
+              ".github/agents/research/countries/sweden.json",
+              "76947010bf94b58a190bdef806b8831f7c8d4620",
+              "31e87174ce68293cce5497dc9343185ade13609f",
+              "c24dd91cba35192bf3cada24dd46268e3c3c19e4"
+            ],
+            [
+              "Accessibility Statement Template.md",
+              "93230df6f75adf5a90582614f4cd9a815bb2b9cb",
+              "3fdae8191e179d802710e7da2d39b9cab9dd8a6e",
+              "51d39cf3732de6f65f52d4baad979de706b3ebbc"
+            ],
+            [
+              "CONTRIBUTING.md",
+              "e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
+              "36cdd7741183e1f32e4ef9aef1f50f640cbde3ad",
+              "e2cd1f87d2763f2bfe1afe2320a8b638672631d8"
+            ],
+            [
+              "assets/contributing/making-changes-in-github.pptx",
+              null,
+              "22522b735de30d28e5be9ffbfaf96d5ef127ada4",
+              null
+            ]
           ],
-          "open_live_prs": [
-            133,
-            132,
-            131
+          "comparison": {
+            "public_pages_equal": [
+              "EAA authorities and reporting by country.md",
+              "EAA enforcement tracking.md",
+              "EAA sanctions.md",
+              "EN 301 549 adoption.md",
+              "EAA and WAD standards.md"
+            ],
+            "poland_canonical_equal": true,
+            "sweden_evidence_objects_equal": 196,
+            "sweden_enforcement_claims_equal": 62,
+            "sweden_research_attempts_equal": 21,
+            "sweden_open_questions_equal": 30,
+            "sweden_monitoring_sanctions_adoption_equal": true,
+            "sweden_deliveries_count": 33,
+            "sweden_changed_delivery": [
+              [
+                "sweden-hm-language-scope-20261216",
+                [
+                  [
+                    "/destinations/1/reason",
+                    "The disclosure decision does not change penalties or enforcement powers.",
+                    "The decision concerns disclosure and does not address penalties or enforcement powers."
+                  ]
+                ]
+              ]
+            ],
+            "sweden_knowledge_note_wording": {
+              "t": 46,
+              "l": 46,
+              "testing_only": [
+                "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not establish which markets share the issue or whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216."
+              ],
+              "live_only": [
+                "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not name individual additional markets or establish whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216."
+              ]
+            },
+            "live_only_review_metadata": [
+              {
+                "path": ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "966469c29657c0444b0c9fbb6e7e02199f4b0425",
+                  "testing_merge": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "204c4297bb4c9c77d07875837873e04e5890269c721098a73adeb371c7a769b9",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "2d83261fa336f644df8a0216f87b6135aa9af5f8",
+                  "testing_merge": "cc0d7452670a04869a07dad2ead8f44b4a960c33",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "b61110c436babbd554aa45e7769284333e79392c890328628735276083bdd0b0",
+                  "reporting_row_sha256": "5a3607dad561585a0120423cd6c434b9111bfdaa018ede1c46af61ee8295440f",
+                  "scope": "The two public additions match testing PR #152. The enforcement row also includes the later PTS closure entries already on live. The source record and routing index preserve the live wording for H&M and the Ellos disclosure decision. The original review above describes the testing version."
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+                  "testing_merge": "099639b6c732675c12e6e1bea9d266ff30842fae",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+                  "testing_merge": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+                  "testing_merge": "dce2b7ef228c188396baffc32a4852e2de4158f8",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+                  "testing_merge": "6035913c6a09a1526bbd388d5dfa7915d177e1f3",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+                  "testing_merge": "031693bdd7402bcb747f54d450cdcaad650d3542",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "d5c0e606f73c5b8aadd11794e0039293f8009c216910a2a595a8f06d8832a61d",
+                  "scope": "Research only. The public page and map remain at the live base. Shared PTS sources are included for independent review. The original review and its row fingerprints above describe the testing version."
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "9ad3451ac5d93998fb05e13b3f8a1014930e575a",
+                  "testing_merge": "f0fa9bcaaab78952142a4ff20e44cf8c142c31bd",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "d5c0e606f73c5b8aadd11794e0039293f8009c216910a2a595a8f06d8832a61d",
+                  "scope": "Research only. The public page and map remain at the live base. Shared PTS sources are included for independent review. The original review and its row fingerprints above describe the testing version."
+                }
+              }
+            ],
+            "intakes_equal": true,
+            "public_map_equal": true,
+            "first_merged_tree_files_verified": true,
+            "pr131_head_files_verified": true,
+            "pr131_overlapping_files_superseded_by_cumulative_132": [
+              ".github/agents/enforcement/public-map.json",
+              ".github/agents/evidence-routing/events.json",
+              ".github/agents/research/countries/sweden.json",
+              "EAA enforcement tracking.md"
+            ]
+          },
+          "source_head_check_runs": [
+            [
+              "6f2cbf7394b391ac7032ebab20820681d35393f6",
+              [
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "EAA Privacy Gate",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "Content",
+                  "completed",
+                  "success"
+                ]
+              ]
+            ],
+            [
+              "f1cea9256ecd07e09f477fe9830b43c0b68ce9ff",
+              [
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "EAA Privacy Gate",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "Content",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ]
+              ]
+            ],
+            [
+              "98b0b6a63fefe5d168904183f48f37e332f1130e",
+              [
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "EAA Privacy Gate",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "Content",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ]
+              ]
+            ]
           ],
-          "outcome": "Prior conflict decision pending, no draft or new notification; no live merge incorporation recorded."
-        }
+          "existing_testing_prs": [
+            [
+              157,
+              "codex/standards-en303919-oj-status-20261222",
+              "7262245ee13b5a3ec850255cfc6f8f0e04adb91c"
+            ]
+          ],
+          "pending_sync_branches": [
+            [
+              "codex/sync-live-main-2026-12-09",
+              "0068bfe226b85bb781e9fd33552463eddfbddae9"
+            ],
+            [
+              "codex/sync-live-main-2026-12-15",
+              "2843883d73096eb0f3ed1fdc62ab77547baae35e"
+            ]
+          ],
+          "combined_transfer_review": "Not performed: no combined head or prepared draft; unresolved existing guide/PowerPoint decision. Source head checks completed successfully, not candidate checks.",
+          "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition."
+        },
+        "verified_at": "2026-12-23T18:29:49.000Z",
+        "notified_at": "2026-12-23T18:29:49.000Z"
+      },
+      "3bb86094b3bfcc54905ecb7dff865e41697d2e94": {
+        "source_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+        "live_pr": 133,
+        "live_prs": [
+          133
+        ],
+        "live_merge_sha": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+        "covered_live_shas": [
+          "968d9a47399114fb47f179b4eb24717db5931430",
+          "3bb86094b3bfcc54905ecb7dff865e41697d2e94"
+        ],
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "base": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "branch": null,
+        "head": null,
+        "draft_pr": null,
+        "status": "blocked_by_substantive_conflict",
+        "approval_pending": true,
+        "blocking_live_sha": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+        "conflicts": [
+          {
+            "files": [
+              "CONTRIBUTING.md",
+              "assets/contributing/making-changes-in-github.pptx"
+            ],
+            "decision": "Restore the exact PowerPoint removed by merged testing #139 and include the new guide download, or preserve its absence in testing and omit the dependent link. Testing #138 described a staging-only exercise; neither rationale authorizes reversing #139."
+          }
+        ],
+        "checks": {
+          "testing_tree": "666308e1a8db5990e7a6814b88cfc84d27686841",
+          "live_tree": "3bb86094b3bfcc54905ecb7dff865e41697d2e94",
+          "live_merge_is_ancestor": false,
+          "merge_base": [
+            "3cabcdca74f50e8b26a20ba42c8b06acf220f9bd"
+          ],
+          "changed_files_from_live_prs": [
+            ".github/agents/enforcement/public-map.json",
+            ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+            ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+            ".github/agents/evidence-routing/events.json",
+            ".github/agents/research/countries/poland.json",
+            ".github/agents/research/countries/sweden.json",
+            ".github/agents/research/intakes/poland-uke-products-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-banks-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-commerce-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-follow-up-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-products-2026-12-23.json",
+            "EAA authorities and reporting by country.md",
+            "EAA enforcement tracking.md",
+            ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+            ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-methods-2026-12-23.json",
+            ".github/agents/research/intakes/sweden-pts-submissions-2026-12-23.json"
+          ],
+          "full_diff": [
+            [
+              ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+              "c519b07020ec25fd3a894cea1c7167a5c8c6fa22",
+              "a43b08107bba613938159ba2decffe4daaa8e525"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+              "1edfc499af7ef4dc6c9a8e7e56b42053e64ed290",
+              "cb00bec9afde241ef06a19bdfed1398e9409cf9f"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+              "1bc7d331b0eb336e821dfda21b5587274fc9871b",
+              "72c1e05b7c97257d93a2e77594fc951c985770c1"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+              "f90f3f67984ac900f7874169981232c59fb458a7",
+              "b18fa817d7d46acb57a1235330697e48c7c35168"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+              "bc740fe9d4efc63f385e5350316a43cd841bd376",
+              "f87c50bfb4534dc01eac221cbbac079dd97ad9bd"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+              "96a9bdeecee3cf77bc0eaef35301f57c20c81ac0",
+              "017ad63763232d5ddbf4beb685d925f781c1d5c2"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+              "a200418de78fd9721ae10374e28411886bd14bb3",
+              "bf2cf80a343511bc45da25840bc6acd5ff81726e"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+              "461d06984d9487bea1a44082a38fffd7418b941c",
+              "f5a9c9df07794b5186dbb2ca2fb1f0e5c057cf18"
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+              "908c0b1048a84d6ef215b2468c601832f807c542",
+              "6cc103fcc7f54602b44fec84b39ceef6c24e7851"
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "6ad015febe6b9949f17beb2a3dd690ddee950cee",
+              "d39a6d331d8ff22b42d8dc138de4016ed1e40e86"
+            ],
+            [
+              ".github/agents/research/countries/sweden.json",
+              "76947010bf94b58a190bdef806b8831f7c8d4620",
+              "31e87174ce68293cce5497dc9343185ade13609f"
+            ],
+            [
+              "Accessibility Statement Template.md",
+              "93230df6f75adf5a90582614f4cd9a815bb2b9cb",
+              "3fdae8191e179d802710e7da2d39b9cab9dd8a6e"
+            ],
+            [
+              "CONTRIBUTING.md",
+              "e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
+              "36cdd7741183e1f32e4ef9aef1f50f640cbde3ad"
+            ],
+            [
+              "assets/contributing/making-changes-in-github.pptx",
+              null,
+              "22522b735de30d28e5be9ffbfaf96d5ef127ada4"
+            ]
+          ],
+          "common_base_comparison": [
+            [
+              ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+              "c519b07020ec25fd3a894cea1c7167a5c8c6fa22",
+              "a43b08107bba613938159ba2decffe4daaa8e525",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+              "1edfc499af7ef4dc6c9a8e7e56b42053e64ed290",
+              "cb00bec9afde241ef06a19bdfed1398e9409cf9f",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+              "1bc7d331b0eb336e821dfda21b5587274fc9871b",
+              "72c1e05b7c97257d93a2e77594fc951c985770c1",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-closures-2026-12-18.json",
+              "f90f3f67984ac900f7874169981232c59fb458a7",
+              "b18fa817d7d46acb57a1235330697e48c7c35168",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+              "bc740fe9d4efc63f385e5350316a43cd841bd376",
+              "f87c50bfb4534dc01eac221cbbac079dd97ad9bd",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+              "96a9bdeecee3cf77bc0eaef35301f57c20c81ac0",
+              "017ad63763232d5ddbf4beb685d925f781c1d5c2",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+              "a200418de78fd9721ae10374e28411886bd14bb3",
+              "bf2cf80a343511bc45da25840bc6acd5ff81726e",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+              "461d06984d9487bea1a44082a38fffd7418b941c",
+              "f5a9c9df07794b5186dbb2ca2fb1f0e5c057cf18",
+              null
+            ],
+            [
+              ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+              "908c0b1048a84d6ef215b2468c601832f807c542",
+              "6cc103fcc7f54602b44fec84b39ceef6c24e7851",
+              null
+            ],
+            [
+              ".github/agents/evidence-routing/events.json",
+              "6ad015febe6b9949f17beb2a3dd690ddee950cee",
+              "d39a6d331d8ff22b42d8dc138de4016ed1e40e86",
+              "52d7a4eb021d41723e7033f96cdd70e51a529f28"
+            ],
+            [
+              ".github/agents/research/countries/sweden.json",
+              "76947010bf94b58a190bdef806b8831f7c8d4620",
+              "31e87174ce68293cce5497dc9343185ade13609f",
+              "c24dd91cba35192bf3cada24dd46268e3c3c19e4"
+            ],
+            [
+              "Accessibility Statement Template.md",
+              "93230df6f75adf5a90582614f4cd9a815bb2b9cb",
+              "3fdae8191e179d802710e7da2d39b9cab9dd8a6e",
+              "51d39cf3732de6f65f52d4baad979de706b3ebbc"
+            ],
+            [
+              "CONTRIBUTING.md",
+              "e2cd1f87d2763f2bfe1afe2320a8b638672631d8",
+              "36cdd7741183e1f32e4ef9aef1f50f640cbde3ad",
+              "e2cd1f87d2763f2bfe1afe2320a8b638672631d8"
+            ],
+            [
+              "assets/contributing/making-changes-in-github.pptx",
+              null,
+              "22522b735de30d28e5be9ffbfaf96d5ef127ada4",
+              null
+            ]
+          ],
+          "comparison": {
+            "public_pages_equal": [
+              "EAA authorities and reporting by country.md",
+              "EAA enforcement tracking.md",
+              "EAA sanctions.md",
+              "EN 301 549 adoption.md",
+              "EAA and WAD standards.md"
+            ],
+            "poland_canonical_equal": true,
+            "sweden_evidence_objects_equal": 196,
+            "sweden_enforcement_claims_equal": 62,
+            "sweden_research_attempts_equal": 21,
+            "sweden_open_questions_equal": 30,
+            "sweden_monitoring_sanctions_adoption_equal": true,
+            "sweden_deliveries_count": 33,
+            "sweden_changed_delivery": [
+              [
+                "sweden-hm-language-scope-20261216",
+                [
+                  [
+                    "/destinations/1/reason",
+                    "The disclosure decision does not change penalties or enforcement powers.",
+                    "The decision concerns disclosure and does not address penalties or enforcement powers."
+                  ]
+                ]
+              ]
+            ],
+            "sweden_knowledge_note_wording": {
+              "t": 46,
+              "l": 46,
+              "testing_only": [
+                "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not establish which markets share the issue or whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216."
+              ],
+              "live_only": [
+                "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not name individual additional markets or establish whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216."
+              ]
+            },
+            "live_only_review_metadata": [
+              {
+                "path": ".github/agents/enforcement/reviews/poland-uke-products-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "966469c29657c0444b0c9fbb6e7e02199f4b0425",
+                  "testing_merge": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "204c4297bb4c9c77d07875837873e04e5890269c721098a73adeb371c7a769b9",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-konsumentverket-2026-12-18.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "2d83261fa336f644df8a0216f87b6135aa9af5f8",
+                  "testing_merge": "cc0d7452670a04869a07dad2ead8f44b4a960c33",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "b61110c436babbd554aa45e7769284333e79392c890328628735276083bdd0b0",
+                  "reporting_row_sha256": "5a3607dad561585a0120423cd6c434b9111bfdaa018ede1c46af61ee8295440f",
+                  "scope": "The two public additions match testing PR #152. The enforcement row also includes the later PTS closure entries already on live. The source record and routing index preserve the live wording for H&M and the Ellos disclosure decision. The original review above describes the testing version."
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-banks-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+                  "testing_merge": "099639b6c732675c12e6e1bea9d266ff30842fae",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-commerce-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+                  "testing_merge": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-follow-up-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+                  "testing_merge": "dce2b7ef228c188396baffc32a4852e2de4158f8",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-products-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+                  "testing_merge": "6035913c6a09a1526bbd388d5dfa7915d177e1f3",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+                  "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+                  "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-methods-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+                  "testing_merge": "031693bdd7402bcb747f54d450cdcaad650d3542",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "d5c0e606f73c5b8aadd11794e0039293f8009c216910a2a595a8f06d8832a61d",
+                  "scope": "Research only. The public page and map remain at the live base. Shared PTS sources are included for independent review. The original review and its row fingerprints above describe the testing version."
+                }
+              },
+              {
+                "path": ".github/agents/enforcement/reviews/sweden-pts-submissions-2026-12-23.json",
+                "fields": [
+                  "/live_transfer"
+                ],
+                "transfer": {
+                  "testing_head": "9ad3451ac5d93998fb05e13b3f8a1014930e575a",
+                  "testing_merge": "f0fa9bcaaab78952142a4ff20e44cf8c142c31bd",
+                  "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+                  "row_sha256": "d5c0e606f73c5b8aadd11794e0039293f8009c216910a2a595a8f06d8832a61d",
+                  "scope": "Research only. The public page and map remain at the live base. Shared PTS sources are included for independent review. The original review and its row fingerprints above describe the testing version."
+                }
+              }
+            ],
+            "intakes_equal": true,
+            "public_map_equal": true,
+            "first_merged_tree_files_verified": true,
+            "pr131_head_files_verified": true,
+            "pr131_overlapping_files_superseded_by_cumulative_132": [
+              ".github/agents/enforcement/public-map.json",
+              ".github/agents/evidence-routing/events.json",
+              ".github/agents/research/countries/sweden.json",
+              "EAA enforcement tracking.md"
+            ]
+          },
+          "source_head_check_runs": [
+            [
+              "6f2cbf7394b391ac7032ebab20820681d35393f6",
+              [
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "EAA Privacy Gate",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "Content",
+                  "completed",
+                  "success"
+                ]
+              ]
+            ],
+            [
+              "f1cea9256ecd07e09f477fe9830b43c0b68ce9ff",
+              [
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "EAA Privacy Gate",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "Content",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ]
+              ]
+            ],
+            [
+              "98b0b6a63fefe5d168904183f48f37e332f1130e",
+              [
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "EAA Privacy Gate",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "Content",
+                  "completed",
+                  "success"
+                ],
+                [
+                  "signal",
+                  "completed",
+                  "success"
+                ]
+              ]
+            ]
+          ],
+          "existing_testing_prs": [
+            [
+              157,
+              "codex/standards-en303919-oj-status-20261222",
+              "7262245ee13b5a3ec850255cfc6f8f0e04adb91c"
+            ]
+          ],
+          "pending_sync_branches": [
+            [
+              "codex/sync-live-main-2026-12-09",
+              "0068bfe226b85bb781e9fd33552463eddfbddae9"
+            ],
+            [
+              "codex/sync-live-main-2026-12-15",
+              "2843883d73096eb0f3ed1fdc62ab77547baae35e"
+            ]
+          ],
+          "combined_transfer_review": "Not performed: no combined head or prepared draft; unresolved existing guide/PowerPoint decision. Source head checks completed successfully, not candidate checks.",
+          "outcome": "No new factual evidence or public wording from live #131–133: copied testing #152, #158–165 material, exact public pages and source records. Eight live_transfer review blocks additive, previously identified H&M qualified wording and disclosure disposition reason differ, plus order; preserve original reviews and dates and retain actual provenance. Prior guide/PowerPoint conflict unchanged. No draft prepared, ancestry not incorporated and no reviewed no-change disposition."
+        },
+        "verified_at": "2026-12-23T18:29:49.000Z",
+        "notified_at": "2026-12-23T18:29:49.000Z"
       }
     }
   }
