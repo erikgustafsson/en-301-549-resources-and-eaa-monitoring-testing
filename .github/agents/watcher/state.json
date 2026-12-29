@@ -18576,7 +18576,7 @@
       }
     }
   },
-  "last_run_on": "2026-12-22",
+  "last_run_on": "2026-12-29",
   "coverage": {
     "registered": 396,
     "readable_baselines": 302,
@@ -18590,7 +18590,7 @@
     "acquired_at": "2026-12-29T08:00:27.504Z",
     "mode": "scheduled_tuesday_eu27_weekly"
   },
-  "updated_at": "2026-12-29T08:00:27.504Z",
+  "updated_at": "2026-12-29T08:02:13.327Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -26090,6 +26090,67 @@
       "sample_status": "existing_December_sample_preserved_not_relabelled",
       "monthly_discovery_note": "December EU27 cycle already complete_with_access_exceptions; not reopened or relabelled by this weekly run.",
       "standards_adoption_note": "Separate versioned journal and Standards draft PR #157; not recorded as agency coverage."
+    },
+    {
+      "run_id": "eu27-20261229-i2g6ebmk",
+      "mode": "scheduled_tuesday_eu27_weekly",
+      "started_at": "2026-12-29T08:00:28.000Z",
+      "status": "in_progress",
+      "weekly_check": true,
+      "monthly_discovery": false,
+      "countries": 27,
+      "source_observations": 0,
+      "attempted_registered": 0,
+      "new_verified_material_developments": 0,
+      "draft_pr": null,
+      "preflight": {
+        "testing_main": "666308e1a8db5990e7a6814b88cfc84d27686841",
+        "watcher_pilot_state_before_lease": "1bf30c06c49f6060b145d6befd2f32daed25eb6d",
+        "testing_anchor": "5f5ba6882e4aec3ba9d75afd8b13a9c79795f839",
+        "watcher_anchor": "311c513f9ff98ee1a917f1427021246b916f1609",
+        "clean_root": "31708578db8d503781cdf544a42367bb234d66a7",
+        "retired_root_present": false,
+        "verified": true,
+        "policy_main": "71960f1c2c4e84757d85eeca29d1bb86ba42a036",
+        "policy_blob": "4548f6855389d2578943a19788233c27d1618f25",
+        "pr109_state": "closed_merged",
+        "pr109_head": "9ded10bb18481a162ec56e301f4cda6044e65939",
+        "pr109_merge": "6e4163cd2fe22e8a17323c6285913d3d2cfa1027",
+        "pr157_state": "open_draft",
+        "pr157_head": "7262245ee13b5a3ec850255cfc6f8f0e04adb91c",
+        "configuration_ref": "main"
+      },
+      "standards_adoption": {
+        "standards": {
+          "attempted": 0,
+          "readable": 0,
+          "deferred": 13,
+          "status": "deferred",
+          "page_sha": "793fc3c0d151acbb470fd3a572c8c27f4e479012",
+          "next_action": "Attempt each current standards row's official publication/development source in the next bounded Tuesday pass."
+        },
+        "adoption": {
+          "attempted": 0,
+          "readable": 0,
+          "deferred": 14,
+          "status": "deferred",
+          "page_sha": "bb7b23948c35820709a67cab3f68ddc66970d8bb",
+          "next_action": "Attempt each current adoption jurisdiction's official catalogue/legal source in the next bounded Tuesday pass."
+        }
+      },
+      "coverage_limit": "Current GitHub instructions, pages, canonical records and pending work were read. No new official-source reads completed in this connector run; no public claim or verification date restamped. All agency batches and Standards/Adoption items are explicitly checkpointed as deferred.",
+      "checkpoints": [
+        {
+          "batch": "MO",
+          "status": "deferred"
+        }
+      ],
+      "notification_ids": [
+        "eu27-20261229-i2g6ebmk:start",
+        "eu27-20261229-i2g6ebmk:outcome"
+      ],
+      "notification_destination": "Originating automation chat; no central delivery claimed.",
+      "updated_through": "MO"
     }
   ],
   "manual_eu27": {
@@ -41525,6 +41586,64 @@
           "next_step": "Retry only on the next scheduled Portugal check; existing maintainer-accepted unknown-content exception remains."
         }
       ]
+    },
+    "eu27-20261229-i2g6ebmk-MO": {
+      "run_id": "eu27-20261229-i2g6ebmk",
+      "batch": "MO",
+      "checked_on": "2026-12-29",
+      "checkpointed_at": "2026-12-29T08:02:13.326Z",
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia"
+      ],
+      "status": "deferred",
+      "elapsed_research_minutes": 0,
+      "budget_minutes": 30,
+      "review": [
+        {
+          "country": "Austria",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Belgium",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Bulgaria",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Croatia",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Cyprus",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Czechia",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        }
+      ],
+      "source_observations": 0,
+      "attempted_registered": 0,
+      "coverage_limit": "No new official-source reads completed in this bounded connector pass; pending candidates, access exceptions, and prior observations preserved. This is not a no-change finding."
     }
   },
   "source_mapping_history": [
