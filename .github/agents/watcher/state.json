@@ -18590,7 +18590,7 @@
     "acquired_at": "2026-12-29T08:00:27.504Z",
     "mode": "scheduled_tuesday_eu27_weekly"
   },
-  "updated_at": "2026-12-29T08:02:13.327Z",
+  "updated_at": "2026-12-29T08:02:18.016Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -26143,6 +26143,10 @@
         {
           "batch": "MO",
           "status": "deferred"
+        },
+        {
+          "batch": "TU",
+          "status": "deferred"
         }
       ],
       "notification_ids": [
@@ -26150,7 +26154,7 @@
         "eu27-20261229-i2g6ebmk:outcome"
       ],
       "notification_destination": "Originating automation chat; no central delivery claimed.",
-      "updated_through": "MO"
+      "updated_through": "TU"
     }
   ],
   "manual_eu27": {
@@ -41636,6 +41640,64 @@
         },
         {
           "country": "Czechia",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        }
+      ],
+      "source_observations": 0,
+      "attempted_registered": 0,
+      "coverage_limit": "No new official-source reads completed in this bounded connector pass; pending candidates, access exceptions, and prior observations preserved. This is not a no-change finding."
+    },
+    "eu27-20261229-i2g6ebmk-TU": {
+      "run_id": "eu27-20261229-i2g6ebmk",
+      "batch": "TU",
+      "checked_on": "2026-12-29",
+      "checkpointed_at": "2026-12-29T08:02:18.016Z",
+      "countries": [
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary"
+      ],
+      "status": "deferred",
+      "elapsed_research_minutes": 0,
+      "budget_minutes": 30,
+      "review": [
+        {
+          "country": "Estonia",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Finland",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "France",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Germany",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Greece",
+          "reader_status": "not_attempted",
+          "claim_comparison": "last_good_preserved",
+          "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
+        },
+        {
+          "country": "Hungary",
           "reader_status": "not_attempted",
           "claim_comparison": "last_good_preserved",
           "next_step": "Perform weekly core-source read and up to two oldest/unread official sources in next eligible Tuesday run; do not infer no change."
