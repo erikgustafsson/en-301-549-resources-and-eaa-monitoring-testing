@@ -18584,13 +18584,8 @@
     "attempted_this_run": 138,
     "verified_structured_comparisons_this_run": 111
   },
-  "lease": {
-    "owner": "eu27-20261229-i2g6ebmk",
-    "expires_at": "2026-12-29T08:45:27.504Z",
-    "acquired_at": "2026-12-29T08:00:27.504Z",
-    "mode": "scheduled_tuesday_eu27_weekly"
-  },
-  "updated_at": "2026-12-29T08:02:33.212Z",
+  "lease": null,
+  "updated_at": "2026-12-29T08:02:50.697Z",
   "source_mapping": {
     "Denmark": {
       "record_path": ".github/agents/research/countries/denmark.json",
@@ -26095,7 +26090,7 @@
       "run_id": "eu27-20261229-i2g6ebmk",
       "mode": "scheduled_tuesday_eu27_weekly",
       "started_at": "2026-12-29T08:00:28.000Z",
-      "status": "in_progress",
+      "status": "completed_with_limitations",
       "weekly_check": true,
       "monthly_discovery": false,
       "countries": 27,
@@ -26142,22 +26137,27 @@
       "checkpoints": [
         {
           "batch": "MO",
+          "commit": "recorded",
           "status": "deferred"
         },
         {
           "batch": "TU",
+          "commit": "recorded",
           "status": "deferred"
         },
         {
           "batch": "WE",
+          "commit": "recorded",
           "status": "deferred"
         },
         {
           "batch": "TH",
+          "commit": "recorded",
           "status": "deferred"
         },
         {
           "batch": "FR",
+          "commit": "recorded",
           "status": "deferred"
         }
       ],
@@ -26166,7 +26166,33 @@
         "eu27-20261229-i2g6ebmk:outcome"
       ],
       "notification_destination": "Originating automation chat; no central delivery claimed.",
-      "updated_through": "FR"
+      "updated_through": "FR",
+      "finished_at": "2026-12-29T08:02:50.696Z",
+      "coverage_status": {
+        "agency": {
+          "attempted": 0,
+          "readable": 0,
+          "deferred": 27,
+          "status": "incomplete"
+        },
+        "standards": {
+          "attempted": 0,
+          "readable": 0,
+          "deferred": 13,
+          "status": "incomplete"
+        },
+        "adoption": {
+          "attempted": 0,
+          "readable": 0,
+          "deferred": 14,
+          "status": "incomplete"
+        }
+      },
+      "remaining_checks": [
+        "Perform weekly core and up to two oldest/unread official-source reads for all 27 countries.",
+        "Perform all 13 Standards checklist items and 14 Adoption jurisdiction items against current official sources.",
+        "Review retained browser-check requests and ASAE accepted exception only within normal attempt limits."
+      ]
     }
   ],
   "manual_eu27": {
